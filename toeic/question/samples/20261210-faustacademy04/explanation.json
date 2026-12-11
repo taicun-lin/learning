@@ -1,0 +1,1550 @@
+{
+  "schema_version": 1,
+  "test_id": "20261210-faustacademy04",
+  "test_version": 1,
+  "explanation_version": 1,
+  "questions": {
+    "1": {
+      "topic": "照片描述",
+      "summary": "一群人走在街道中央、把標語舉過頭＝carrying signs along a street。沒有在牆上貼海報、也不是在公車站排隊；金屬護欄旁站的是警察，沒有人在翻越護欄。",
+      "sections": []
+    },
+    "2": {
+      "topic": "照片描述",
+      "summary": "雙手放在筆電鍵盤上＝working at a computer。資料夾堆在筆電旁，不是正在放進櫃子；檯燈是開著的，她沒有在關燈；也沒有在筆記本上寫字。",
+      "sections": []
+    },
+    "3": {
+      "topic": "照片描述",
+      "summary": "每張桌上都擺好盤子、杯子和折好的餐巾＝tables have been set for a meal。餐廳沒有人，所以 B 錯；杯子是空的 (C 錯)；桌子排在房間中央，不是推到牆邊 (D 錯)。",
+      "sections": []
+    },
+    "4": {
+      "topic": "照片描述",
+      "summary": "兩人合力把大箱子抬上金屬架＝putting a crate onto some shelving（box→crate、shelf→shelving 換句話說）。安全帽戴著；箱子是封著的，沒有在打開；他們站在地上，沒有爬梯子。",
+      "sections": []
+    },
+    "5": {
+      "topic": "照片描述",
+      "summary": "抬頭看發車看板＝checking a schedule display（departure board 換成 schedule display）。列車車門關著，他沒有上車；行李箱放在地上，沒有舉上行李架；售票機在他身後，他沒有在買票。",
+      "sections": []
+    },
+    "6": {
+      "topic": "照片描述",
+      "summary": "腳踏車靠在路燈柱旁＝A bicycle has been left beside a light pole（lamppost→light pole）。公園沒有人，所以 A、B（正在被掃）錯；長椅沿步道兩側擺放，不是堆在角落。",
+      "sections": []
+    },
+    "7": {
+      "topic": "應答問題",
+      "summary": "Why 問原因 → 因為油價持續上漲。A 用 allowance/allow 相似音陷阱、C 用 fuel 聯想加油站答地點。",
+      "sections": []
+    },
+    "8": {
+      "topic": "應答問題",
+      "summary": "Where 問放哪裡 →「問 Patel 女士，她正在整理儲藏室」間接回答。A 答價格、C 用 printer/printed 陷阱。",
+      "sections": []
+    },
+    "9": {
+      "topic": "應答問題",
+      "summary": "When 問登機時間 →「我看一下航班螢幕」是常見的「不確定」型回答。A 答登機門（地點）、B 重複 flight 且時態不符。",
+      "sections": []
+    },
+    "10": {
+      "topic": "應答問題",
+      "summary": "Who 問人 → 招聘委員會，週一開始。B 答地點、C 用 accounting/account 陷阱。",
+      "sections": []
+    },
+    "11": {
+      "topic": "應答問題",
+      "summary": "Yes/No 問句問是否訂位 →「Lee 先生說他會處理」間接回答。B 重複 dinner 且時態不符、C 用 reservation 聯想座位。",
+      "sections": []
+    },
+    "12": {
+      "topic": "應答問題",
+      "summary": "陳述機器又停了 →「這已經是本週第二次了」自然回應。A 用 line 同字異義、B 用 packaging/packed 陷阱。",
+      "sections": []
+    },
+    "13": {
+      "topic": "應答問題",
+      "summary": "選擇疑問句 →「看你哪裡方便」不直接二選一。選擇疑問句不能用 Yes 回答 (A)；C 用 café 聯想點咖啡。",
+      "sections": []
+    },
+    "14": {
+      "topic": "應答問題",
+      "summary": "How much 問剩多少預算 →「查 Rita 今早寄的試算表」間接回答。A 用 quarter（季／一刻鐘）同字異義、C 重複 marketing。",
+      "sections": []
+    },
+    "15": {
+      "topic": "應答問題",
+      "summary": "請求句 Could you…? → Sure 答應並說幾分鐘內寄出。A 重複 meeting 答地點、B 用 slides/slid 相似音陷阱。",
+      "sections": []
+    },
+    "16": {
+      "topic": "應答問題",
+      "summary": "Why 問原因 → 員工在參加訓練。A 答關到何時、C 用 closed/close 陷阱。",
+      "sections": []
+    },
+    "17": {
+      "topic": "應答問題",
+      "summary": "What time 問時間 →「七點半開門，我想」。A 答地點、B 用 start/started 陷阱。",
+      "sections": []
+    },
+    "18": {
+      "topic": "應答問題",
+      "summary": "提供幫忙 Would you like me to…? →「謝謝，我已經訂了」婉拒。B 用 order（訂購／順序）同字異義、C 用 toner 聯想印表機。",
+      "sections": []
+    },
+    "19": {
+      "topic": "應答問題",
+      "summary": "Why don't we…? 是提議而非問原因 →「好主意，離火車站很近」。A 用 look/looked 陷阱、C 誤當成問原因。",
+      "sections": []
+    },
+    "20": {
+      "topic": "應答問題",
+      "summary": "陳述同事調職的消息 →「真的嗎？她什麼時候走？」自然回應。B 用 transferring/transfer、C 用 branch（分公司／樹枝）同字異義。",
+      "sections": []
+    },
+    "21": {
+      "topic": "應答問題",
+      "summary": "Where 問搭車地點 →「行李提領區外面就有指示牌」。A 答班次間隔（How often）、C 用 catch/caught 陷阱。",
+      "sections": []
+    },
+    "22": {
+      "topic": "應答問題",
+      "summary": "否定疑問句問是否已安裝 →「技師明天才來」＝還沒裝。A 用 software/soft、B 用 installed/installments 相似音陷阱。",
+      "sections": []
+    },
+    "23": {
+      "topic": "應答問題",
+      "summary": "Who 問人 → 你的部門經理。B 用 expenses/expensive 陷阱、C 答時間。",
+      "sections": []
+    },
+    "24": {
+      "topic": "應答問題",
+      "summary": "附加問句確認發票是否已付 →「我跟會計確認一下」。A 用 catering 聯想餐點、B 重複 paid。",
+      "sections": []
+    },
+    "25": {
+      "topic": "應答問題",
+      "summary": "How was…? 問評價 →「其實我們沒訂到位」＝沒吃到，間接回答。A 重複 downtown 答地點、C 用 restaurant 聯想點餐。",
+      "sections": []
+    },
+    "26": {
+      "topic": "應答問題",
+      "summary": "When 問時間 →「細節還沒公布」。疑問詞問句不能用 Yes 回答 (B)；C 答地點。",
+      "sections": []
+    },
+    "27": {
+      "topic": "應答問題",
+      "summary": "請求幫忙 → Sure 答應但說明三點前有會議。A 重複 lunch、B 重複 desk。",
+      "sections": []
+    },
+    "28": {
+      "topic": "應答問題",
+      "summary": "問健保方案涵蓋內容 →「休息室有說明手冊」間接回答。B 答開始時間、C 用 health 聯想身體狀況。",
+      "sections": []
+    },
+    "29": {
+      "topic": "應答問題",
+      "summary": "選擇疑問句 →「尖峰時段火車比較快」＝選火車。A 重複 show、C 用 train（火車／訓練）同字異義。",
+      "sections": []
+    },
+    "30": {
+      "topic": "應答問題",
+      "summary": "Why 問原因 → 供應商停電。A 用 shipment/ship 陷阱、B 答地點。",
+      "sections": []
+    },
+    "31": {
+      "topic": "應答問題",
+      "summary": "陳述野餐改到室內 →「大概是因為天氣預報」自然回應。B 用 moved 重複、C 用 indoors/indoor 陷阱。",
+      "sections": []
+    },
+    "32": {
+      "topic": "來電目的",
+      "summary": "她和合夥人結束外燴生意，兩人都想要那台貨車，How is that usually settled? → 向調解服務尋求糾紛建議。不是要賣車 (A)。",
+      "sections": []
+    },
+    "33": {
+      "topic": "細節",
+      "summary": "Has anyone put a price on the van? → 問車子的估價（車商估約 18,000 元）。",
+      "sections": []
+    },
+    "34": {
+      "topic": "建議",
+      "summary": "Each of you privately writes down what you'd pay for it → 各自私下出價，出價高者留車並付對方一半。車商只是估價者 (A)。",
+      "sections": []
+    },
+    "35": {
+      "topic": "推論地點",
+      "summary": "Brightwater Clinic、my therapist、knee exercises → 物理治療診所。",
+      "sections": []
+    },
+    "36": {
+      "topic": "問題",
+      "summary": "my company just moved my business trip to that day → 出差日期被改到預約當天。",
+      "sections": []
+    },
+    "37": {
+      "topic": "請求",
+      "summary": "please bring the report your doctor wrote → 帶醫生的報告。提前一天來電所以不收費 (A)。",
+      "sections": []
+    },
+    "38": {
+      "topic": "主旨",
+      "summary": "the labeling machine on Line 2… The motor burned out → 產線上的機器故障。",
+      "sections": []
+    },
+    "39": {
+      "topic": "說話者意圖",
+      "summary": "零件週五才到，今天才週一，而 Halberg Foods 的訂單週三就要出貨 → 生產等不了那麼久。男子說供應商一向準時，她並非懷疑供應商 (D)。",
+      "sections": []
+    },
+    "40": {
+      "topic": "建議",
+      "summary": "What about the old labeling machine?… We could set it up today → 暫時改用舊機器。",
+      "sections": []
+    },
+    "41": {
+      "topic": "來電目的",
+      "summary": "the airline canceled your Monday evening flight… The only replacement… lands Tuesday at 11 → 通知航班異動。",
+      "sections": []
+    },
+    "42": {
+      "topic": "擔憂",
+      "summary": "my talk… starts Tuesday at 9:30. I'd still be in the air → 擔心趕不上自己的演講。",
+      "sections": []
+    },
+    "43": {
+      "topic": "下一步",
+      "summary": "I'll phone the conference organizers right away → 聯絡會議主辦單位，請求把演講改到下午。",
+      "sections": []
+    },
+    "44": {
+      "topic": "推論身分",
+      "summary": "掌握大樓空置單位與租金、了解屋主規定、可帶她上樓看 → 大樓物業經理。",
+      "sections": []
+    },
+    "45": {
+      "topic": "原因",
+      "summary": "We have twelve new employees starting next month → 新聘員工。租約還有兩年 (D 錯)。",
+      "sections": []
+    },
+    "46": {
+      "topic": "提議",
+      "summary": "I can take you up there Friday morning → 帶她看六樓的單位。",
+      "sections": []
+    },
+    "47": {
+      "topic": "活動",
+      "summary": "Colleagues from our Seoul office are visiting… we want to take them out → 宴請來訪同事的晚餐。對象是同事不是客戶 (A、C)。",
+      "sections": []
+    },
+    "48": {
+      "topic": "說話者意圖",
+      "summary": "回應「可改週五晚上」→ 客人週五早上就搭機回國，所以週五不行。",
+      "sections": []
+    },
+    "49": {
+      "topic": "建議",
+      "summary": "close off one end of the main dining room with screens → 用屏風隔出主用餐區的一角。",
+      "sections": []
+    },
+    "50": {
+      "topic": "問題",
+      "summary": "Our travel spending is already well over budget → 差旅支出超出預算。",
+      "sections": []
+    },
+    "51": {
+      "topic": "原因",
+      "summary": "The sales team added two extra ones（trade shows）→ 增加了額外的展覽活動。機票價格沒變 (A 錯)。",
+      "sections": []
+    },
+    "52": {
+      "topic": "決定",
+      "summary": "I'll bring it up with the finance director… and request a larger budget → 向財務長要求增加預算。",
+      "sections": []
+    },
+    "53": {
+      "topic": "問題",
+      "summary": "The video screen won't show any picture → 會議室螢幕故障。客戶視訊照常 (B 錯)。",
+      "sections": []
+    },
+    "54": {
+      "topic": "細節",
+      "summary": "A software update went onto that system overnight → 昨晚更新過，重設了顯示設定。",
+      "sections": []
+    },
+    "55": {
+      "topic": "建議",
+      "summary": "Room 3A on the third floor… Why not hold the call there → 改用三樓的會議室。",
+      "sections": []
+    },
+    "56": {
+      "topic": "來電目的",
+      "summary": "I'm organizing an evening out for my office… about thirty tickets；We haven't booked anything yet → 為公司同事訂票，不是改期 (B)。",
+      "sections": []
+    },
+    "57": {
+      "topic": "說話者意圖",
+      "summary": "團體價要 40 張以上 → 部門還有其他人，可以湊到 40 人享團體價，接著就要求保留 40 個座位。",
+      "sections": []
+    },
+    "58": {
+      "topic": "細節",
+      "summary": "a deposit has to be paid by then (Friday) to confirm the booking → 週五前付訂金。",
+      "sections": []
+    },
+    "59": {
+      "topic": "來電目的",
+      "summary": "We ordered twenty desk chairs, but only twelve were delivered → 送貨不完整。送到的椅子沒問題 (A 錯)。",
+      "sections": []
+    },
+    "60": {
+      "topic": "細節",
+      "summary": "The remaining eight are coming from our other warehouse → 從另一個倉庫出貨。只是本地倉庫缺貨，並非停產 (A)。",
+      "sections": []
+    },
+    "61": {
+      "topic": "提議",
+      "summary": "our delivery team will put all twenty chairs together at no charge → 免費組裝。",
+      "sections": []
+    },
+    "62": {
+      "topic": "推論身分",
+      "summary": "Today's my first day here → 新進員工。",
+      "sections": []
+    },
+    "63": {
+      "topic": "圖表題",
+      "summary": "new employees collect their ID badge from Facilities first → 表上 Facilities 在 2 樓。她原本以為要去的人資 (3 樓) 是之後才去。",
+      "sections": []
+    },
+    "64": {
+      "topic": "細節",
+      "summary": "take this visitor pass… until your own badge is ready → 臨時通行證。",
+      "sections": []
+    },
+    "65": {
+      "topic": "原因",
+      "summary": "I have a client visit all morning that day → 上午要接待客戶（預算課在上午 10:30）。B、C 未提及。",
+      "sections": []
+    },
+    "66": {
+      "topic": "圖表題",
+      "summary": "他改報 negotiation → 表上 Negotiation Basics 在下午 3:00。10:30 的 Project Budgeting 是他原本想上的 (B)。",
+      "sections": []
+    },
+    "67": {
+      "topic": "請求",
+      "summary": "could you give the team a short summary of what you learned → 跟團隊分享所學。",
+      "sections": []
+    },
+    "68": {
+      "topic": "細節",
+      "summary": "I need five hundred brochures for our company's stand at a trade show → 商展用的宣傳手冊。",
+      "sections": []
+    },
+    "69": {
+      "topic": "圖表題",
+      "summary": "標準件五個工作天來不及，改選 three-day service → 表上 Express, 3 working days 為 $180。$120 是他原本想選的標準件 (A)。",
+      "sections": []
+    },
+    "70": {
+      "topic": "請求",
+      "summary": "Please e-mail us the finished brochure file → 最終設計檔。logo 已在設計裡 (A)。",
+      "sections": []
+    },
+    "71": {
+      "topic": "主旨",
+      "summary": "Teresa Aranda is stepping down… our committee will put forward the person to succeed her → 選出新任協會會長。",
+      "sections": []
+    },
+    "72": {
+      "topic": "細節",
+      "summary": "worked with the family-run shops… as well as the region's large manufacturers, a person both groups will trust to speak for them → 能代表大小不同的企業。",
+      "sections": []
+    },
+    "73": {
+      "topic": "要求",
+      "summary": "If you know someone who fits, e-mail me her name by Friday → 推薦人選。投票是在 3 月 12 日大會 (B 錯)。",
+      "sections": []
+    },
+    "74": {
+      "topic": "推論身分",
+      "summary": "I look after the appointment calendar for our therapists → 診所櫃台人員。",
+      "sections": []
+    },
+    "75": {
+      "topic": "原因",
+      "summary": "Dr. Lindquist will be attending a training workshop all day Thursday → 治療師去受訓。保險卡只是提醒要帶 (D)。",
+      "sections": []
+    },
+    "76": {
+      "topic": "細節",
+      "summary": "please call us back by Wednesday to let us know it works → 須回電確認。改到下午兩點（比原本早上十點晚，A 錯）、仍是同一位治療師 (B 錯)、一樣 45 分鐘 (D 錯)。",
+      "sections": []
+    },
+    "77": {
+      "topic": "細節",
+      "summary": "Line 2 turned out twelve percent more jars than the month before → 產量增加。",
+      "sections": []
+    },
+    "78": {
+      "topic": "說話者意圖",
+      "summary": "稱讚產量後接著說 Customer returns went up → 準備提出相關的問題（瓶蓋鬆脫退貨增加）。",
+      "sections": []
+    },
+    "79": {
+      "topic": "要求",
+      "summary": "the operator takes one jar from it (each batch) and tests the lid seal → 每批抽檢一罐。週六是維修人員調整封蓋機，不是要大家加班 (A)。",
+      "sections": []
+    },
+    "80": {
+      "topic": "推論地點",
+      "summary": "Linden Park Summer Movie Nights、blankets and lawn chairs out on the grass → 戶外電影放映會。",
+      "sections": []
+    },
+    "81": {
+      "topic": "原因",
+      "summary": "showers are likely to move in after ten o'clock → 晚點可能下雨，所以提早開播。導演致詞是被取消，不是遲到 (B)。",
+      "sections": []
+    },
+    "82": {
+      "topic": "鼓勵",
+      "summary": "Circle the one you'd most like to see（下週五的三部片）→ 投票選下次要放的電影。入場免費，不必買票 (C)。",
+      "sections": []
+    },
+    "83": {
+      "topic": "主旨",
+      "summary": "we're changing how trips get approved → 出差核准方式改變。",
+      "sections": []
+    },
+    "84": {
+      "topic": "細節",
+      "summary": "those trips will work exactly as they do now → 不受新規定影響。提前兩週核准是針對超過 500 元的出差 (B)。",
+      "sections": []
+    },
+    "85": {
+      "topic": "下一步",
+      "summary": "I'll be sending everyone the updated travel request form by e-mail this afternoon → 寄出更新的表單。",
+      "sections": []
+    },
+    "86": {
+      "topic": "主旨",
+      "summary": "the east elevators will be out of service for three weeks while the contractor installs new motors and controls → 電梯施工。",
+      "sections": []
+    },
+    "87": {
+      "topic": "細節",
+      "summary": "tenants and staff are welcome to ride the freight elevator until ten A.M. → 早上十點前可搭乘。要換馬達的是東側電梯 (A)。",
+      "sections": []
+    },
+    "88": {
+      "topic": "建議",
+      "summary": "letting your guests know ahead of time and asking them to arrive a few minutes early → 請訪客預留時間。有問題要找管理處而非包商 (D)。",
+      "sections": []
+    },
+    "89": {
+      "topic": "推論地點",
+      "summary": "riding with Port Lessing City Tours、look out the windows、back here on the bus → 觀光巴士上。渡輪碼頭只是窗外景點 (A)。",
+      "sections": []
+    },
+    "90": {
+      "topic": "說話者意圖",
+      "summary": "前句 I know, that's early for lunch → 中午前就大排長龍，所以 11:15 提早吃午餐。",
+      "sections": []
+    },
+    "91": {
+      "topic": "提醒",
+      "summary": "make sure you're back here on the bus by 1:30… we can't wait for latecomers → 準時回到集合點（巴士）。",
+      "sections": []
+    },
+    "92": {
+      "topic": "主旨",
+      "summary": "explain a change to how you log in… will take two steps → 新的電腦登入方式（兩步驟驗證）。",
+      "sections": []
+    },
+    "93": {
+      "topic": "細節",
+      "summary": "stop by the help desk… and pick up a key fob → 到服務台領取小裝置。明確說不要裝在私人手機上 (A)。",
+      "sections": []
+    },
+    "94": {
+      "topic": "細節",
+      "summary": "a drop-in practice session on Friday at two P.M. in the training room → 週五舉辦練習說明會。新登入方式從週一才開始，密碼仍照常使用 (A)。",
+      "sections": []
+    },
+    "95": {
+      "topic": "來電目的",
+      "summary": "your team dinner… has grown from twenty-five to thirty-five people → 回應人數變動。訂金已足夠，不需再付 (D 錯)。",
+      "sections": []
+    },
+    "96": {
+      "topic": "圖表題",
+      "summary": "最大的包廂冬季關閉，改用次大、可坐 40 人的包廂 → 表上 Harbor Room（up to 40）。原訂的 Olive Room 只容 30 人 (B)；Terrace Room 是關閉的最大包廂 (D)。",
+      "sections": []
+    },
+    "97": {
+      "topic": "請求",
+      "summary": "What I do need from you is your group's menu choices. Could you send them to me by Tuesday? → 寄菜單選擇。",
+      "sections": []
+    },
+    "98": {
+      "topic": "要求",
+      "summary": "please clear away any bins, boxes, or bags sitting on the floor around your desk → 清空座位周圍地面。電腦不用動 (A)；地毯款式已選好 (B)。",
+      "sections": []
+    },
+    "99": {
+      "topic": "圖表題",
+      "summary": "Our department is on the third floor → 表上 Floor 3 在週二。",
+      "sections": []
+    },
+    "100": {
+      "topic": "細節",
+      "summary": "we'll all head up to the fifth floor and work from the meeting rooms there → 樓上的會議室。",
+      "sections": []
+    },
+    "101": {
+      "topic": "詞性：分詞形容詞",
+      "summary": "副詞 newly 與名詞 exhibit 之間需形容詞；展區「被」翻新 → 過去分詞 renovated。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "珊瑚灣水族館的遊客現在可以參觀新翻修的海龜展區。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "Visitors to the Coral Bay Aquarium can now see the newly renovated sea turtle exhibit."
+        }
+      ]
+    },
+    "102": {
+      "topic": "連接詞",
+      "summary": "空格後接完整子句，語意為「一旦…就」→ once。during、because of 是介系詞；in order to 接原形動詞。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "財務團隊一提交最終數字，Arslan 女士就會審查季度預算。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "Ms. Arslan will review the quarterly budget once the finance team submits its final figures."
+        }
+      ]
+    },
+    "103": {
+      "topic": "代名詞：所有格",
+      "summary": "own 前需所有格形容詞：their own laptops。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "Lindqvist 先生要求新進員工週一帶自己的筆電參加新人說明會。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "Mr. Lindqvist asked new employees to bring their own laptops to the orientation session on Monday."
+        }
+      ]
+    },
+    "104": {
+      "topic": "字彙",
+      "summary": "exceed $75＝超過 75 美元；其他字不接金額表「超過」。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "Rexwell 辦公用品對所有超過 75 美元的訂單提供免運。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "Rexwell Office Supply offers free shipping on all orders that exceed $75."
+        }
+      ]
+    },
+    "105": {
+      "topic": "時態：未來完成式",
+      "summary": "By the time + 現在式（未來事件）＋ for three days → 未來完成式 will have been。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "到下週會議開始時，Carla Reyes 將已在里斯本待了三天。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "By the time the conference begins next week, Carla Reyes will have been in Lisbon for three days."
+        }
+      ]
+    },
+    "106": {
+      "topic": "字彙",
+      "summary": "necessary paperwork＝必要的文件；eager、capable 形容人。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "Linden 健康診所的病患應提早抵達，以便在看診前填好必要的文件。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "Patients at Linden Health Clinic should arrive early to complete the necessary paperwork before their appointment."
+        }
+      ]
+    },
+    "107": {
+      "topic": "被動語態",
+      "summary": "機器「被」檢查（by the maintenance crew）＋ every Friday 習慣 → 現在式被動 are inspected。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "組裝區的所有機器每週五下午都由維修人員檢查。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "All machines on the assembly floor are inspected every Friday afternoon by the maintenance crew."
+        }
+      ]
+    },
+    "108": {
+      "topic": "比較級",
+      "summary": "than → 比較級 more varied。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "Harbor Grill 的新菜單比舊菜單更多樣，素食菜色多了一倍。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "The new menu at Harbor Grill is more varied than the old one, with twice as many vegetarian dishes."
+        }
+      ]
+    },
+    "109": {
+      "topic": "關係代名詞",
+      "summary": "空格後接名詞 parking permits，表「員工的停車證」→ 所有格 whose。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "停車證本月到期的員工應到櫃台辦理更新。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "Employees whose parking permits expire this month should renew them at the front desk."
+        }
+      ]
+    },
+    "110": {
+      "topic": "字彙",
+      "summary": "schedule the replacement of the elevators＝安排更換電梯。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "大樓經理已將大廳電梯的更換工程排在下個月初。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "The building manager has scheduled the replacement of the lobby elevators for early next month."
+        }
+      ]
+    },
+    "111": {
+      "topic": "詞性：副詞",
+      "summary": "修飾動詞 responded 需副詞 promptly（迅速地）。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "Daniel Kim 迅速回應客戶的要求，一小時內就寄出修改後的提案。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "Daniel Kim responded promptly to the client’s request, sending a revised proposal within an hour."
+        }
+      ]
+    },
+    "112": {
+      "topic": "字彙",
+      "summary": "update passwords＝更新密碼；remind、advise 的受詞須是人。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "員工必須每九十天更新密碼，才能保有公司網路的存取權限。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "Employees must update their passwords every ninety days to keep access to the company network."
+        }
+      ]
+    },
+    "113": {
+      "topic": "對等連接詞",
+      "summary": "either A or B 配對；both 配 and、neither 配 nor、not only 配 but also。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "合併委員會成員將在首爾或以視訊會議的方式開會。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "Members of the merger committee will meet either in Seoul or by video conference."
+        }
+      ]
+    },
+    "114": {
+      "topic": "動名詞",
+      "summary": "介系詞 for 後接動名詞 interviewing，且後有受詞 job candidates。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "Haddad 女士負責在求職者與招聘主管見面前先面試他們。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "Ms. Haddad is responsible for interviewing job candidates before they meet the hiring manager."
+        }
+      ]
+    },
+    "115": {
+      "topic": "字彙",
+      "summary": "simplify the process to reduce delays＝簡化流程以減少延誤。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "Norvik 銀行的會計部已簡化差旅報銷流程以減少延誤。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "The accounting department at Norvik Bank has simplified the travel reimbursement process to reduce delays."
+        }
+      ]
+    },
+    "116": {
+      "topic": "介系詞",
+      "summary": "地點 at the box office＝在售票處。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "戶外音樂會系列的門票每天上午 10 點起在售票處販售。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "Tickets for the outdoor concert series are available at the box office from 10:00 A.M. daily."
+        }
+      ]
+    },
+    "117": {
+      "topic": "詞性：形容詞",
+      "summary": "the most ___ bids → 修飾名詞需形容詞 competitive（有競爭力的）。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "提出最具競爭力報價的供應商將受邀參加第二輪協商。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "Suppliers that submit the most competitive bids will be invited to a second round of negotiations."
+        }
+      ]
+    },
+    "118": {
+      "topic": "字彙",
+      "summary": "keep + 受詞 + accessible＝讓登機證放在隨手可取之處。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "建議旅客在抵達登機門前把登機證放在隨手可取的地方。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "Passengers are advised to keep their boarding passes accessible until they reach the departure gate."
+        }
+      ]
+    },
+    "119": {
+      "topic": "連接詞",
+      "summary": "成本上升卻維持價格不變 → 讓步 Although。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "儘管去年生產成本上升，Tavira 紡織仍維持價格不變。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "Although production costs rose last year, Tavira Textiles kept its prices unchanged."
+        }
+      ]
+    },
+    "120": {
+      "topic": "主詞動詞一致",
+      "summary": "Each of + 複數名詞 → 單數動詞 is。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "診所每間新診療室都配有可調高度的檢查台。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "Each of the clinic’s new treatment rooms is equipped with a height-adjustable examination table."
+        }
+      ]
+    },
+    "121": {
+      "topic": "片語",
+      "summary": "in observance of a holiday＝為紀念／遵循國定假日。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "Delmar 保險辦公室將因國定假日於週一休息。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "The Delmar Insurance office will be closed on Monday in observance of the national holiday."
+        }
+      ]
+    },
+    "122": {
+      "topic": "條件句",
+      "summary": "主要子句 will look → 第一類條件句，if 子句用現在式 arrives。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "如果下一批貨再晚到，Brightline 五金將另尋供應商。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "If the next shipment arrives late again, Brightline Hardware will look for a new supplier."
+        }
+      ]
+    },
+    "123": {
+      "topic": "字彙",
+      "summary": "及物動詞 include 直接接受詞；consist 須接 of、belong 須接 to。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "Westbrook 中心會議廳的租金包含清潔、保全及視聽設備。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "Rental fees for the Westbrook Center conference hall include cleaning, security, and audiovisual equipment."
+        }
+      ]
+    },
+    "124": {
+      "topic": "詞性：名詞",
+      "summary": "冠詞 a 後需名詞 notification；send someone something。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "軟體升級完成後，IT 團隊將寄通知給全體員工。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "The IT team will send all staff a notification once the software upgrade has been completed."
+        }
+      ]
+    },
+    "125": {
+      "topic": "字彙",
+      "summary": "make a reservation in advance＝事先訂位。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "想坐在 Olivo 小館露台的客人應事先訂位。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "Diners who wish to sit on the terrace at Olivo Bistro should make a reservation in advance."
+        }
+      ]
+    },
+    "126": {
+      "topic": "副詞",
+      "summary": "肯定句現在完成式 has already approved＝已經核准；yet 用於否定／疑問。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "Arvane 物流董事會已核准在奈洛比設立區域辦公室的計畫。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "The board of Arvane Logistics has already approved the plan to open a regional office in Nairobi."
+        }
+      ]
+    },
+    "127": {
+      "topic": "詞性：形容詞",
+      "summary": "a considerable amount＝相當大的數量；considerate 是「體貼的」。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "Hollis 製造改換新的能源供應商後省下一大筆錢。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "Hollis Manufacturing saved a considerable amount of money by switching to a new energy provider."
+        }
+      ]
+    },
+    "128": {
+      "topic": "介系詞",
+      "summary": "期限用 by（在…之前完成）；until 表持續到某時。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "所有年度績效考核必須在月底前完成。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "All annual performance evaluations must be completed by the end of the month."
+        }
+      ]
+    },
+    "129": {
+      "topic": "副詞字彙",
+      "summary": "generally cheaper＝通常較便宜，所以多數人提前訂；hardly、rarely 與後半句矛盾。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "網路購買的火車票通常比車站買的便宜，所以多數旅客會提前訂票。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "Train tickets purchased online are generally cheaper than those bought at the station, so most travelers book ahead."
+        }
+      ]
+    },
+    "130": {
+      "topic": "句型 so…that",
+      "summary": "so + 形容詞 + that＝如此…以致於；such 接名詞。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "Lantern 劇院表演工作坊的需求非常高，因此加開了第二梯次。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "Demand for the Lantern Theater’s acting workshop was so high that a second session was added."
+        }
+      ]
+    },
+    "131": {
+      "topic": "詞性：形容詞",
+      "summary": "修飾名詞 changes 需形容詞 practical（實用的）。",
+      "sections": []
+    },
+    "132": {
+      "topic": "時態",
+      "summary": "At that time（去年春天）→ 過去式 participated。",
+      "sections": []
+    },
+    "133": {
+      "topic": "轉折詞",
+      "summary": "精力較好、頭痛減少都是正面效果 → 補充 In addition。",
+      "sections": []
+    },
+    "134": {
+      "topic": "句子插入",
+      "summary": "下一句 Spots are limited… respond soon → 前句應說明如何預約（回信）。C 與名額、回覆無關。",
+      "sections": []
+    },
+    "135": {
+      "topic": "字彙",
+      "summary": "requests must be submitted through the portal＝申請須透過入口網站提交。",
+      "sections": []
+    },
+    "136": {
+      "topic": "句子插入",
+      "summary": "前句說申請自動送到部門主管，後句 This step helps… keep spending within budget → 中間應是「主管須核准」。",
+      "sections": []
+    },
+    "137": {
+      "topic": "詞性：副詞",
+      "summary": "are ___ delivered → 修飾過去分詞需副詞 typically（通常）。",
+      "sections": []
+    },
+    "138": {
+      "topic": "轉折詞",
+      "summary": "前文規定一律走線上系統，此處「不過」急件仍可打電話 → However。",
+      "sections": []
+    },
+    "139": {
+      "topic": "字彙",
+      "summary": "rooms have been confirmed＝房間已確認，且附上確認編號 (confirmation numbers)。",
+      "sections": []
+    },
+    "140": {
+      "topic": "時態",
+      "summary": "因航班已取消所以「已被改訂」(have been rebooked) → 現在完成式 has canceled。",
+      "sections": []
+    },
+    "141": {
+      "topic": "轉折詞",
+      "summary": "11:40 落地、2:00 才開展 → 因此有足夠時間辦入住，因果關係 As a result。",
+      "sections": []
+    },
+    "142": {
+      "topic": "句子插入",
+      "summary": "前句請保留餐費與計程車收據 → 回來後可報銷，them 指 receipts。",
+      "sections": []
+    },
+    "143": {
+      "topic": "詞性：名詞",
+      "summary": "句首主詞 ___ of the north elevators 需名詞 Replacement。",
+      "sections": []
+    },
+    "144": {
+      "topic": "字彙",
+      "summary": "北側電梯施工期間只有南側電梯「可使用」(available)，所以等候較久。",
+      "sections": []
+    },
+    "145": {
+      "topic": "句子插入",
+      "summary": "前句說搬大型物品請聯絡管理室，後句說須兩天前申請 → 中間說明會替你預約貨梯時段。",
+      "sections": []
+    },
+    "146": {
+      "topic": "代名詞：所有格",
+      "summary": "名詞 patience 前需所有格形容詞 your。",
+      "sections": []
+    },
+    "147": {
+      "topic": "主旨",
+      "summary": "標題 Updated House Rules for Checkout；說明退房時房客只能被要求做哪些事。清潔費是既有的 (already see)，A 錯。",
+      "sections": []
+    },
+    "148": {
+      "topic": "細節",
+      "summary": "carrying trash out to the outdoor bins 仍可要求；洗碗、拆床單、清地板改由房東負責。",
+      "sections": []
+    },
+    "149": {
+      "topic": "主旨",
+      "summary": "it will open a second factory in Braga next year。公司做商用烤箱，非家用 (B 錯)。",
+      "sections": []
+    },
+    "150": {
+      "topic": "細節",
+      "summary": "orders from restaurant and hotel chains have doubled。翻倍的是訂單，不是員工 (A 陷阱)。",
+      "sections": []
+    },
+    "151": {
+      "topic": "細節",
+      "summary": "the Porto factory will focus on custom-built orders。120 人與 Ana Ribeiro 都屬於 Braga 新廠 (A、C 錯)。",
+      "sections": []
+    },
+    "152": {
+      "topic": "推論",
+      "summary": "I'm walking back from the bank right now → 目前不在辦公室。訂餐的是 Omar (the client lunch I ordered)，A 錯。",
+      "sections": []
+    },
+    "153": {
+      "topic": "說話者意圖",
+      "summary": "回應 Could you grab the order on your way? → 表示一定會順路去取餐。已線上付款的是公司 (B 錯)；佈置會議室的是 Omar (D 錯)。",
+      "sections": []
+    },
+    "154": {
+      "topic": "主旨",
+      "summary": "expense claims… will be handled through the ClaimPoint app → 說明新的報帳方式。Theo Brandt 是現有會計，不是新成員 (C 錯)。",
+      "sections": []
+    },
+    "155": {
+      "topic": "細節",
+      "summary": "We will continue to accept paper expense forms through February 28 → 收到二月底。",
+      "sections": []
+    },
+    "156": {
+      "topic": "細節",
+      "summary": "Participants must register on the HR portal → 須事先報名。時間是 5:30 P.M. (B 錯)，由 Chef Marco Lind 主持 (C 錯)。",
+      "sections": []
+    },
+    "157": {
+      "topic": "推論",
+      "summary": "The lunchtime walk will be canceled if it rains → 下雨取消，可推知在戶外進行。時間是午休 12:30 (B 錯)；由健康委員會帶領 (D 錯)。",
+      "sections": []
+    },
+    "158": {
+      "topic": "主旨",
+      "summary": "our contractor will modernize the elevators → 通知即將進行的電梯工程。",
+      "sections": []
+    },
+    "159": {
+      "topic": "細節",
+      "summary": "may be used for deliveries only before 10:00 A.M. Please ask your suppliers to arrive during that time。",
+      "sections": []
+    },
+    "160": {
+      "topic": "推論",
+      "summary": "Only one passenger elevator will be taken out of service at a time, so another will always be running → 客梯不只一部。",
+      "sections": []
+    },
+    "161": {
+      "topic": "細節",
+      "summary": "ushers watch the show from seats we keep reserved for our volunteers → 可免費看戲。場次由 Mr. Rivera 指派 (B 錯)；16 歲以上皆可 (D 錯)。",
+      "sections": []
+    },
+    "162": {
+      "topic": "NOT 題",
+      "summary": "說明會、每月至少兩班、提前 45 分鐘到都有提到；未要求劇場經驗。",
+      "sections": []
+    },
+    "163": {
+      "topic": "細節",
+      "summary": "complete the form at www.copperleafplayhouse.org/volunteer。售票處是錄取後領名牌的地方 (A 陷阱)。",
+      "sections": []
+    },
+    "164": {
+      "topic": "句子插入",
+      "summary": "It 指前句的 two-hour orientation session，說明訓練內容 → 放在 [2]。",
+      "sections": []
+    },
+    "165": {
+      "topic": "細節",
+      "summary": "include evening hours as well as some Saturdays and Sundays。正職 (B 錯)；在鹿特丹而總部在安特衛普 (C 錯)；負責監督裝貨而非開車 (D 錯)。",
+      "sections": []
+    },
+    "166": {
+      "topic": "細節",
+      "summary": "Requirements: At least two years of experience supervising a team。堆高機證照與德語只是加分條件 (Preferred)。",
+      "sections": []
+    },
+    "167": {
+      "topic": "細節",
+      "summary": "Shortlisted candidates will be invited to visit the distribution center for a tour and an in-person interview。面試是當面的，且只限入選者 (C 錯)。",
+      "sections": []
+    },
+    "168": {
+      "topic": "細節",
+      "summary": "marketing moves up to the empty sixth floor… The old chairs are staying on the fourth floor → 搬到新樓層所以需要新椅子。",
+      "sections": []
+    },
+    "169": {
+      "topic": "推論",
+      "summary": "I can approve up to $250 per chair from the facilities budget → 負責核准支出的人。",
+      "sections": []
+    },
+    "170": {
+      "topic": "說話者意圖",
+      "summary": "Seatwise 最快 20 號才到，但 15 號就要搬 → 這就決定了要用 Ergoline；Raj 接著說 Agreed. Ergoline is still well within budget。",
+      "sections": []
+    },
+    "171": {
+      "topic": "下一步",
+      "summary": "I'll call Ergoline right now to make sure all 40 chairs can be here by the 13th。",
+      "sections": []
+    },
+    "172": {
+      "topic": "主旨",
+      "summary": "標題 Brews Up Growth；父母開店、女兒接手後擴展（訂閱盒、品茶室）。接手是 2015 年，並非近期 (D 錯)。",
+      "sections": []
+    },
+    "173": {
+      "topic": "細節",
+      "summary": "customers who had moved away… kept phoning… we needed a simpler way to reach them。",
+      "sections": []
+    },
+    "174": {
+      "topic": "細節",
+      "summary": "weekly classes will teach the best ways to brew each blend。原店照常營業 (A 錯)；隔壁原本是書店 (C 錯)。",
+      "sections": []
+    },
+    "175": {
+      "topic": "句子插入",
+      "summary": "signed up 指訂閱；接在 2021 年推出 subscription box 之後，並承接下段 The success of the subscription → [3]。",
+      "sections": []
+    },
+    "176": {
+      "topic": "細節",
+      "summary": "ContactRefresh brings that list up to date → 更新過時的商務聯絡人名單。",
+      "sections": []
+    },
+    "177": {
+      "topic": "推論",
+      "summary": "We never send e-mails… to anyone on your list。每筆都由員工審核 (A 錯)；500 筆以內 $90 (B 錯)；五個工作天內交件 (D 錯)。",
+      "sections": []
+    },
+    "178": {
+      "topic": "推論",
+      "summary": "I have run the Portvale Packaging Expo for nine years；署名 Director, Portvale Packaging Expo → 展覽主辦人。",
+      "sections": []
+    },
+    "179": {
+      "topic": "同義字",
+      "summary": "run the Expo＝主辦、經營展覽 → organized。",
+      "sections": []
+    },
+    "180": {
+      "topic": "跨文推論",
+      "summary": "e-mail：刪除重複後約 1,400 筆；廣告：501–2,000 筆收 $250。原始超過 2,000 筆是陷阱 (D)。",
+      "sections": []
+    },
+    "181": {
+      "topic": "主旨",
+      "summary": "整修期間暫時坐到二樓，we will come back upstairs once the renovation is finished → 暫時性搬遷。工作時間不變 (D 錯)。",
+      "sections": []
+    },
+    "182": {
+      "topic": "NOT 題",
+      "summary": "You do not need to do anything with your computer: IT staff will disconnect it。其餘三項都有要求。",
+      "sections": []
+    },
+    "183": {
+      "topic": "跨文推論",
+      "summary": "e-mail：與 Legal Department 同一天搬；時程表：Legal Department 5 月 8 日。",
+      "sections": []
+    },
+    "184": {
+      "topic": "細節",
+      "summary": "May 10: Fourth floor closes to all staff。",
+      "sections": []
+    },
+    "185": {
+      "topic": "推論",
+      "summary": "It is a smaller area than we are used to, so things will be a bit crowded。法務部搬到三樓，不是二樓 (B 錯)。",
+      "sections": []
+    },
+    "186": {
+      "topic": "細節",
+      "summary": "A $150 deposit is required to confirm your booking → 須預付訂金。須提前 10 天，不是 30 天 (C 錯)。",
+      "sections": []
+    },
+    "187": {
+      "topic": "主旨",
+      "summary": "reserving a private room… Martin Pell is retiring… give him a proper send-off。",
+      "sections": []
+    },
+    "188": {
+      "topic": "跨文推論",
+      "summary": "22 人超過 Garden Room 的 16 人；要播影片需投影設備；Terrace 只在 5–9 月開放而聚餐在 11 月 → Library Room（30 人、有螢幕投影機）。",
+      "sections": []
+    },
+    "189": {
+      "topic": "同義字",
+      "summary": "accommodated our late change of start time＝配合臨時更改的開始時間 → adjusted to。housed 是「容納住宿」的意思，不合語境。",
+      "sections": []
+    },
+    "190": {
+      "topic": "跨文推論",
+      "summary": "評論：seafood dishes were the highlight of our set menu, especially the grilled sea bass；網頁：Coastal 是魚貝類套餐。",
+      "sections": []
+    },
+    "191": {
+      "topic": "主旨",
+      "summary": "a new packaging line from Kestrel Machinery will be installed in Hall 3。生產照常進行 (B 錯)。",
+      "sections": []
+    },
+    "192": {
+      "topic": "細節",
+      "summary": "The old Line 2 machine will be shipped to our plant in Westbrook → 移到公司另一座工廠。",
+      "sections": []
+    },
+    "193": {
+      "topic": "跨文推論",
+      "summary": "夜班 10:00 P.M.–6:00 A.M.，要在正常工時內受訓；時程表中只有週四 11:00 P.M. 落在夜班時段。",
+      "sections": []
+    },
+    "194": {
+      "topic": "細節",
+      "summary": "Could we get printed copies of the quick-start guide。",
+      "sections": []
+    },
+    "195": {
+      "topic": "跨文推論",
+      "summary": "備忘錄：訓練由 a technician from Kestrel Machinery 主持；時程表：所有場次講師都是 Tomas Lindqvist → 設備廠商的員工。廠長是 Rafael Duarte (A 錯)。",
+      "sections": []
+    },
+    "196": {
+      "topic": "細節",
+      "summary": "staff designers will check every file… without adding a cent to your bill → 免費審檔。快速製作 $25 (A 錯)；滿 $150 才免運 (B 錯)；不提供標誌設計 (C 錯)。",
+      "sections": []
+    },
+    "197": {
+      "topic": "跨文推論",
+      "summary": "購物車小計 $383 ≥ 廣告的免運門檻 $150，運費 $0。未輸入折扣碼 (B 錯)；標準製作五天 (C 錯)；橫幅單面 (D 錯)。",
+      "sections": []
+    },
+    "198": {
+      "topic": "細節",
+      "summary": "we will need 250 tote bags instead of 150。地址正確不需改 (D 錯)。",
+      "sections": []
+    },
+    "199": {
+      "topic": "跨文推論",
+      "summary": "三個工作天內要拿到；標準製作五天來不及，快速製作兩天＋通常隔天送達 → 須多付 $25。",
+      "sections": []
+    },
+    "200": {
+      "topic": "細節",
+      "summary": "Ship to: Velora Tea Company, Head Office → 公司總部。展覽中心是展出地點而非送貨地址 (A 陷阱)。",
+      "sections": []
+    }
+  },
+  "groups": {
+    "32-34": {
+      "topic": "題組情境",
+      "summary": "Ana Ruiz 和合夥人結束外燴生意，兩人都想留下送貨車；調解員問車子估價後，建議兩人各自私下寫出願付金額，出價高者留車並付對方該金額的一半。",
+      "sections": []
+    },
+    "35-37": {
+      "topic": "題組情境",
+      "summary": "Tom Becker 因出差改到週四，打電話給物理治療診所改約；原治療師下週約滿，改約 Okafor 治療師週一十點（提前一天通知不收費），並請他帶醫生報告。",
+      "sections": []
+    },
+    "38-40": {
+      "topic": "題組情境",
+      "summary": "三人對話：2 號線貼標機馬達燒壞，新馬達週五才到，但週三有訂單要出貨；兩位男同事提議先把倉庫裡較慢的舊貼標機裝回去頂著，女主管同意休息後就開始。",
+      "sections": []
+    },
+    "41-43": {
+      "topic": "題組情境",
+      "summary": "差旅辦公室的 Lina 通知 Haddad 先生飛鹿特丹的班機取消，替代班機週二 11 點才到，但他的演講 9:30 開始；她已查過沒有更早的航班，會馬上打給主辦單位詢問能否改到下午。",
+      "sections": []
+    },
+    "44-46": {
+      "topic": "題組情境",
+      "summary": "Telwyn Design 的辦公室經理 Grace 因下月有 12 名新員工、座位不夠，向物業經理求助；六樓有較大單位空出，可沿用現有租約搬遷，他約週五早上帶她去看。",
+      "sections": []
+    },
+    "47-49": {
+      "topic": "題組情境",
+      "summary": "男子想訂週四晚上的包廂宴請首爾辦公室來訪的 18 位同事，但包廂已被訂；週五不行（客人週五早上回國），店員提議週四用屏風隔出主用餐區一角，可坐 20 人，訂在七點。",
+      "sections": []
+    },
+    "50-52": {
+      "topic": "題組情境",
+      "summary": "本季差旅支出已超出預算；Jonas 說主要是業務團隊為推廣新產品線多參加了兩場展覽，不是機票漲價；女主管認為展覽已獲核准，決定在週四會議向財務長爭取更多預算。",
+      "sections": []
+    },
+    "53-55": {
+      "topic": "題組情境",
+      "summary": "三人對話：4B 會議室螢幕沒畫面，兩位女同事 11 點有客戶視訊；IT 的 Marco 說是昨晚軟體更新重設了設定，修要半小時，建議改到三樓同設備的 3A 會議室開會。",
+      "sections": []
+    },
+    "56-58": {
+      "topic": "題組情境",
+      "summary": "男子為部門訂週六晚上音樂劇約 30 張票；售票員說 40 張以上才有團體價，他表示部門還有其他人、請保留 40 個座位；座位保留到週五，須在週五前付訂金確認。",
+      "sections": []
+    },
+    "59-61": {
+      "topic": "題組情境",
+      "summary": "Pelner Associates 訂了 20 張椅子只送到 12 張；客服說本地倉庫缺貨，其餘 8 張從另一倉庫調貨週三送達，並為表歉意免費幫忙組裝全部 20 張椅子。",
+      "sections": []
+    },
+    "62-64": {
+      "topic": "題組情境",
+      "summary": "Priya Nair 第一天上班，以為要先去人資；櫃台告訴她新人要先到 Facilities（2 樓）領識別證，再去人資，並先給她訪客通行證搭電梯。",
+      "sections": []
+    },
+    "65-67": {
+      "topic": "題組情境",
+      "summary": "Daniel 原想上預算課，但當天上午要接待客戶；同事建議他上談判課（他即將負責供應商合約），他改報下午三點的 Negotiation Basics，並答應會後在下週會議跟團隊做摘要分享。",
+      "sections": []
+    },
+    "68-70": {
+      "topic": "題組情境",
+      "summary": "男子要印 500 份商展手冊，原想選標準件，但展覽下週二開幕、五個工作天來不及，改選三天的快速件；店員請他下午三點前寄來完成的設計檔。",
+      "sections": []
+    },
+    "71-73": {
+      "topic": "題組情境",
+      "summary": "提名委員會報告：會長 Teresa Aranda 任滿六年卸任，委員會已決定提名女性，且須能同時代表家族小店與大型製造商；請會員週五前以 e-mail 推薦人選，3 月 12 日大會投票。",
+      "sections": []
+    },
+    "74-76": {
+      "topic": "題組情境",
+      "summary": "物理治療診所的 Hannah 留言給 Osei 先生：Lindquist 治療師週四整天受訓，週四早上的療程改到週五下午兩點（同樣 45 分鐘、同一位治療師），請週三前回電確認，否則會讓給候補名單上的人。",
+      "sections": []
+    },
+    "77-79": {
+      "topic": "題組情境",
+      "summary": "主管晨會：上月 2 號線產量比前月多 12%，是今年最佳；但客戶退貨也增加，多因運送中瓶蓋鬆脫，所以即日起每批送包裝前要抽一罐測試密封，週六維修人員會調整封蓋機。",
+      "sections": []
+    },
+    "80-82": {
+      "topic": "題組情境",
+      "summary": "公園夏日電影夜第三晚：因十點後可能下陣雨，取消導演致詞、提早到 8:15 開播；請觀眾在節目單背面圈選下週五想看的電影，投進點心攤的箱子。",
+      "sections": []
+    },
+    "83-85": {
+      "topic": "題組情境",
+      "summary": "會議摘錄：第三季結束時差旅預算已超支，下月起超過 500 元的出差須由部門主管在出發前至少兩週核准；客戶付費的出差不受影響；講者下午會以 e-mail 寄出新版出差申請表。",
+      "sections": []
+    },
+    "86-88": {
+      "topic": "題組情境",
+      "summary": "大樓管理員公告：東側電梯下週一起停用三週更換馬達與控制系統，西側電梯照常；每天早上十點前租戶可搭貨梯，建議提醒訪客提早到；有問題請找管理處而不是包商。",
+      "sections": []
+    },
+    "89-91": {
+      "topic": "題組情境",
+      "summary": "市區觀光巴士導遊：下一站魚市場，11:15 在 Dory's Chowder House 提早吃午餐，因為中午就會大排長龍；飯後可逛市場，但 1:30 前一定要回到車上前往燈塔。",
+      "sections": []
+    },
+    "92-94": {
+      "topic": "題組情境",
+      "summary": "IT 人員說明：下週一起電腦登入改為兩步驟（密碼加手機 app 的六位數驗證碼）；沒有公司手機的人不要裝在私人手機，請到三樓服務台領取密碼產生器；週五下午兩點在訓練室有練習時段。",
+      "sections": []
+    },
+    "95-97": {
+      "topic": "題組情境",
+      "summary": "Tamsin Grill 活動協調員留言：Novak 女士的團隊晚餐從 25 人增為 35 人，原訂 Olive Room 只容 30 人，最大包廂冬季關閉，所以改到可坐 40 人的 Harbor Room，訂金不用加付；請她週二前寄來菜單選擇。",
+      "sections": []
+    },
+    "98-100": {
+      "topic": "題組情境",
+      "summary": "主管說明：下週起逐層更換地毯，地毯款式已選定，請大家在施工前一天下班前清空座位周圍地上的東西（電腦不用動）；本部門在三樓（週二施工），當天全體到五樓會議室上班。",
+      "sections": []
+    },
+    "131-134": {
+      "topic": "文章大意",
+      "summary": "人資部再度提供免費一對一營養諮詢；去年四十多人參加，反應精力變好、頭痛減少；每次 30 分鐘，名額 20 人，回信預約。",
+      "sections": []
+    },
+    "135-138": {
+      "topic": "文章大意",
+      "summary": "採購經理通知 6 月 1 日起辦公用品須透過線上入口申請，經主管核准後中午前核准者通常隔天送達；急件仍可打分機 214。",
+      "sections": []
+    },
+    "139-142": {
+      "topic": "文章大意",
+      "summary": "差旅協調人通知業務團隊里昂布料展行程：飯店已確認 10/14–17；原 10/13 航班被取消改為 10/14 上午出發，仍來得及；請保留收據回來報銷。",
+      "sections": []
+    },
+    "143-146": {
+      "topic": "文章大意",
+      "summary": "Pellham 大樓通知北側電梯 3/3 起更換約三週，期間只有南側電梯可用；搬運大型物品須兩天前聯絡管理室預約貨梯。",
+      "sections": []
+    },
+    "147-148": {
+      "topic": "文章大意",
+      "summary": "民宿平台通知房東：12 月 1 日起退房只能要求房客倒垃圾、關燈與暖氣、鎖門還鑰匙；洗碗、拆床單、清地板改由房東負責。",
+      "sections": []
+    },
+    "149-151": {
+      "topic": "文章大意",
+      "summary": "商用烤箱製造商宣布明年在 Braga 開第二座工廠（120 名員工，生產標準機型）；因訂單三年翻倍，Porto 廠將專做客製化訂單。",
+      "sections": []
+    },
+    "152-153": {
+      "topic": "文章大意",
+      "summary": "熟食店午餐要 12:30 才能送到，但客戶中午就到；正從銀行走回來的 Mei 答應順路取餐，Omar 先佈置會議室。",
+      "sections": []
+    },
+    "154-155": {
+      "topic": "文章大意",
+      "summary": "財務長通知 3 月 1 日起改用 ClaimPoint app 報帳（拍收據上傳、超過 $500 自動送主管核准、正本收據留 90 天）；紙本表單收到 2 月 28 日；會計每週二、四下午提供協助。",
+      "sections": []
+    },
+    "156-157": {
+      "topic": "文章大意",
+      "summary": "保險公司健康週活動表：週一伸展、週三烹飪示範（限 20 人須報名）、週四護眼講座、週五午休散步（下雨取消）。",
+      "sections": []
+    },
+    "158-160": {
+      "topic": "文章大意",
+      "summary": "物業經理通知租戶 4/7–5/16 平日進行電梯現代化工程，每次只停一部客梯；貨梯照常但送貨限上午 10 點前；行動不便者可聯絡管理室。",
+      "sections": []
+    },
+    "161-164": {
+      "topic": "文章大意",
+      "summary": "Copperleaf 劇場招募 16 歲以上志工帶位員：須上兩小時說明會、每月至少兩班、開演前 45 分鐘到；可在保留座看戲；線上填表申請。",
+      "sections": []
+    },
+    "165-167": {
+      "topic": "文章大意",
+      "summary": "物流公司徵鹿特丹倉庫輪班協調員（正職，含夜班與週末）：須兩年帶團隊經驗、英荷語流利；6/6 前線上申請，入選者 6/16 那週參觀並面試。",
+      "sections": []
+    },
+    "168-171": {
+      "topic": "文章大意",
+      "summary": "行銷部 15 號搬到六樓需 40 張新椅；Seatwise 較便宜但 20 號才能送到，因此選擇預算內、一週可到的 Ergoline，Lucia 將打電話確認 13 號前送達。",
+      "sections": []
+    },
+    "172-175": {
+      "topic": "文章大意",
+      "summary": "約克茶行 Kettlebrook 由父母創立、女兒接手後成長：手工調配茶葉吸引忠實顧客，2021 年推出月訂閱盒服務外地客，九月將在隔壁開設品茶室並開沖泡課。",
+      "sections": []
+    },
+    "176-180": {
+      "topic": "文章大意",
+      "summary": "Hallmere 的 ContactRefresh 服務以公開資料更新商務聯絡人名單、不會聯絡名單上的人、依筆數計價；展覽主辦人 Vasquez 想更新約 1,400 筆聯絡人以邀請歷屆參展者。",
+      "sections": []
+    },
+    "181-185": {
+      "topic": "文章大意",
+      "summary": "會計組長通知四樓整修期間團隊暫時移到二樓原訓練室（空間較小）；須打包個人物品、清空抽屜、標示箱子，電腦由 IT 處理；與法務部同在 5 月 8 日搬遷。",
+      "sections": []
+    },
+    "186-190": {
+      "topic": "文章大意",
+      "summary": "Olmsted Table 餐廳有三間包廂與三種套餐、須提前 10 天預訂並付 $150 訂金；Kim 為 22 人退休餐會詢問播影片與無麩質餐；評論顯示影片順利播放、海鮮套餐受好評，只是房間稍熱。",
+      "sections": []
+    },
+    "191-195": {
+      "topic": "文章大意",
+      "summary": "工廠 3 號廠房將以 Kestrel 新包裝線取代 2 號線（舊機移到 Westbrook 廠），操作員須在 6/3 前受訓；夜班主管要求排在夜班時段的場次並索取紙本快速指南。",
+      "sections": []
+    },
+    "196-200": {
+      "topic": "文章大意",
+      "summary": "印刷公司廣告（免費審檔、快速製作 +$25、滿 $150 免運）；茶葉公司購物車 $383 免運、標準製作；Raman 來信把托特包增至 250 個，且須三個工作天內收到，因此需改快速製作。",
+      "sections": []
+    }
+  }
+}

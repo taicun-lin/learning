@@ -1,0 +1,5056 @@
+{
+  "schema_version": 3,
+  "test_id": "20261210-faustacademy03",
+  "test_version": 1,
+  "title": "TOEIC Practice Test 03 — Faust Academy",
+  "metadata": {
+    "title": "TOEIC Practice Test 03 — Faust Academy",
+    "description": "Faust Academy TOEIC Listening & Reading Practice Test 03 (200 questions). Independent practice material, not published or reviewed by ETS. Part 1 pictures are illustrations drawn from the booklet's picture descriptions; listening uses TTS from the transcript.",
+    "type": "practice",
+    "tags": [
+      "TOEIC",
+      "Faust Academy",
+      "Listening",
+      "Reading"
+    ],
+    "difficulty": null,
+    "created_at": "2026-12-10",
+    "sources": [
+      {
+        "title": "TOEIC Listening Practice Test 03",
+        "publisher": "Faust Academy",
+        "url": "https://www.faustacademy.com/pruefungsmaterial/toeic-lr-listening-03"
+      },
+      {
+        "title": "TOEIC Reading Practice Test 03",
+        "publisher": "Faust Academy",
+        "url": "https://www.faustacademy.com/pruefungsmaterial/toeic-lr-reading-03"
+      }
+    ]
+  },
+  "source": {
+    "publisher": "Faust Academy",
+    "files": [
+      "source/Faust-toeic-lr-listening-03.pdf",
+      "source/Faust-toeic-lr-reading-03.pdf",
+      "source/part1.mp3",
+      "source/part2.mp3",
+      "source/part3.mp3",
+      "source/part4.mp3",
+      "source/faust_toeic_practice_test_03.md"
+    ],
+    "note": "Questions and passages follow the Faust Academy booklets. Listening scripts were machine-transcribed from the MP3s (faster-whisper medium.en) and corrected against the booklets (names, numbers, speaker turns). The booklets do not include an answer key; answers were determined from the scripts and passages and should be checked against the official online answers."
+  },
+  "question_count": 200,
+  "parts": [
+    {
+      "part": 1,
+      "name": "Photographs",
+      "section": "listening",
+      "directions": "For each question in this part, you will hear four statements about a picture in your test book. When you hear the statements, you must select the one statement that best describes what you see in the picture. Then find the number of the question on your answer sheet and mark your answer. The statements will not be printed in your test book and will be spoken only one time.",
+      "question_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "part": 2,
+      "name": "Question–Response",
+      "section": "listening",
+      "directions": "You will hear a question or statement and three responses spoken in English. They will not be printed in your test book and will be spoken only one time. Select the best response to the question or statement and mark the letter (A), (B), or (C) on your answer sheet.",
+      "question_numbers": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ]
+    },
+    {
+      "part": 3,
+      "name": "Conversations",
+      "section": "listening",
+      "directions": "You will hear some conversations between two or more people. You will be asked to answer three questions about what the speakers say in each conversation. Select the best response to each question and mark the letter (A), (B), (C), or (D) on your answer sheet. The conversations will not be printed in your test book and will be spoken only one time.",
+      "question_numbers": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70
+      ]
+    },
+    {
+      "part": 4,
+      "name": "Talks",
+      "section": "listening",
+      "directions": "You will hear some talks given by a single speaker. You will be asked to answer three questions about what the speaker says in each talk. Select the best response to each question and mark the letter (A), (B), (C), or (D) on your answer sheet. The talks will not be printed in your test book and will be spoken only one time.",
+      "question_numbers": [
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100
+      ]
+    },
+    {
+      "part": 5,
+      "name": "Incomplete Sentences",
+      "section": "reading",
+      "directions": "A word or phrase is missing in each of the sentences below. Four answer choices are given below each sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer sheet.",
+      "question_numbers": [
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130
+      ]
+    },
+    {
+      "part": 6,
+      "name": "Text Completion",
+      "section": "reading",
+      "directions": "Read the texts that follow. A word, phrase, or sentence is missing in parts of each text. Four answer choices for each question are given below the text. Select the best answer to complete the text. Then mark the letter (A), (B), (C), or (D) on your answer sheet.",
+      "question_numbers": [
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146
+      ]
+    },
+    {
+      "part": 7,
+      "name": "Reading Comprehension",
+      "section": "reading",
+      "directions": "In this part you will read a selection of texts, such as magazine and newspaper articles, e-mails, and instant messages. Each text or set of texts is followed by several questions. Select the best answer for each question and mark the letter (A), (B), (C), or (D) on your answer sheet.",
+      "question_numbers": [
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "part": 1,
+      "section": "listening",
+      "prompt": null,
+      "choices": {
+        "A": "They’re climbing down a ladder.",
+        "B": "One of the workers is attaching a panel to a frame.",
+        "C": "They’re removing their helmets.",
+        "D": "Some panels have been hung on a wall."
+      },
+      "answer": "B",
+      "materials": [
+        {
+          "type": "image",
+          "asset_id": "q1"
+        }
+      ],
+      "listening": {
+        "cue": "Look at the picture marked number one in your test book.",
+        "choice_speaker": "W-Br",
+        "pause_seconds": 5
+      }
+    },
+    {
+      "number": 2,
+      "part": 1,
+      "section": "listening",
+      "prompt": null,
+      "choices": {
+        "A": "Some diners are waiting to be seated.",
+        "B": "A broom has been left on the floor.",
+        "C": "The tables have been covered with cloths.",
+        "D": "Some seats have been turned over onto the tables."
+      },
+      "answer": "D",
+      "materials": [
+        {
+          "type": "image",
+          "asset_id": "q2"
+        }
+      ],
+      "listening": {
+        "cue": "Look at the picture marked number two in your test book.",
+        "choice_speaker": "M-Au",
+        "pause_seconds": 5
+      }
+    },
+    {
+      "number": 3,
+      "part": 1,
+      "section": "listening",
+      "prompt": null,
+      "choices": {
+        "A": "She’s taking notes during a call.",
+        "B": "She’s typing on a laptop.",
+        "C": "She’s opening a laptop.",
+        "D": "She’s standing by a window."
+      },
+      "answer": "A",
+      "materials": [
+        {
+          "type": "image",
+          "asset_id": "q3"
+        }
+      ],
+      "listening": {
+        "cue": "Look at the picture marked number three in your test book.",
+        "choice_speaker": "W-Am",
+        "pause_seconds": 5
+      }
+    },
+    {
+      "number": 4,
+      "part": 1,
+      "section": "listening",
+      "prompt": null,
+      "choices": {
+        "A": "The passengers are sitting on benches.",
+        "B": "A man is buying a ticket from a machine.",
+        "C": "Some people are waiting in line to board a train.",
+        "D": "Some people are getting off the train."
+      },
+      "answer": "C",
+      "materials": [
+        {
+          "type": "image",
+          "asset_id": "q4"
+        }
+      ],
+      "listening": {
+        "cue": "Look at the picture marked number four in your test book.",
+        "choice_speaker": "M-Cn",
+        "pause_seconds": 5
+      }
+    },
+    {
+      "number": 5,
+      "part": 1,
+      "section": "listening",
+      "prompt": null,
+      "choices": {
+        "A": "He’s pulling a box down from a shelf.",
+        "B": "He’s pushing a shopping cart.",
+        "C": "He’s paying at a register.",
+        "D": "He’s stacking boxes on the floor."
+      },
+      "answer": "A",
+      "materials": [
+        {
+          "type": "image",
+          "asset_id": "q5"
+        }
+      ],
+      "listening": {
+        "cue": "Look at the picture marked number five in your test book.",
+        "choice_speaker": "W-Au",
+        "pause_seconds": 5
+      }
+    },
+    {
+      "number": 6,
+      "part": 1,
+      "section": "listening",
+      "prompt": null,
+      "choices": {
+        "A": "Some people are resting on the benches.",
+        "B": "A bicycle is leaning against a bench.",
+        "C": "Leaves are being swept off the path.",
+        "D": "Some seats are unoccupied."
+      },
+      "answer": "D",
+      "materials": [
+        {
+          "type": "image",
+          "asset_id": "q6"
+        }
+      ],
+      "listening": {
+        "cue": "Look at the picture marked number six in your test book.",
+        "choice_speaker": "M-Br",
+        "pause_seconds": 5
+      }
+    },
+    {
+      "number": 7,
+      "part": 2,
+      "section": "listening",
+      "prompt": "Where can I catch the streetcar to the old town?",
+      "choices": {
+        "A": "Right across from the hotel entrance.",
+        "B": "About every 10 minutes.",
+        "C": "The Old Town Hall is lovely."
+      },
+      "answer": "A",
+      "listening": {
+        "prompt_speaker": "W-Am",
+        "choice_speaker": "M-Cn",
+        "pause_seconds": 5
+      }
+    },
+    {
+      "number": 8,
+      "part": 2,
+      "section": "listening",
+      "prompt": "When does the restaurant start serving dinner?",
+      "choices": {
+        "A": "I’d like the fish, please.",
+        "B": "Not until 6 o’clock.",
+        "C": "In the dining room upstairs."
+      },
+      "answer": "B",
+      "listening": {
+        "prompt_speaker": "M-Au",
+        "choice_speaker": "W-Br",
+        "pause_seconds": 5
+      }
+    },
+    {
+      "number": 9,
+      "part": 2,
+      "section": "listening",
+      "prompt": "Who’s interviewing the candidates for the accounting position?",
+      "choices": {
+        "A": "The position was posted last week.",
+        "B": "Twelve applications so far.",
+        "C": "Check with Daniel. He set it up."
+      },
+      "answer": "C",
+      "listening": {
+        "prompt_speaker": "W-Br",
+        "choice_speaker": "M-Am",
+        "pause_seconds": 5
+      }
+    },
+    {
+      "number": 10,
+      "part": 2,
+      "section": "listening",
+      "prompt": "Why isn’t the printer on the third floor working?",
+      "choices": {
+        "A": "Twenty copies, please.",
+        "B": "It ran out of toner this morning.",
+        "C": "On the shelf by the window."
+      },
+      "answer": "B",
+      "listening": {
+        "prompt_speaker": "M-Cn",
+        "choice_speaker": "W-Am",
+        "pause_seconds": 5
+      }
+    },
+    {
+      "number": 11,
+      "part": 2,
+      "section": "listening",
+      "prompt": "How much did we spend on travel last quarter?",
+      "choices": {
+        "A": "I’ll check the expense report.",
+        "B": "By train, mostly.",
+        "C": "Yes, the quarter ended in June."
+      },
+      "answer": "A",
+      "listening": {
+        "prompt_speaker": "W-Au",
+        "choice_speaker": "M-Br",
+        "pause_seconds": 5
+      }
+    },
+    {
+      "number": 12,
+      "part": 2,
+      "section": "listening",
+      "prompt": "Are you still going to the dentist this afternoon?",
+      "choices": {
+        "A": "My appointment was moved to Friday.",
+        "B": "He has a lot of patience.",
+        "C": "It’s a quarter past noon."
+      },
+      "answer": "A",
+      "listening": {
+        "prompt_speaker": "W-Am",
+        "choice_speaker": "M-Cn",
+        "pause_seconds": 5
+      }
+    },
+    {
+      "number": 13,
+      "part": 2,
+      "section": "listening",
+      "prompt": "Would you rather see the concert on Friday or Saturday?",
+      "choices": {
+        "A": "Yes, the band was great.",
+        "B": "The tickets cost $40.",
+        "C": "I’m busy on Friday evening."
+      },
+      "answer": "C",
+      "listening": {
+        "prompt_speaker": "M-Au",
+        "choice_speaker": "W-Br",
+        "pause_seconds": 5
+      }
+    },
+    {
+      "number": 14,
+      "part": 2,
+      "section": "listening",
+      "prompt": "Could you reserve the conference room for tomorrow morning?",
+      "choices": {
+        "A": "Sure. What time do you need it?",
+        "B": "The room has 20 chairs.",
+        "C": "Yes, it was a great conference."
+      },
+      "answer": "A",
+      "listening": {
+        "prompt_speaker": "W-Br",
+        "choice_speaker": "M-Am",
+        "pause_seconds": 5
+      }
+    },
+    {
+      "number": 15,
+      "part": 2,
+      "section": "listening",
+      "prompt": "Mr. Haddad is transferring to our branch in Lisbon next month.",
+      "choices": {
+        "A": "The bank transfer went through.",
+        "B": "Last month, I think.",
+        "C": "We should plan a farewell lunch."
+      },
+      "answer": "C",
+      "listening": {
+        "prompt_speaker": "M-Cn",
+        "choice_speaker": "W-Am",
+        "pause_seconds": 5
+      }
+    },
+    {
+      "number": 16,
+      "part": 2,
+      "section": "listening",
+      "prompt": "What supplier did we order the new office chairs from?",
+      "choices": {
+        "A": "They’re very comfortable.",
+        "B": "Around $150 each.",
+        "C": "Lina placed the order, so ask her."
+      },
+      "answer": "C",
+      "listening": {
+        "prompt_speaker": "W-Au",
+        "choice_speaker": "M-Br",
+        "pause_seconds": 5
+      }
+    },
+    {
+      "number": 17,
+      "part": 2,
+      "section": "listening",
+      "prompt": "Where will the new warehouse be built?",
+      "choices": {
+        "A": "They haven’t chosen a site yet.",
+        "B": "Construction starts in May.",
+        "C": "It was built very well."
+      },
+      "answer": "A",
+      "listening": {
+        "prompt_speaker": "W-Am",
+        "choice_speaker": "M-Cn",
+        "pause_seconds": 5
+      }
+    },
+    {
+      "number": 18,
+      "part": 2,
+      "section": "listening",
+      "prompt": "Why don’t we order lunch for the training session?",
+      "choices": {
+        "A": "Because it started late.",
+        "B": "Good idea. How many people are coming?",
+        "C": "The session was very helpful."
+      },
+      "answer": "B",
+      "listening": {
+        "prompt_speaker": "M-Au",
+        "choice_speaker": "W-Br",
+        "pause_seconds": 5
+      }
+    },
+    {
+      "number": 19,
+      "part": 2,
+      "section": "listening",
+      "prompt": "Hasn’t the new assembly line been tested yet?",
+      "choices": {
+        "A": "The engineers are finishing that today.",
+        "B": "There’s a long line at the cafeteria.",
+        "C": "Please assemble in the lobby."
+      },
+      "answer": "A",
+      "listening": {
+        "prompt_speaker": "W-Br",
+        "choice_speaker": "M-Am",
+        "pause_seconds": 5
+      }
+    },
+    {
+      "number": 20,
+      "part": 2,
+      "section": "listening",
+      "prompt": "When is your flight to Singapore?",
+      "choices": {
+        "A": "At gate 14.",
+        "B": "Only one suitcase.",
+        "C": "I haven’t booked it yet."
+      },
+      "answer": "C",
+      "listening": {
+        "prompt_speaker": "M-Cn",
+        "choice_speaker": "W-Am",
+        "pause_seconds": 5
+      }
+    },
+    {
+      "number": 21,
+      "part": 2,
+      "section": "listening",
+      "prompt": "Would you like me to set up the projector for your presentation?",
+      "choices": {
+        "A": "The project is due in June.",
+        "B": "It was a great presentation.",
+        "C": "Thanks, but Kenji already did."
+      },
+      "answer": "C",
+      "listening": {
+        "prompt_speaker": "W-Au",
+        "choice_speaker": "M-Br",
+        "pause_seconds": 5
+      }
+    },
+    {
+      "number": 22,
+      "part": 2,
+      "section": "listening",
+      "prompt": "How did the meeting with the investors go?",
+      "choices": {
+        "A": "Better than we expected.",
+        "B": "In the main boardroom.",
+        "C": "I went by taxi."
+      },
+      "answer": "A",
+      "listening": {
+        "prompt_speaker": "W-Am",
+        "choice_speaker": "M-Cn",
+        "pause_seconds": 5
+      }
+    },
+    {
+      "number": 23,
+      "part": 2,
+      "section": "listening",
+      "prompt": "The heating in the office seems to be off again.",
+      "choices": {
+        "A": "It’s on sale this week.",
+        "B": "I’ll call the building manager.",
+        "C": "The office closes at six."
+      },
+      "answer": "B",
+      "listening": {
+        "prompt_speaker": "M-Au",
+        "choice_speaker": "W-Br",
+        "pause_seconds": 5
+      }
+    },
+    {
+      "number": 24,
+      "part": 2,
+      "section": "listening",
+      "prompt": "Which bank does the company use for payroll?",
+      "choices": {
+        "A": "We get paid on the 15th.",
+        "B": "Harbor Trust, same as always.",
+        "C": "Yes, I opened an account there."
+      },
+      "answer": "B",
+      "listening": {
+        "prompt_speaker": "W-Br",
+        "choice_speaker": "M-Am",
+        "pause_seconds": 5
+      }
+    },
+    {
+      "number": 25,
+      "part": 2,
+      "section": "listening",
+      "prompt": "Did you enjoy the play at the Riverside Theater last night?",
+      "choices": {
+        "A": "Actually, I couldn’t get tickets.",
+        "B": "Let’s play tennis on Sunday.",
+        "C": "The theater is on Main Street."
+      },
+      "answer": "A",
+      "listening": {
+        "prompt_speaker": "M-Cn",
+        "choice_speaker": "W-Am",
+        "pause_seconds": 5
+      }
+    },
+    {
+      "number": 26,
+      "part": 2,
+      "section": "listening",
+      "prompt": "Who should I send the signed contract to?",
+      "choices": {
+        "A": "I signed up for the course.",
+        "B": "By express mail.",
+        "C": "Directly to the legal department."
+      },
+      "answer": "C",
+      "listening": {
+        "prompt_speaker": "W-Au",
+        "choice_speaker": "M-Br",
+        "pause_seconds": 5
+      }
+    },
+    {
+      "number": 27,
+      "part": 2,
+      "section": "listening",
+      "prompt": "Why was the safety training postponed?",
+      "choices": {
+        "A": "Until next Tuesday.",
+        "B": "The instructor is out sick.",
+        "C": "I posted it on the board."
+      },
+      "answer": "B",
+      "listening": {
+        "prompt_speaker": "W-Am",
+        "choice_speaker": "M-Cn",
+        "pause_seconds": 5
+      }
+    },
+    {
+      "number": 28,
+      "part": 2,
+      "section": "listening",
+      "prompt": "Can you send me the updated budget figures by Thursday?",
+      "choices": {
+        "A": "I might need until Friday morning.",
+        "B": "$200, I think.",
+        "C": "I can’t figure out this phone."
+      },
+      "answer": "A",
+      "listening": {
+        "prompt_speaker": "M-Au",
+        "choice_speaker": "W-Br",
+        "pause_seconds": 5
+      }
+    },
+    {
+      "number": 29,
+      "part": 2,
+      "section": "listening",
+      "prompt": "Are you renting an apartment or staying in a hotel during the assignment?",
+      "choices": {
+        "A": "Yes, I rented a car.",
+        "B": "The company is arranging that.",
+        "C": "It lasts three months."
+      },
+      "answer": "B",
+      "listening": {
+        "prompt_speaker": "W-Br",
+        "choice_speaker": "M-Am",
+        "pause_seconds": 5
+      }
+    },
+    {
+      "number": 30,
+      "part": 2,
+      "section": "listening",
+      "prompt": "What’s the password for the guest wireless network?",
+      "choices": {
+        "A": "The guests arrive at noon.",
+        "B": "Yes, the network is fast.",
+        "C": "It’s on the card at reception."
+      },
+      "answer": "C",
+      "listening": {
+        "prompt_speaker": "M-Cn",
+        "choice_speaker": "W-Am",
+        "pause_seconds": 5
+      }
+    },
+    {
+      "number": 31,
+      "part": 2,
+      "section": "listening",
+      "prompt": "The client from Toronto just called to say he’s running late.",
+      "choices": {
+        "A": "Should we start without him?",
+        "B": "I ran five miles yesterday.",
+        "C": "Toronto is a big city."
+      },
+      "answer": "A",
+      "listening": {
+        "prompt_speaker": "W-Au",
+        "choice_speaker": "M-Br",
+        "pause_seconds": 5
+      }
+    },
+    {
+      "number": 32,
+      "part": 3,
+      "section": "listening",
+      "prompt": "Why does the woman want to speak with the man?",
+      "choices": {
+        "A": "To request a transfer to another office",
+        "B": "To turn down a promotion",
+        "C": "To ask for a salary increase",
+        "D": "To complain about a client"
+      },
+      "answer": "B",
+      "group_id": "32-34",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 33,
+      "part": 3,
+      "section": "listening",
+      "prompt": "What does the woman say she enjoys about her current job?",
+      "choices": {
+        "A": "Traveling to trade shows",
+        "B": "Having flexible working hours",
+        "C": "Working directly with clients",
+        "D": "Leading a large team"
+      },
+      "answer": "C",
+      "group_id": "32-34",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 34,
+      "part": 3,
+      "section": "listening",
+      "prompt": "What does the man suggest after the woman confirms her decision?",
+      "choices": {
+        "A": "Taking the weekend to reconsider",
+        "B": "Contacting the human resources department",
+        "C": "Recommending a colleague for the position",
+        "D": "Training new staff members"
+      },
+      "answer": "D",
+      "group_id": "32-34",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 35,
+      "part": 3,
+      "section": "listening",
+      "prompt": "Where most likely does the woman work?",
+      "choices": {
+        "A": "At a hotel",
+        "B": "At a travel agency",
+        "C": "At a restaurant",
+        "D": "At a catering company"
+      },
+      "answer": "C",
+      "group_id": "35-37",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 36,
+      "part": 3,
+      "section": "listening",
+      "prompt": "What problem does the woman mention?",
+      "choices": {
+        "A": "The room he wants is not available that evening.",
+        "B": "A minimum number of guests is required.",
+        "C": "Prices increase after a certain date.",
+        "D": "The group is too large for the space."
+      },
+      "answer": "A",
+      "group_id": "35-37",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 37,
+      "part": 3,
+      "section": "listening",
+      "prompt": "What does the man say he will do next?",
+      "choices": {
+        "A": "Pay a deposit online",
+        "B": "Check another date with his clients",
+        "C": "Send a final guest count",
+        "D": "Cancel the reservation"
+      },
+      "answer": "B",
+      "group_id": "35-37",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 38,
+      "part": 3,
+      "section": "listening",
+      "prompt": "What are the speakers mainly discussing?",
+      "choices": {
+        "A": "A safety inspection",
+        "B": "A change in suppliers",
+        "C": "The results of an equipment trial",
+        "D": "Hiring workers for the night shift"
+      },
+      "answer": "C",
+      "group_id": "38-40",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 39,
+      "part": 3,
+      "section": "listening",
+      "prompt": "What problem does one of the men mention?",
+      "choices": {
+        "A": "A machine part has broken.",
+        "B": "Some operators have not been trained on the machine.",
+        "C": "The label supplier has raised its prices.",
+        "D": "The night shift is short of staff."
+      },
+      "answer": "B",
+      "group_id": "38-40",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 40,
+      "part": 3,
+      "section": "listening",
+      "prompt": "Why does the woman say, “The technician is here until Friday”?",
+      "choices": {
+        "A": "To show that there is time to fix the issue",
+        "B": "To explain why the trial cannot be extended",
+        "C": "To suggest waiting for the technician’s report",
+        "D": "To say that the installation is not finished"
+      },
+      "answer": "A",
+      "group_id": "38-40",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 41,
+      "part": 3,
+      "section": "listening",
+      "prompt": "Why is the man at the service desk?",
+      "choices": {
+        "A": "His flight has been canceled.",
+        "B": "His luggage has been lost.",
+        "C": "He wants to change his seat.",
+        "D": "He missed a connecting flight."
+      },
+      "answer": "D",
+      "group_id": "41-43",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 42,
+      "part": 3,
+      "section": "listening",
+      "prompt": "What does the woman say about the flight she books for the man?",
+      "choices": {
+        "A": "It leaves from a different terminal.",
+        "B": "It is fully booked.",
+        "C": "It stops in another city.",
+        "D": "It departs the following morning."
+      },
+      "answer": "A",
+      "group_id": "41-43",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 43,
+      "part": 3,
+      "section": "listening",
+      "prompt": "What does the woman give the man?",
+      "choices": {
+        "A": "A hotel reservation",
+        "B": "A seat upgrade",
+        "C": "A meal voucher",
+        "D": "A lounge pass"
+      },
+      "answer": "C",
+      "group_id": "41-43",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 44,
+      "part": 3,
+      "section": "listening",
+      "prompt": "Why is the woman calling?",
+      "choices": {
+        "A": "To request test results",
+        "B": "To change an appointment time",
+        "C": "To register as a new patient",
+        "D": "To update her insurance details"
+      },
+      "answer": "B",
+      "group_id": "44-46",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 45,
+      "part": 3,
+      "section": "listening",
+      "prompt": "What does the man say about Dr. Haddad?",
+      "choices": {
+        "A": "She is moving to another clinic.",
+        "B": "She works only part-time.",
+        "C": "She is not accepting new patients.",
+        "D": "Her schedule is full until later in the month."
+      },
+      "answer": "D",
+      "group_id": "44-46",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 46,
+      "part": 3,
+      "section": "listening",
+      "prompt": "What does the man ask the woman to do?",
+      "choices": {
+        "A": "Arrive early to complete a form",
+        "B": "Bring her insurance card",
+        "C": "Call back next week",
+        "D": "Confirm the appointment by e-mail"
+      },
+      "answer": "A",
+      "group_id": "44-46",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 47,
+      "part": 3,
+      "section": "listening",
+      "prompt": "What is the man asking about?",
+      "choices": {
+        "A": "Hiring temporary staff",
+        "B": "Upgrading accounting software",
+        "C": "Extending a payment deadline",
+        "D": "Sending staff to a conference"
+      },
+      "answer": "D",
+      "group_id": "47-49",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 48,
+      "part": 3,
+      "section": "listening",
+      "prompt": "Why does the woman say, “It’s only October”?",
+      "choices": {
+        "A": "The rest of the budget must last for months.",
+        "B": "There is still plenty of time before a deadline.",
+        "C": "The request should wait for next year’s budget.",
+        "D": "The man is asking much earlier than usual."
+      },
+      "answer": "A",
+      "group_id": "47-49",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 49,
+      "part": 3,
+      "section": "listening",
+      "prompt": "What does the woman suggest?",
+      "choices": {
+        "A": "Splitting the cost with another team",
+        "B": "Reducing the number of people involved",
+        "C": "Asking the finance director for an exception",
+        "D": "Paying early to get a lower price"
+      },
+      "answer": "B",
+      "group_id": "47-49",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 50,
+      "part": 3,
+      "section": "listening",
+      "prompt": "Who most likely is the woman?",
+      "choices": {
+        "A": "A building engineer",
+        "B": "A moving company employee",
+        "C": "A real estate agent",
+        "D": "An interior designer"
+      },
+      "answer": "C",
+      "group_id": "50-52",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 51,
+      "part": 3,
+      "section": "listening",
+      "prompt": "What does the man ask about?",
+      "choices": {
+        "A": "Internet service",
+        "B": "Storage space",
+        "C": "Weekend access",
+        "D": "Parking for employees"
+      },
+      "answer": "D",
+      "group_id": "50-52",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 52,
+      "part": 3,
+      "section": "listening",
+      "prompt": "What does the woman say the man can do on Tuesday?",
+      "choices": {
+        "A": "Visit the space",
+        "B": "Get a price estimate",
+        "C": "Meet the building owner",
+        "D": "Pick up some keys"
+      },
+      "answer": "A",
+      "group_id": "50-52",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 53,
+      "part": 3,
+      "section": "listening",
+      "prompt": "What event are the speakers planning?",
+      "choices": {
+        "A": "A client entertainment evening",
+        "B": "A team concert outing",
+        "C": "A company awards dinner",
+        "D": "A staff theater outing"
+      },
+      "answer": "D",
+      "group_id": "53-55",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 54,
+      "part": 3,
+      "section": "listening",
+      "prompt": "What problem does one of the women mention?",
+      "choices": {
+        "A": "The performance has been moved to a later date.",
+        "B": "Fewer seats are available than they need.",
+        "C": "The group discount has ended.",
+        "D": "A bus company has canceled."
+      },
+      "answer": "B",
+      "group_id": "53-55",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 55,
+      "part": 3,
+      "section": "listening",
+      "prompt": "What does the man offer to do?",
+      "choices": {
+        "A": "Collect payments from staff",
+        "B": "Reserve a restaurant table",
+        "C": "Ask about another show time",
+        "D": "E-mail a survey to staff"
+      },
+      "answer": "C",
+      "group_id": "53-55",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 56,
+      "part": 3,
+      "section": "listening",
+      "prompt": "What problem does the woman report?",
+      "choices": {
+        "A": "A program stopped working after an update.",
+        "B": "Her laptop screen is damaged.",
+        "C": "She cannot remember her password.",
+        "D": "Her printer is out of order."
+      },
+      "answer": "A",
+      "group_id": "56-58",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 57,
+      "part": 3,
+      "section": "listening",
+      "prompt": "Why does the woman say, “I have a client call at ten”?",
+      "choices": {
+        "A": "She wants the man to join the call.",
+        "B": "She cannot give up her laptop right now.",
+        "C": "She needs to reschedule the call.",
+        "D": "She is asking to book a meeting room."
+      },
+      "answer": "B",
+      "group_id": "56-58",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 58,
+      "part": 3,
+      "section": "listening",
+      "prompt": "What does the man offer to do?",
+      "choices": {
+        "A": "Contact the software company",
+        "B": "Reset her password",
+        "C": "Lend her a temporary computer",
+        "D": "Fix the problem remotely"
+      },
+      "answer": "C",
+      "group_id": "56-58",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 59,
+      "part": 3,
+      "section": "listening",
+      "prompt": "Why is the man calling?",
+      "choices": {
+        "A": "To confirm a delivery address",
+        "B": "To request a payment",
+        "C": "To advertise a new product line",
+        "D": "To report a problem with an order"
+      },
+      "answer": "D",
+      "group_id": "59-61",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 60,
+      "part": 3,
+      "section": "listening",
+      "prompt": "What does the man say about the price?",
+      "choices": {
+        "A": "It will stay the same.",
+        "B": "It includes delivery.",
+        "C": "It is lower for large orders.",
+        "D": "It will increase next month."
+      },
+      "answer": "A",
+      "group_id": "59-61",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 61,
+      "part": 3,
+      "section": "listening",
+      "prompt": "What does the woman want to do before deciding?",
+      "choices": {
+        "A": "Check her budget",
+        "B": "Look at photos of the chair",
+        "C": "Visit the showroom",
+        "D": "Speak with her supervisor"
+      },
+      "answer": "B",
+      "group_id": "59-61",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 62,
+      "part": 3,
+      "section": "listening",
+      "prompt": "Why is the man visiting the building?",
+      "choices": {
+        "A": "To deliver some documents",
+        "B": "To inspect a renovation",
+        "C": "To interview for a position",
+        "D": "To see a dentist"
+      },
+      "answer": "C",
+      "group_id": "62-64",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 63,
+      "part": 3,
+      "section": "listening",
+      "prompt": "What does the woman say about Northgate Consulting’s floor?",
+      "choices": {
+        "A": "It is closed for a holiday.",
+        "B": "It cannot be reached by elevator today.",
+        "C": "It is being cleaned.",
+        "D": "It is being renovated."
+      },
+      "answer": "D",
+      "group_id": "62-64",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 64,
+      "part": 3,
+      "section": "listening",
+      "prompt": "Look at the graphic. Which floor will the man go to?",
+      "choices": {
+        "A": "Floor 2",
+        "B": "Floor 3",
+        "C": "Floor 4",
+        "D": "Floor 5"
+      },
+      "answer": "B",
+      "group_id": "62-64",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 65,
+      "part": 3,
+      "section": "listening",
+      "prompt": "What is the man sending?",
+      "choices": {
+        "A": "Product samples",
+        "B": "Signed contracts",
+        "C": "Trade show materials",
+        "D": "Replacement parts"
+      },
+      "answer": "A",
+      "group_id": "65-67",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 66,
+      "part": 3,
+      "section": "listening",
+      "prompt": "Why must the package arrive by Thursday?",
+      "choices": {
+        "A": "A shipping discount ends this week.",
+        "B": "The items could be damaged by heat.",
+        "C": "The client’s office closes for a holiday.",
+        "D": "The client is presenting the items on Friday."
+      },
+      "answer": "D",
+      "group_id": "65-67",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 67,
+      "part": 3,
+      "section": "listening",
+      "prompt": "Look at the graphic. How much will the man most likely pay for shipping?",
+      "choices": {
+        "A": "$14.00",
+        "B": "$25.50",
+        "C": "$42.00",
+        "D": "$68.00"
+      },
+      "answer": "C",
+      "group_id": "65-67",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 68,
+      "part": 3,
+      "section": "listening",
+      "prompt": "Who most likely is the man?",
+      "choices": {
+        "A": "A workshop presenter",
+        "B": "The woman’s manager",
+        "C": "A travel agent",
+        "D": "A training coordinator"
+      },
+      "answer": "D",
+      "group_id": "68-70",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 69,
+      "part": 3,
+      "section": "listening",
+      "prompt": "Why is the woman unable to attend her first choice of session?",
+      "choices": {
+        "A": "It is already full.",
+        "B": "Her manager did not approve it.",
+        "C": "She will be away on a business trip.",
+        "D": "The room is too small."
+      },
+      "answer": "C",
+      "group_id": "68-70",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 70,
+      "part": 3,
+      "section": "listening",
+      "prompt": "Look at the graphic. On which day will the woman attend a workshop?",
+      "choices": {
+        "A": "Monday",
+        "B": "Tuesday",
+        "C": "Wednesday",
+        "D": "Thursday"
+      },
+      "answer": "B",
+      "group_id": "68-70",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 71,
+      "part": 4,
+      "section": "listening",
+      "prompt": "What is the topic of today’s program?",
+      "choices": {
+        "A": "Managing stress at work",
+        "B": "Finding a long-term partner",
+        "C": "Making friends in a new city",
+        "D": "Planning a wedding"
+      },
+      "answer": "B",
+      "group_id": "71-73",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 72,
+      "part": 4,
+      "section": "listening",
+      "prompt": "What does the speaker say about Dr. Varga?",
+      "choices": {
+        "A": "He has recently published a book.",
+        "B": "He used to host the program.",
+        "C": "He teaches at a local university.",
+        "D": "He is visiting from another country."
+      },
+      "answer": "A",
+      "group_id": "71-73",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 73,
+      "part": 4,
+      "section": "listening",
+      "prompt": "How can listeners take part in the program?",
+      "choices": {
+        "A": "By attending a live recording",
+        "B": "By calling the studio",
+        "C": "By sending questions online",
+        "D": "By joining a book club"
+      },
+      "answer": "C",
+      "group_id": "71-73",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 74,
+      "part": 4,
+      "section": "listening",
+      "prompt": "Who most likely is the speaker?",
+      "choices": {
+        "A": "An interior designer",
+        "B": "A moving company employee",
+        "C": "A real estate lawyer",
+        "D": "A building manager"
+      },
+      "answer": "D",
+      "group_id": "74-76",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 75,
+      "part": 4,
+      "section": "listening",
+      "prompt": "What problem does the speaker mention?",
+      "choices": {
+        "A": "A parking area will be closed.",
+        "B": "An elevator will be out of service.",
+        "C": "A rent payment is late.",
+        "D": "A heating system has failed."
+      },
+      "answer": "B",
+      "group_id": "74-76",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 76,
+      "part": 4,
+      "section": "listening",
+      "prompt": "What does the speaker offer to do?",
+      "choices": {
+        "A": "Lower the rent for one month",
+        "B": "Arrange help with deliveries",
+        "C": "Reserve a meeting room on the ground floor",
+        "D": "Send a repair schedule by e-mail"
+      },
+      "answer": "C",
+      "group_id": "74-76",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 77,
+      "part": 4,
+      "section": "listening",
+      "prompt": "According to the speaker, what has improved?",
+      "choices": {
+        "A": "Delivery times",
+        "B": "Labeling accuracy",
+        "C": "Worker safety",
+        "D": "Energy costs"
+      },
+      "answer": "B",
+      "group_id": "77-79",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 78,
+      "part": 4,
+      "section": "listening",
+      "prompt": "What does the woman mean when she says, “that’s only half the story”?",
+      "choices": {
+        "A": "The gains have come with a slower line.",
+        "B": "The figures do not include the night shift.",
+        "C": "Customers have not noticed the change yet.",
+        "D": "The new machine cost more than planned."
+      },
+      "answer": "A",
+      "group_id": "77-79",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 79,
+      "part": 4,
+      "section": "listening",
+      "prompt": "What does the speaker ask the listeners to do?",
+      "choices": {
+        "A": "Write down each time the line stops",
+        "B": "Order larger label rolls",
+        "C": "Add an extra shift",
+        "D": "Call the machine’s manufacturer"
+      },
+      "answer": "A",
+      "group_id": "77-79",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 80,
+      "part": 4,
+      "section": "listening",
+      "prompt": "Where most likely is the announcement being made?",
+      "choices": {
+        "A": "At a train station",
+        "B": "At a hotel front desk",
+        "C": "On a ferry",
+        "D": "At an airport gate"
+      },
+      "answer": "D",
+      "group_id": "80-82",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 81,
+      "part": 4,
+      "section": "listening",
+      "prompt": "Why has the departure been delayed?",
+      "choices": {
+        "A": "Bad weather",
+        "B": "A mechanical problem",
+        "C": "A late crew arrival",
+        "D": "A baggage loading problem"
+      },
+      "answer": "C",
+      "group_id": "80-82",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 82,
+      "part": 4,
+      "section": "listening",
+      "prompt": "What are some passengers asked to do?",
+      "choices": {
+        "A": "Go to a service desk",
+        "B": "Check their bags again",
+        "C": "Show their meal vouchers",
+        "D": "Board before other passengers"
+      },
+      "answer": "A",
+      "group_id": "80-82",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 83,
+      "part": 4,
+      "section": "listening",
+      "prompt": "What is being advertised?",
+      "choices": {
+        "A": "A weekday lunch service",
+        "B": "A weekend brunch",
+        "C": "A private dining room",
+        "D": "An evening tasting event"
+      },
+      "answer": "A",
+      "group_id": "83-85",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 84,
+      "part": 4,
+      "section": "listening",
+      "prompt": "What does the speaker say is special about the restaurant?",
+      "choices": {
+        "A": "It grows its own vegetables.",
+        "B": "It has outdoor seating.",
+        "C": "It is open late.",
+        "D": "Its menu changes every week."
+      },
+      "answer": "D",
+      "group_id": "83-85",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 85,
+      "part": 4,
+      "section": "listening",
+      "prompt": "How can customers receive a free dessert?",
+      "choices": {
+        "A": "By booking online",
+        "B": "By arriving at opening time",
+        "C": "By paying in cash",
+        "D": "By coming with another person"
+      },
+      "answer": "D",
+      "group_id": "83-85",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 86,
+      "part": 4,
+      "section": "listening",
+      "prompt": "What is the news report mainly about?",
+      "choices": {
+        "A": "A new research center",
+        "B": "A new distribution warehouse",
+        "C": "A new manufacturing plant",
+        "D": "A new training campus"
+      },
+      "answer": "A",
+      "group_id": "86-88",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 87,
+      "part": 4,
+      "section": "listening",
+      "prompt": "Why did the company choose the location?",
+      "choices": {
+        "A": "Lower building costs in the area",
+        "B": "Nearness to a technical school",
+        "C": "Tax benefits from the town",
+        "D": "Easy access to a shipping port"
+      },
+      "answer": "B",
+      "group_id": "86-88",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 88,
+      "part": 4,
+      "section": "listening",
+      "prompt": "What will happen next month?",
+      "choices": {
+        "A": "Renovation work will begin.",
+        "B": "Hiring will start.",
+        "C": "A public meeting will be held.",
+        "D": "The facility will open."
+      },
+      "answer": "C",
+      "group_id": "86-88",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 89,
+      "part": 4,
+      "section": "listening",
+      "prompt": "What is the purpose of the talk?",
+      "choices": {
+        "A": "To announce a leadership course",
+        "B": "To present a new performance review process",
+        "C": "To introduce a mentoring program",
+        "D": "To describe an orientation day for new hires"
+      },
+      "answer": "C",
+      "group_id": "89-91",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 90,
+      "part": 4,
+      "section": "listening",
+      "prompt": "Why does the man say, “I know what you’re thinking”?",
+      "choices": {
+        "A": "To acknowledge that staff worry about extra workload",
+        "B": "To admit that the extra work is unpaid",
+        "C": "To address fears that taking part is required",
+        "D": "To respond to doubts about the training session"
+      },
+      "answer": "A",
+      "group_id": "89-91",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 91,
+      "part": 4,
+      "section": "listening",
+      "prompt": "What does the speaker say managers will do?",
+      "choices": {
+        "A": "Choose the volunteers themselves",
+        "B": "Lead the training session",
+        "C": "Approve overtime pay for volunteers",
+        "D": "Reduce volunteers’ workloads"
+      },
+      "answer": "D",
+      "group_id": "89-91",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 92,
+      "part": 4,
+      "section": "listening",
+      "prompt": "What will happen this weekend?",
+      "choices": {
+        "A": "Computers will be replaced.",
+        "B": "The office will be cleaned.",
+        "C": "Network cables will be installed.",
+        "D": "The e-mail system will be changed."
+      },
+      "answer": "D",
+      "group_id": "92-94",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 93,
+      "part": 4,
+      "section": "listening",
+      "prompt": "What should listeners do before leaving on Friday?",
+      "choices": {
+        "A": "Shut down their computers",
+        "B": "Leave their computers on",
+        "C": "Print important messages",
+        "D": "Change their passwords"
+      },
+      "answer": "B",
+      "group_id": "92-94",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 94,
+      "part": 4,
+      "section": "listening",
+      "prompt": "What will happen on Monday morning?",
+      "choices": {
+        "A": "A training session will be held.",
+        "B": "Old messages will be deleted.",
+        "C": "Support staff will be on each floor.",
+        "D": "The network will be shut down."
+      },
+      "answer": "C",
+      "group_id": "92-94",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 95,
+      "part": 4,
+      "section": "listening",
+      "prompt": "Why is the speaker calling?",
+      "choices": {
+        "A": "To report that part of an order is delayed",
+        "B": "To say that an order was sent to the wrong branch",
+        "C": "To report that a product has been discontinued",
+        "D": "To ask to move a delivery date"
+      },
+      "answer": "A",
+      "group_id": "95-97",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 96,
+      "part": 4,
+      "section": "listening",
+      "prompt": "Look at the graphic. Which item is the speaker calling about?",
+      "choices": {
+        "A": "Desk lamps",
+        "B": "Ergonomic chairs",
+        "C": "Whiteboards",
+        "D": "Filing cabinets"
+      },
+      "answer": "D",
+      "group_id": "95-97",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 97,
+      "part": 4,
+      "section": "listening",
+      "prompt": "What does the speaker suggest?",
+      "choices": {
+        "A": "Paying for faster shipping",
+        "B": "Picking the items up in person",
+        "C": "Choosing a similar model",
+        "D": "Canceling the entire order"
+      },
+      "answer": "C",
+      "group_id": "95-97",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 98,
+      "part": 4,
+      "section": "listening",
+      "prompt": "Who most likely are the listeners?",
+      "choices": {
+        "A": "Summer interns",
+        "B": "Staff transferring from another branch",
+        "C": "Contract workers",
+        "D": "New employees"
+      },
+      "answer": "D",
+      "group_id": "98-100",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 99,
+      "part": 4,
+      "section": "listening",
+      "prompt": "What does the speaker say about the ID badges?",
+      "choices": {
+        "A": "They must be worn on all floors.",
+        "B": "They will be mailed to the listeners.",
+        "C": "They will be ready this afternoon.",
+        "D": "They are needed to use the cafeteria."
+      },
+      "answer": "C",
+      "group_id": "98-100",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 100,
+      "part": 4,
+      "section": "listening",
+      "prompt": "Look at the graphic. Where will the listeners go next?",
+      "choices": {
+        "A": "Human Resources",
+        "B": "Training Rooms",
+        "C": "Security Office",
+        "D": "Cafeteria"
+      },
+      "answer": "B",
+      "group_id": "98-100",
+      "listening": {
+        "pause_seconds": 8
+      }
+    },
+    {
+      "number": 101,
+      "part": 5,
+      "section": "reading",
+      "prompt": "The Lindell Press Association’s youth media workshop gives young reporters a ------- opportunity to interview elected officials.",
+      "choices": {
+        "A": "rarity",
+        "B": "rarely",
+        "C": "rare",
+        "D": "rareness"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 102,
+      "part": 5,
+      "section": "reading",
+      "prompt": "Passengers traveling to Lisbon should arrive at the gate no later than 30 minutes ------- departure.",
+      "choices": {
+        "A": "before",
+        "B": "until",
+        "C": "between",
+        "D": "among"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 103,
+      "part": 5,
+      "section": "reading",
+      "prompt": "By the end of next quarter, Brightwater Financial ------- its new budgeting software in all regional offices.",
+      "choices": {
+        "A": "was installing",
+        "B": "has installed",
+        "C": "installed",
+        "D": "will have installed"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 104,
+      "part": 5,
+      "section": "reading",
+      "prompt": "The new interns completed the orientation module by ------- because Ms. Ohta was traveling that week.",
+      "choices": {
+        "A": "them",
+        "B": "themselves",
+        "C": "their",
+        "D": "theirs"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 105,
+      "part": 5,
+      "section": "reading",
+      "prompt": "The factory in Monterrey has reduced waste ------- since installing new cutting equipment last spring.",
+      "choices": {
+        "A": "respectfully",
+        "B": "eagerly",
+        "C": "punctually",
+        "D": "considerably"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 106,
+      "part": 5,
+      "section": "reading",
+      "prompt": "Diners at Café Marisol are asked to make a ------- at least two days in advance for groups of eight or more.",
+      "choices": {
+        "A": "registration",
+        "B": "permission",
+        "C": "reservation",
+        "D": "location"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 107,
+      "part": 5,
+      "section": "reading",
+      "prompt": "Employees ------- parking permits expire this month should renew them at the front desk.",
+      "choices": {
+        "A": "who",
+        "B": "whose",
+        "C": "which",
+        "D": "whom"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 108,
+      "part": 5,
+      "section": "reading",
+      "prompt": "The updated wellness program at Rossi Logistics is ------- than last year’s, offering free checkups and fitness classes.",
+      "choices": {
+        "A": "more comprehensive",
+        "B": "most comprehensive",
+        "C": "comprehensively",
+        "D": "comprehensive"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 109,
+      "part": 5,
+      "section": "reading",
+      "prompt": "Tenants of the Harlow Building must ------- the property manager before making any changes to their office space.",
+      "choices": {
+        "A": "describe",
+        "B": "explain",
+        "C": "notify",
+        "D": "mention"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 110,
+      "part": 5,
+      "section": "reading",
+      "prompt": "Orders placed after 3:00 P.M. will be processed the next business day ------- the customer selects express shipping.",
+      "choices": {
+        "A": "therefore",
+        "B": "despite",
+        "C": "whereas",
+        "D": "unless"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 111,
+      "part": 5,
+      "section": "reading",
+      "prompt": "Tickets for the Riverside Jazz Festival ------- online by the organizers starting Friday at 10:00 A.M.",
+      "choices": {
+        "A": "will sell",
+        "B": "will be sold",
+        "C": "selling",
+        "D": "have sold"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 112,
+      "part": 5,
+      "section": "reading",
+      "prompt": "Please make sure your laptop is ------- with the new video conferencing software before Thursday’s training session.",
+      "choices": {
+        "A": "compatible",
+        "B": "comparable",
+        "C": "considerate",
+        "D": "convenient"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 113,
+      "part": 5,
+      "section": "reading",
+      "prompt": "Hanover Textiles is considering ------- a second production site in Vietnam to meet rising demand.",
+      "choices": {
+        "A": "open",
+        "B": "to open",
+        "C": "opened",
+        "D": "opening"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 114,
+      "part": 5,
+      "section": "reading",
+      "prompt": "The proposal submitted by Carla Reyes was ------- detailed, so the board approved it without changes.",
+      "choices": {
+        "A": "remark",
+        "B": "remarkable",
+        "C": "remarkably",
+        "D": "remarked"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 115,
+      "part": 5,
+      "section": "reading",
+      "prompt": "Guests at the Solano Hotel can request a late ------- of up to two hours at no extra charge.",
+      "choices": {
+        "A": "delay",
+        "B": "checkout",
+        "C": "receipt",
+        "D": "vacancy"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 116,
+      "part": 5,
+      "section": "reading",
+      "prompt": "Neither the hiring manager nor the department heads ------- available for interviews on Friday afternoon.",
+      "choices": {
+        "A": "are",
+        "B": "is",
+        "C": "was",
+        "D": "being"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 117,
+      "part": 5,
+      "section": "reading",
+      "prompt": "The accounting team will ------- all travel expenses within ten business days of receiving the receipts.",
+      "choices": {
+        "A": "accompany",
+        "B": "persuade",
+        "C": "reimburse",
+        "D": "withdraw"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 118,
+      "part": 5,
+      "section": "reading",
+      "prompt": "The supply cabinet is located ------- the copy room and the main conference room.",
+      "choices": {
+        "A": "along",
+        "B": "among",
+        "C": "through",
+        "D": "between"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 119,
+      "part": 5,
+      "section": "reading",
+      "prompt": "All ------- parts must be returned to the supplier within 30 days for a full credit.",
+      "choices": {
+        "A": "damaging",
+        "B": "damaged",
+        "C": "damages",
+        "D": "damage"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 120,
+      "part": 5,
+      "section": "reading",
+      "prompt": "Because of strong ticket sales, the Arden Theater has decided to ------- the run of its musical by two weeks.",
+      "choices": {
+        "A": "extend",
+        "B": "enlarge",
+        "C": "elevate",
+        "D": "attract"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 121,
+      "part": 5,
+      "section": "reading",
+      "prompt": "Patients should arrive fifteen minutes early ------- staff can update their insurance information.",
+      "choices": {
+        "A": "as well as",
+        "B": "in order to",
+        "C": "because of",
+        "D": "so that"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 122,
+      "part": 5,
+      "section": "reading",
+      "prompt": "The purchasing department obtained three price ------- before choosing a supplier for the new office chairs.",
+      "choices": {
+        "A": "hikes",
+        "B": "tags",
+        "C": "quotes",
+        "D": "labels"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 123,
+      "part": 5,
+      "section": "reading",
+      "prompt": "Mr. Buteux has not yet decided ------- to accept the partnership offer from Kestrel Media.",
+      "choices": {
+        "A": "if",
+        "B": "whether",
+        "C": "that",
+        "D": "unless"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 124,
+      "part": 5,
+      "section": "reading",
+      "prompt": "The IT department has ------- installed the security update on most company computers.",
+      "choices": {
+        "A": "already",
+        "B": "yet",
+        "C": "still",
+        "D": "ever"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 125,
+      "part": 5,
+      "section": "reading",
+      "prompt": "Rent for the new office space includes utilities, making it more ------- than the company expected.",
+      "choices": {
+        "A": "accountable",
+        "B": "available",
+        "C": "affordable",
+        "D": "adaptable"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 126,
+      "part": 5,
+      "section": "reading",
+      "prompt": "------- the delays in construction, the Durban research center opened on schedule.",
+      "choices": {
+        "A": "Unless",
+        "B": "Although",
+        "C": "Because of",
+        "D": "Despite"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 127,
+      "part": 5,
+      "section": "reading",
+      "prompt": "Daniel Kim was promoted to regional manager in ------- of his outstanding sales results.",
+      "choices": {
+        "A": "recognition",
+        "B": "regard",
+        "C": "reception",
+        "D": "relation"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 128,
+      "part": 5,
+      "section": "reading",
+      "prompt": "------- of the three caterers we contacted could provide vegetarian meals for 200 guests.",
+      "choices": {
+        "A": "No",
+        "B": "None",
+        "C": "Nothing",
+        "D": "Nobody"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 129,
+      "part": 5,
+      "section": "reading",
+      "prompt": "------- all of the staff at the Perth branch now work from the office three days a week.",
+      "choices": {
+        "A": "Mostly",
+        "B": "Most",
+        "C": "Almost",
+        "D": "Much"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 130,
+      "part": 5,
+      "section": "reading",
+      "prompt": "Mendoza Freight’s quarterly report shows a ------- increase in revenue compared with the same period last year.",
+      "choices": {
+        "A": "mutual",
+        "B": "frequent",
+        "C": "punctual",
+        "D": "substantial"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 131,
+      "part": 6,
+      "section": "reading",
+      "prompt": null,
+      "choices": {
+        "A": "serious",
+        "B": "seriously",
+        "C": "seriousness",
+        "D": "more serious"
+      },
+      "answer": "B",
+      "group_id": "131-134",
+      "blank": "{{131}}"
+    },
+    {
+      "number": 132,
+      "part": 6,
+      "section": "reading",
+      "prompt": null,
+      "choices": {
+        "A": "cost",
+        "B": "value",
+        "C": "risk",
+        "D": "demand"
+      },
+      "answer": "C",
+      "group_id": "131-134",
+      "blank": "{{132}}"
+    },
+    {
+      "number": 133,
+      "part": 6,
+      "section": "reading",
+      "prompt": null,
+      "choices": {
+        "A": "Instead",
+        "B": "Otherwise",
+        "C": "For example",
+        "D": "In addition"
+      },
+      "answer": "D",
+      "group_id": "131-134",
+      "blank": "{{133}}"
+    },
+    {
+      "number": 134,
+      "part": 6,
+      "section": "reading",
+      "prompt": null,
+      "choices": {
+        "A": "The feeders were chosen because they are easy to take apart and wash.",
+        "B": "Bags of bird seed are available at the main reception desk.",
+        "C": "Please call the facilities desk at extension 214 if you find a sick or injured bird on the grounds.",
+        "D": "The east courtyard will be closed for cleaning next Friday afternoon."
+      },
+      "answer": "C",
+      "group_id": "131-134",
+      "blank": "{{134}}"
+    },
+    {
+      "number": 135,
+      "part": 6,
+      "section": "reading",
+      "prompt": null,
+      "choices": {
+        "A": "have increased",
+        "B": "increase",
+        "C": "will be increasing",
+        "D": "were increasing"
+      },
+      "answer": "A",
+      "group_id": "135-138",
+      "blank": "{{135}}"
+    },
+    {
+      "number": 136,
+      "part": 6,
+      "section": "reading",
+      "prompt": null,
+      "choices": {
+        "A": "recommend",
+        "B": "attend",
+        "C": "prepare",
+        "D": "confirm"
+      },
+      "answer": "D",
+      "group_id": "135-138",
+      "blank": "{{136}}"
+    },
+    {
+      "number": 137,
+      "part": 6,
+      "section": "reading",
+      "prompt": null,
+      "choices": {
+        "A": "Our kitchen closes at 10:00 P.M. on weekdays.",
+        "B": "We also offer two vegetarian dishes for guests who do not eat meat.",
+        "C": "Parking is available behind the restaurant at no charge.",
+        "D": "Your deposit of $100 was received on April 30."
+      },
+      "answer": "B",
+      "group_id": "135-138",
+      "blank": "{{137}}"
+    },
+    {
+      "number": 138,
+      "part": 6,
+      "section": "reading",
+      "prompt": null,
+      "choices": {
+        "A": "However",
+        "B": "Otherwise",
+        "C": "As a result",
+        "D": "In contrast"
+      },
+      "answer": "C",
+      "group_id": "135-138",
+      "blank": "{{138}}"
+    },
+    {
+      "number": 139,
+      "part": 6,
+      "section": "reading",
+      "prompt": null,
+      "choices": {
+        "A": "approve",
+        "B": "approved",
+        "C": "approval",
+        "D": "approving"
+      },
+      "answer": "C",
+      "group_id": "139-142",
+      "blank": "{{139}}"
+    },
+    {
+      "number": 140,
+      "part": 6,
+      "section": "reading",
+      "prompt": null,
+      "choices": {
+        "A": "will demonstrate",
+        "B": "demonstrated",
+        "C": "has demonstrated",
+        "D": "was demonstrating"
+      },
+      "answer": "A",
+      "group_id": "139-142",
+      "blank": "{{140}}"
+    },
+    {
+      "number": 141,
+      "part": 6,
+      "section": "reading",
+      "prompt": null,
+      "choices": {
+        "A": "Paper forms will still be accepted for amounts under $200.",
+        "B": "The finance team processed a large number of paper reports last quarter.",
+        "C": "The portal was selected after a review of several software providers.",
+        "D": "If you cannot attend, a recording of the session will be posted on the company intranet."
+      },
+      "answer": "D",
+      "group_id": "139-142",
+      "blank": "{{141}}"
+    },
+    {
+      "number": 142,
+      "part": 6,
+      "section": "reading",
+      "prompt": null,
+      "choices": {
+        "A": "amount",
+        "B": "period",
+        "C": "location",
+        "D": "request"
+      },
+      "answer": "B",
+      "group_id": "139-142",
+      "blank": "{{142}}"
+    },
+    {
+      "number": 143,
+      "part": 6,
+      "section": "reading",
+      "prompt": null,
+      "choices": {
+        "A": "bring",
+        "B": "visit",
+        "C": "reach",
+        "D": "attend"
+      },
+      "answer": "A",
+      "group_id": "143-146",
+      "blank": "{{143}}"
+    },
+    {
+      "number": 144,
+      "part": 6,
+      "section": "reading",
+      "prompt": null,
+      "choices": {
+        "A": "they",
+        "B": "their",
+        "C": "them",
+        "D": "themselves"
+      },
+      "answer": "B",
+      "group_id": "143-146",
+      "blank": "{{144}}"
+    },
+    {
+      "number": 145,
+      "part": 6,
+      "section": "reading",
+      "prompt": null,
+      "choices": {
+        "A": "Alternatively",
+        "B": "Consequently",
+        "C": "For example",
+        "D": "Nevertheless"
+      },
+      "answer": "A",
+      "group_id": "143-146",
+      "blank": "{{145}}"
+    },
+    {
+      "number": 146,
+      "part": 6,
+      "section": "reading",
+      "prompt": null,
+      "choices": {
+        "A": "Shuttle tickets can be purchased at the front desk for $5.",
+        "B": "We hope you enjoyed the expo and will visit us again soon.",
+        "C": "Breakfast is served in the lobby café from 6:30 A.M.",
+        "D": "We hope you enjoy the expo and your stay with us."
+      },
+      "answer": "D",
+      "group_id": "143-146",
+      "blank": "{{146}}"
+    },
+    {
+      "number": 147,
+      "part": 7,
+      "section": "reading",
+      "prompt": "What is suggested about Brightwell Home Care?",
+      "choices": {
+        "A": "It has recently opened a new office.",
+        "B": "It accepts nursing students for work placements.",
+        "C": "It provides care mainly in hospitals.",
+        "D": "It pays nurses for each visit they make."
+      },
+      "answer": "B",
+      "group_id": "147-148"
+    },
+    {
+      "number": 148,
+      "part": 7,
+      "section": "reading",
+      "prompt": "According to the advertisement, what is one of the nurse’s duties?",
+      "choices": {
+        "A": "Advising clients and their families about care at home",
+        "B": "Driving clients to medical appointments",
+        "C": "Planning visit schedules for the care team",
+        "D": "Ordering medical supplies for clients"
+      },
+      "answer": "A",
+      "group_id": "147-148"
+    },
+    {
+      "number": 149,
+      "part": 7,
+      "section": "reading",
+      "prompt": "What is the purpose of the press release?",
+      "choices": {
+        "A": "To introduce a new line of packaging products",
+        "B": "To report the appointment of a company president",
+        "C": "To announce plans for a new production facility",
+        "D": "To explain why a factory will close"
+      },
+      "answer": "C",
+      "group_id": "149-151"
+    },
+    {
+      "number": 150,
+      "part": 7,
+      "section": "reading",
+      "prompt": "According to the press release, when will full production begin at the new plant?",
+      "choices": {
+        "A": "In March",
+        "B": "In July",
+        "C": "In October",
+        "D": "In February"
+      },
+      "answer": "D",
+      "group_id": "149-151"
+    },
+    {
+      "number": 151,
+      "part": 7,
+      "section": "reading",
+      "prompt": "What is indicated about the facility in Porto?",
+      "choices": {
+        "A": "It will be sold to another company next year.",
+        "B": "It will take on a new role in product testing.",
+        "C": "It will be expanded with more production lines.",
+        "D": "It will stop operating completely in February."
+      },
+      "answer": "B",
+      "group_id": "149-151"
+    },
+    {
+      "number": 152,
+      "part": 7,
+      "section": "reading",
+      "prompt": "What is suggested about Mr. Ortiz?",
+      "choices": {
+        "A": "He will arrive after the clients.",
+        "B": "He is staying at the Halden Hotel.",
+        "C": "He is not familiar with the hotel’s location.",
+        "D": "He has forgotten documents for the meeting."
+      },
+      "answer": "C",
+      "group_id": "152-153"
+    },
+    {
+      "number": 153,
+      "part": 7,
+      "section": "reading",
+      "prompt": "At 9:42 A.M., what does Ms. Sato mean when she writes, “That works”?",
+      "choices": {
+        "A": "She thinks his plan to park in a garage and walk is acceptable.",
+        "B": "She has found a parking space near the hotel entrance.",
+        "C": "She agrees to begin the meeting without him.",
+        "D": "She will meet him at the station."
+      },
+      "answer": "A",
+      "group_id": "152-153"
+    },
+    {
+      "number": 154,
+      "part": 7,
+      "section": "reading",
+      "prompt": "What is indicated about the standing desks?",
+      "choices": {
+        "A": "They were assembled by Linden staff.",
+        "B": "They will be delivered at a later date.",
+        "C": "They were paid for in advance.",
+        "D": "They are no longer produced."
+      },
+      "answer": "B",
+      "group_id": "154-155"
+    },
+    {
+      "number": 155,
+      "part": 7,
+      "section": "reading",
+      "prompt": "What is suggested about Corvel Consulting?",
+      "choices": {
+        "A": "It has already paid the full amount.",
+        "B": "It will collect the order from a store.",
+        "C": "It has purchased from Linden Office Furniture before.",
+        "D": "It requested assembly for the desks."
+      },
+      "answer": "C",
+      "group_id": "154-155"
+    },
+    {
+      "number": 156,
+      "part": 7,
+      "section": "reading",
+      "prompt": "What is indicated about group bookings?",
+      "choices": {
+        "A": "They require at least 20 people.",
+        "B": "They must be made at least two weeks in advance.",
+        "C": "They always include a free backstage tour.",
+        "D": "They are available only for afternoon shows."
+      },
+      "answer": "B",
+      "group_id": "156-157"
+    },
+    {
+      "number": 157,
+      "part": 7,
+      "section": "reading",
+      "prompt": "What is indicated about “The Lantern Keeper”?",
+      "choices": {
+        "A": "It has the lowest group price of the three shows.",
+        "B": "It is performed only on weekend evenings.",
+        "C": "It includes a talk with the cast on one date.",
+        "D": "It is the first show of the summer season."
+      },
+      "answer": "C",
+      "group_id": "156-157"
+    },
+    {
+      "number": 158,
+      "part": 7,
+      "section": "reading",
+      "prompt": "What is the purpose of the letter?",
+      "choices": {
+        "A": "To announce an increase in monthly rent",
+        "B": "To invite a tenant to a building meeting",
+        "C": "To request payment for elevator repair work",
+        "D": "To describe elevator use during repairs"
+      },
+      "answer": "D",
+      "group_id": "158-160"
+    },
+    {
+      "number": 159,
+      "part": 7,
+      "section": "reading",
+      "prompt": "What is Ms. Haddad asked to do by May 23?",
+      "choices": {
+        "A": "Move office equipment to another floor",
+        "B": "Collect a new access card from the lobby",
+        "C": "Choose a date for a safety inspection",
+        "D": "Report any planned large deliveries"
+      },
+      "answer": "D",
+      "group_id": "158-160"
+    },
+    {
+      "number": 160,
+      "part": 7,
+      "section": "reading",
+      "prompt": "What is indicated about the freight elevator?",
+      "choices": {
+        "A": "Tenants may use it only during certain hours.",
+        "B": "It will be replaced after elevator B.",
+        "C": "It will be closed during the repair work.",
+        "D": "It is located next to the main entrance."
+      },
+      "answer": "A",
+      "group_id": "158-160"
+    },
+    {
+      "number": 161,
+      "part": 7,
+      "section": "reading",
+      "prompt": "What is the purpose of the notice?",
+      "choices": {
+        "A": "To explain how employees can obtain a replacement laptop",
+        "B": "To announce new IT security rules",
+        "C": "To ask staff to donate personal computers",
+        "D": "To introduce a new IT help desk employee"
+      },
+      "answer": "A",
+      "group_id": "161-164"
+    },
+    {
+      "number": 162,
+      "part": 7,
+      "section": "reading",
+      "prompt": "What is NOT mentioned as a step in the process?",
+      "choices": {
+        "A": "Submitting an online request",
+        "B": "Saving files to a shared drive",
+        "C": "Bringing old equipment to an appointment",
+        "D": "Getting approval from a department manager"
+      },
+      "answer": "D",
+      "group_id": "161-164"
+    },
+    {
+      "number": 163,
+      "part": 7,
+      "section": "reading",
+      "prompt": "What is indicated about the old laptops?",
+      "choices": {
+        "A": "They will be sold to employees.",
+        "B": "They will be given to community organizations.",
+        "C": "They will be stored by the IT team.",
+        "D": "They will be returned to the manufacturer."
+      },
+      "answer": "B",
+      "group_id": "161-164"
+    },
+    {
+      "number": 164,
+      "part": 7,
+      "section": "reading",
+      "prompt": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n“Files that are stored only on the laptop itself cannot be recovered once this is done.”",
+      "choices": {
+        "A": "[1]",
+        "B": "[2]",
+        "C": "[3]",
+        "D": "[4]"
+      },
+      "answer": "A",
+      "group_id": "161-164"
+    },
+    {
+      "number": 165,
+      "part": 7,
+      "section": "reading",
+      "prompt": "What is the purpose of the memo?",
+      "choices": {
+        "A": "To announce a reduction in travel budgets",
+        "B": "To remind staff about an upcoming business trip",
+        "C": "To introduce a new finance manager",
+        "D": "To explain changes to how travel expenses are claimed"
+      },
+      "answer": "D",
+      "group_id": "165-167"
+    },
+    {
+      "number": 166,
+      "part": 7,
+      "section": "reading",
+      "prompt": "What is indicated about the daily meal allowance?",
+      "choices": {
+        "A": "It will be paid before trips begin.",
+        "B": "It has been increased.",
+        "C": "It now applies only to international travel.",
+        "D": "It requires a manager’s signature."
+      },
+      "answer": "B",
+      "group_id": "165-167"
+    },
+    {
+      "number": 167,
+      "part": 7,
+      "section": "reading",
+      "prompt": "What is indicated about paper claim forms?",
+      "choices": {
+        "A": "They will no longer be accepted after March 31.",
+        "B": "They may be used for some earlier trips until the end of April.",
+        "C": "They must include original receipts.",
+        "D": "They are available from the finance office."
+      },
+      "answer": "B",
+      "group_id": "165-167"
+    },
+    {
+      "number": 168,
+      "part": 7,
+      "section": "reading",
+      "prompt": "Why did Mr. Kim start the online chat discussion?",
+      "choices": {
+        "A": "To report that a reserved room will not be available",
+        "B": "To ask colleagues to choose a caterer",
+        "C": "To share feedback from a client",
+        "D": "To announce that a workshop has been canceled"
+      },
+      "answer": "A",
+      "group_id": "168-171"
+    },
+    {
+      "number": 169,
+      "part": 7,
+      "section": "reading",
+      "prompt": "What is suggested about Ms. Nair?",
+      "choices": {
+        "A": "She manages the facilities team.",
+        "B": "She prefers to hold the workshop in the morning.",
+        "C": "She is the main contact with the client.",
+        "D": "She placed the catering order."
+      },
+      "answer": "C",
+      "group_id": "168-171"
+    },
+    {
+      "number": 170,
+      "part": 7,
+      "section": "reading",
+      "prompt": "At 2:14 P.M., what does Mr. Lindqvist mean when he writes, “Leave that to me”?",
+      "choices": {
+        "A": "He will contact Hartwell Foods.",
+        "B": "He will book Room 4 for Thursday.",
+        "C": "He will lead the workshop himself.",
+        "D": "He will change the lunch arrangements."
+      },
+      "answer": "D",
+      "group_id": "168-171"
+    },
+    {
+      "number": 171,
+      "part": 7,
+      "section": "reading",
+      "prompt": "What will Ms. Nair most likely do next?",
+      "choices": {
+        "A": "Ask the client about moving the workshop",
+        "B": "Reserve the large meeting room",
+        "C": "Call the catering company",
+        "D": "Ask facilities to delay the carpet cleaning"
+      },
+      "answer": "A",
+      "group_id": "168-171"
+    },
+    {
+      "number": 172,
+      "part": 7,
+      "section": "reading",
+      "prompt": "What is the article mainly about?",
+      "choices": {
+        "A": "A restaurant’s move to a new location",
+        "B": "A cooking class for office workers",
+        "C": "Changes in local office rents",
+        "D": "A new lunch program at a restaurant"
+      },
+      "answer": "D",
+      "group_id": "172-175"
+    },
+    {
+      "number": 173,
+      "part": 7,
+      "section": "reading",
+      "prompt": "According to the article, why did Mr. Mehta create the lunch pass?",
+      "choices": {
+        "A": "To reduce the amount of food the restaurant throws away",
+        "B": "To attract customers on weekends",
+        "C": "To make the number of lunch customers more predictable",
+        "D": "To compete with a new restaurant nearby"
+      },
+      "answer": "C",
+      "group_id": "172-175"
+    },
+    {
+      "number": 174,
+      "part": 7,
+      "section": "reading",
+      "prompt": "What is indicated about the lunch pass?",
+      "choices": {
+        "A": "It includes a drink with each meal.",
+        "B": "It can be used on Saturdays.",
+        "C": "It is available only to employees of certain companies.",
+        "D": "It requires orders to be placed by 10:30 A.M."
+      },
+      "answer": "D",
+      "group_id": "172-175"
+    },
+    {
+      "number": 175,
+      "part": 7,
+      "section": "reading",
+      "prompt": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n“Since then, that number has more than doubled.”",
+      "choices": {
+        "A": "[1]",
+        "B": "[2]",
+        "C": "[3]",
+        "D": "[4]"
+      },
+      "answer": "C",
+      "group_id": "172-175"
+    },
+    {
+      "number": 176,
+      "part": 7,
+      "section": "reading",
+      "prompt": "According to the advertisement, why should customers visit the Corrigan Charge Network Web site?",
+      "choices": {
+        "A": "To reserve a charger in advance",
+        "B": "To estimate their monthly charging costs",
+        "C": "To sign a 12-month agreement",
+        "D": "To arrange a depot installation visit"
+      },
+      "answer": "B",
+      "group_id": "176-180"
+    },
+    {
+      "number": 177,
+      "part": 7,
+      "section": "reading",
+      "prompt": "What is suggested about Corrigan Charge Network?",
+      "choices": {
+        "A": "It mainly serves private car owners.",
+        "B": "It plans to raise its prices next year.",
+        "C": "It operates only in urban areas.",
+        "D": "It has recently grown its network."
+      },
+      "answer": "D",
+      "group_id": "176-180"
+    },
+    {
+      "number": 178,
+      "part": 7,
+      "section": "reading",
+      "prompt": "In the advertisement, the word “term” in paragraph 3 is closest in meaning to",
+      "choices": {
+        "A": "period",
+        "B": "word",
+        "C": "condition",
+        "D": "semester"
+      },
+      "answer": "A",
+      "group_id": "176-180"
+    },
+    {
+      "number": 179,
+      "part": 7,
+      "section": "reading",
+      "prompt": "Which plan will Lindqvist Courier Services most likely choose?",
+      "choices": {
+        "A": "Flex",
+        "B": "Fleet Plus",
+        "C": "Fleet Premier",
+        "D": "Depot Installation"
+      },
+      "answer": "C",
+      "group_id": "176-180"
+    },
+    {
+      "number": 180,
+      "part": 7,
+      "section": "reading",
+      "prompt": "What is indicated about Lindqvist Courier Services?",
+      "choices": {
+        "A": "Its drivers make long regional trips every day.",
+        "B": "Its vans are usually charged overnight at its own site.",
+        "C": "It recently added four vans to its fleet.",
+        "D": "It currently uses another charging network."
+      },
+      "answer": "B",
+      "group_id": "176-180"
+    },
+    {
+      "number": 181,
+      "part": 7,
+      "section": "reading",
+      "prompt": "What is the purpose of the e-mail?",
+      "choices": {
+        "A": "To invite a job candidate to a second interview",
+        "B": "To ask an employee to update her personal information",
+        "C": "To give a new employee details about her first days at work",
+        "D": "To announce a new company safety policy"
+      },
+      "answer": "C",
+      "group_id": "181-185"
+    },
+    {
+      "number": 182,
+      "part": 7,
+      "section": "reading",
+      "prompt": "According to the e-mail, what should Ms. Reyes bring on Monday?",
+      "choices": {
+        "A": "A signed employment contract",
+        "B": "Her own laptop computer",
+        "C": "A parking payment receipt",
+        "D": "A photo identification document"
+      },
+      "answer": "D",
+      "group_id": "181-185"
+    },
+    {
+      "number": 183,
+      "part": 7,
+      "section": "reading",
+      "prompt": "When will Ms. Reyes attend the site safety training?",
+      "choices": {
+        "A": "On Monday at 2:30 P.M.",
+        "B": "On Tuesday at 9:00 A.M.",
+        "C": "On Tuesday at 1:30 P.M.",
+        "D": "On Wednesday at 9:00 A.M."
+      },
+      "answer": "D",
+      "group_id": "181-185"
+    },
+    {
+      "number": 184,
+      "part": 7,
+      "section": "reading",
+      "prompt": "What is suggested about Ms. Reyes?",
+      "choices": {
+        "A": "She has worked for Bellamy Hart Engineering before.",
+        "B": "She will work in the Structural Design department.",
+        "C": "She will lead the safety training session.",
+        "D": "She will be based at a branch office in another city."
+      },
+      "answer": "B",
+      "group_id": "181-185"
+    },
+    {
+      "number": 185,
+      "part": 7,
+      "section": "reading",
+      "prompt": "According to the e-mail, what has Ms. Reyes already done?",
+      "choices": {
+        "A": "Picked up her building badge",
+        "B": "Met the members of her team",
+        "C": "Submitted her banking and tax forms",
+        "D": "Completed her computer account setup"
+      },
+      "answer": "C",
+      "group_id": "181-185"
+    },
+    {
+      "number": 186,
+      "part": 7,
+      "section": "reading",
+      "prompt": "According to the Web page, what is required for all group bookings?",
+      "choices": {
+        "A": "The group must include at least 25 people.",
+        "B": "Full payment must be made when the request is sent.",
+        "C": "Seats must be chosen in the balcony section.",
+        "D": "The request must be made at least three weeks in advance."
+      },
+      "answer": "D",
+      "group_id": "186-190"
+    },
+    {
+      "number": 187,
+      "part": 7,
+      "section": "reading",
+      "prompt": "What discount will Mr. Wilk’s group most likely receive?",
+      "choices": {
+        "A": "10 percent",
+        "B": "15 percent",
+        "C": "20 percent",
+        "D": "25 percent"
+      },
+      "answer": "C",
+      "group_id": "186-190"
+    },
+    {
+      "number": 188,
+      "part": 7,
+      "section": "reading",
+      "prompt": "What does Mr. Wilk ask about in his e-mail?",
+      "choices": {
+        "A": "Changing the date of the performance",
+        "B": "Seating for a colleague who uses a wheelchair",
+        "C": "Paying with a company credit card",
+        "D": "Ordering food before the show"
+      },
+      "answer": "B",
+      "group_id": "186-190"
+    },
+    {
+      "number": 189,
+      "part": 7,
+      "section": "reading",
+      "prompt": "Why was Ms. Nair’s group most likely offered a backstage tour?",
+      "choices": {
+        "A": "It attended a weekend performance.",
+        "B": "It had more than 25 members.",
+        "C": "It bought seats in the balcony.",
+        "D": "It paid an additional fee for the tour."
+      },
+      "answer": "B",
+      "group_id": "186-190"
+    },
+    {
+      "number": 190,
+      "part": 7,
+      "section": "reading",
+      "prompt": "According to the review, what does Ms. Nair recommend?",
+      "choices": {
+        "A": "Booking the backstage tour separately",
+        "B": "Sitting close to the stage",
+        "C": "Buying tickets on the day of the show",
+        "D": "Arriving early to find a parking space"
+      },
+      "answer": "D",
+      "group_id": "186-190"
+    },
+    {
+      "number": 191,
+      "part": 7,
+      "section": "reading",
+      "prompt": "What is the purpose of the memo?",
+      "choices": {
+        "A": "To announce the permanent closing of a production line",
+        "B": "To ask staff to volunteer for a new evening shift",
+        "C": "To inform staff about a temporary shutdown of a production line",
+        "D": "To report the results of a safety inspection"
+      },
+      "answer": "C",
+      "group_id": "191-195"
+    },
+    {
+      "number": 192,
+      "part": 7,
+      "section": "reading",
+      "prompt": "In the memo, the word “absorb” in paragraph 2 is closest in meaning to",
+      "choices": {
+        "A": "handle",
+        "B": "soak up",
+        "C": "fully understand",
+        "D": "reduce"
+      },
+      "answer": "A",
+      "group_id": "191-195"
+    },
+    {
+      "number": 193,
+      "part": 7,
+      "section": "reading",
+      "prompt": "Why did Mr. Park write the e-mail?",
+      "choices": {
+        "A": "To report that the installation will take longer than planned",
+        "B": "To request payment for parts in advance",
+        "C": "To suggest installing different sensors",
+        "D": "To confirm that the work finished early"
+      },
+      "answer": "A",
+      "group_id": "191-195"
+    },
+    {
+      "number": 194,
+      "part": 7,
+      "section": "reading",
+      "prompt": "When will Line 3 staff most likely receive training on the new controls?",
+      "choices": {
+        "A": "On April 8",
+        "B": "On April 10",
+        "C": "On April 11",
+        "D": "On April 12"
+      },
+      "answer": "D",
+      "group_id": "191-195"
+    },
+    {
+      "number": 195,
+      "part": 7,
+      "section": "reading",
+      "prompt": "What is suggested about the invoice?",
+      "choices": {
+        "A": "It includes a charge for the training session.",
+        "B": "It reflects an offer made in the e-mail.",
+        "C": "It was paid before the work began.",
+        "D": "It bills for three days of labor."
+      },
+      "answer": "B",
+      "group_id": "191-195"
+    },
+    {
+      "number": 196,
+      "part": 7,
+      "section": "reading",
+      "prompt": "According to the advertisement, what is offered to first-time customers?",
+      "choices": {
+        "A": "A discount on their first order",
+        "B": "Free shipping on any order",
+        "C": "Free rush production",
+        "D": "A free design consultation"
+      },
+      "answer": "A",
+      "group_id": "196-200"
+    },
+    {
+      "number": 197,
+      "part": 7,
+      "section": "reading",
+      "prompt": "Why was Ms. Okafor most likely not charged for shipping?",
+      "choices": {
+        "A": "She was a first-time customer.",
+        "B": "She picked up the order at the shop.",
+        "C": "Her order total was more than $200.",
+        "D": "She chose standard production."
+      },
+      "answer": "C",
+      "group_id": "196-200"
+    },
+    {
+      "number": 198,
+      "part": 7,
+      "section": "reading",
+      "prompt": "How long did Brightline Print Studio most likely take to produce Ms. Okafor’s order?",
+      "choices": {
+        "A": "One business day",
+        "B": "Two business days",
+        "C": "Five business days",
+        "D": "Seven business days"
+      },
+      "answer": "B",
+      "group_id": "196-200"
+    },
+    {
+      "number": 199,
+      "part": 7,
+      "section": "reading",
+      "prompt": "What problem does Ms. Okafor mention in her e-mail?",
+      "choices": {
+        "A": "The business cards have the wrong finish.",
+        "B": "The banners are the wrong size.",
+        "C": "The brochures arrived later than the other items.",
+        "D": "She was charged twice for rush production."
+      },
+      "answer": "A",
+      "group_id": "196-200"
+    },
+    {
+      "number": 200,
+      "part": 7,
+      "section": "reading",
+      "prompt": "Why does Ms. Okafor need the corrected items quickly?",
+      "choices": {
+        "A": "She will hand them out at a trade fair.",
+        "B": "She is opening a second location.",
+        "C": "She has a meeting with a new supplier.",
+        "D": "New staff members are joining her company."
+      },
+      "answer": "A",
+      "group_id": "196-200"
+    }
+  ],
+  "groups": {
+    "32-34": {
+      "part": 3,
+      "question_numbers": [
+        32,
+        33,
+        34
+      ],
+      "introduction": "Questions 32 through 34 refer to the following conversation.",
+      "materials": [
+        {
+          "type": "transcript",
+          "turns": [
+            {
+              "speaker": "W-Am",
+              "text": "Kwame, do you have a minute? It’s about the regional manager position in our Lisbon office you offered me last week."
+            },
+            {
+              "speaker": "M-Cn",
+              "text": "Sure, Alina. Have you made up your mind?"
+            },
+            {
+              "speaker": "W-Am",
+              "text": "I have. I’m grateful, but I’m going to say no. That role would be mostly budgets and managing a team of about twenty people. What I love is sitting down with my clients myself, like when we plan a new store design."
+            },
+            {
+              "speaker": "M-Cn",
+              "text": "I understand. Would you like the weekend to think it over?"
+            },
+            {
+              "speaker": "W-Am",
+              "text": "Thanks, but I’m sure."
+            },
+            {
+              "speaker": "M-Cn",
+              "text": "Then here’s an idea. Why don’t you take our new account managers along to your client meetings and train them? And I’ll let human resources know about your decision myself."
+            },
+            {
+              "speaker": "W-Am",
+              "text": "I’d be happy to do that."
+            }
+          ]
+        }
+      ]
+    },
+    "35-37": {
+      "part": 3,
+      "question_numbers": [
+        35,
+        36,
+        37
+      ],
+      "introduction": "Questions 35 through 37 refer to the following conversation.",
+      "materials": [
+        {
+          "type": "transcript",
+          "turns": [
+            {
+              "speaker": "W-Br",
+              "text": "Good afternoon. Casa Verde Grill. How can I help you?"
+            },
+            {
+              "speaker": "M-Am",
+              "text": "This is Daniel Kim. I’d like to book your private dining room for Thursday evening. It’s a business dinner for me and five clients who are staying at a hotel nearby."
+            },
+            {
+              "speaker": "W-Br",
+              "text": "I’m sorry, Mr. Kim. Another party has already reserved the private room on Thursday. I can offer it to you on Friday. Or for Thursday, I could seat your group of six in a quiet section of our main dining area."
+            },
+            {
+              "speaker": "M-Am",
+              "text": "I’d really prefer the private room. Let me call my clients and ask if Friday works for them. I’ll call you back."
+            },
+            {
+              "speaker": "W-Br",
+              "text": "That’s fine. Once the booking is confirmed, we’ll need a fifty-dollar deposit."
+            },
+            {
+              "speaker": "M-Am",
+              "text": "Great. Thanks."
+            }
+          ]
+        }
+      ]
+    },
+    "38-40": {
+      "part": 3,
+      "question_numbers": [
+        38,
+        39,
+        40
+      ],
+      "introduction": "Questions 38 through 40 refer to the following conversation with three speakers.",
+      "materials": [
+        {
+          "type": "transcript",
+          "turns": [
+            {
+              "speaker": "M-Au",
+              "text": "So how did the trial run of the new labeling machine go?"
+            },
+            {
+              "speaker": "W-Am",
+              "text": "Really well. The line labeled about twenty percent more bottles per hour than with the old machine. It’s been running on the day shift since Monday."
+            },
+            {
+              "speaker": "M-Au",
+              "text": "That’s great news! And the supplier’s technician did the installation?"
+            },
+            {
+              "speaker": "W-Am",
+              "text": "Yes, and he’s still on site, checking a few settings."
+            },
+            {
+              "speaker": "M-Br",
+              "text": "There is one issue, though. We have the usual crew at night, but those operators haven’t been trained on the new machine yet, so they’re still running the old one."
+            },
+            {
+              "speaker": "W-Am",
+              "text": "The technician is here until Friday."
+            },
+            {
+              "speaker": "M-Br",
+              "text": "Good point. I can bring the night team in two hours early one evening this week so he can show them."
+            },
+            {
+              "speaker": "M-Au",
+              "text": "Perfect. Let’s set that up."
+            }
+          ]
+        }
+      ]
+    },
+    "41-43": {
+      "part": 3,
+      "question_numbers": [
+        41,
+        42,
+        43
+      ],
+      "introduction": "Questions 41 through 43 refer to the following conversation.",
+      "materials": [
+        {
+          "type": "transcript",
+          "turns": [
+            {
+              "speaker": "M-Cn",
+              "text": "Hi. My flight from Chicago landed forty minutes late, and my connection to Montreal left without me."
+            },
+            {
+              "speaker": "W-Br",
+              "text": "I’m sorry to hear that. There’s a flight tomorrow morning at 7:15."
+            },
+            {
+              "speaker": "M-Cn",
+              "text": "Tomorrow? I have a meeting in Montreal first thing tomorrow. Is there anything tonight?"
+            },
+            {
+              "speaker": "W-Br",
+              "text": "Yes, a direct flight at 6:40 P.M. still has seats. I’ve put you on it. Just note that it departs from Terminal B, so you’ll need to take the train from this terminal."
+            },
+            {
+              "speaker": "M-Cn",
+              "text": "That’s fine. What about my suitcase?"
+            },
+            {
+              "speaker": "W-Br",
+              "text": "It’s already tagged through to Montreal, so it will be transferred. And since you’ll be waiting about four hours, here’s a voucher you can use at any restaurant in the airport."
+            },
+            {
+              "speaker": "M-Cn",
+              "text": "Thank you. That’s very helpful."
+            }
+          ]
+        }
+      ]
+    },
+    "44-46": {
+      "part": 3,
+      "question_numbers": [
+        44,
+        45,
+        46
+      ],
+      "introduction": "Questions 44 through 46 refer to the following conversation.",
+      "materials": [
+        {
+          "type": "transcript",
+          "turns": [
+            {
+              "speaker": "M-Am",
+              "text": "Brightwell Medical Center, this is the front desk."
+            },
+            {
+              "speaker": "W-Au",
+              "text": "Hello, this is Priya Nair. I have a checkup with Dr. Haddad next Tuesday, but my company is sending me on a business trip that day. Could I come in at another time?"
+            },
+            {
+              "speaker": "M-Am",
+              "text": "Let me look. Unfortunately, Dr. Haddad has no free appointments until the last week of the month. But Dr. Lindquist, here at the same clinic, could see you on Wednesday morning at nine."
+            },
+            {
+              "speaker": "W-Au",
+              "text": "Wednesday at nine works. I’ll take it."
+            },
+            {
+              "speaker": "M-Am",
+              "text": "Great. You’re booked. Since it’s your first visit with Dr. Lindquist, please arrive fifteen minutes early to fill out a short form."
+            },
+            {
+              "speaker": "W-Au",
+              "text": "Sure. Should I bring my insurance card?"
+            },
+            {
+              "speaker": "M-Am",
+              "text": "No need. We already have your insurance information on file."
+            },
+            {
+              "speaker": "W-Au",
+              "text": "Wonderful. Thank you."
+            }
+          ]
+        }
+      ]
+    },
+    "47-49": {
+      "part": 3,
+      "question_numbers": [
+        47,
+        48,
+        49
+      ],
+      "introduction": "Questions 47 through 49 refer to the following conversation.",
+      "materials": [
+        {
+          "type": "transcript",
+          "turns": [
+            {
+              "speaker": "M-Au",
+              "text": "Anna, do you have a moment? I’d like to send two of our analysts to the finance conference in Singapore next month. Early registration at the lower price closes Friday."
+            },
+            {
+              "speaker": "W-Br",
+              "text": "Hmm. I know it’s a good conference, Jun, but most of this year’s travel budget has already been spent. It’s only October."
+            },
+            {
+              "speaker": "M-Au",
+              "text": "So you don’t think we can do it?"
+            },
+            {
+              "speaker": "W-Br",
+              "text": "Not exactly. What if you send one analyst instead, and that person shares notes with the rest of the team afterward?"
+            },
+            {
+              "speaker": "M-Au",
+              "text": "That makes sense. I’ll ask Mei Chen. She’s been wanting to go for a while."
+            },
+            {
+              "speaker": "W-Br",
+              "text": "Good. Just make sure the registration goes in before Friday."
+            }
+          ]
+        }
+      ]
+    },
+    "50-52": {
+      "part": 3,
+      "question_numbers": [
+        50,
+        51,
+        52
+      ],
+      "introduction": "Questions 50 through 52 refer to the following conversation.",
+      "materials": [
+        {
+          "type": "transcript",
+          "turns": [
+            {
+              "speaker": "M-Br",
+              "text": "Ms. Mensah, thanks for calling back. As I mentioned, our company is growing, so we’re moving and need a bigger office."
+            },
+            {
+              "speaker": "W-Am",
+              "text": "Of course, Mr. Grant. I have a unit for rent in Larkspur Tower that I think would suit you. The owner asks for a two-year minimum lease."
+            },
+            {
+              "speaker": "M-Br",
+              "text": "Two years is fine. Is parking included? Most of my staff drive to work."
+            },
+            {
+              "speaker": "W-Am",
+              "text": "It isn’t included, but spaces in the building’s garage can be rented separately for eighty dollars a month."
+            },
+            {
+              "speaker": "M-Br",
+              "text": "That’s reasonable. When could I see the unit?"
+            },
+            {
+              "speaker": "W-Am",
+              "text": "How about Tuesday afternoon? I can show you around myself. The building owner is out of town until Thursday, but you don’t need to meet him to view it."
+            },
+            {
+              "speaker": "M-Br",
+              "text": "Tuesday works. Let’s say two o’clock."
+            }
+          ]
+        }
+      ]
+    },
+    "53-55": {
+      "part": 3,
+      "question_numbers": [
+        53,
+        54,
+        55
+      ],
+      "introduction": "Questions 53 through 55 refer to the following conversation with three speakers.",
+      "materials": [
+        {
+          "type": "transcript",
+          "turns": [
+            {
+              "speaker": "M-Cn",
+              "text": "So where are we with taking our employees to see the play at the Orion Theater on Saturday evening?"
+            },
+            {
+              "speaker": "W-Am",
+              "text": "The restaurant’s done. I booked a table at Marlowe’s for dinner before the play."
+            },
+            {
+              "speaker": "W-Br",
+              "text": "And sign-ups closed yesterday. Sixty employees want to come, but there’s a problem. The theater can only give us forty-five seats together for the Saturday show."
+            },
+            {
+              "speaker": "M-Cn",
+              "text": "Oh. Is the group price still available?"
+            },
+            {
+              "speaker": "W-Br",
+              "text": "Yes, that hasn’t changed, and neither has the date."
+            },
+            {
+              "speaker": "W-Am",
+              "text": "So what do we do about the other fifteen people?"
+            },
+            {
+              "speaker": "M-Cn",
+              "text": "Let me call the theater. They also have a Sunday afternoon show, so I’ll ask about seats for the rest of the group then."
+            },
+            {
+              "speaker": "W-Am",
+              "text": "Good idea. I can change the dinner booking if I need to."
+            }
+          ]
+        }
+      ]
+    },
+    "56-58": {
+      "part": 3,
+      "question_numbers": [
+        56,
+        57,
+        58
+      ],
+      "introduction": "Questions 56 through 58 refer to the following conversation.",
+      "materials": [
+        {
+          "type": "transcript",
+          "turns": [
+            {
+              "speaker": "W-Au",
+              "text": "Hi, this is Hannah Weber in Marketing. Since last night’s update, the video meeting program on my laptop closes as soon as I open it."
+            },
+            {
+              "speaker": "M-Am",
+              "text": "Hi, Hannah. It’s Raphael. Can you still log in?"
+            },
+            {
+              "speaker": "W-Au",
+              "text": "Yes, I’m logged in, and everything else works fine."
+            },
+            {
+              "speaker": "M-Am",
+              "text": "OK. Unfortunately, that’s not something I can fix remotely. Could you bring the laptop down to IT and leave it with us for about an hour?"
+            },
+            {
+              "speaker": "W-Au",
+              "text": "I have a client call at ten."
+            },
+            {
+              "speaker": "M-Am",
+              "text": "I see. I’ll bring you one of our spare laptops. The program is already set up and working on it, so you can make your call. Then I’ll repair yours afterward."
+            },
+            {
+              "speaker": "W-Au",
+              "text": "That would be great. I really didn’t want to move that call."
+            }
+          ]
+        }
+      ]
+    },
+    "59-61": {
+      "part": 3,
+      "question_numbers": [
+        59,
+        60,
+        61
+      ],
+      "introduction": "Questions 59 through 61 refer to the following conversation.",
+      "materials": [
+        {
+          "type": "transcript",
+          "turns": [
+            {
+              "speaker": "M-Br",
+              "text": "Hello, Ms. Martin. This is Tom Becker from Deskline Supplies, calling about your chair order."
+            },
+            {
+              "speaker": "W-Am",
+              "text": "Oh, hello. Is everything all right?"
+            },
+            {
+              "speaker": "M-Br",
+              "text": "I’m afraid there’s an issue. The gray office chairs you ordered are no longer made in that color. But we have a very similar model, and it costs exactly the same as the one you chose."
+            },
+            {
+              "speaker": "W-Am",
+              "text": "I see. Would the delivery date change?"
+            },
+            {
+              "speaker": "M-Br",
+              "text": "No, we could still bring them next Thursday as planned. And if you’d like, you’re welcome to come and see the chair at our showroom."
+            },
+            {
+              "speaker": "W-Am",
+              "text": "That won’t be necessary. Could you just e-mail me some photos of it? I’d like to see them before I decide."
+            },
+            {
+              "speaker": "M-Br",
+              "text": "Certainly. I’ll send them this afternoon."
+            }
+          ]
+        }
+      ]
+    },
+    "62-64": {
+      "part": 3,
+      "question_numbers": [
+        62,
+        63,
+        64
+      ],
+      "introduction": "Questions 62 through 64 refer to the following conversation and building directory.",
+      "materials": [
+        {
+          "type": "table",
+          "title": "Building Directory",
+          "columns": [
+            "Floor",
+            "Tenant"
+          ],
+          "rows": [
+            [
+              "Floor 2",
+              "Lumen Dental Clinic"
+            ],
+            [
+              "Floor 3",
+              "Veda Architects"
+            ],
+            [
+              "Floor 4",
+              "Northgate Consulting"
+            ],
+            [
+              "Floor 5",
+              "Harlow Legal Services"
+            ]
+          ]
+        },
+        {
+          "type": "transcript",
+          "turns": [
+            {
+              "speaker": "M-Au",
+              "text": "Good morning. My name is Samuel Osei. I have a job interview at ten with Ms. Okafor at Northgate Consulting."
+            },
+            {
+              "speaker": "W-Br",
+              "text": "Welcome, Mr. Osei. Just so you know, Northgate’s own floor is being renovated this week, so their offices aren’t in use."
+            },
+            {
+              "speaker": "M-Au",
+              "text": "Oh, I didn’t know that. Where should I go, then?"
+            },
+            {
+              "speaker": "W-Br",
+              "text": "This week, they’re using the conference room of the architecture firm in our building. Ms. Okafor is expecting you there."
+            },
+            {
+              "speaker": "M-Au",
+              "text": "Great. How do I get up there?"
+            },
+            {
+              "speaker": "W-Br",
+              "text": "Take the elevator on the left, and when you get out, you’ll see the conference room straight ahead."
+            },
+            {
+              "speaker": "M-Au",
+              "text": "Thank you very much."
+            }
+          ]
+        }
+      ]
+    },
+    "65-67": {
+      "part": 3,
+      "question_numbers": [
+        65,
+        66,
+        67
+      ],
+      "introduction": "Questions 65 through 67 refer to the following conversation and list.",
+      "materials": [
+        {
+          "type": "table",
+          "title": "Shipping Options",
+          "columns": [
+            "Service",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Economy Ground",
+              "$14.00"
+            ],
+            [
+              "Standard Air",
+              "$25.50"
+            ],
+            [
+              "Two-Day Priority",
+              "$42.00"
+            ],
+            [
+              "Overnight Express",
+              "$68.00"
+            ]
+          ]
+        },
+        {
+          "type": "transcript",
+          "turns": [
+            {
+              "speaker": "M-Cn",
+              "text": "Sophia, could you help me choose a shipping service? I’m sending samples of our new sauces to a client in Osaka."
+            },
+            {
+              "speaker": "W-Am",
+              "text": "Sure. When do they need to get there?"
+            },
+            {
+              "speaker": "M-Cn",
+              "text": "By Thursday at the latest. She’s showing them to her managers on Friday morning."
+            },
+            {
+              "speaker": "W-Am",
+              "text": "Well, it’s Tuesday today. Standard Air takes four business days, so that’s too slow. And ground is even slower."
+            },
+            {
+              "speaker": "M-Cn",
+              "text": "And overnight is more than our fifty-dollar limit for samples."
+            },
+            {
+              "speaker": "W-Am",
+              "text": "Then the two-day service is the one. If you send it today, it’ll get there Thursday."
+            },
+            {
+              "speaker": "M-Cn",
+              "text": "Perfect. I’ll book that now and pack the jars this afternoon."
+            },
+            {
+              "speaker": "W-Am",
+              "text": "Remember to wrap them carefully."
+            }
+          ]
+        }
+      ]
+    },
+    "68-70": {
+      "part": 3,
+      "question_numbers": [
+        68,
+        69,
+        70
+      ],
+      "introduction": "Questions 68 through 70 refer to the following conversation and schedule.",
+      "materials": [
+        {
+          "type": "schedule",
+          "title": "Workshop Schedule",
+          "columns": [
+            "Day",
+            "Room",
+            "Workshop"
+          ],
+          "rows": [
+            [
+              "Monday",
+              "Room 101",
+              "Giving Feedback"
+            ],
+            [
+              "Tuesday",
+              "Room 204",
+              "Managing Time"
+            ],
+            [
+              "Wednesday",
+              "Room 101",
+              "Leading Meetings"
+            ],
+            [
+              "Thursday",
+              "Room 305",
+              "Presenting Data"
+            ]
+          ]
+        },
+        {
+          "type": "transcript",
+          "turns": [
+            {
+              "speaker": "W-Au",
+              "text": "Hi, I’d like to sign up for one of next week’s leadership workshops. Are there still places?"
+            },
+            {
+              "speaker": "M-Br",
+              "text": "Let me check the lists. Yes, every session still has a few seats. They’re all led by an outside trainer, Ms. Duarte. Which one interests you?"
+            },
+            {
+              "speaker": "W-Au",
+              "text": "The one on presenting data, really. But I’ll be in Denver for work on Wednesday and Thursday, so that won’t work."
+            },
+            {
+              "speaker": "M-Br",
+              "text": "That’s a shame. What about giving feedback?"
+            },
+            {
+              "speaker": "W-Au",
+              "text": "I already took a feedback course last year. My manager suggested the time management session, so I’ll go with that."
+            },
+            {
+              "speaker": "M-Br",
+              "text": "Good choice. I’ve added your name to the list."
+            },
+            {
+              "speaker": "W-Au",
+              "text": "Thanks. I’ll let my manager know."
+            }
+          ]
+        }
+      ]
+    },
+    "71-73": {
+      "part": 4,
+      "question_numbers": [
+        71,
+        72,
+        73
+      ],
+      "introduction": "Questions 71 through 73 refer to the following broadcast.",
+      "materials": [
+        {
+          "type": "transcript",
+          "turns": [
+            {
+              "speaker": "W-Br",
+              "text": "Good evening, and welcome to Evening Exchange on Radio Harbor Line. I’m Celia Durand. Tonight, we’re looking at something many of you have written to us about: why some adults who really want a committed relationship stay single year after year, and what they can do to change that. My guest is family counselor Dr. Thomas Varga. His new book on building relationships that last came out earlier this month, and it’s already getting a lot of attention. In the first half of the hour, Dr. Varga will talk about the habits that keep people from meeting the right person. Then, in the second half, he’ll answer your questions. Please send them through the form on our Web site. Just a note: our phone lines aren’t open tonight. OK, Dr. Varga, let’s begin."
+            }
+          ]
+        }
+      ]
+    },
+    "74-76": {
+      "part": 4,
+      "question_numbers": [
+        74,
+        75,
+        76
+      ],
+      "introduction": "Questions 74 through 76 refer to the following telephone message.",
+      "materials": [
+        {
+          "type": "transcript",
+          "turns": [
+            {
+              "speaker": "M-Cn",
+              "text": "Hello, Ms. Halverson. This is Gareth Moore at Linden Court. I’m calling all our tenants about some maintenance work we’ve scheduled for next week. From Monday through Friday, the east side elevator will be out of service while a technician replaces a worn part. The west side elevator will run as usual, but it’s at the far end of the building, so getting up to the fourth floor will take a bit longer. I know your firm often meets clients in your office up there. If it helps, I can book the meeting room next to the lobby on the ground floor for you that week, at no charge. Just let me know which days you need it. I’ll also post a notice with the full repair schedule in the lobby. Thanks, and sorry for the inconvenience."
+            }
+          ]
+        }
+      ]
+    },
+    "77-79": {
+      "part": 4,
+      "question_numbers": [
+        77,
+        78,
+        79
+      ],
+      "introduction": "Questions 77 through 79 refer to the following excerpt from a meeting.",
+      "materials": [
+        {
+          "type": "transcript",
+          "turns": [
+            {
+              "speaker": "W-Am",
+              "text": "OK, let’s start with the labeling line. As you know, the new labeling machine went in three weeks ago. And since then, our labeling errors have dropped sharply, from about forty a week to fewer than five. And that’s across all three shifts, day and night. Customers have noticed, too. Complaints about wrong labels are way down. But that’s only half the story. The new machine takes smaller label rolls, so operators have to stop the line to reload several times a shift, and we’re packing fewer boxes per hour than before. I need real numbers on that. So this week, I’d like each of you to write down every time the line stops and how long it stays down. Once I have your records, I’ll get in touch with the manufacturer myself."
+            }
+          ]
+        }
+      ]
+    },
+    "80-82": {
+      "part": 4,
+      "question_numbers": [
+        80,
+        81,
+        82
+      ],
+      "introduction": "Questions 80 through 82 refer to the following announcement.",
+      "materials": [
+        {
+          "type": "transcript",
+          "turns": [
+            {
+              "speaker": "W-Au",
+              "text": "Attention, passengers on Northline Air Flight 418 to Montreal waiting at Gate 14. We’re sorry to tell you that boarding will not begin at 3:30 as planned. Two members of our flight crew are coming in on a flight from Chicago, and that flight is running late. Our aircraft is here and ready, so as soon as the crew arrives, we’ll start boarding. The new departure time is 4:45 P.M. While you wait, every passenger will receive a fifteen-dollar meal voucher by text message for any restaurant in this terminal. You won’t need to show it at the gate. If you have a connecting flight in Montreal, please go to the transfer desk beside Gate 12, where an agent can rebook you if necessary. Thank you for your patience."
+            }
+          ]
+        }
+      ]
+    },
+    "83-85": {
+      "part": 4,
+      "question_numbers": [
+        83,
+        84,
+        85
+      ],
+      "introduction": "Questions 83 through 85 refer to the following advertisement.",
+      "materials": [
+        {
+          "type": "transcript",
+          "turns": [
+            {
+              "speaker": "M-Au",
+              "text": "Hungry for something better than a sandwich at your desk? For two years, Saffron Table on Ward Street has been the place for weekend brunch. Now we’re serving lunch, too, Monday through Friday from 11:30 A.M. to 2:30 P.M. What makes lunch here different? Every Monday, our chef, Amara Osei, writes a brand-new lunch menu around whatever’s in season at the City Market, so there’s always something new to try. And for evening get-togethers, our private dining room upstairs is still available for groups. Here’s a reason to come soon: until the end of this month, bring a colleague to lunch, and you’ll each get a free dessert. Reserve your table on our Web site. Saffron Table. We’ll see you at lunch!"
+            }
+          ]
+        }
+      ]
+    },
+    "86-88": {
+      "part": 4,
+      "question_numbers": [
+        86,
+        87,
+        88
+      ],
+      "introduction": "Questions 86 through 88 refer to the following news report.",
+      "materials": [
+        {
+          "type": "transcript",
+          "turns": [
+            {
+              "speaker": "M-Br",
+              "text": "In business news, Corvain Materials has announced plans to open a research center in Eastmoor. The company will turn a former warehouse on River Road into laboratories and offices for about sixty scientists and engineers. Company spokesperson Leah Fontaine said Eastmoor was chosen because it’s just down the road from Eastmoor Technical Institute, and Corvain hopes to bring many of the institute’s graduates onto its staff. First, though, the town council will hold a public meeting next month to discuss traffic on River Road. If the council approves the plans in the summer, renovation of the warehouse will begin right away. Hiring is set to start the following spring, and the center is expected to open later that year. I’m Raphael Lindquist for Radio Eastmoor News."
+            }
+          ]
+        }
+      ]
+    },
+    "89-91": {
+      "part": 4,
+      "question_numbers": [
+        89,
+        90,
+        91
+      ],
+      "introduction": "Questions 89 through 91 refer to the following talk.",
+      "materials": [
+        {
+          "type": "transcript",
+          "turns": [
+            {
+              "speaker": "M-Am",
+              "text": "Thanks for staying a few minutes after the meeting. I’m Paul Okafor from Human Resources. As you know, every new hire spends their first day at our orientation, but one day just isn’t enough. In last year’s exit interviews, several new staff told us they’d felt isolated. So we’re launching a mentoring program, and we’re looking for experienced people like you to guide a new colleague. Each pair would meet for an hour every two weeks during the new hire’s first six months. It’s completely voluntary, and before you start, we’ll run one short training session for all mentors. Now, I know what you’re thinking: you’re already busy, so where will the time come from? Well, department managers have agreed to cut volunteers’ project assignments slightly to make room. If you’re interested, sign up with Human Resources by the fifteenth, and we’ll arrange the pairs."
+            }
+          ]
+        }
+      ]
+    },
+    "92-94": {
+      "part": 4,
+      "question_numbers": [
+        92,
+        93,
+        94
+      ],
+      "introduction": "Questions 92 through 94 refer to the following talk.",
+      "materials": [
+        {
+          "type": "transcript",
+          "turns": [
+            {
+              "speaker": "W-Am",
+              "text": "Hi, everyone. This is May Tanaka from IT with a quick update. This weekend, we’re moving the whole company over to a new e-mail system. Your computers will stay right where they are. They’ll just get a software update. So here’s what I need from you. Before you leave on Friday, please log out, but leave your computer switched on. That way, the update can install overnight. Don’t worry about your old messages or contacts. They’ll be copied into the new system automatically. On Monday morning, the first time you log in, you’ll be asked to create a new password. And from eight to ten A.M. that day, members of our help desk team will be on every floor to answer questions. We’ll also send out a short guide video later in the week. Thanks for your help."
+            }
+          ]
+        }
+      ]
+    },
+    "95-97": {
+      "part": 4,
+      "question_numbers": [
+        95,
+        96,
+        97
+      ],
+      "introduction": "Questions 95 through 97 refer to the following telephone message and order form.",
+      "materials": [
+        {
+          "type": "table",
+          "title": "Order No. 5527",
+          "columns": [
+            "Item",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Desk lamps",
+              "$45 each"
+            ],
+            [
+              "Ergonomic chairs",
+              "$189 each"
+            ],
+            [
+              "Whiteboards",
+              "$120 each"
+            ],
+            [
+              "Filing cabinets",
+              "$260 each"
+            ]
+          ]
+        },
+        {
+          "type": "transcript",
+          "turns": [
+            {
+              "speaker": "M-Cn",
+              "text": "Hello, Ms. Nandakumar. This is Victor Stahl from Kestrel Office Supply, calling about your order number 5527. Most of the order is packed and will ship tomorrow to the address you gave us. However, one item is a problem: the one at two hundred sixty dollars each. The manufacturer’s shipment is running behind, and they’re still making that product, so it won’t reach you for about three weeks. I’m sorry about that. If you’d rather not wait, we have another maker’s version that’s almost identical, in stock right now, at the same price, and it could go out with everything else. Please call me back at 555-0148 by Thursday and let me know what you’d like to do. Thank you."
+            }
+          ]
+        }
+      ]
+    },
+    "98-100": {
+      "part": 4,
+      "question_numbers": [
+        98,
+        99,
+        100
+      ],
+      "introduction": "Questions 98 through 100 refer to the following talk and building directory.",
+      "materials": [
+        {
+          "type": "table",
+          "title": "Building Directory",
+          "columns": [
+            "Floor",
+            "Department"
+          ],
+          "rows": [
+            [
+              "Floor 1",
+              "Security Office"
+            ],
+            [
+              "Floor 2",
+              "Human Resources"
+            ],
+            [
+              "Floor 3",
+              "Training Rooms"
+            ],
+            [
+              "Floor 5",
+              "Cafeteria"
+            ]
+          ]
+        },
+        {
+          "type": "transcript",
+          "turns": [
+            {
+              "speaker": "W-Br",
+              "text": "All right, everyone, welcome again to Holden Logistics, and congratulations on your first day with the company. Some of you are joining us from other companies and some straight from university, but from today, you’re all permanent members of staff. You had your badge photos taken this morning, and the badges will be ready after lunch. You can collect them at the security office. Right now, we’re on the human resources floor, which is where you’ll come with any questions about pay or benefits. From here, we’ll take the elevator up to the third floor, where you’ll be spending a lot of time this week, starting this afternoon. Later, we’ll have lunch together in the cafeteria at noon and then stop by security for your badges. OK, please follow me."
+            }
+          ]
+        }
+      ]
+    },
+    "131-134": {
+      "part": 6,
+      "question_numbers": [
+        131,
+        132,
+        133,
+        134
+      ],
+      "materials": [
+        {
+          "type": "email",
+          "text": "To: All Larkfield Business Park Tenants and Staff\nFrom: Grace Odhiambo, Facilities Manager\nDate: November 20\nSubject: Bird feeders in the east courtyard\n\nDear tenants and staff,\n\nSeveral employees have asked whether it is still safe to keep the bird feeders in the east courtyard, given recent news reports about bird flu. We take these concerns {{131}}. Last week, I spoke with Dr. Lena Brandt, a wildlife veterinarian who advises the business park. She told our facilities team that, provided they are cleaned regularly, the feeders present a very low {{132}} to people.\n\nFor this reason, the grounds crew will empty and wash each feeder every Friday morning. {{133}}, we ask that staff not touch the feeders or put out food for birds anywhere else on the grounds. Both steps will stay in place until spring.\n\n{{134}} A member of the grounds crew will then remove it safely.\n\nThank you for your understanding and cooperation.\n\nGrace Odhiambo\nFacilities Manager"
+        }
+      ],
+      "introduction": "Questions 131-134 refer to the following e-mail."
+    },
+    "135-138": {
+      "part": 6,
+      "question_numbers": [
+        135,
+        136,
+        137,
+        138
+      ],
+      "materials": [
+        {
+          "type": "email",
+          "text": "To: Daniel Okafor\nFrom: Mei Tanaka, Events Coordinator, Marlow Street Kitchen\nDate: May 4\nSubject: Your team dinner on May 14\n\nDear Mr. Okafor,\n\nThank you for booking your team dinner with us on Thursday, May 14. As you requested in your call yesterday, we {{135}} your reservation from 12 to 18 guests. The updated booking confirmation is attached.\n\nBecause of the larger group, your party will now be seated in our private Garden Room, which offers a set menu. We therefore ask you to {{136}} your guests’ main course choices by Monday, May 11. The set menu includes three fish and meat dishes. {{137}} These include a mushroom risotto and a grilled vegetable plate.\n\nA service charge of 12 percent is added to the bill for groups of more than ten. {{138}}, the total for your dinner will include this charge.\n\nPlease let me know if you have any questions.\n\nMei Tanaka\nEvents Coordinator\nMarlow Street Kitchen"
+        }
+      ],
+      "introduction": "Questions 135-138 refer to the following e-mail."
+    },
+    "139-142": {
+      "part": 6,
+      "question_numbers": [
+        139,
+        140,
+        141,
+        142
+      ],
+      "materials": [
+        {
+          "type": "memo",
+          "text": "To: All Staff\nFrom: Priya Raman, Finance Director\nDate: June 10\nSubject: New expense reporting system\n\nBeginning July 1, all travel and business expenses at Ostrava Components Ltd. must be submitted through our new online portal, Clearbook. The system will make the process faster for everyone. Employees will no longer need the {{139}} of their department manager for amounts under $200; these claims will be paid automatically.\n\nA training session is scheduled for June 24 in Conference Room B. During this session, Pedro Almeida from our technology team {{140}} how to upload receipts with a phone camera. {{141}} It will remain online until July 15 for anyone who needs to watch it later.\n\nPlease note that receipts must be uploaded within 30 days of purchase. Claims submitted after this {{142}} cannot be repaid.\n\nQuestions may be sent to the finance office at expenses@ostravacomp.com.\n\nPriya Raman\nFinance Director",
+          "title": "MEMO"
+        }
+      ],
+      "introduction": "Questions 139-142 refer to the following memo."
+    },
+    "143-146": {
+      "part": 6,
+      "question_numbers": [
+        143,
+        144,
+        145,
+        146
+      ],
+      "materials": [
+        {
+          "type": "notice",
+          "text": "Shuttle Service for the Coastal Food Packaging Expo\n\nWelcome to the Bayline Hotel. For guests attending the Coastal Food Packaging Expo at the Harmon Convention Center from October 8 to 10, the hotel will provide a free shuttle service. Buses will leave from the hotel’s front entrance every 20 minutes from 7:00 A.M. to 10:00 A.M., and the trip takes about fifteen minutes. In the evening, buses {{143}} guests back to the hotel from 5:00 P.M. to 8:00 P.M. Seats are limited, so guests are asked to show {{144}} expo badge to the driver when boarding.\n\nGuests who need transportation at other times may take the city’s Line 4 bus, which stops across the street. {{145}}, the front desk can book a taxi.\n\n{{146}}\n\nBayline Hotel Guest Services",
+          "title": "Bayline Hotel"
+        }
+      ],
+      "introduction": "Questions 143-146 refer to the following notice."
+    },
+    "147-148": {
+      "part": 7,
+      "question_numbers": [
+        147,
+        148
+      ],
+      "introduction": "Questions 147-148 refer to the following advertisement.",
+      "materials": [
+        {
+          "type": "ad",
+          "title": "HOME CARE NURSES WANTED",
+          "text": "Brightwell Home Care has provided nursing care in the Portland area since 2009. We are looking for registered nurses to visit clients in their own homes. Duties include checking clients’ health, showing clients and their family members how to manage care at home, and guiding the nursing students who complete their placements with us.\n\nApplicants should have at least two years of nursing experience; hospital experience is welcome. We offer a monthly salary plus paid travel time, and a company car is provided for travel between clients’ homes.\n\nSend your application to our office at 418 Garner Street."
+        }
+      ]
+    },
+    "149-151": {
+      "part": 7,
+      "question_numbers": [
+        149,
+        150,
+        151
+      ],
+      "introduction": "Questions 149-151 refer to the following press release.",
+      "materials": [
+        {
+          "type": "article",
+          "subtitle": "FOR IMMEDIATE RELEASE",
+          "text": "PORTO (January 10): Varo Packaging, a Porto-based maker of cardboard boxes, today announced that it will build a second plant near Braga. The new site will make the company’s existing range of boxes, allowing Varo to meet growing demand from customers in northern Portugal.\n\nConstruction is scheduled to begin in March, and hiring for about 80 positions will start in July. Test runs are planned for October, with full production expected next February. Inês Duarte, currently production supervisor in Porto, will manage the Braga plant.\n\nOnce the new plant is running at full capacity, most box production will move there. The Porto facility will remain open and will concentrate on designing and testing new products."
+        }
+      ]
+    },
+    "152-153": {
+      "part": 7,
+      "question_numbers": [
+        152,
+        153
+      ],
+      "introduction": "Questions 152-153 refer to the following text message chain.",
+      "materials": [
+        {
+          "type": "chat",
+          "title": "Rafael Ortiz · Ayumi Sato",
+          "messages": [
+            {
+              "sender": "Rafael Ortiz",
+              "time": "9:31 A.M.",
+              "text": "Hi Ayumi, I’m on my way, but the street in front of the Halden Hotel is closed for road work."
+            },
+            {
+              "sender": "Ayumi Sato",
+              "time": "9:33 A.M.",
+              "text": "Oh no. The clients are due at 10:15."
+            },
+            {
+              "sender": "Rafael Ortiz",
+              "time": "9:35 A.M.",
+              "text": "I know. Is the hotel entrance on Mill Street or on the river side? My navigation app keeps sending me in circles."
+            },
+            {
+              "sender": "Ayumi Sato",
+              "time": "9:37 A.M.",
+              "text": "The main door faces Mill Street. There’s a smaller one by the river, but it’s locked before noon."
+            },
+            {
+              "sender": "Rafael Ortiz",
+              "time": "9:40 A.M.",
+              "text": "OK. Then I could leave the car at the Central Station garage and walk from there. It’s about ten minutes on foot."
+            },
+            {
+              "sender": "Ayumi Sato",
+              "time": "9:42 A.M.",
+              "text": "That works. I’ll keep the meeting room ready for you. Do you have the printed contracts?"
+            },
+            {
+              "sender": "Rafael Ortiz",
+              "time": "9:43 A.M.",
+              "text": "Yes, they’re in my bag. I should be there by about 10:05."
+            }
+          ]
+        }
+      ]
+    },
+    "154-155": {
+      "part": 7,
+      "question_numbers": [
+        154,
+        155
+      ],
+      "introduction": "Questions 154-155 refer to the following invoice.",
+      "materials": [
+        {
+          "type": "composite",
+          "blocks": [
+            {
+              "type": "text",
+              "title": "Linden Office Furniture",
+              "subtitle": "INVOICE",
+              "text": "Invoice No.: 20614\nDate: June 4\nBill to: Corvel Consulting, Attn: Grace Mbeki, 77 Harbor Road"
+            },
+            {
+              "type": "invoice",
+              "columns": [
+                "Item",
+                "Quantity",
+                "Status",
+                "Amount"
+              ],
+              "rows": [
+                [
+                  "Ergonomic chair, model LC-40",
+                  "6",
+                  "Delivered June 3",
+                  "$1,440.00"
+                ],
+                [
+                  "Standing desk, model SD-12",
+                  "2",
+                  "Backordered; ships June 18",
+                  "Charged when shipped"
+                ],
+                [
+                  "Chair assembly service",
+                  "6",
+                  "Completed June 3",
+                  "$120.00"
+                ],
+                [
+                  "Subtotal",
+                  "",
+                  "",
+                  "$1,560.00"
+                ],
+                [
+                  "Returning-customer discount (10%)",
+                  "",
+                  "",
+                  "($156.00)"
+                ],
+                [
+                  "Total due",
+                  "",
+                  "",
+                  "$1,404.00"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Payment is due within 30 days of the invoice date. Thank you for your continued business."
+            }
+          ]
+        }
+      ]
+    },
+    "156-157": {
+      "part": 7,
+      "question_numbers": [
+        156,
+        157
+      ],
+      "introduction": "Questions 156-157 refer to the following Web page.",
+      "materials": [
+        {
+          "type": "composite",
+          "blocks": [
+            {
+              "type": "table",
+              "title": "Riverside Stage Theater",
+              "subtitle": "Group Tickets: Summer Season",
+              "columns": [
+                "Show",
+                "Dates",
+                "Start Time",
+                "Group Price per Ticket"
+              ],
+              "rows": [
+                [
+                  "“Summer Lights”",
+                  "June 3-14",
+                  "2:00 P.M.",
+                  "$28"
+                ],
+                [
+                  "“The Lantern Keeper”",
+                  "June 17-28",
+                  "7:30 P.M.",
+                  "$32"
+                ],
+                [
+                  "“Paper Boats”",
+                  "July 1-12",
+                  "2:00 P.M.",
+                  "$24"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Notes:\n• Group rates apply to orders of 12 or more tickets.\n• Groups must book at least 14 days before the performance date.\n• Groups of 20 or more receive a free backstage tour on weekday performances only.\n• After the June 20 performance of “The Lantern Keeper,” audience members are invited to stay for a talk with the cast.\n\nTo book, call our group sales office at 555-0148."
+            }
+          ]
+        }
+      ]
+    },
+    "158-160": {
+      "part": 7,
+      "question_numbers": [
+        158,
+        159,
+        160
+      ],
+      "introduction": "Questions 158-160 refer to the following letter.",
+      "materials": [
+        {
+          "type": "letter",
+          "title": "Ardent Property Management",
+          "subtitle": "1200 Fairview Avenue",
+          "text": "May 12\n\nMs. Leila Haddad\nOffice Manager, Brenmoor Design\nTolland Building, Suite 610\n\nDear Ms. Haddad,\n\nWe are writing to let you know how the elevators in the Tolland Building will operate while passenger elevator B is being replaced. The work will take place from June 2 to June 20. During this period, elevator A will remain in service, although waiting times may be longer than usual at the start and end of the workday.\n\nBecause a single passenger elevator cannot handle large items, we ask that you inform our office of any big deliveries your company is expecting during the work by May 23. This will allow us to schedule times for the freight elevator. While the work is in progress, tenants may use the freight elevator, located at the rear loading area, on weekdays before 9:00 A.M. only.\n\nThe cost of the project is being covered by the building owner, and your rent will not change. If you have any questions, building manager Victor Okafor is available at the lobby desk on weekdays.\n\nSincerely,\n\nAnnika Brandt\nTenant Services, Ardent Property Management"
+        }
+      ]
+    },
+    "161-164": {
+      "part": 7,
+      "question_numbers": [
+        161,
+        162,
+        163,
+        164
+      ],
+      "introduction": "Questions 161-164 refer to the following notice.",
+      "materials": [
+        {
+          "type": "notice",
+          "title": "Norvane Insurance IT Department",
+          "subtitle": "Laptop Replacement Program",
+          "text": "Employees whose laptops were issued before 2022 are now eligible to receive a new laptop. To take part, please follow the process below.\n\nFirst, submit a request through the IT help portal. A member of the IT team will then contact you to arrange an appointment at the IT Service Desk on the third floor.\n\nBefore your appointment, save all of your files to the shared company drive. The hard drive of your old laptop will be erased during the exchange. [1]\n\nOn the day of your appointment, bring your old laptop together with its charger and any docking adapters you use. [2] A technician will set up your new laptop and transfer your settings, so you can return to work right away. [3]\n\nOnce they have been cleaned, the old laptops will be donated to local community centers. The centers use them for free computer classes. [4]\n\nIf you have any questions about the program, please contact Tomás Reyes at extension 4410."
+        }
+      ]
+    },
+    "165-167": {
+      "part": 7,
+      "question_numbers": [
+        165,
+        166,
+        167
+      ],
+      "introduction": "Questions 165-167 refer to the following memo.",
+      "materials": [
+        {
+          "type": "memo",
+          "title": "MEMO",
+          "text": "To: All Staff\nFrom: Mei-Lin Chow, Finance Department\nDate: March 9\nSubject: Travel expense claims\n\nStarting April 1, Castellan Logistics will introduce a new process for claiming business travel expenses. Instead of filling out paper forms, employees will submit their claims through the Castellan Expenses app, which is available on company phones. Receipts can simply be photographed with the app and attached to the claim.\n\nIn addition, claims will need to be submitted within 30 days of the end of a trip. The current limit is 60 days.\n\nWe are also pleased to announce that the daily meal allowance will rise from $50 to $60. The new amount applies to all business trips, both domestic and international.\n\nIf your trip ended before April 1, you may still submit your claim on paper, but no later than April 30. After that date, all claims must go through the app.\n\nA short training video is available on the company intranet. Please contact the Finance Department with any questions."
+        }
+      ]
+    },
+    "168-171": {
+      "part": 7,
+      "question_numbers": [
+        168,
+        169,
+        170,
+        171
+      ],
+      "introduction": "Questions 168-171 refer to the following online chat discussion.",
+      "materials": [
+        {
+          "type": "chat",
+          "title": "Online chat discussion",
+          "messages": [
+            {
+              "sender": "Daniel Kim",
+              "time": "2:05 P.M.",
+              "text": "Facilities just told me Room 4 will be closed on Wednesday for carpet cleaning. That’s where we planned the Hartwell Foods workshop."
+            },
+            {
+              "sender": "Priya Nair",
+              "time": "2:07 P.M.",
+              "text": "That’s a problem. I agreed on Wednesday with Ms. Grant at Hartwell last week. I’d have to check any new date with her."
+            },
+            {
+              "sender": "Fatima Bello",
+              "time": "2:08 P.M.",
+              "text": "I just looked at the booking system. The large room is free on Thursday afternoon, but it’s taken in the morning."
+            },
+            {
+              "sender": "Daniel Kim",
+              "time": "2:09 P.M.",
+              "text": "An afternoon session would be fine for our team."
+            },
+            {
+              "sender": "Daniel Kim",
+              "time": "2:10 P.M.",
+              "text": "One more thing: we ordered lunch from a caterer for Wednesday."
+            },
+            {
+              "sender": "Oskar Lindqvist",
+              "time": "2:14 P.M.",
+              "text": "Leave that to me. I placed the order, so I’ll call the caterer and move it."
+            },
+            {
+              "sender": "Priya Nair",
+              "time": "2:16 P.M.",
+              "text": "Great. I’ll e-mail Ms. Grant now about Thursday afternoon."
+            },
+            {
+              "sender": "Fatima Bello",
+              "time": "2:17 P.M.",
+              "text": "And I’ll hold the large room for Thursday afternoon until we hear back."
+            }
+          ]
+        }
+      ]
+    },
+    "172-175": {
+      "part": 7,
+      "question_numbers": [
+        172,
+        173,
+        174,
+        175
+      ],
+      "introduction": "Questions 172-175 refer to the following article.",
+      "materials": [
+        {
+          "type": "article",
+          "text": "MELBOURNE (September 14): Office workers near Saffron Table now have a new way to buy lunch. In March, the restaurant, run by chef Arjun Mehta, introduced a monthly lunch pass aimed at people working in the surrounding office buildings. [1]\n\nThe idea came out of a difficult period. After many nearby companies moved their staff to hybrid schedules, the number of lunch guests changed sharply from one day to the next. “Some days the dining room was full, and other days it was half empty,” Mr. Mehta said. “I wanted to know in advance how many meals to prepare.” [2]\n\nThe response was quick. In the first week after the launch, 120 people signed up. [3] Mr. Mehta has also noticed an unexpected benefit: because the kitchen now cooks closer to the actual number of guests, the restaurant throws away far less food.\n\nThe pass costs $180 a month and covers one lunch on each weekday. It is open to anyone, not only to employees of particular companies. Pass holders choose their meal on the restaurant’s Web site by 10:30 A.M., and the food is ready for pickup or table service from noon. Drinks are sold separately. [4]\n\nWith business going well, Mr. Mehta is happy where he is. “We’re staying right here, close to our customers,” he said."
+        }
+      ]
+    },
+    "176-180": {
+      "part": 7,
+      "question_numbers": [
+        176,
+        177,
+        178,
+        179,
+        180
+      ],
+      "introduction": "Questions 176-180 refer to the following advertisement and e-mail.",
+      "materials": [
+        {
+          "type": "ad",
+          "title": "Corrigan Charge Network",
+          "subtitle": "Fleet Charging Plans for Business",
+          "text": "Keeping delivery vans and service vehicles on the road is easier with Corrigan Charge Network. Our stations are designed for business fleets, with wide bays for vans and fast chargers that get drivers moving again quickly. This year we opened new stations at rest areas along the Coastal Highway, more than doubling the size of our network, so regional routes are now as well covered as city routes.\n\nChoose the plan that fits the way your vehicles travel. Flex has no monthly fee, and you pay $0.52 per kWh. Fleet Plus costs $25 per vehicle per month and lowers your rate to $0.38 per kWh. Fleet Premier costs $45 per vehicle per month, offers our lowest rate of $0.34 per kWh, and is the only plan that lets drivers reserve a charger up to two hours ahead through the Corrigan driver app.\n\nFleet Plus and Fleet Premier come with a 12-month agreement. Your per-kWh rate is locked for the full term of your agreement, so you can plan your energy budget with confidence. Every plan includes a monthly statement broken down by vehicle.\n\nNot sure which plan is right for you? Visit www.corrigancharge.com/fleet and use our cost calculator to estimate your monthly charging costs based on the number of vehicles you operate and the distances they usually cover. Would you rather charge at your own site? Our Depot Installation service puts chargers right in your parking area. To arrange a site visit, call 1-800-555-0148."
+        },
+        {
+          "type": "email",
+          "text": "To: fleetsales@corrigancharge.com\nFrom: Hana Ohta <h.ohta@lindqvistcourier.com>\nDate: October 20\nSubject: Fleet plan inquiry\n\nHello,\n\nI am the operations manager at Lindqvist Courier Services, and I would like some information about your fleet plans.\n\nWe have 12 delivery vans. Most nights they are plugged in at our own depot, where we had chargers installed last year, so that part of our operation runs smoothly. The difficulty comes about twice a week, when drivers cover our regional routes and have to charge at public stations along the way. Too often those stations are busy, and drivers lose 30 minutes or more waiting for a free charger. For us, knowing that a charger will be ready when a driver pulls in would be worth more than a lower rate per kWh.\n\nThis would be our first account with a public charging network. We also expect to add four more vans next spring, so I would like to see pricing for 16 vehicles as well as for 12. Could someone from your sales team contact me this week?\n\nBest regards,\n\nHana Ohta\nOperations Manager, Lindqvist Courier Services"
+        }
+      ]
+    },
+    "181-185": {
+      "part": 7,
+      "question_numbers": [
+        181,
+        182,
+        183,
+        184,
+        185
+      ],
+      "introduction": "Questions 181-185 refer to the following e-mail and schedule.",
+      "materials": [
+        {
+          "type": "email",
+          "text": "To: Carla Reyes <c.reyes@reyesmail.net>\nFrom: Daniel Kim <dkim@bellamyhart.com>\nDate: September 2\nSubject: Your first week\n\nDear Ms. Reyes,\n\nWelcome to Bellamy Hart Engineering! Everyone here is looking forward to meeting you on Monday. I have attached your orientation schedule for your first three days so that you know where to go and whom you will meet.\n\nPlease bring a passport, driver’s license or other document with your photo on Monday morning. The Security Office needs it to make your building badge. We have already received your signed contract, so there is no more paperwork to complete. You will not need any equipment of your own either, as the IT team will give you a laptop during your setup session. Visitor parking is free on your first day; from Tuesday, you can use the staff garage with your badge.\n\nPlease note one change to the attached schedule. Our safety trainer, Martin Lowe, will be away on Tuesday, so the site safety training has been moved to Wednesday at 9:00 A.M. in Room 105. All other sessions will take place as listed, and all of them are in our main office building on Fenwick Street.\n\nOn Monday you will also have lunch with your new team in Structural Design. Mr. Buteux, who heads the department, is especially pleased that you are joining his group.\n\nFinally, thank you for sending your banking and tax forms last week. Payroll has already processed them.\n\nBest regards,\n\nDaniel Kim\nHR Coordinator, Bellamy Hart Engineering"
+        },
+        {
+          "type": "schedule",
+          "title": "Bellamy Hart Engineering",
+          "subtitle": "Orientation Schedule: Carla Reyes",
+          "columns": [
+            "Day",
+            "Time",
+            "Session",
+            "Location"
+          ],
+          "rows": [
+            [
+              "Monday",
+              "9:00 A.M.",
+              "Welcome",
+              "Room 210"
+            ],
+            [
+              "Monday",
+              "10:00 A.M.",
+              "Badge photo",
+              "Security Office"
+            ],
+            [
+              "Monday",
+              "11:00 A.M.",
+              "IT setup",
+              "Room 118"
+            ],
+            [
+              "Monday",
+              "12:30",
+              "Lunch with Structural Design team",
+              "Staff Café"
+            ],
+            [
+              "Monday",
+              "2:30 P.M.",
+              "Benefits overview",
+              "Room 210"
+            ],
+            [
+              "Tuesday",
+              "9:00 A.M.",
+              "Department introduction with Mr. Buteux",
+              "Room 304"
+            ],
+            [
+              "Tuesday",
+              "1:30 P.M.",
+              "Site safety training",
+              "Room 105"
+            ]
+          ]
+        }
+      ]
+    },
+    "186-190": {
+      "part": 7,
+      "question_numbers": [
+        186,
+        187,
+        188,
+        189,
+        190
+      ],
+      "introduction": "Questions 186-190 refer to the following Web page, e-mail, and review.",
+      "materials": [
+        {
+          "type": "webpage",
+          "title": "Harbor Lights Concert Hall",
+          "subtitle": "Group Bookings",
+          "text": "Bringing colleagues, clients or club members to a concert? Groups of 10 or more people receive reduced ticket prices for most performances at Harbor Lights Concert Hall.\n\nGroups of 10 to 24 people save 15 percent on the regular ticket price. Groups of 25 or more save 20 percent, and when they attend a weekday performance (Monday to Thursday), they are also invited on a free backstage tour before the show.\n\nSo that we can seat your group together, all group requests must reach our group sales office at least three weeks before the performance date. A deposit of 20 percent of the total is due at the time of booking, and the remaining balance is due ten days before the performance. Group prices apply to seats in the main hall only; balcony seats are sold at regular prices.\n\nSend your request to groups@harborlightshall.com with the performance date, the number of tickets and any seating needs."
+        },
+        {
+          "type": "email",
+          "text": "To: groups@harborlightshall.com\nFrom: Tomasz Wilk <t.wilk@ferrandanalytics.com>\nDate: February 3\nSubject: Group request, March 12\n\nHello,\n\nI coordinate staff events at Ferrand Analytics, and this year our team outing will be an evening at Harbor Lights. I would like to request 28 tickets in the main hall for the Thursday, March 12, performance of the Westbrook Chamber Orchestra. We had also considered the Saturday concert, but most of our staff prefer a weeknight.\n\nOne of my colleagues uses a wheelchair, and we would very much like the whole group to sit together. Could you seat us in the rows next to the wheelchair-accessible area so that she is not separated from everyone else?\n\nI look forward to hearing from you.\n\nTomasz Wilk\nEvent Coordinator, Ferrand Analytics"
+        },
+        {
+          "type": "webpage",
+          "title": "Reviews: Harbor Lights Concert Hall",
+          "subtitle": "Rating: 5 out of 5 stars · Posted by Priya Nair, March 14",
+          "text": "Our office group from Ferrand Analytics came to the Thursday performance of the Westbrook Chamber Orchestra, and it was a wonderful evening. Before the show, a member of the stage crew took all of us on a backstage tour, which nobody in our group had expected. We saw the instrument storage rooms and even stood on the stage while the lighting team checked the spotlights.\n\nThe concert itself was excellent. Our seats were in the middle of the main hall, and the sound was clear and rich from every seat, so there is no need to pay extra for the front rows. The staff were also very helpful to a colleague of ours who uses a wheelchair.\n\nMy one piece of advice concerns parking. The garage next to the hall was already full when we arrived 20 minutes before the start, and several of us had to park four blocks away. Plan to get there at least 45 minutes early."
+        }
+      ]
+    },
+    "191-195": {
+      "part": 7,
+      "question_numbers": [
+        191,
+        192,
+        193,
+        194,
+        195
+      ],
+      "introduction": "Questions 191-195 refer to the following memo, e-mail, and invoice.",
+      "materials": [
+        {
+          "type": "memo",
+          "title": "MEMO",
+          "text": "To: All Production Staff\nFrom: Eleni Vasquez, Plant Manager\nDate: March 25\nSubject: Line 3 work in April\n\nLine 3 will be out of service from April 8 to April 10 while technicians from Arden Industrial Services install new sensors and an updated control panel. The new equipment will detect sealing faults automatically and should reduce waste. Line 3 will return to normal operation as soon as the work is complete.\n\nDuring this period, Line 2 will absorb the orders normally produced on Line 3. To make this possible, Line 2 will run an extra evening shift from 6:00 P.M. to 10:00 P.M. Shift supervisors have already prepared the staffing schedules for this shift, and the employees involved will be contacted directly.\n\nLine 3 operators will be trained on the new controls on the morning of April 11 in the Line 3 area. Please contact your supervisor with any questions."
+        },
+        {
+          "type": "email",
+          "text": "To: Eleni Vasquez <evasquez@kestrelpackaging.com>\nFrom: Joon-ho Park <jpark@ardenindustrial.com>\nDate: April 3\nSubject: Line 3 installation\n\nDear Ms. Vasquez,\n\nI am sorry to report a change to our plans for Line 3. Our supplier has delayed some of the sensor parts, which will now reach us on April 8 instead of April 5. Because of this, our team will need one extra day to complete the installation, and work will continue through April 11. The sensors themselves are the same models we agreed on, so the results will be just as planned.\n\nSince the line will not be ready on the morning of April 11, I suggest that we hold the operator training on April 12 instead. Our trainer is available all day.\n\nTo make up for the inconvenience, we will not charge the travel fee listed in our quote. I will send the final invoice once the work is finished.\n\nSincerely,\n\nJoon-ho Park\nProject Manager, Arden Industrial Services"
+        },
+        {
+          "type": "composite",
+          "blocks": [
+            {
+              "type": "text",
+              "title": "Arden Industrial Services",
+              "subtitle": "INVOICE",
+              "text": "Invoice number: 4471\nCustomer: Kestrel Packaging, attention Eleni Vasquez\nInvoice date: April 12\nPayment due: May 12"
+            },
+            {
+              "type": "invoice",
+              "columns": [
+                "Item",
+                "Quantity",
+                "Amount"
+              ],
+              "rows": [
+                [
+                  "Sensor parts, model SX-20",
+                  "6",
+                  "$4,380.00"
+                ],
+                [
+                  "Installation labor",
+                  "4 days",
+                  "$3,200.00"
+                ],
+                [
+                  "Operator training",
+                  "1 session",
+                  "$0.00 (included)"
+                ],
+                [
+                  "Travel charge",
+                  "1",
+                  "$0.00 (waived)"
+                ],
+                [
+                  "Total",
+                  "",
+                  "$7,580.00"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "196-200": {
+      "part": 7,
+      "question_numbers": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "introduction": "Questions 196-200 refer to the following advertisement, order form, and e-mail.",
+      "materials": [
+        {
+          "type": "ad",
+          "title": "Brightline Print Studio",
+          "subtitle": "Printing for Growing Businesses",
+          "text": "From business cards to banners and brochures, Brightline Print Studio gives small businesses professional printing at fair prices. Business cards can be printed with either a glossy or a matte finish, and our design team checks every file before it goes to print.\n\nNew to Brightline? Enter the code HELLO10 at checkout, and we will take 10 percent off your first order.\n\nStandard production takes five business days. Need your order sooner? Choose rush production for an extra $25, and it will be printed in two business days.\n\nShipping is free on all orders over $200; smaller orders are shipped at a flat rate of $12.\n\nOrder online at www.brightlineprint.com or visit our shop at 48 Carver Street, Ashford."
+        },
+        {
+          "type": "form",
+          "title": "Brightline Print Studio: Order Summary",
+          "subtitle": "Order number: BP-20514\nCustomer: Amara Okafor, The Copper Kettle Café\nDelivery address: 17 Linden Road, Ashford\nOrder date: October 5",
+          "columns": [
+            "Item",
+            "Details",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Business cards",
+              "500, glossy finish",
+              "$45.00"
+            ],
+            [
+              "Vinyl banners",
+              "2, 3 ft x 6 ft",
+              "$120.00"
+            ],
+            [
+              "Brochures",
+              "200, folded",
+              "$88.00"
+            ],
+            [
+              "Rush production",
+              "",
+              "$25.00"
+            ],
+            [
+              "Subtotal",
+              "",
+              "$278.00"
+            ],
+            [
+              "First-order discount (HELLO10)",
+              "10 percent",
+              "-$27.80"
+            ],
+            [
+              "Shipping",
+              "",
+              "$0.00"
+            ],
+            [
+              "Total",
+              "",
+              "$250.20"
+            ]
+          ]
+        },
+        {
+          "type": "email",
+          "text": "To: service@brightlineprint.com\nFrom: Amara Okafor <amara@copperkettlecafe.com>\nDate: October 8\nSubject: Order BP-20514\n\nHello,\n\nMy order BP-20514 was delivered this morning, with everything in one package. The banners and brochures look exactly as I hoped, and the colors are perfect.\n\nUnfortunately, the business cards were printed with a matte finish. As my order summary shows, I selected glossy cards, which match the look of our menus.\n\nCould you please reprint the cards with the correct finish and send them as soon as possible? Next week I will have a stand at the regional food trade fair in Ashford, and I plan to give a card to every visitor who stops by. Without them, people will have no easy way to find our café afterward.\n\nThank you for your help.\n\nAmara Okafor\nOwner, The Copper Kettle Café"
+        }
+      ]
+    }
+  },
+  "assets": {
+    "q1": {
+      "type": "image",
+      "path": "q1.jpg",
+      "width": 1200,
+      "height": 800,
+      "description": "Illustration for question 1: Two workers wearing helmets are standing on a flat roof. One worker is fastening a solar panel to a metal frame. Several more panels are lying in a stack beside them."
+    },
+    "q2": {
+      "type": "image",
+      "path": "q2.jpg",
+      "width": 1200,
+      "height": 800,
+      "description": "Illustration for question 2: A restaurant dining room is empty. Chairs have been placed upside down on top of the tables. The tables are bare. A broom is leaning against the counter."
+    },
+    "q3": {
+      "type": "image",
+      "path": "q3.jpg",
+      "width": 1200,
+      "height": 800,
+      "description": "Illustration for question 3: A woman is sitting at a desk in an office. She is holding a telephone receiver to her ear and writing in a notebook. A laptop on the desk is closed."
+    },
+    "q4": {
+      "type": "image",
+      "path": "q4.jpg",
+      "width": 1200,
+      "height": 800,
+      "description": "Illustration for question 4: Several passengers are standing in a line on a train platform. A train has stopped beside the platform, and its doors are open. A man at the front of the line is stepping onto the train with a suitcase. Nobody is leaving the train."
+    },
+    "q5": {
+      "type": "image",
+      "path": "q5.jpg",
+      "width": 1200,
+      "height": 800,
+      "description": "Illustration for question 5: A man is in an aisle of a hardware store. He is reaching up to take a box from a high shelf. A shopping basket is on the floor next to his feet."
+    },
+    "q6": {
+      "type": "image",
+      "path": "q6.jpg",
+      "width": 1200,
+      "height": 800,
+      "description": "Illustration for question 6: A path runs through a park. No people are in the park. Two wooden benches stand along the path, and both are empty. Some leaves are lying on the path. A bicycle is locked to a lamppost."
+    }
+  }
+}
