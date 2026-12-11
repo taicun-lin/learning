@@ -1,0 +1,1023 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>IPA 音標與發音練習</title>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --ink:#1d2330; --muted:#5d6676; --line:#e2e5ea;
+  --accent:#7c3aed; --accent-ink:#ffffff; --accent-soft:#f1eafe;
+  --vow:#0e7490; --vow-soft:#e3f5f9; --dip:#a16207; --dip-soft:#fdf4dc; --con:#7c3aed; --con-soft:#f1eafe;
+  --star:#d97706; --star-soft:#fff4e0; --ok:#15803d; --ok-soft:#e7f6ec; --bad:#b91c1c; --bad-soft:#fdecec;
+  --radius:14px; --shadow:0 1px 2px rgba(16,24,40,.06),0 4px 16px rgba(16,24,40,.06);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#11141a; --panel:#1a1f28; --ink:#e7eaf0; --muted:#9aa3b2; --line:#2b3240;
+    --accent:#a78bfa; --accent-ink:#160d2e; --accent-soft:#2a2145;
+    --vow:#67e8f9; --vow-soft:#123540; --dip:#fcd34d; --dip-soft:#3a2f12; --con:#c4b5fd; --con-soft:#2a2145;
+    --star:#f5a524; --star-soft:#3a2c12; --ok:#4ade80; --ok-soft:#173523; --bad:#f87171; --bad-soft:#3d1a1a;
+    --shadow:0 1px 2px rgba(0,0,0,.3);
+  }
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei","PingFang TC",sans-serif;-webkit-text-size-adjust:100%;overflow-x:hidden}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:var(--accent)}
+.ipa,.sym{font-family:"Charis SIL","Doulos SIL","Gentium Plus","Lucida Sans Unicode","Segoe UI","Noto Sans",sans-serif}
+.wrap{max-width:1000px;margin:0 auto;padding:12px 14px 60px}
+header.top{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:4px 0 12px}
+header.top h1{font-size:20px;margin:0;flex:1;min-width:180px}
+header.top h1 a{color:inherit;text-decoration:none}
+nav.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+nav.tabs a{flex:1;min-width:100px;text-align:center;text-decoration:none;color:inherit;border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:8px 10px;font-weight:600}
+nav.tabs a[aria-current="page"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn{border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:7px 12px;min-height:40px;display:inline-flex;align-items:center;justify-content:center;gap:6px;white-space:nowrap;text-decoration:none;color:inherit}
+.btn:hover{border-color:var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.btn.danger{color:var(--bad)}
+.btn:disabled{opacity:.45;cursor:default}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.grow{flex:1}
+.muted{color:var(--muted)}
+.small{font-size:13px}
+.chip{border:1px solid var(--line);background:transparent;border-radius:999px;min-height:34px;padding:3px 12px}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.chip.star[aria-pressed="true"]{background:var(--star);border-color:var(--star);color:#fff}
+.toggle{display:inline-flex;align-items:center;gap:6px;font-size:14.5px;user-select:none}
+.toggle input{width:18px;height:18px}
+.speak{border:1px solid var(--line);background:var(--accent-soft);color:var(--accent);border-radius:999px;min-height:32px;min-width:38px;padding:2px 10px;font-size:14px;flex:none}
+.empty{padding:30px 10px;text-align:center;color:var(--muted)}
+/* chart */
+h2.sec-h{font-size:17px;margin:22px 2px 8px;display:flex;align-items:baseline;gap:8px}
+h2.sec-h small{font-weight:400;color:var(--muted);font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}
+.tile{position:relative;display:flex;flex-direction:column;align-items:center;gap:0;padding:10px 4px 8px;border-radius:12px;border:1px solid var(--line);background:var(--panel);text-decoration:none;color:inherit;box-shadow:var(--shadow);min-height:104px}
+.tile:hover{border-color:var(--accent)}
+.tile .sym{font-size:30px;line-height:1.25;font-weight:600}
+.tile .kk{font-size:12px;color:var(--muted);min-height:18px}
+.tile .kk b{color:var(--dip)}
+.tile .w{font-size:13.5px}
+.tile.vowel .sym{color:var(--vow)}.tile.vowel{background:linear-gradient(var(--vow-soft),var(--panel) 70%)}
+.tile.diphthong .sym{color:var(--dip)}.tile.diphthong{background:linear-gradient(var(--dip-soft),var(--panel) 70%)}
+.tile.consonant .sym{color:var(--con)}.tile.consonant{background:linear-gradient(var(--con-soft),var(--panel) 70%)}
+.tile .st{position:absolute;top:4px;right:7px;color:var(--star);font-size:13px}
+.tile .wk{position:absolute;top:5px;left:7px;width:8px;height:8px;border-radius:50%;background:var(--bad)}
+.ctable{overflow-x:auto}
+.ctable table{border-collapse:separate;border-spacing:6px;width:100%}
+.ctable th{font-size:13px;color:var(--muted);font-weight:600;text-align:left;white-space:nowrap;padding:0 4px;width:1%;vertical-align:middle}
+.ctable td{vertical-align:top}
+.ctable .pair{display:flex;gap:6px}
+.ctable .pair>*{flex:1 1 0;min-width:0}
+.ctable .tile{min-height:88px}
+@media (max-width:560px){.ctable table,.ctable tbody,.ctable tr,.ctable th,.ctable td{display:block;width:auto}.ctable th{padding:8px 2px 2px}.ctable table{border-spacing:0}}
+.legend{font-size:13px;color:var(--muted);display:flex;gap:14px;flex-wrap:wrap;margin:6px 2px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px;vertical-align:-1px}
+/* phoneme page */
+.crumb{font-size:14px;margin-bottom:8px}
+.ph{padding:18px 22px 22px}
+@media (max-width:560px){.ph,.lesson{padding:14px!important}.wrap{padding:10px 10px 60px}header.top h1{flex-basis:100%}header.top .btn{flex:1}}
+.ph-head{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.bigsym{font-size:72px;line-height:1.05;font-weight:600;min-width:110px;text-align:center;border-radius:16px;padding:6px 14px}
+.bigsym.vowel{color:var(--vow);background:var(--vow-soft)}.bigsym.diphthong{color:var(--dip);background:var(--dip-soft)}.bigsym.consonant{color:var(--con);background:var(--con-soft)}
+.ph-head h1{margin:0;font-size:22px;line-height:1.35}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
+.tag{font-size:12.5px;border:1px solid var(--line);border-radius:6px;padding:0 7px;color:var(--muted)}
+.sec{margin-top:20px}
+.sec h3{font-size:17px;margin:0 0 8px;padding-left:10px;border-left:4px solid var(--accent);line-height:1.35}
+.sec p{margin:6px 0}
+.sec ul{margin:6px 0;padding-left:22px}
+.tipbox{background:var(--star-soft);border:1px solid var(--star);border-radius:12px;padding:10px 14px}
+.tipbox h3{border:0;padding:0;color:var(--star)}
+.words{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px}
+.wcard{display:flex;align-items:center;gap:10px;padding:8px 10px;background:var(--bg);border-radius:10px;text-align:left;border:1px solid transparent;width:100%}
+.wcard:hover{border-color:var(--accent)}
+.wcard .t{flex:1;min-width:0}
+.wcard .en{font-weight:600;font-size:16.5px}
+.wcard .ipa{color:var(--muted);font-size:15px}
+.wcard .zh{font-size:12.5px;color:var(--muted)}
+.spell{display:grid;gap:6px}
+.spell div{padding:6px 10px;background:var(--bg);border-radius:10px}
+.spell b{font-family:ui-monospace,Consolas,monospace;color:var(--accent);margin-right:8px}
+.pairs{display:grid;gap:8px}
+.pairrow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:6px 8px;background:var(--bg);border-radius:10px}
+.pairrow .vs{color:var(--muted);font-size:13px}
+.pbtn{border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:4px 12px;min-height:40px;text-align:left;line-height:1.25}
+.pbtn .ipa{display:block;font-size:13px;color:var(--muted)}
+.sentence{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;background:var(--bg);border-radius:10px}
+.ph-nav{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px;padding-top:14px;border-top:1px solid var(--line)}
+/* lessons */
+.tlist{display:grid;gap:10px}
+.tcard{display:block;padding:12px 16px;text-decoration:none;color:inherit}
+.tcard:hover{border-color:var(--accent)}
+.tcard b{font-size:16.5px}
+.tcard .s{font-size:14px;color:var(--muted)}
+.lesson{padding:18px 22px 22px}
+.lesson h1{font-size:clamp(22px,4.6vw,30px);margin:0;line-height:1.3}
+.summary{background:var(--accent-soft);border-radius:12px;padding:10px 14px;margin:12px 0 4px}
+.pattern{display:grid;gap:8px}
+.pattern .f{font-family:ui-monospace,Consolas,monospace;font-weight:600;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+.pattern .n{font-size:14.5px;color:var(--muted);margin:4px 2px 0}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:10px}
+table.t{border-collapse:collapse;width:100%;font-size:15px}
+table.t th,table.t td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.t th{background:var(--bg);font-weight:600;white-space:nowrap}
+table.t tr:last-child td{border-bottom:0}
+.exs{display:grid;gap:8px}
+.ex{display:flex;gap:10px;align-items:flex-start;padding:8px 12px;background:var(--bg);border-radius:10px}
+.ex .t{flex:1;min-width:0}
+.ex .en{font-size:16.5px}
+.ex .en b{color:var(--accent)}
+.ex .ipa{color:var(--muted)}
+.ex .zh,.ex .nt{font-size:14px;color:var(--muted)}
+.ex .nt{font-style:italic}
+.mk{border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:8px}
+.mk .w{color:var(--bad)}.mk .w::before{content:"✗ ";font-weight:700}
+.mk .r{color:var(--ok)}.mk .r::before{content:"✓ ";font-weight:700}
+.mk .y{font-size:14.5px;color:var(--muted)}
+/* practice */
+.modes{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px}
+.mode{padding:14px 16px;display:flex;flex-direction:column;gap:8px}
+.mode h3{margin:0;font-size:17px}
+.mode p{margin:0;font-size:14px;color:var(--muted)}
+.mode .row .btn{flex:1}
+.setup{padding:16px 18px;display:grid;gap:12px}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:4px 12px}
+.cgrid label{display:flex;gap:8px;align-items:center;padding:3px 2px;font-size:15px}
+.cgrid input{width:18px;height:18px;flex:none}
+.acc{font-size:12px;color:var(--muted);margin-left:auto}
+.acc.bad{color:var(--bad)}
+select{border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:7px 10px;min-height:40px}
+.pbar{display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.bar{height:6px;background:var(--line);border-radius:99px;overflow:hidden;flex:1;min-width:120px}
+.bar i{display:block;height:100%;background:var(--accent);border-radius:99px}
+.qcard{padding:18px 20px}
+@media (max-width:560px){.qcard{padding:14px}}
+.qprompt{font-size:15px;color:var(--muted)}
+.qbig{font-size:clamp(30px,7vw,44px);font-weight:600;margin:6px 0 14px;line-height:1.3;word-break:break-word}
+.listen-btns{display:flex;gap:10px;margin:8px 0 16px;flex-wrap:wrap}
+.listen-btns .btn{min-height:54px;font-size:18px;padding:8px 22px}
+.opts{display:grid;gap:8px}
+.opts.two{grid-template-columns:1fr 1fr}
+.opts.three{grid-template-columns:1fr 1fr 1fr}
+.opt{display:flex;align-items:center;gap:10px;text-align:left;border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:10px 14px;min-height:56px;font-size:19px}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt .k{flex:none;width:26px;height:26px;border-radius:50%;border:1px solid var(--line);display:inline-flex;align-items:center;justify-content:center;font-size:12.5px;font-weight:700;color:var(--muted);font-family:system-ui,sans-serif}
+.opt .sub{display:block;font-size:13.5px;color:var(--muted)}
+.opt:disabled{cursor:default}
+.opt.right{border-color:var(--ok);background:var(--ok-soft)}
+.opt.right .k{background:var(--ok);border-color:var(--ok);color:#fff}
+.opt.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.opt.wrong .k{background:var(--bad);border-color:var(--bad);color:#fff}
+.syls{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 14px}
+.syl{border:1px solid var(--line);background:var(--panel);border-radius:12px;min-height:60px;min-width:64px;padding:6px 16px;font-size:26px;font-weight:600}
+.syl:hover:not(:disabled){border-color:var(--accent)}
+.syl.right{border-color:var(--ok);background:var(--ok-soft);color:var(--ok)}
+.syl.wrong{border-color:var(--bad);background:var(--bad-soft);color:var(--bad)}
+.feedback{margin-top:14px;border-radius:12px;padding:12px 14px;border:1px solid var(--line)}
+.feedback.ok{background:var(--ok-soft);border-color:var(--ok)}
+.feedback.no{background:var(--bad-soft);border-color:var(--bad)}
+.feedback .verdict{font-weight:700;font-size:17px}
+.fbrow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:6px}
+.pnav{display:flex;gap:10px;margin-top:14px;align-items:center;flex-wrap:wrap}
+.pnav .btn{min-height:46px;padding:8px 18px}
+.kbd{font-size:12px;color:var(--muted);margin-top:10px}
+kbd{font:12px ui-monospace,Consolas,monospace;border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:0 5px}
+.result{padding:20px;text-align:center}
+.result .score{font-size:46px;font-weight:800;line-height:1.1;margin:6px 0}
+.wlist{display:grid;gap:6px;text-align:left;margin-top:14px}
+.witem{border:1px solid var(--line);border-radius:10px;padding:8px 12px;background:var(--panel);display:flex;gap:10px;align-items:center}
+.witem .t{flex:1}
+/* dialogs */
+dialog{border:1px solid var(--line);border-radius:16px;background:var(--panel);color:var(--ink);padding:0;width:min(640px,94vw);max-height:90vh}
+dialog::backdrop{background:rgba(0,0,0,.4)}
+.dlg-h{display:flex;align-items:center;gap:8px;padding:14px 18px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--panel);z-index:1}
+.dlg-h h2{font-size:18px;margin:0;flex:1}
+.dlg-b{padding:14px 18px 18px;display:grid;gap:14px}
+.field{display:grid;gap:5px}
+.field>span{font-size:13px;color:var(--muted)}
+.field select,.field input[type=range]{width:100%}
+.diag{font-size:13.5px;background:var(--bg);border-radius:10px;padding:10px 12px;line-height:1.6}
+.diag .ok{color:var(--ok)}.diag .bad{color:var(--bad)}
+.vlist{display:grid;gap:4px;max-height:220px;overflow:auto;font-size:13.5px}
+.vrow{display:flex;gap:8px;align-items:center;padding:4px 6px;border-radius:8px}
+.vrow:nth-child(odd){background:var(--bg)}
+.vrow .vn{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.vrow .res{width:22px;text-align:center}
+.log{font:12px/1.5 ui-monospace,Consolas,monospace;background:var(--bg);border-radius:10px;padding:8px 10px;max-height:140px;overflow:auto;white-space:pre-wrap;margin:0}
+.tips{font-size:13.5px;color:var(--muted);margin:0;padding-left:18px}
+.tips li{margin:3px 0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.toast{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);max-width:min(560px,92vw);background:var(--ink);color:var(--bg);border-radius:10px;padding:7px 14px;font-size:13.5px;box-shadow:var(--shadow);z-index:50;opacity:0;pointer-events:none;transition:opacity .2s}
+.toast.show{opacity:.94}
+.toast.err{background:var(--bad);color:#fff}
+.banner{background:var(--star-soft);border:1px solid var(--star);border-radius:10px;padding:8px 12px;font-size:14px;margin-bottom:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1><a href="#/">IPA 音標與發音練習</a></h1>
+    <button class="btn" id="open-records" type="button">📊 紀錄</button>
+    <button class="btn" id="open-voice" type="button">🔊 語音設定</button>
+  </header>
+  <nav class="tabs" id="tabs">
+    <a href="#/" data-tab="chart">音標表</a>
+    <a href="#/lessons" data-tab="lessons">發音課程</a>
+    <a href="#/practice" data-tab="practice">練習</a>
+  </nav>
+  <div id="banner"></div>
+  <main id="view"></main>
+</div>
+<div class="toast" id="tts-status" role="status" aria-live="polite"></div>
+
+<dialog id="voice-dialog" aria-labelledby="voice-title">
+  <div class="dlg-h"><h2 id="voice-title">語音設定與排錯</h2><button class="btn" type="button" data-close>關閉</button></div>
+  <div class="dlg-b">
+    <div class="diag" id="voice-diag">偵測中…</div>
+    <div class="row">
+      <button class="btn primary" type="button" id="test-word">▶ 測試單字</button>
+      <button class="btn" type="button" id="test-sentence">▶ 測試句子</button>
+      <button class="btn" type="button" id="reload-voices">↻ 重新偵測語音</button>
+    </div>
+    <label class="field"><span>口音（本站音標是美式，建議用美式語音）</span>
+      <select id="pref-accent">
+        <option value="en-US">美式英文 en-US</option>
+        <option value="en-GB">英式英文 en-GB</option>
+        <option value="any">不限英文口音</option>
+      </select>
+    </label>
+    <label class="field"><span>指定語音（無法發音時會自動改用下一個可用語音）</span>
+      <select id="pref-voice"></select>
+    </label>
+    <label class="field"><span>語速 <b id="rate-label"></b></span>
+      <input type="range" id="pref-rate" min="0.5" max="1.3" step="0.05">
+    </label>
+    <label class="toggle"><input type="checkbox" id="pref-online"> 裝置沒有可用英文語音時，單字改用線上真人錄音（需要網路，向 Wikimedia Commons 查詢）</label>
+    <label class="toggle"><input type="checkbox" id="pref-warm"> 藍牙耳機開頭被吃掉時開啟：發音前先喚醒音訊</label>
+    <div class="field"><span>逐一測試本機所有英文語音（✓ 可用、✗ 失敗）。聽辨練習時，若某個語音把 ship／sheep 唸得分不清楚，可以換一個語音。</span>
+      <div class="row"><button class="btn" type="button" id="test-all">逐一測試</button><button class="btn" type="button" id="reset-voice">重設語音設定</button></div>
+      <div class="vlist" id="voice-list"></div>
+    </div>
+    <details>
+      <summary>沒有聲音？排錯步驟</summary>
+      <ul class="tips">
+        <li>先按「測試單字」。手機請確認不是靜音模式、媒體音量有打開，藍牙耳機有連上。</li>
+        <li>「英文語音 0 種」：裝置沒有安裝英文語音。Windows：設定 → 時間與語言 → 語音 → 新增語音（English (United States)）。Android：設定 → 系統 → 語言 → 文字轉語音輸出 → 選 Google 語音服務並下載英文。iPhone/iPad：設定 → 輔助使用 → 朗讀內容 → 聲音 → 英文。裝好後重開瀏覽器。</li>
+        <li>有語音但唸成中文腔：在「指定語音」選一個名稱含 English、US 的語音。</li>
+        <li>「▶ 標準單音」是 Wikimedia Commons 的錄音，需要網路；沒有網路時請改聽例字。</li>
+        <li>LINE、Facebook 等 App 內建瀏覽器常常不支援語音，請改用 Chrome、Safari 或 Edge 開啟。</li>
+      </ul>
+    </details>
+    <div class="field"><span>最近的語音紀錄</span><pre class="log" id="voice-log"></pre></div>
+  </div>
+</dialog>
+
+<dialog id="records-dialog" aria-labelledby="records-title">
+  <div class="dlg-h"><h2 id="records-title">學習紀錄</h2><button class="btn" type="button" data-close>關閉</button></div>
+  <div class="dlg-b">
+    <p style="margin:0;font-size:14px;color:var(--muted)">練習紀錄與 ★ 標記只存在這個瀏覽器（localStorage）。換電腦、換手機或清除瀏覽資料前，先匯出備份，再到另一台裝置匯入。</p>
+    <div class="row">
+      <button class="btn" type="button" id="export">⬇ 匯出紀錄</button>
+      <label class="btn" for="import-file">⬆ 匯入紀錄</label>
+      <input type="file" id="import-file" accept=".json,application/json" class="sr">
+      <button class="btn danger" type="button" id="clear-all">清除全部紀錄</button>
+    </div>
+    <div id="rec-body" class="small"></div>
+    <div class="small" id="records-status"></div>
+  </div>
+</dialog>
+
+<script src="data/phonemes-vowels.js?v=1"></script>
+<script src="data/phonemes-consonants.js?v=1"></script>
+<script src="data/topics.js?v=1"></script>
+<script src="data/drill-pairs.js?v=1"></script>
+<script src="data/drill-ipa.js?v=1"></script>
+<script src="data/drill-stress.js?v=1"></script>
+<script src="data/drill-endings.js?v=1"></script>
+<script>
+'use strict';
+const arr = x => Array.isArray(x) ? x : [];
+const VOWELS = arr(window.IPA_VOWELS), CONS = arr(window.IPA_CONSONANTS);
+const PHONEMES = VOWELS.concat(CONS);
+const PH = new Map(PHONEMES.map((p, i) => [p.id, Object.assign({order: i}, p)]));
+const TOPICS = arr(window.IPA_TOPICS);
+const PAIRS = arr(window.IPA_PAIRS), WORDS = arr(window.IPA_WORDS), STRESS = arr(window.IPA_STRESS), ENDINGS = arr(window.IPA_ENDINGS);
+const CONTRASTS = [...new Set(PAIRS.map(p => p.c))];
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const pick = a => a[Math.floor(Math.random() * a.length)];
+const GROUP_NAME = {front: '前母音', central: '中央母音', back: '後母音', 'r-colored': '捲舌母音', diphthong: '雙母音', plosive: '爆破音', fricative: '摩擦音', affricate: '塞擦音', nasal: '鼻音', approximant: '流音與滑音'};
+
+/* ---------- storage ---------- */
+const PREFIX = 'pron.';
+let storageOK = true;
+const memStore = {};
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(PREFIX + k); return v == null ? d : JSON.parse(v); } catch (e) { storageOK = false; return k in memStore ? memStore[k] : d; } },
+  set(k, v) { memStore[k] = v; try { localStorage.setItem(PREFIX + k, JSON.stringify(v)); } catch (e) { storageOK = false; } }
+};
+let items = store.get('items', {});     // "mode:key" -> {c, w, last, t}
+let cstats = store.get('contrast', {}); // contrast -> {c, w}
+let marks = store.get('marks', {});     // phoneme id -> ts
+let showKK = store.get('showKK', true);
+for (const o of [items, cstats, marks]) if (!o || typeof o !== 'object') { items = {}; cstats = {}; marks = {}; }
+const saveAll = () => { store.set('items', items); store.set('contrast', cstats); store.set('marks', marks); };
+function record(key, ok, contrast) {
+  const s = items[key] || {c: 0, w: 0};
+  ok ? s.c++ : s.w++; s.last = ok ? 1 : 0; s.t = Date.now(); items[key] = s;
+  if (contrast) { const c = cstats[contrast] || {c: 0, w: 0}; ok ? c.c++ : c.w++; cstats[contrast] = c; }
+  saveAll();
+}
+function contrastAcc(c) { const s = cstats[c]; return s && (s.c + s.w) ? {n: s.c + s.w, pct: Math.round(s.c / (s.c + s.w) * 100)} : null; }
+function weakSymbols() {   // symbols appearing in contrasts with < 70% accuracy (at least 5 tries)
+  const w = new Set();
+  for (const c of Object.keys(cstats)) { const a = contrastAcc(c); if (a && a.n >= 5 && a.pct < 70) c.split('/').forEach(x => w.add(x)); }
+  return w;
+}
+
+/* ---------- helpers ---------- */
+function inline(s) { return esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>'); }
+function blockText(body) {
+  let html = '', list = [];
+  const flush = () => { if (list.length) { html += '<ul>' + list.map(l => `<li>${inline(l)}</li>`).join('') + '</ul>'; list = []; } };
+  for (const raw of String(body || '').split('\n')) {
+    const l = raw.trim();
+    if (/^[-•]\s+/.test(l)) { list.push(l.replace(/^[-•]\s+/, '')); continue; }
+    flush(); if (l) html += `<p>${inline(l)}</p>`;
+  }
+  flush(); return html;
+}
+const plain = s => String(s || '').replace(/\*\*/g, '');
+const sayBtn = (text, label) => `<button type="button" class="speak" data-say="${esc(plain(text))}" aria-label="${esc(label || '朗讀')}">🔊</button>`;
+const view = () => $('view');
+const phonemeOfSymbol = sym => PHONEMES.find(p => p.ipa === sym);
+
+/* ---------- router ---------- */
+let S = null;   // practice session
+function setTab(t) { document.querySelectorAll('#tabs a').forEach(a => { if (a.dataset.tab === t) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); }); }
+function route() {
+  TTS.stop();
+  const h = location.hash.replace(/^#\/?/, '');
+  const [a, b] = h.split('/').map(x => { try { return decodeURIComponent(x || ''); } catch (e) { return ''; } });
+  if (a === 'p' && PH.has(b)) { setTab('chart'); return viewPhoneme(b); }
+  if (a === 'lessons') { setTab('lessons'); return viewLessons(); }
+  if (a === 't' && TOPICS.some(t => t.id === b)) { setTab('lessons'); return viewTopic(b); }
+  if (a === 'practice') { setTab('practice'); return viewPractice(); }
+  if (a === 'setup' && b === 'listen') { setTab('practice'); return viewListenSetup(); }
+  if (a === 'session' && S) { setTab('practice'); return renderQ(); }
+  setTab('chart'); return viewChart();
+}
+window.addEventListener('hashchange', route);
+const go = h => { if (location.hash === h) route(); else location.hash = h; };
+
+/* ---------- chart ---------- */
+function tile(p, weak) {
+  const kkDiff = p.kk && p.kk !== p.ipa;
+  const ex = (p.examples && p.examples[0]) || {};
+  return `<a class="tile ${p.type}" href="#/p/${encodeURIComponent(p.id)}" title="${esc(p.name)}">
+    ${marks[p.id] ? '<span class="st">★</span>' : ''}${weak.has(p.ipa) ? '<span class="wk" title="聽辨正確率偏低"></span>' : ''}
+    <span class="sym">${esc(p.ipa)}</span>
+    <span class="kk">${showKK ? (kkDiff ? `KK <b>${esc(p.kk)}</b>` : 'KK 同') : ''}</span>
+    <span class="w">${esc(ex.word || '')}</span></a>`;
+}
+function viewChart() {
+  document.title = 'IPA 音標與發音練習';
+  if (!PHONEMES.length) { view().innerHTML = '<div class="empty">讀不到音標資料（data/phonemes-*.js）。</div>'; return; }
+  const weak = weakSymbols();
+  const byGroup = g => PHONEMES.filter(p => p.group === g);
+  let html = `<div class="row" style="margin-bottom:4px"><span class="small muted">點音標看發音方法、例字與最小對比。美式發音（General American）。</span><span class="grow"></span>
+    <label class="toggle small"><input type="checkbox" id="kk-toggle" ${showKK ? 'checked' : ''}> 顯示 KK 對照</label></div>
+    <div class="legend"><span><i class="dot" style="background:var(--vow)"></i>母音</span><span><i class="dot" style="background:var(--dip)"></i>雙母音</span><span><i class="dot" style="background:var(--con)"></i>子音</span><span><span style="color:var(--star)">★</span> 你標記的</span><span><i class="dot" style="background:var(--bad)"></i>聽辨正確率偏低</span></div>`;
+  html += `<h2 class="sec-h">母音 <small>vowels</small></h2>`;
+  for (const g of ['front', 'central', 'r-colored', 'back']) {
+    const list = byGroup(g); if (!list.length) continue;
+    html += `<div class="small muted" style="margin:8px 2px 4px">${GROUP_NAME[g]}</div><div class="grid">${list.map(p => tile(p, weak)).join('')}</div>`;
+  }
+  html += `<h2 class="sec-h">雙母音 <small>diphthongs</small></h2><div class="grid">${byGroup('diphthong').map(p => tile(p, weak)).join('')}</div>`;
+  html += `<h2 class="sec-h">子音 <small>consonants・每格左邊無聲、右邊有聲</small></h2><div class="ctable"><table><tbody>`;
+  for (const g of ['plosive', 'fricative', 'affricate', 'nasal', 'approximant']) {
+    const list = byGroup(g); if (!list.length) continue;
+    const pairs = [];
+    const used = new Set();
+    for (const p of list) {
+      if (used.has(p.id)) continue;
+      if (!p.voiced) {
+        const partner = list.find(q => q.voiced && !used.has(q.id) && list.indexOf(q) === list.indexOf(p) + 1);
+        used.add(p.id); if (partner) used.add(partner.id);
+        pairs.push([p, partner]);
+      } else { used.add(p.id); pairs.push([null, p]); }
+    }
+    html += `<tr><th>${GROUP_NAME[g]}</th><td><div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(${g === 'nasal' || g === 'approximant' ? '96px' : '180px'},1fr))">${pairs.map(([a, b]) => (g === 'nasal' || g === 'approximant') ? tile(b, weak) : `<div class="pair">${a ? tile(a, weak) : '<span></span>'}${b ? tile(b, weak) : '<span></span>'}</div>`).join('')}</div></td></tr>`;
+  }
+  html += `</tbody></table></div>
+  <div class="row" style="margin-top:18px"><a class="btn" href="#/t/ipa-vs-kk">📘 IPA 和 KK 有什麼不同？</a><a class="btn primary" href="#/practice">開始練習 →</a></div>`;
+  view().innerHTML = html;
+  $('kk-toggle').addEventListener('change', e => { showKK = e.target.checked; store.set('showKK', showKK); viewChart(); });
+}
+
+/* ---------- phoneme page ---------- */
+function wordCard(w, ipa, zh) {
+  return `<button type="button" class="wcard" data-say="${esc(w)}"><span class="speak" aria-hidden="true">🔊</span><span class="t"><span class="en">${esc(w)}</span> <span class="ipa">${esc(ipa)}</span><span class="zh">${zh ? '　' + esc(zh) : ''}</span></span></button>`;
+}
+function viewPhoneme(id) {
+  const p = PH.get(id);
+  document.title = `/${p.ipa}/｜IPA 音標與發音練習`;
+  const i = p.order, prev = PHONEMES[i - 1], next = PHONEMES[i + 1];
+  const typeName = p.type === 'consonant' ? `子音・${GROUP_NAME[p.group]}・${p.voiced ? '有聲' : '無聲'}` : p.type === 'diphthong' ? '雙母音' : `母音・${GROUP_NAME[p.group]}`;
+  const exWords = (p.examples || []).map(e => e.word);
+  const contrastsHere = CONTRASTS.filter(c => c.split('/').includes(p.ipa));
+  view().innerHTML = `
+  <div class="crumb"><a href="#/">← 音標表</a></div>
+  <article class="panel ph">
+    <div class="ph-head">
+      <div class="bigsym sym ${p.type}">${esc(p.ipa)}</div>
+      <div class="grow">
+        <h1>${esc(p.name)}</h1>
+        <div class="tags"><span class="tag">${typeName}</span><span class="tag">KK：${esc(p.kk)}</span></div>
+        <div class="row" style="margin-top:10px">
+          ${p.commons ? `<button type="button" class="btn" id="play-std">▶ 標準單音</button>` : ''}
+          <button type="button" class="btn primary" id="play-words">▶ 連續唸例字</button>
+          <button type="button" class="chip star" id="mark" aria-pressed="${!!marks[id]}">${marks[id] ? '★ 已標記' : '☆ 標記不熟'}</button>
+        </div>
+        ${p.commons ? '<div class="small muted" style="margin-top:4px">標準單音是國際音標的參考錄音（Wikimedia Commons，需網路），不是英語母語者；請以例字的英文發音為主。</div>' : ''}
+      </div>
+    </div>
+    <section class="sec"><h3>怎麼發音</h3>${blockText(p.how)}</section>
+    <section class="sec tipbox"><h3>💡 台灣學習者常見問題</h3>${blockText(p.tips)}</section>
+    <section class="sec"><h3>例字（點一下聽發音）</h3><div class="words">${(p.examples || []).map(e => wordCard(e.word, e.ipa, e.zh)).join('')}</div></section>
+    <section class="sec"><h3>常見拼字</h3><div class="spell">${(p.spellings || []).map(s => `<div><b>${esc(s.pattern)}</b>${esc(s.words.join('、'))}</div>`).join('')}</div></section>
+    ${(p.pairs || []).length ? `<section class="sec"><h3>最小對比（只差這個音）</h3><div class="pairs">${p.pairs.map(pr => `<div class="pairrow">
+      <button type="button" class="pbtn" data-say="${esc(pr.a)}">🔊 ${esc(pr.a)}<span class="ipa">${esc(pr.ai)}</span></button>
+      <span class="vs">/${esc(p.ipa)}/ ↔ /${esc(pr.vs)}/</span>
+      <button type="button" class="pbtn" data-say="${esc(pr.b)}">🔊 ${esc(pr.b)}<span class="ipa">${esc(pr.bi)}</span></button>
+      <button type="button" class="btn" data-seq="${esc(pr.a + '|' + pr.b)}">▶ 連續比較</button></div>`).join('')}</div>
+      ${contrastsHere.length ? `<div class="row" style="margin-top:10px">${contrastsHere.map(c => `<button type="button" class="btn" data-listen="${esc(c)}">🎧 聽辨練習 ${esc(c)}</button>`).join('')}</div>` : ''}</section>` : ''}
+    ${p.sentence ? `<section class="sec"><h3>練習句</h3><div class="sentence">${sayBtn(p.sentence.en, '朗讀練習句')}<div><div style="font-size:17px">${esc(p.sentence.en)}</div><div class="small muted">${esc(p.sentence.zh)}</div></div></div></section>` : ''}
+    <div class="ph-nav">
+      ${prev ? `<a class="btn" href="#/p/${encodeURIComponent(prev.id)}">← <span class="sym">${esc(prev.ipa)}</span></a>` : ''}
+      <span class="grow"></span>
+      ${next ? `<a class="btn" href="#/p/${encodeURIComponent(next.id)}"><span class="sym">${esc(next.ipa)}</span> →</a>` : ''}
+    </div>
+  </article>`;
+  window.scrollTo(0, 0);
+  const std = $('play-std'); if (std) std.addEventListener('click', () => playCommons(p.commons));
+  $('play-words').addEventListener('click', () => TTS.speakSeq(exWords));
+  $('mark').addEventListener('click', () => { if (marks[id]) delete marks[id]; else marks[id] = Date.now(); saveAll(); viewPhoneme(id); });
+  view().querySelectorAll('[data-seq]').forEach(b => b.addEventListener('click', () => { const [a, c] = b.dataset.seq.split('|'); TTS.speakSeq([a, c, a, c]); }));
+  view().querySelectorAll('[data-listen]').forEach(b => b.addEventListener('click', () => startListen([b.dataset.listen], 16, '聽辨 ' + b.dataset.listen, location.hash)));
+}
+const commonsCache = new Map();
+async function playCommons(file) {
+  TTS.stop(); const run = TTS.run;
+  toast('載入標準單音…');
+  try {
+    let urls = commonsCache.get(file);
+    if (!urls) {
+      const api = 'https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&prop=videoinfo&viprop=url%7Cderivatives&titles=' + encodeURIComponent('File:' + file);
+      const r = await fetch(api); const js = await r.json();
+      const pg = Object.values((js.query && js.query.pages) || {})[0];
+      const vi = pg && pg.videoinfo && pg.videoinfo[0];
+      urls = [];
+      if (vi) { const mp3 = (vi.derivatives || []).find(d => /audio\/mpeg/.test(d.type || '')); if (mp3) urls.push(mp3.src); if (vi.url) urls.push(vi.url); }
+      commonsCache.set(file, urls);
+    }
+    if (run !== TTS.run) return;
+    for (const u of urls) { try { const a = new Audio(u); TTS.media = a; await a.play(); toast('▶ 標準單音（Wikimedia Commons）'); return; } catch (e) {} }
+    throw new Error('no audio');
+  } catch (e) { if (run === TTS.run) toast('標準單音載入失敗（需要網路）。請改聽例字。', true); }
+}
+
+/* ---------- lessons ---------- */
+function viewLessons() {
+  document.title = '發音課程｜IPA 音標與發音練習';
+  view().innerHTML = TOPICS.length ? `<div class="tlist">${TOPICS.map((t, i) => `<a class="panel tcard" href="#/t/${encodeURIComponent(t.id)}"><b>${i + 1}. ${esc(t.title)}</b><div class="s">${inline(t.summary)}</div></a>`).join('')}</div>` : '<div class="empty">讀不到課程資料（data/topics.js）。</div>';
+}
+function renderSection(s) {
+  const title = s.title ? `<h3>${inline(s.title)}</h3>` : '';
+  switch (s.type) {
+    case 'text': return `<section class="sec">${title}${blockText(s.body)}</section>`;
+    case 'tip': return `<section class="sec tipbox"><h3>💡 ${inline(s.title || '小提醒')}</h3>${blockText(s.body)}</section>`;
+    case 'pattern': return `<section class="sec">${title}<div class="pattern">${(s.items || []).map(it => `<div><div class="f">${inline(it.form)}</div>${it.note ? `<div class="n">${inline(it.note)}</div>` : ''}</div>`).join('')}</div></section>`;
+    case 'table': return `<section class="sec">${title}<div class="tbl"><table class="t"><thead><tr>${(s.columns || []).map(c => `<th>${inline(c)}</th>`).join('')}</tr></thead><tbody>${(s.rows || []).map(r => `<tr>${r.map(c => `<td>${inline(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div></section>`;
+    case 'examples': return `<section class="sec">${title || '<h3>例子</h3>'}<div class="exs">${(s.items || []).map(it => `<div class="ex">${sayBtn(it.en)}<div class="t"><div class="en">${inline(it.en)} ${it.ipa ? `<span class="ipa">${esc(it.ipa)}</span>` : ''}</div><div class="zh">${esc(it.zh)}</div>${it.note ? `<div class="nt">${inline(it.note)}</div>` : ''}</div></div>`).join('')}</div></section>`;
+    case 'mistakes': return `<section class="sec">${title || '<h3>常見錯誤</h3>'}${(s.items || []).map(it => `<div class="mk"><div class="w">${inline(it.wrong)}</div><div class="r">${inline(it.right)}</div><div class="y">${inline(it.why)}</div></div>`).join('')}</section>`;
+    default: return '';
+  }
+}
+function viewTopic(id) {
+  const i = TOPICS.findIndex(t => t.id === id), t = TOPICS[i], prev = TOPICS[i - 1], next = TOPICS[i + 1];
+  document.title = t.title + '｜IPA 音標與發音練習';
+  view().innerHTML = `<div class="crumb"><a href="#/lessons">← 所有課程</a></div>
+  <article class="panel lesson"><h1>${esc(t.title)}</h1><div class="summary">${inline(t.summary)}</div>${(t.sections || []).map(renderSection).join('')}
+  <div class="ph-nav">${prev ? `<a class="btn" href="#/t/${encodeURIComponent(prev.id)}">← ${esc(prev.title)}</a>` : ''}<span class="grow"></span>${next ? `<a class="btn" href="#/t/${encodeURIComponent(next.id)}">${esc(next.title)} →</a>` : ''}</div></article>`;
+  window.scrollTo(0, 0);
+}
+
+/* ---------- practice menu ---------- */
+const MODES = {
+  listen: {title: '🎧 聽音辨字', desc: '電腦唸出一組最小對比中的一個字（例如 ship／sheep），選出你聽到的。訓練耳朵分辨相近的音。'},
+  read: {title: '👀 看音標選單字', desc: '看音標，從四個相近的單字中選出對的。練習精準讀出每個符號。'},
+  ipa: {title: '✍️ 單字選音標', desc: '看單字，選出正確的音標。專挑台灣人容易唸錯的字（不發音字母、母音、重音）。'},
+  stress: {title: '🎯 重音在哪裡', desc: '點出單字的重音音節，答完會顯示音標並唸給你聽。'},
+  endings: {title: '🔚 字尾 -s／-ed', desc: '判斷 -s 唸 /s/ /z/ /ɪz/、-ed 唸 /t/ /d/ /ɪd/。'}
+};
+function modeStats(mode) {
+  let c = 0, w = 0, wrong = 0;
+  for (const [k, s] of Object.entries(items)) if (k.startsWith(mode + ':')) { c += s.c; w += s.w; if (s.last === 0) wrong++; }
+  return {c, w, wrong, pct: c + w ? Math.round(c / (c + w) * 100) : null};
+}
+function viewPractice() {
+  document.title = '練習｜IPA 音標與發音練習';
+  const counts = {listen: PAIRS.length, read: PAIRS.length, ipa: WORDS.length, stress: STRESS.length, endings: ENDINGS.length};
+  view().innerHTML = `<div class="modes">${Object.entries(MODES).map(([m, info]) => {
+    const st = modeStats(m);
+    return `<div class="panel mode"><h3>${info.title}</h3><p>${info.desc}</p>
+      <div class="small muted">題庫 ${counts[m]}${st.pct !== null ? `　·　累計答對 ${st.pct}%（${st.c + st.w} 次）` : ''}${st.wrong ? `　·　<span style="color:var(--bad)">待複習 ${st.wrong}</span>` : ''}</div>
+      <div class="row">${m === 'listen' ? `<a class="btn primary" href="#/setup/listen">選擇對比並開始</a>` : `<button type="button" class="btn primary" data-start="${m}">開始 20 題</button>`}
+      ${st.wrong ? `<button type="button" class="btn" data-review="${m}">複習答錯的（${st.wrong}）</button>` : ''}</div></div>`;
+  }).join('')}</div>
+  <p class="small muted" style="margin-top:14px">聽辨與發音都使用裝置的語音合成。如果某個語音把兩個字唸得幾乎一樣，請到「🔊 語音設定」換一個語音（通常名稱含 Natural、Neural 或 Google 的較清楚）。</p>`;
+  view().querySelectorAll('[data-start]').forEach(b => b.addEventListener('click', () => startMode(b.dataset.start, false)));
+  view().querySelectorAll('[data-review]').forEach(b => b.addEventListener('click', () => startMode(b.dataset.review, true)));
+}
+function viewListenSetup() {
+  document.title = '聽音辨字｜IPA 音標與發音練習';
+  const saved = store.get('listenSel', null);
+  const sel = new Set(saved || CONTRASTS);
+  view().innerHTML = `<div class="crumb"><a href="#/practice">← 練習</a></div>
+  <div class="panel setup">
+    <h2 style="margin:0;font-size:20px">🎧 聽音辨字：選擇要練的對比</h2>
+    <div class="row"><button type="button" class="btn" data-pk="all">全選</button><button type="button" class="btn" data-pk="none">全不選</button><button type="button" class="btn" data-pk="weak">正確率低於 80% 的</button><button type="button" class="btn" data-pk="vowel">只選母音</button><button type="button" class="btn" data-pk="cons">只選子音</button></div>
+    <div class="cgrid">${CONTRASTS.map(c => { const a = contrastAcc(c); const ex = PAIRS.find(p => p.c === c);
+      return `<label><input type="checkbox" value="${esc(c)}" ${sel.has(c) ? 'checked' : ''}><span class="sym">${esc(c)}</span><span class="small muted">${ex ? esc(ex.a + '／' + ex.b) : ''}</span><span class="acc ${a && a.pct < 80 ? 'bad' : ''}">${a ? a.pct + '%' : ''}</span></label>`; }).join('')}</div>
+    <div class="row"><label class="field" style="min-width:120px"><span>題數</span><select id="lcount">${[10, 20, 30, 50].map(n => `<option ${n === 20 ? 'selected' : ''}>${n}</option>`).join('')}</select></label>
+      <button type="button" class="btn primary" id="lstart" style="min-height:48px;padding:8px 24px;margin-top:18px">開始（會自動播放）</button><span class="small muted" id="lnote" style="margin-top:18px"></span></div>
+  </div>`;
+  const boxes = () => [...view().querySelectorAll('.cgrid input')];
+  const VOW = new Set(VOWELS.map(p => p.ipa));
+  view().querySelectorAll('[data-pk]').forEach(b => b.addEventListener('click', () => {
+    const k = b.dataset.pk;
+    boxes().forEach(x => { const a = contrastAcc(x.value); const isV = x.value.split('/').every(s => VOW.has(s));
+      x.checked = k === 'all' ? true : k === 'none' ? false : k === 'weak' ? !!(a && a.pct < 80) : k === 'vowel' ? isV : !isV; });
+  }));
+  $('lstart').addEventListener('click', () => {
+    const cs = boxes().filter(b => b.checked).map(b => b.value);
+    if (!cs.length) { $('lnote').textContent = '請至少選一組。'; return; }
+    store.set('listenSel', cs);
+    startListen(cs, Number($('lcount').value), '聽音辨字', '#/setup/listen');
+  });
+}
+
+/* ---------- building questions ---------- */
+const pairKey = p => p.a + '|' + p.b;
+function qListen(p) { const target = Math.random() < .5 ? 'a' : 'b'; return {mode: 'listen', key: 'listen:' + pairKey(p) + ':' + target, contrast: p.c, pair: p, target}; }
+function qRead(p) {
+  const target = Math.random() < .5 ? 'a' : 'b';
+  const others = shuffle(PAIRS.filter(x => x.c === p.c && x !== p)).slice(0, 1);
+  const opts = [{w: p.a, i: p.ai}, {w: p.b, i: p.bi}];
+  for (const o of others) { opts.push({w: o.a, i: o.ai}, {w: o.b, i: o.bi}); }
+  return {mode: 'read', key: 'read:' + pairKey(p) + ':' + target, contrast: p.c, pair: p, target, opts: shuffle(opts.slice(0, 4)), answerW: p[target]};
+}
+function qIpa(w) { return {mode: 'ipa', key: 'ipa:' + w.word, w, opts: shuffle([w.ipa, ...w.wrong])}; }
+function qStress(w) { return {mode: 'stress', key: 'stress:' + w.word, w}; }
+function qEnd(w) { return {mode: 'endings', key: 'endings:' + w.word, w}; }
+function startListen(cs, n, title, back) {
+  let pool = shuffle(PAIRS.filter(p => cs.includes(p.c)));
+  // weight weak contrasts: repeat pool until n
+  const qs = [];
+  while (qs.length < n && pool.length) { for (const p of pool) { if (qs.length >= n) break; qs.push(qListen(p)); } pool = shuffle(pool.slice()); }
+  begin(shuffle(qs), title, back);
+}
+function startMode(mode, reviewOnly) {
+  const wrongKeys = new Set(Object.keys(items).filter(k => k.startsWith(mode + ':') && items[k].last === 0));
+  let qs = [];
+  if (mode === 'listen' || mode === 'read') {
+    let src = PAIRS;
+    if (reviewOnly) src = PAIRS.filter(p => wrongKeys.has(`${mode}:${pairKey(p)}:a`) || wrongKeys.has(`${mode}:${pairKey(p)}:b`));
+    qs = shuffle(src.slice()).slice(0, reviewOnly ? 50 : 20).map(mode === 'listen' ? qListen : qRead);
+  } else {
+    const src = {ipa: WORDS, stress: STRESS, endings: ENDINGS}[mode];
+    const make = {ipa: qIpa, stress: qStress, endings: qEnd}[mode];
+    let list = src.filter(w => !reviewOnly || wrongKeys.has(mode + ':' + w.word));
+    if (!reviewOnly) { // prefer not-yet-done and wrong items
+      const rank = w => { const s = items[mode + ':' + w.word]; return !s ? 1 : s.last === 0 ? 0 : 2; };
+      list = shuffle(list.slice()).sort((a, b) => rank(a) - rank(b)).slice(0, 20);
+    }
+    qs = shuffle(list.slice()).map(make);
+  }
+  begin(qs, MODES[mode].title.replace(/^\S+\s/, '') + (reviewOnly ? '・複習' : ''), '#/practice');
+}
+function begin(qs, title, back) {
+  if (!qs.length) { toast('沒有題目。'); return; }
+  S = {qs, i: 0, results: [], title, back};
+  if (location.hash === '#/session') renderQ(true); else { try { history.pushState(null, '', '#/session'); } catch (e) { location.hash = '#/session'; return; } setTab('practice'); renderQ(true); }
+}
+
+/* ---------- rendering questions ---------- */
+function sayQ(q, slow) {
+  const opt = slow ? {rate: Math.max(.5, prefs.rate * .7)} : null;
+  if (q.mode === 'listen') TTS.speak(q.pair[q.target], opt);
+}
+function renderQ(autoplay) {
+  if (!S) return viewPractice();
+  if (S.i >= S.qs.length) return renderResult();
+  const q = S.qs[S.i], n = S.qs.length, okN = S.results.filter(Boolean).length;
+  const done = q.chosen !== undefined;
+  let body = '', fb = '';
+  const opt = (k, label, html, cls) => `<button type="button" class="opt ${cls || ''}" data-k="${esc(k)}" ${done ? 'disabled' : ''}><span class="k">${label}</span><span>${html}</span></button>`;
+  const cls = (k, right) => done ? (k === right ? 'right' : k === q.chosen ? 'wrong' : '') : '';
+  if (q.mode === 'listen') {
+    const p = q.pair, right = q.target;
+    body = `<div class="qprompt">聽聽看，是哪一個字？（對比 <span class="sym">${esc(p.c)}</span>）</div>
+      <div class="listen-btns"><button type="button" class="btn primary" id="replay">🔊 再聽一次</button><button type="button" class="btn" id="slow">🐢 慢速</button></div>
+      <div class="opts two">${['a', 'b'].map((k, i) => opt(k, i + 1, `${esc(p[k])}${done ? `<span class="sub ipa">${esc(p[k + 'i'])}</span>` : ''}`, cls(k, right))).join('')}</div>`;
+    if (done) fb = `<div class="fbrow"><button type="button" class="pbtn" data-say="${esc(p.a)}">🔊 ${esc(p.a)} <span class="ipa">${esc(p.ai)}</span></button><button type="button" class="pbtn" data-say="${esc(p.b)}">🔊 ${esc(p.b)} <span class="ipa">${esc(p.bi)}</span></button>${linkFor(p.c)}</div>`;
+  } else if (q.mode === 'read') {
+    const p = q.pair, ipa = p[q.target + 'i'];
+    body = `<div class="qprompt">這個音標是哪一個字？</div><div class="qbig ipa">${esc(ipa)}</div>
+      <div class="opts two">${q.opts.map((o, i) => opt(o.w, i + 1, `${esc(o.w)}${done ? `<span class="sub ipa">${esc(o.i)}</span>` : ''}`, cls(o.w, q.answerW))).join('')}</div>`;
+    if (done) fb = `<div class="fbrow"><button type="button" class="pbtn" data-say="${esc(p.a)}">🔊 ${esc(p.a)} <span class="ipa">${esc(p.ai)}</span></button><button type="button" class="pbtn" data-say="${esc(p.b)}">🔊 ${esc(p.b)} <span class="ipa">${esc(p.bi)}</span></button>${linkFor(p.c)}</div>`;
+  } else if (q.mode === 'ipa') {
+    const w = q.w;
+    body = `<div class="qprompt">選出正確的音標（美式）</div><div class="qbig">${esc(w.word)} <span class="small muted" style="font-size:16px;font-weight:400">${esc(w.zh)}</span></div>
+      <div class="opts">${q.opts.map((o, i) => opt(o, i + 1, `<span class="ipa">${esc(o)}</span>`, cls(o, w.ipa))).join('')}</div>`;
+    if (done) fb = `<div class="fbrow">${sayBtn(w.word)}<b>${esc(w.word)}</b> <span class="ipa">${esc(w.ipa)}</span></div><div style="margin-top:6px">重點：${esc(w.focus)}</div>`;
+  } else if (q.mode === 'stress') {
+    const w = q.w;
+    body = `<div class="qprompt">重音在哪一個音節？點一下</div><div class="small muted">${esc(w.zh)}</div>
+      <div class="syls">${w.syll.map((s, i) => `<button type="button" class="syl ${done ? (i === w.answer ? 'right' : i === q.chosen ? 'wrong' : '') : ''}" data-k="${i}" ${done ? 'disabled' : ''}>${esc(s)}</button>`).join('')}</div>`;
+    if (done) fb = `<div class="fbrow">${sayBtn(w.word)}<b>${w.syll.map((s, i) => i === w.answer ? `<u>${esc(s.toUpperCase())}</u>` : esc(s)).join('·')}</b> <span class="ipa">${esc(w.ipa)}</span></div>${w.note ? `<div style="margin-top:6px">${inline(w.note)}</div>` : ''}`;
+  } else if (q.mode === 'endings') {
+    const w = q.w, choices = w.kind === 'ed' ? ['t', 'd', 'ɪd'] : ['s', 'z', 'ɪz'];
+    body = `<div class="qprompt">字尾 ${w.kind === 'ed' ? '-ed' : '-s／-es'} 唸成什麼？</div><div class="qbig">${esc(w.word)} <span class="small muted" style="font-size:16px;font-weight:400">← ${esc(w.base)}・${esc(w.zh)}</span></div>
+      <div class="opts three">${choices.map((c, i) => opt(c, i + 1, `<span class="ipa">/${esc(c)}/</span>`, cls(c, w.answer))).join('')}</div>`;
+    if (done) fb = `<div class="fbrow">${sayBtn(w.word)}<b>${esc(w.word)}</b> <span class="ipa">${esc(w.ipa)}</span></div><div style="margin-top:6px">${endingWhy(w)}</div>`;
+  }
+  const ok = done && S.results[S.i];
+  view().innerHTML = `
+  <div class="pbar"><a href="${esc(S.back)}" class="btn">✕ 離開</a><b class="small">${esc(S.title)}</b><div class="bar"><i style="width:${Math.round(S.i / n * 100)}%"></i></div><span class="small muted">${S.i + 1} / ${n}　答對 ${okN}</span></div>
+  <div class="panel qcard">${body}
+    ${done ? `<div class="feedback ${ok ? 'ok' : 'no'}"><div class="verdict">${ok ? '✓ 答對了' : '✗ 答錯了'}</div>${fb}</div>` : ''}
+    <div class="pnav"><span class="grow"></span>${done ? `<button type="button" class="btn primary" id="next">${S.i + 1 >= n ? '看結果 →' : '下一題 →'}</button>` : ''}</div>
+    <div class="kbd">快捷鍵：<kbd>1</kbd>–<kbd>4</kbd> 作答　<kbd>Enter</kbd> 下一題${q.mode === 'listen' ? '　<kbd>R</kbd> 再聽一次' : ''}</div>
+  </div>`;
+  view().querySelectorAll('[data-k]').forEach(b => b.addEventListener('click', () => answer(b.dataset.k)));
+  const rp = $('replay'); if (rp) rp.addEventListener('click', () => sayQ(q));
+  const sl = $('slow'); if (sl) sl.addEventListener('click', () => sayQ(q, true));
+  const nx = $('next'); if (nx) { nx.addEventListener('click', nextQ); nx.focus({preventScroll: true}); }
+  if (!done && autoplay) sayQ(q);
+  if (done && q.justAnswered && q.mode !== 'listen') { const word = q.mode === 'read' ? q.answerW : q.w.word; TTS.speak(word); }
+  q.justAnswered = false;
+}
+function linkFor(c) { const ps = c.split('/').map(phonemeOfSymbol).filter(Boolean); return ps.map(p => `<a class="btn" href="#/p/${encodeURIComponent(p.id)}">看 <span class="sym">/${esc(p.ipa)}/</span> 發音</a>`).join(''); }
+function endingWhy(w) {
+  if (w.kind === 'ed') return w.answer === 'ɪd' ? '原形字尾是 /t/ 或 /d/，-ed 要多一個音節唸 /ɪd/。' : w.answer === 't' ? '原形字尾是無聲子音（p k f s ʃ tʃ θ），-ed 唸無聲的 /t/。' : '原形字尾是有聲音（母音或 b g v z ʒ dʒ m n ŋ l r ð），-ed 唸有聲的 /d/。';
+  return w.answer === 'ɪz' ? '原形字尾是 s z ʃ ʒ tʃ dʒ 這類嘶擦音，要多一個音節唸 /ɪz/。' : w.answer === 's' ? '原形字尾是無聲子音（p t k f θ），-s 唸無聲的 /s/。' : '原形字尾是有聲音（母音或有聲子音），-s 唸有聲的 /z/。';
+}
+function answer(k) {
+  const q = S.qs[S.i]; if (q.chosen !== undefined) return;
+  let right;
+  if (q.mode === 'listen') right = q.target; else if (q.mode === 'read') right = q.answerW; else if (q.mode === 'ipa') right = q.w.ipa; else if (q.mode === 'stress') { right = q.w.answer; k = Number(k); } else right = q.w.answer;
+  q.chosen = k;
+  const ok = k === right;
+  S.results[S.i] = ok;
+  record(q.key, ok, q.contrast);
+  q.justAnswered = true;
+  renderQ();
+}
+function nextQ() { S.i++; renderQ(true); window.scrollTo({top: 0}); }
+function renderResult() {
+  const n = S.qs.length, ok = S.results.filter(Boolean).length;
+  const wrong = S.qs.filter((q, i) => !S.results[i]);
+  const label = q => q.mode === 'listen' || q.mode === 'read' ? `${q.pair.a} ${q.pair.ai} ／ ${q.pair.b} ${q.pair.bi}` : `${q.w.word} ${q.w.ipa}`;
+  const sayW = q => q.mode === 'listen' || q.mode === 'read' ? q.pair[q.target] : q.w.word;
+  view().innerHTML = `<div class="panel result"><div class="muted">${esc(S.title)}</div><div class="score">${ok} / ${n}</div>
+    <div>${ok === n ? '全部答對！' : ok / n >= .8 ? '很好，把錯的再聽幾次。' : '多聽幾次例字，再練一次。'}</div>
+    <div class="row" style="justify-content:center;margin-top:14px">
+      ${wrong.length ? `<button type="button" class="btn primary" id="redo">再練一次答錯的（${wrong.length}）</button>` : ''}
+      <a class="btn" href="${esc(S.back)}">返回</a></div>
+    ${wrong.length ? `<div class="wlist">${wrong.map(q => `<div class="witem">${sayBtn(sayW(q))}<div class="t ipa">${esc(label(q))}</div></div>`).join('')}</div>` : ''}</div>`;
+  const rd = $('redo'); if (rd) rd.addEventListener('click', () => {
+    const qs = wrong.map(q => q.mode === 'listen' ? qListen(q.pair) : q.mode === 'read' ? qRead(q.pair) : q.mode === 'ipa' ? qIpa(q.w) : q.mode === 'stress' ? qStress(q.w) : qEnd(q.w));
+    begin(shuffle(qs), S.title + '・答錯的', S.back);
+  });
+}
+document.addEventListener('keydown', e => {
+  if (e.ctrlKey || e.metaKey || e.altKey || document.querySelector('dialog[open]')) return;
+  const tag = (e.target.tagName || '').toLowerCase();
+  if (tag === 'input' || tag === 'select' || tag === 'textarea') return;
+  if (!S || location.hash !== '#/session' || S.i >= S.qs.length) return;
+  const q = S.qs[S.i], key = e.key.toLowerCase();
+  if (q.chosen === undefined && /^[1-5]$/.test(key)) { const b = view().querySelectorAll('[data-k]')[Number(key) - 1]; if (b) { e.preventDefault(); b.click(); } }
+  else if (q.chosen !== undefined && (key === 'enter' || key === ' ' || key === 'arrowright')) { e.preventDefault(); nextQ(); }
+  else if (key === 'r') sayQ(q);
+});
+
+/* ---------- records ---------- */
+function renderRecords() {
+  const rows = Object.keys(MODES).map(m => { const s = modeStats(m); return `<tr><td>${MODES[m].title}</td><td>${s.c + s.w}</td><td>${s.pct === null ? '—' : s.pct + '%'}</td><td>${s.wrong}</td></tr>`; }).join('');
+  const cs = CONTRASTS.map(c => ({c, a: contrastAcc(c)})).filter(x => x.a).sort((a, b) => a.a.pct - b.a.pct);
+  $('rec-body').innerHTML = `<div class="tbl"><table class="t"><thead><tr><th>練習</th><th>作答次數</th><th>答對率</th><th>待複習</th></tr></thead><tbody>${rows}</tbody></table></div>
+    ${cs.length ? `<div style="margin-top:12px" class="muted">聽辨各對比的正確率（低的排前面）</div><div class="tbl"><table class="t"><tbody>${cs.map(x => `<tr><td class="sym">${esc(x.c)}</td><td>${x.a.pct}%</td><td>${x.a.n} 次</td></tr>`).join('')}</tbody></table></div>` : ''}
+    ${Object.keys(marks).length ? `<div style="margin-top:12px">★ 標記的音：${Object.keys(marks).filter(id => PH.has(id)).map(id => `<a href="#/p/${encodeURIComponent(id)}" class="sym" data-cl>/${esc(PH.get(id).ipa)}/</a>`).join('　')}</div>` : ''}`;
+  $('rec-body').querySelectorAll('[data-cl]').forEach(a => a.addEventListener('click', () => $('records-dialog').close()));
+}
+$('open-records').addEventListener('click', () => { $('records-status').textContent = ''; renderRecords(); $('records-dialog').showModal(); });
+$('export').addEventListener('click', () => {
+  const data = {app: 'ipa-pronunciation', version: 1, exported_at: new Date().toISOString(), items, contrast: cstats, marks, voice: prefs};
+  const blob = new Blob([JSON.stringify(data, null, 1)], {type: 'application/json'});
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob);
+  const d = new Date(); a.download = `pronunciation-backup-${d.getFullYear()}${String(d.getMonth() + 1).padStart(2, '0')}${String(d.getDate()).padStart(2, '0')}.json`;
+  document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+  $('records-status').textContent = '已匯出。';
+});
+$('import-file').addEventListener('change', async e => {
+  const f = e.target.files[0]; e.target.value = ''; if (!f) return;
+  try {
+    const js = JSON.parse(await f.text());
+    if (!js || js.app !== 'ipa-pronunciation') throw new Error('不是這個網站匯出的檔案');
+    for (const [k, s] of Object.entries(js.items || {})) { const cur = items[k]; if (!cur || (s.t || 0) > (cur.t || 0)) items[k] = s; }
+    for (const [c, s] of Object.entries(js.contrast || {})) { const cur = cstats[c] || {c: 0, w: 0}; cstats[c] = {c: Math.max(cur.c, s.c || 0), w: Math.max(cur.w, s.w || 0)}; }
+    Object.assign(marks, js.marks || {});
+    saveAll(); renderRecords(); route();
+    $('records-status').textContent = '匯入完成（與現有紀錄合併）。';
+  } catch (err) { $('records-status').textContent = '匯入失敗：' + err.message; }
+});
+$('clear-all').addEventListener('click', () => { if (!confirm('清除全部練習紀錄與標記？建議先匯出備份。')) return; items = {}; cstats = {}; marks = {}; saveAll(); renderRecords(); route(); });
+
+/* ---------- TTS with fallbacks (same engine as the vocabulary site) ---------- */
+const voiceDefaults = {accent: 'en-US', voiceURI: '', rate: 0.9, online: true, warm: false};
+let prefs = Object.assign({}, voiceDefaults, store.get('voice', {}));
+if (!['en-US', 'en-GB', 'any'].includes(prefs.accent)) prefs.accent = 'en-US';
+if (!(prefs.rate >= .5 && prefs.rate <= 1.3)) prefs.rate = .9;
+function savePrefs() { store.set('voice', prefs); }
+let toastTimer = 0;
+function toast(msg, err) {
+  const el = $('tts-status'); el.textContent = msg || ''; el.classList.toggle('err', !!err); el.classList.toggle('show', !!msg);
+  clearTimeout(toastTimer); if (msg) toastTimer = setTimeout(() => el.classList.remove('show'), err ? 8000 : 2500);
+}
+const TTS = {
+  synth: ('speechSynthesis' in window) ? window.speechSynthesis : null,
+  supported: ('speechSynthesis' in window) && typeof window.SpeechSynthesisUtterance === 'function',
+  voices: [], run: 0, bad: new Set(), fails: new Map(), lastGood: store.get('lastVoice', ''), logLines: [], current: null, media: null, onlineCache: new Map(),
+  log(msg) { const t = new Date(); const s = `${String(t.getHours()).padStart(2,'0')}:${String(t.getMinutes()).padStart(2,'0')}:${String(t.getSeconds()).padStart(2,'0')} ${msg}`; this.logLines.push(s); if (this.logLines.length > 40) this.logLines.shift(); const el = $('voice-log'); if (el) el.textContent = this.logLines.slice().reverse().join('\n'); },
+  status(msg, err) { if (err || $('voice-dialog').open) toast(msg, err); const v = $('voice-diag-status'); if (v) { v.textContent = msg || ''; v.className = err ? 'bad' : ''; } },
+  norm(lang) { return String(lang || '').replace(/_/g, '-').toLowerCase(); },
+  load() { try { this.voices = this.supported ? (this.synth.getVoices() || []) : []; } catch (e) { this.voices = []; } return this.voices; },
+  english() { return this.voices.filter(v => /^en(-|$)/.test(this.norm(v.lang))); },
+  waitVoices(ms) {
+    return new Promise(res => {
+      if (!this.supported || this.load().length) return res();
+      const t0 = Date.now();
+      const iv = setInterval(() => { if (this.load().length || Date.now() - t0 > ms) { clearInterval(iv); res(); } }, 150);
+    });
+  },
+  candidates() {
+    const en = this.english();
+    const acc = prefs.accent.toLowerCase();
+    const score = v => {
+      const l = this.norm(v.lang); let s = 0;
+      if (prefs.voiceURI && v.voiceURI === prefs.voiceURI) s += 1000;
+      if (this.lastGood && v.voiceURI === this.lastGood) s += 300;
+      if (acc !== 'any' && l === acc) s += 120;
+      if (l === 'en-us' || l === 'en-gb') s += 25;
+      if (/natural|neural|enhanced|premium|google|siri/i.test(v.name)) s += 12;
+      if (v.localService) s += 8;
+      if (v.default) s += 3;
+      const f = this.fails.get(v.voiceURI) || 0;
+      if (this.bad.has(v.voiceURI) || f >= 2) s -= 2000; else s -= f * 60;
+      return s;
+    };
+    const list = en.slice().sort((a, b) => score(b) - score(a)).slice(0, 6);
+    list.push(null);
+    return list;
+  },
+  stop() {
+    this.run++;
+    try { this.synth && this.synth.cancel(); } catch (e) {}
+    if (this.media) { try { this.media.pause(); } catch (e) {} this.media = null; }
+  },
+  async warmUp() {
+    if (!prefs.warm) return;
+    const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return;
+    try {
+      const ctx = new AC(), osc = ctx.createOscillator(), g = ctx.createGain();
+      g.gain.value = 0.0008; osc.connect(g); g.connect(ctx.destination); osc.start();
+      await Promise.race([ctx.resume(), sleep(400)]); await sleep(350);
+      osc.stop(); setTimeout(() => ctx.close().catch(() => {}), 1500);
+    } catch (e) {}
+  },
+  tryOne(text, v, rate, run) {
+    return new Promise(res => {
+      let started = false, settled = false, t1 = 0, t2 = 0;
+      const t0 = Date.now();
+      const done = r => { if (settled) return; settled = true; clearTimeout(t1); clearTimeout(t2); res(run !== this.run ? 'cancelled' : r); };
+      let u;
+      try { u = new SpeechSynthesisUtterance(text); } catch (e) { return done('fail:create'); }
+      u.lang = v ? String(v.lang).replace(/_/g, '-') : (prefs.accent === 'any' ? 'en-US' : prefs.accent);
+      if (v) u.voice = v;
+      u.rate = rate; u.pitch = 1; u.volume = 1;
+      const maxDur = 4000 + text.length * 160 / rate;
+      u.onstart = () => { started = true; clearTimeout(t1); t2 = setTimeout(() => done('ok'), maxDur); };
+      u.onend = () => done(started || Date.now() - t0 > 150 ? 'ok' : 'fail:silent-end');
+      u.onerror = e => { const er = (e && e.error) || 'error'; done(er === 'interrupted' || er === 'canceled' ? (run !== this.run ? 'cancelled' : 'fail:' + er) : 'fail:' + er); };
+      const startWait = v && !v.localService ? 4500 : 2500;
+      t1 = setTimeout(() => {
+        if (started) return;
+        let speaking = false; try { speaking = this.synth.speaking; } catch (e) {}
+        if (speaking) { started = true; t2 = setTimeout(() => done('ok'), maxDur); }
+        else done('fail:timeout');
+      }, startWait);
+      this.current = u;
+      try { if (this.synth.paused) this.synth.resume(); this.synth.speak(u); } catch (e) { done('fail:speak'); }
+    });
+  },
+  async speakOnce(text, opt, run) {
+    const rate = (opt && opt.rate) || prefs.rate;
+    if (!this.supported) { this.log('此瀏覽器沒有 speechSynthesis'); return this.online(text, run, '此瀏覽器不支援語音合成'); }
+    if (!this.voices.length) await this.waitVoices(1500);
+    if (run !== this.run) return 'cancelled';
+    for (const v of this.candidates()) {
+      if (run !== this.run) return 'cancelled';
+      const name = v ? `${v.name} (${v.lang}${v.localService ? '，本機' : '，線上'})` : `瀏覽器預設語音 (${prefs.accent === 'any' ? 'en-US' : prefs.accent})`;
+      this.status('🔊 ' + name);
+      const r = await this.tryOne(text, v, rate, run);
+      if (r === 'cancelled') return r;
+      if (r === 'ok') { if (v) { this.fails.delete(v.voiceURI); if (this.lastGood !== v.voiceURI) { this.lastGood = v.voiceURI; store.set('lastVoice', v.voiceURI); } } return 'ok'; }
+      this.log(`失敗 ${r}：${name}`);
+      if (r === 'fail:not-allowed') { this.status('瀏覽器擋下自動播放：請直接點 🔊 按鈕。', true); return 'blocked'; }
+      if (v) this.fails.set(v.voiceURI, (this.fails.get(v.voiceURI) || 0) + 1);
+      try { this.synth.cancel(); } catch (e) {}
+      await sleep(120);
+    }
+    return this.online(text, run, '本機語音都無法發音');
+  },
+  async online(text, run, reason) {
+    const word = String(text).trim();
+    if (!prefs.online || !/^[A-Za-z][A-Za-z'\-]*$/.test(word)) { this.status(reason + '。請開啟「🔊 語音設定」依排錯步驟檢查。', true); return 'fail'; }
+    this.status('改用線上真人錄音…');
+    try {
+      const key = word.toLowerCase();
+      let urls = this.onlineCache.get(key);
+      if (urls === undefined) {
+        const order = prefs.accent === 'en-GB' ? ['uk', 'us', 'au'] : ['us', 'uk', 'au'];
+        const titles = order.map(a => `File:En-${a}-${key}.ogg`);
+        const api = 'https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&prop=videoinfo&viprop=url%7Cderivatives&titles=' + encodeURIComponent(titles.join('|'));
+        const ctl = ('AbortController' in window) ? new AbortController() : null;
+        const tm = setTimeout(() => ctl && ctl.abort(), 7000);
+        const r = await fetch(api, ctl ? {signal: ctl.signal} : {});
+        clearTimeout(tm);
+        urls = [];
+        if (r.ok) {
+          const js = await r.json();
+          const pages = Object.values((js.query && js.query.pages) || {});
+          const norm = t => String(t || '').replace(/_/g, ' ').toLowerCase();
+          for (const t of titles) {
+            const pg = pages.find(p => norm(p.title) === norm(t));
+            const vi = pg && pg.videoinfo && pg.videoinfo[0];
+            if (!vi) continue;
+            const mp3 = (vi.derivatives || []).find(d => /audio\/mpeg/.test(d.type || ''));
+            if (mp3) urls.push(mp3.src);
+            if (vi.url) urls.push(vi.url);
+          }
+        }
+        this.onlineCache.set(key, urls);
+      }
+      if (run !== this.run) return 'cancelled';
+      if (!urls.length) throw new Error('線上錄音庫沒有這個字');
+      let lastErr = null;
+      for (const url of urls) {
+        if (run !== this.run) return 'cancelled';
+        try { const a = new Audio(url); this.media = a; await a.play(); toast('🔊 線上真人錄音（Wikimedia Commons）'); this.log('使用線上錄音：' + word); return 'ok'; }
+        catch (e) { lastErr = e; }
+      }
+      throw lastErr || new Error('無法播放');
+    } catch (e) {
+      if (run !== this.run) return 'cancelled';
+      this.log('線上音檔失敗：' + (e && e.message || e));
+      this.status(reason + '，線上音檔也失敗（可能沒有網路）。請開啟「🔊 語音設定」排錯。', true);
+      return 'fail';
+    }
+  },
+  busy() { try { return !!(this.synth && (this.synth.speaking || this.synth.pending)); } catch (e) { return false; } },
+  async speak(text, opt) {
+    if (!text) return;
+    const busy = this.busy();
+    this.stop(); const run = this.run;
+    if (prefs.warm) await this.warmUp();
+    if (busy) await sleep(60);
+    if (run !== this.run) return;
+    return this.speakOnce(String(text), opt, run);
+  },
+  async speakSeq(texts) {
+    const busy = this.busy();
+    this.stop(); const run = this.run;
+    if (prefs.warm) await this.warmUp();
+    if (busy) await sleep(60);
+    for (const t of texts) {
+      if (run !== this.run) return;
+      const r = await this.speakOnce(String(t), null, run);
+      if (r !== 'ok') return;
+      await sleep(450);
+    }
+  }
+};
+if (TTS.supported) {
+  TTS.load();
+  document.addEventListener('pointerdown', () => { try { if (!TTS.busy()) { const u = new SpeechSynthesisUtterance(' '); u.volume = 0; TTS.synth.speak(u); } } catch (e) {} }, {once: true, capture: true});
+  try { TTS.synth.addEventListener('voiceschanged', () => { TTS.load(); if ($('voice-dialog').open) renderVoiceDialog(); }); } catch (e) { TTS.synth.onvoiceschanged = () => TTS.load(); }
+}
+document.addEventListener('click', e => { const b = e.target.closest('[data-say]'); if (b) TTS.speak(b.dataset.say); });
+
+/* ---------- voice dialog ---------- */
+const testResults = new Map();
+function renderVoiceDialog() {
+  const en = TTS.english();
+  const local = en.filter(v => v.localService).length;
+  const inApp = /Line\/|FBAN|FBAV|Instagram|MicroMessenger/i.test(navigator.userAgent);
+  const last = TTS.voices.find(v => v.voiceURI === TTS.lastGood);
+  $('voice-diag').innerHTML =
+    `瀏覽器語音合成：${TTS.supported ? '<span class="ok">支援</span>' : '<span class="bad">不支援</span>'}<br>` +
+    `英文語音：${en.length ? `<span class="ok">${en.length} 種</span>（本機 ${local}／線上 ${en.length - local}）` : '<span class="bad">0 種</span>（裝置沒有英文語音，只能用線上真人錄音）'}　全部語音 ${TTS.voices.length} 種<br>` +
+    `上次成功的語音：${last ? esc(last.name + ' · ' + last.lang) : '—'}` +
+    (inApp ? '<br><span class="bad">偵測到 App 內建瀏覽器，語音常無法使用，建議改用 Chrome／Safari 開啟。</span>' : '') +
+    (storageOK ? '' : '<br><span class="bad">瀏覽器不允許 localStorage（可能是無痕模式），紀錄關閉頁面後會消失。</span>') +
+    `<br>狀態：<span id="voice-diag-status"></span>`;
+  const sel = $('pref-voice');
+  sel.innerHTML = '<option value="">自動選擇（推薦）</option>' + en.map(v => `<option value="${esc(v.voiceURI)}">${esc(v.name)} · ${esc(v.lang)} · ${v.localService ? '本機' : '線上'}</option>`).join('');
+  if (prefs.voiceURI && !en.some(v => v.voiceURI === prefs.voiceURI)) sel.insertAdjacentHTML('beforeend', `<option value="${esc(prefs.voiceURI)}">（這台裝置沒有，自動備援）${esc(prefs.voiceURI)}</option>`);
+  sel.value = prefs.voiceURI;
+  $('pref-accent').value = prefs.accent;
+  $('pref-rate').value = prefs.rate; $('rate-label').textContent = Number(prefs.rate).toFixed(2) + '×';
+  $('pref-online').checked = !!prefs.online;
+  $('pref-warm').checked = !!prefs.warm;
+  $('voice-list').innerHTML = en.length ? en.map((v, i) => {
+    const r = testResults.get(v.voiceURI);
+    return `<div class="vrow"><span class="res">${r === undefined ? '' : r ? '<span style="color:var(--ok)">✓</span>' : '<span style="color:var(--bad)">✗</span>'}</span><span class="vn" title="${esc(v.name)}">${esc(v.name)} · ${esc(v.lang)} · ${v.localService ? '本機' : '線上'}</span><button type="button" class="speak" data-vi="${i}">▶</button></div>`;
+  }).join('') : '<div class="vrow">沒有偵測到英文語音。</div>';
+  $('voice-log').textContent = TTS.logLines.slice().reverse().join('\n') || '（尚無紀錄）';
+}
+$('open-voice').addEventListener('click', async () => { $('voice-dialog').showModal(); renderVoiceDialog(); await TTS.waitVoices(1500); renderVoiceDialog(); });
+$('pref-accent').addEventListener('change', e => { prefs.accent = e.target.value; savePrefs(); });
+$('pref-voice').addEventListener('change', e => { prefs.voiceURI = e.target.value; TTS.bad.delete(prefs.voiceURI); savePrefs(); TTS.speakSeq(['ship', 'sheep', 'bad', 'bed']); });
+$('pref-rate').addEventListener('input', e => { $('rate-label').textContent = Number(e.target.value).toFixed(2) + '×'; });
+$('pref-rate').addEventListener('change', e => { prefs.rate = Number(e.target.value); savePrefs(); });
+$('pref-online').addEventListener('change', e => { prefs.online = e.target.checked; savePrefs(); });
+$('pref-warm').addEventListener('change', e => { prefs.warm = e.target.checked; savePrefs(); });
+$('test-word').addEventListener('click', () => TTS.speakSeq(['ship', 'sheep']));
+$('test-sentence').addEventListener('click', () => TTS.speak('Three thin thieves thought a thousand thoughts.'));
+$('reload-voices').addEventListener('click', async () => { TTS.bad.clear(); TTS.fails.clear(); testResults.clear(); TTS.load(); await TTS.waitVoices(2000); TTS.log(`重新偵測：共 ${TTS.voices.length} 種語音，英文 ${TTS.english().length} 種`); renderVoiceDialog(); });
+$('reset-voice').addEventListener('click', () => { prefs = Object.assign({}, voiceDefaults); savePrefs(); TTS.bad.clear(); TTS.fails.clear(); TTS.lastGood = ''; store.set('lastVoice', ''); renderVoiceDialog(); });
+$('voice-list').addEventListener('click', async e => {
+  const b = e.target.closest('[data-vi]'); if (!b) return;
+  e.stopPropagation();
+  const v = TTS.english()[Number(b.dataset.vi)]; if (!v) return;
+  TTS.stop(); const run = TTS.run;
+  const r = await TTS.tryOne('ship, sheep. bad, bed.', v, prefs.rate, run);
+  if (r !== 'cancelled') { testResults.set(v.voiceURI, r === 'ok'); TTS.log(`測試 ${v.name}：${r}`); renderVoiceDialog(); }
+});
+$('test-all').addEventListener('click', async () => {
+  TTS.stop(); const run = TTS.run;
+  for (const v of TTS.english()) {
+    if (run !== TTS.run || !$('voice-dialog').open) return;
+    TTS.status('測試中：' + v.name);
+    const r = await TTS.tryOne('Test.', v, 1, run);
+    if (r === 'cancelled') return;
+    testResults.set(v.voiceURI, r === 'ok');
+    if (r === 'ok') TTS.bad.delete(v.voiceURI); else TTS.bad.add(v.voiceURI);
+    TTS.log(`測試 ${v.name}：${r}`);
+    renderVoiceDialog();
+    try { TTS.synth.cancel(); } catch (e) {}
+    await sleep(150);
+  }
+  const ok = [...testResults.values()].filter(Boolean).length;
+  TTS.status(`測試完成：${ok} / ${testResults.size} 種語音可用`, ok === 0);
+});
+$('voice-dialog').addEventListener('close', () => TTS.stop());
+document.querySelectorAll('dialog [data-close]').forEach(b => b.addEventListener('click', () => b.closest('dialog').close()));
+document.querySelectorAll('dialog').forEach(d => d.addEventListener('click', e => { if (e.target === d) d.close(); }));
+
+/* ---------- start ---------- */
+(function init() {
+  if (typeof HTMLDialogElement !== 'function') document.querySelectorAll('dialog').forEach(d => { d.showModal = () => d.setAttribute('open', ''); d.close = () => d.removeAttribute('open'); });
+  if (location.hash === '#/session') { try { history.replaceState(null, '', '#/practice'); } catch (e) {} }
+  route();
+  setTimeout(() => {
+    const ban = [];
+    if (!storageOK) ban.push('這個瀏覽器不允許儲存資料（可能是無痕模式），練習紀錄關閉頁面後會消失。');
+    if (!TTS.supported) ban.push('這個瀏覽器不支援語音合成，聽辨練習無法使用；單字發音會改用線上真人錄音（需要網路）。');
+    $('banner').innerHTML = ban.map(t => `<div class="banner">${esc(t)}</div>`).join('');
+  }, 300);
+})();
+</script>
+</body>
+</html>
