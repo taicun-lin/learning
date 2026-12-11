@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="純靜態英文學習工具：IPA 發音、6000 單字、文法練習、英文文章閱讀、TOEIC 模擬測驗。">
+<title>英文學習工具箱</title>
+<link rel="icon" href="data:,">
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --ink:#1d2330; --muted:#5d6676; --line:#e2e5ea; --accent:#2563eb;
+  --c1:#7c3aed; --c1s:#f1eafe; --c2:#0e7490; --c2s:#e3f5f9; --c3:#b45309; --c3s:#fdf1e1; --c4:#0f766e; --c4s:#e2f4f1; --c5:#be123c; --c5s:#fde8ee;
+  --shadow:0 1px 2px rgba(16,24,40,.06),0 4px 16px rgba(16,24,40,.06);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#11141a; --panel:#1a1f28; --ink:#e7eaf0; --muted:#9aa3b2; --line:#2b3240; --accent:#60a5fa;
+    --c1:#c4b5fd; --c1s:#2a2145; --c2:#67e8f9; --c2s:#123540; --c3:#fbbf24; --c3s:#3a2c12; --c4:#2dd4bf; --c4s:#123a36; --c5:#fda4af; --c5s:#3d1a24;
+    --shadow:0 1px 2px rgba(0,0,0,.3);
+  }
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei","PingFang TC",sans-serif;-webkit-text-size-adjust:100%}
+a{color:var(--accent)}
+.wrap{max-width:1040px;margin:0 auto;padding:28px 16px 60px}
+header h1{font-size:clamp(28px,5vw,38px);margin:0;line-height:1.25}
+header p{margin:8px 0 0;color:var(--muted);font-size:16.5px;max-width:720px}
+h2{font-size:19px;margin:34px 0 12px}
+.path{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:14.5px}
+.path a{display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:4px 12px}
+.path a:hover{border-color:var(--accent)}
+.path .arr{color:var(--muted)}
+.path .n{font-weight:700;color:var(--muted);font-size:12.5px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.card{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);overflow:hidden;text-decoration:none;color:inherit;transition:transform .15s,border-color .15s}
+.card:hover{transform:translateY(-2px);border-color:var(--k)}
+.card .top{display:flex;gap:12px;align-items:center;padding:16px 18px 10px;background:linear-gradient(var(--ks),var(--panel))}
+.card .ic{width:48px;height:48px;border-radius:14px;background:var(--k);color:var(--panel);display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:700;flex:none}
+.card h3{margin:0;font-size:19px;line-height:1.3}
+.card .en{font-size:13px;color:var(--muted)}
+.card .one{padding:0 18px;font-size:15.5px}
+.card ul{margin:8px 0 0;padding:0 18px 0 36px;font-size:14px;color:var(--muted)}
+.card ul li{margin:2px 0}
+.card .foot{margin-top:auto;padding:12px 18px 16px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.card .go{background:var(--k);color:var(--panel);border-radius:10px;padding:6px 16px;font-weight:600;font-size:15px}
+.card .st{font-size:13px;color:var(--muted)}
+.notes{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.note{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 18px;font-size:14.5px}
+.note h3{margin:0 0 6px;font-size:16px}
+.note p,.note ul{margin:6px 0}
+.note ul{padding-left:20px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+td,th{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left;vertical-align:top}
+th{white-space:nowrap;color:var(--muted);font-weight:600}
+tr:last-child td{border-bottom:0}
+code{font-family:ui-monospace,Consolas,monospace;font-size:.92em;background:var(--bg);border:1px solid var(--line);border-radius:5px;padding:0 4px}
+footer{margin-top:36px;font-size:13px;color:var(--muted);text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>英文學習工具箱</h1>
+    <p>從發音、單字、文法到閱讀與多益模擬測驗。全部是靜態網頁，打開就能用；學習紀錄只存在你自己的瀏覽器。</p>
+  </header>
+
+  <h2>建議學習順序</h2>
+  <div class="path">
+    <a href="pronunciation/index.html"><span class="n">1</span>發音 IPA</a><span class="arr">→</span>
+    <a href="vocabulary/index.html"><span class="n">2</span>單字 6000</a><span class="arr">→</span>
+    <a href="grammar/index.html"><span class="n">3</span>文法</a><span class="arr">→</span>
+    <a href="articles/index.html"><span class="n">4</span>文章閱讀</a><span class="arr">→</span>
+    <a href="toeic/index.html"><span class="n">5</span>TOEIC 測驗</a>
+  </div>
+
+  <h2>工具</h2>
+  <div class="cards">
+    <a class="card" href="pronunciation/index.html" style="--k:var(--c1);--ks:var(--c1s)">
+      <div class="top"><div class="ic">ə</div><div><h3>發音 IPA 音標</h3><div class="en">Pronunciation</div></div></div>
+      <div class="one">學會 41 個美式 IPA 音標，練出分辨相近音的耳朵。</div>
+      <ul><li>音標表、KK 對照、發音方法與例字</li><li>聽音辨字（ship／sheep 等 24 組對比）</li><li>重音、-s／-ed 字尾、音標判讀練習</li></ul>
+      <div class="foot"><span class="go">開始 →</span><span class="st" data-st="pron"></span></div>
+    </a>
+    <a class="card" href="vocabulary/index.html" style="--k:var(--c2);--ks:var(--c2s)">
+      <div class="top"><div class="ic">A</div><div><h3>單字 6000</h3><div class="en">Vocabulary</div></div></div>
+      <div class="one">大考中心高中 6000 字，依字母或隨機背誦。</div>
+      <ul><li>音標、詞性、中文與例句</li><li>單字發音、慢速發音</li><li>標記不熟的字，集中複習</li></ul>
+      <div class="foot"><span class="go">開始 →</span><span class="st" data-st="vocab"></span></div>
+    </a>
+    <a class="card" href="grammar/index.html" style="--k:var(--c3);--ks:var(--c3s)">
+      <div class="top"><div class="ic">G</div><div><h3>文法練習本</h3><div class="en">Grammar</div></div></div>
+      <div class="one">32 個文法單元，先看重點再做題。</div>
+      <ul><li>句型、表格、例句與常見錯誤</li><li>512 題選擇題與找錯題，附中文解析</li><li>綜合練習、錯題本</li></ul>
+      <div class="foot"><span class="go">開始 →</span><span class="st" data-st="grammar"></span></div>
+    </a>
+    <a class="card" href="articles/index.html" style="--k:var(--c4);--ks:var(--c4s)">
+      <div class="top"><div class="ic">¶</div><div><h3>英文文章閱讀</h3><div class="en">Articles</div></div></div>
+      <div class="one">讀英文新聞與技術文章，邊讀邊查、邊聽。</div>
+      <ul><li>中英逐句對照，可以隨時開關</li><li>點單字看中文，加入生詞本</li><li>朗讀單一段落，或整篇當廣播聽</li></ul>
+      <div class="foot"><span class="go">開始 →</span><span class="st" data-st="articles"></span></div>
+    </a>
+    <a class="card" href="toeic/index.html" style="--k:var(--c5);--ks:var(--c5s)">
+      <div class="top"><div class="ic">T</div><div><h3>TOEIC 練習本</h3><div class="en">TOEIC L&amp;R</div></div></div>
+      <div class="one">多益聽力與閱讀模擬測驗。</div>
+      <ul><li>範例考題、新聞與技術主題題庫</li><li>聽力用語音朗讀</li><li>作答紀錄與中文解析</li></ul>
+      <div class="foot"><span class="go">開始 →</span><span class="st" data-st="toeic"></span></div>
+    </a>
+  </div>
+
+  <h2>使用說明</h2>
+  <div class="notes">
+    <div class="note">
+      <h3>💾 學習紀錄</h3>
+      <p>標記的單字、答題紀錄、生詞本都存在<b>這個瀏覽器</b>（localStorage），不會上傳到任何地方。</p>
+      <ul><li>換電腦或手機前，請在各工具的「紀錄」匯出備份，再到新裝置匯入。</li><li>無痕模式關閉視窗後，紀錄會消失。</li><li>清除瀏覽器資料也會刪除紀錄。</li></ul>
+    </div>
+    <div class="note">
+      <h3>🔊 沒有聲音？</h3>
+      <p>發音使用裝置內建的語音合成，各工具都有「語音設定」可以檢查和測試。</p>
+      <ul><li>手機請確認不是靜音模式、媒體音量有打開。</li><li>電腦需要安裝英文語音（例如 Windows：設定 → 時間與語言 → 語音）。</li><li>LINE、Facebook 內建的瀏覽器常常沒有語音，請改用 Chrome、Safari 或 Edge。</li></ul>
+    </div>
+    <div class="note">
+      <h3>📂 開啟方式</h3>
+      <table>
+        <tr><th>線上（GitHub Pages）</th><td>所有功能都能用</td></tr>
+        <tr><th>本機伺服器</th><td>在這個資料夾執行 <code>python -m http.server</code></td></tr>
+        <tr><th>直接雙擊 html</th><td>發音、單字、文法可以直接用；文章、TOEIC 要先選資料夾</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <footer>純靜態網頁・無後端・無追蹤</footer>
+</div>
+<script>
+'use strict';
+(function () {
+  const get = k => { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : null; } catch (e) { return null; } };
+  const isObj = v => v && typeof v === 'object' && !Array.isArray(v);
+  const pct = (c, w) => c + w ? Math.round(c / (c + w) * 100) + '%' : '';
+  const st = {};
+  const marks = get('vocab6000.marks');
+  if (isObj(marks) && Object.keys(marks).length) st.vocab = `★ 不熟單字 ${Object.keys(marks).length} 個`;
+  const q = get('grammar.qstats');
+  if (isObj(q)) { let c = 0, w = 0, wrong = 0; for (const s of Object.values(q)) { if (!isObj(s)) continue; c += +s.c || 0; w += +s.w || 0; if (s.last === 0) wrong++; } if (c + w) st.grammar = `已作答 ${Object.keys(q).length} 題・答對率 ${pct(c, w)}${wrong ? `・錯題 ${wrong}` : ''}`; }
+  const items = get('pron.items');
+  if (isObj(items)) { let c = 0, w = 0; for (const s of Object.values(items)) { if (!isObj(s)) continue; c += +s.c || 0; w += +s.w || 0; } if (c + w) st.pron = `練習 ${c + w} 題・答對率 ${pct(c, w)}`; }
+  const prog = get('articles.progress'), words = get('articles.words');
+  const parts = [];
+  if (isObj(prog)) { const done = Object.values(prog).filter(p => isObj(p) && p.done).length; if (done) parts.push(`讀完 ${done} 篇`); }
+  if (isObj(words) && Object.keys(words).length) parts.push(`生詞 ${Object.keys(words).length} 個`);
+  if (parts.length) st.articles = parts.join('・');
+  document.querySelectorAll('[data-st]').forEach(el => { el.textContent = st[el.dataset.st] || ''; });
+})();
+</script>
+</body>
+</html>

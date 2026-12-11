@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>英文文法練習本</title>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --ink:#1d2330; --muted:#5d6676; --line:#e2e5ea;
+  --accent:#0f766e; --accent-ink:#ffffff; --accent-soft:#e3f4f1;
+  --star:#d97706; --star-soft:#fff4e0; --ok:#15803d; --ok-soft:#e7f6ec; --bad:#b91c1c; --bad-soft:#fdecec;
+  --radius:14px; --shadow:0 1px 2px rgba(16,24,40,.06),0 4px 16px rgba(16,24,40,.06);
+  --l1:#0369a1; --l2:#7c3aed; --l3:#be123c;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#11141a; --panel:#1a1f28; --ink:#e7eaf0; --muted:#9aa3b2; --line:#2b3240;
+    --accent:#2dd4bf; --accent-ink:#06201c; --accent-soft:#163a36;
+    --star:#f5a524; --star-soft:#3a2c12; --ok:#4ade80; --ok-soft:#173523; --bad:#f87171; --bad-soft:#3d1a1a;
+    --shadow:0 1px 2px rgba(0,0,0,.3);
+    --l1:#7dd3fc; --l2:#c4b5fd; --l3:#fda4af;
+  }
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei","PingFang TC",sans-serif;-webkit-text-size-adjust:100%;overflow-x:hidden}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:var(--accent)}
+.wrap{max-width:980px;margin:0 auto;padding:12px 14px 60px}
+header.top{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:4px 0 14px}
+header.top h1{font-size:20px;margin:0;flex:1;min-width:180px}
+header.top h1 a{color:inherit;text-decoration:none}
+.btn{border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:7px 12px;min-height:40px;display:inline-flex;align-items:center;justify-content:center;gap:6px;white-space:nowrap;text-decoration:none;color:inherit}
+.btn:hover{border-color:var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.btn.danger{color:var(--bad)}
+.btn:disabled{opacity:.45;cursor:default}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.grow{flex:1}
+.muted{color:var(--muted)}
+.small{font-size:13px}
+.chip{border:1px solid var(--line);background:transparent;border-radius:999px;min-height:34px;padding:3px 12px}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.chip.star[aria-pressed="true"]{background:var(--star);border-color:var(--star);color:#fff}
+.lv{font-size:12px;font-weight:600;border:1px solid currentColor;border-radius:6px;padding:0 7px;white-space:nowrap}
+.lv1{color:var(--l1)}.lv2{color:var(--l2)}.lv3{color:var(--l3)}
+/* home */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:12px}
+@media (max-width:640px){.stats{grid-template-columns:repeat(2,1fr)}}
+.stat{padding:12px 14px}
+.stat b{display:block;font-size:24px;line-height:1.2}
+.stat span{font-size:12.5px;color:var(--muted)}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.actions .btn{flex:1;min-width:150px;min-height:48px;font-size:16px}
+.filters{padding:10px 14px;margin-bottom:14px}
+.search{flex:1;min-width:160px;border:1px solid var(--line);background:transparent;border-radius:10px;padding:6px 12px;min-height:38px}
+h2.cat{font-size:16px;margin:20px 2px 8px;color:var(--muted);font-weight:600}
+.units{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:10px}
+.ucard{padding:12px 14px;display:flex;flex-direction:column;gap:6px;text-align:left;border:1px solid var(--line);background:var(--panel);border-radius:var(--radius);box-shadow:var(--shadow);color:inherit;text-decoration:none}
+.ucard:hover{border-color:var(--accent)}
+.ucard .t{font-weight:700;font-size:16.5px;line-height:1.35}
+.ucard .e{font-size:12.5px;color:var(--muted)}
+.ucard .m{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--muted)}
+.bar{height:6px;background:var(--line);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);border-radius:99px}
+.star-on{color:var(--star)}
+/* lesson */
+.crumb{font-size:14px;margin-bottom:8px}
+.lesson{padding:18px 22px 22px}
+@media (max-width:560px){
+  .lesson{padding:14px 14px 18px}.wrap{padding:10px 10px 60px}
+  header.top h1{flex-basis:100%}
+  header.top .btn{flex:1}
+  .qcard{padding:14px}
+  .lesson-end .btn{flex:1 1 100%;white-space:normal}
+}
+.lesson h1{font-size:clamp(24px,5vw,32px);margin:4px 0 0;line-height:1.3}
+.lesson .en{color:var(--muted);margin-bottom:6px}
+.summary{background:var(--accent-soft);border-radius:12px;padding:10px 14px;margin:12px 0 4px}
+.sec{margin-top:22px}
+.sec h3{font-size:18px;margin:0 0 8px;padding-left:10px;border-left:4px solid var(--accent);line-height:1.35}
+.sec p{margin:6px 0}
+.sec ul{margin:6px 0;padding-left:22px}
+.sec li{margin:3px 0}
+.pattern{display:grid;gap:8px}
+.pattern .f{font-family:ui-monospace,Consolas,"Cascadia Mono",monospace;font-weight:600;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:15px}
+.pattern .n{font-size:14.5px;color:var(--muted);margin:4px 2px 0}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:10px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--bg);font-weight:600;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+.exs{display:grid;gap:8px}
+.ex{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;background:var(--bg);border-radius:10px}
+.ex .t{flex:1;min-width:0}
+.ex .en{font-size:16.5px;color:var(--ink);margin:0}
+.ex .en b,.qtext b{color:var(--accent)}
+.ex .zh{font-size:14.5px;color:var(--muted)}
+.ex .nt{font-size:13.5px;color:var(--muted);font-style:italic}
+.speak{border:1px solid var(--line);background:var(--accent-soft);color:var(--accent);border-radius:999px;min-height:32px;min-width:38px;padding:2px 9px;font-size:14px;flex:none}
+.mistakes{display:grid;gap:10px}
+.mk{border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.mk .w{color:var(--bad)}
+.mk .w::before{content:"✗ ";font-weight:700}
+.mk .r{color:var(--ok)}
+.mk .r::before{content:"✓ ";font-weight:700}
+.mk .y{font-size:14.5px;color:var(--muted);margin-top:3px}
+.tip{background:var(--star-soft);border:1px solid var(--star);border-radius:12px;padding:10px 14px}
+.tip h3{border:0;padding:0;color:var(--star)}
+.lesson-end{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px;padding-top:16px;border-top:1px solid var(--line)}
+.lesson-end .btn{min-height:46px}
+/* practice */
+.pbar{display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.pbar .bar{flex:1;min-width:120px}
+.qcard{padding:18px 20px}
+.qmeta{font-size:13px;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.qtext{font-size:clamp(18px,3.6vw,21px);margin:10px 0 16px;line-height:1.7}
+.blank{display:inline-block;min-width:80px;border-bottom:2px solid var(--ink);text-align:center;padding:0 4px;margin:0 2px}
+.blank.filled{color:var(--ok);border-color:var(--ok);font-weight:600}
+.seg{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+.seg sub{font-size:11px;font-weight:700;color:var(--accent);margin-left:1px}
+.seg.hit{background:var(--bad-soft);color:var(--bad);border-radius:4px}
+.opts{display:grid;gap:8px}
+.opt{display:flex;align-items:center;gap:10px;text-align:left;border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:10px 14px;min-height:50px;font-size:16.5px}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt .k{flex:none;width:28px;height:28px;border-radius:50%;border:1px solid var(--line);display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:var(--muted)}
+.opt:disabled{cursor:default}
+.opt.right{border-color:var(--ok);background:var(--ok-soft)}
+.opt.right .k{background:var(--ok);border-color:var(--ok);color:#fff}
+.opt.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.opt.wrong .k{background:var(--bad);border-color:var(--bad);color:#fff}
+.feedback{margin-top:14px;border-radius:12px;padding:12px 14px;border:1px solid var(--line)}
+.feedback.ok{background:var(--ok-soft);border-color:var(--ok)}
+.feedback.no{background:var(--bad-soft);border-color:var(--bad)}
+.feedback .verdict{font-weight:700;font-size:17px}
+.feedback .full{margin:6px 0;display:flex;gap:8px;align-items:flex-start}
+.feedback .full .s{flex:1}
+.feedback .exp{margin-top:6px}
+.pnav{display:flex;gap:10px;margin-top:14px;align-items:center;flex-wrap:wrap}
+.pnav .btn{min-height:46px;padding:8px 18px}
+.kbd{font-size:12px;color:var(--muted);margin-top:10px}
+kbd{font:12px ui-monospace,Consolas,monospace;border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:0 5px}
+.result{padding:20px;text-align:center}
+.result .score{font-size:46px;font-weight:800;line-height:1.1;margin:6px 0}
+.wlist{display:grid;gap:8px;text-align:left;margin-top:14px}
+.witem{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--panel)}
+.witem .u{font-size:12.5px;color:var(--muted)}
+/* mix setup */
+.setup{padding:16px 18px;display:grid;gap:14px}
+.uchecks{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:4px 12px}
+.uchecks label{display:flex;gap:8px;align-items:center;padding:4px 2px;font-size:15px}
+.uchecks input{width:18px;height:18px;flex:none}
+.uchecks h4{grid-column:1/-1;margin:10px 0 0;font-size:14px;color:var(--muted)}
+select{border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:7px 10px;min-height:40px}
+.toggle{display:inline-flex;align-items:center;gap:6px;font-size:14.5px;user-select:none}
+.toggle input{width:18px;height:18px}
+.empty{padding:30px 10px;text-align:center;color:var(--muted)}
+/* dialogs */
+dialog{border:1px solid var(--line);border-radius:16px;background:var(--panel);color:var(--ink);padding:0;width:min(640px,94vw);max-height:90vh}
+dialog::backdrop{background:rgba(0,0,0,.4)}
+.dlg-h{display:flex;align-items:center;gap:8px;padding:14px 18px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--panel);z-index:1}
+.dlg-h h2{font-size:18px;margin:0;flex:1}
+.dlg-b{padding:14px 18px 18px;display:grid;gap:14px}
+.field{display:grid;gap:5px}
+.field>span{font-size:13px;color:var(--muted)}
+.field select,.field input[type=range]{width:100%}
+.diag{font-size:13.5px;background:var(--bg);border-radius:10px;padding:10px 12px;line-height:1.6}
+.diag .ok{color:var(--ok)}.diag .bad{color:var(--bad)}
+.vlist{display:grid;gap:4px;max-height:220px;overflow:auto;font-size:13.5px}
+.vrow{display:flex;gap:8px;align-items:center;padding:4px 6px;border-radius:8px}
+.vrow:nth-child(odd){background:var(--bg)}
+.vrow .vn{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.vrow .res{width:22px;text-align:center}
+.log{font:12px/1.5 ui-monospace,Consolas,monospace;background:var(--bg);border-radius:10px;padding:8px 10px;max-height:140px;overflow:auto;white-space:pre-wrap;margin:0}
+.tips{font-size:13.5px;color:var(--muted);margin:0;padding-left:18px}
+.tips li{margin:3px 0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.toast{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);max-width:min(560px,92vw);background:var(--ink);color:var(--bg);border-radius:10px;padding:7px 14px;font-size:13.5px;box-shadow:var(--shadow);z-index:50;opacity:0;pointer-events:none;transition:opacity .2s}
+.toast.show{opacity:.94}
+.toast.err{background:var(--bad);color:#fff}
+.banner{background:var(--star-soft);border:1px solid var(--star);border-radius:10px;padding:8px 12px;font-size:14px;margin-bottom:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1><a href="#/">英文文法練習本</a></h1>
+    <button class="btn" id="open-records" type="button">📊 紀錄</button>
+    <button class="btn" id="open-voice" type="button">🔊 語音設定</button>
+  </header>
+  <div id="banner"></div>
+  <main id="view"></main>
+</div>
+<div class="toast" id="tts-status" role="status" aria-live="polite"></div>
+
+<dialog id="voice-dialog" aria-labelledby="voice-title">
+  <div class="dlg-h"><h2 id="voice-title">語音設定與排錯</h2><button class="btn" type="button" data-close>關閉</button></div>
+  <div class="dlg-b">
+    <div class="diag" id="voice-diag">偵測中…</div>
+    <div class="row">
+      <button class="btn primary" type="button" id="test-word">▶ 測試單字</button>
+      <button class="btn" type="button" id="test-sentence">▶ 測試句子</button>
+      <button class="btn" type="button" id="reload-voices">↻ 重新偵測語音</button>
+    </div>
+    <label class="field"><span>口音</span>
+      <select id="pref-accent">
+        <option value="en-US">美式英文 en-US</option>
+        <option value="en-GB">英式英文 en-GB</option>
+        <option value="any">不限英文口音</option>
+      </select>
+    </label>
+    <label class="field"><span>指定語音（無法發音時會自動改用下一個可用語音）</span>
+      <select id="pref-voice"></select>
+    </label>
+    <label class="field"><span>語速 <b id="rate-label"></b></span>
+      <input type="range" id="pref-rate" min="0.5" max="1.3" step="0.05">
+    </label>
+    <label class="field"><span>練習作答後</span>
+      <select id="pref-auto">
+        <option value="off">不自動朗讀</option>
+        <option value="answer">自動朗讀正確句子</option>
+      </select>
+    </label>
+    <label class="toggle"><input type="checkbox" id="pref-online"> 裝置沒有可用英文語音時，單字改用線上真人錄音（需要網路，向 Wikimedia Commons 查詢；句子沒有線上備援）</label>
+    <label class="toggle"><input type="checkbox" id="pref-warm"> 藍牙耳機開頭被吃掉時開啟：發音前先喚醒音訊</label>
+    <div class="field"><span>逐一測試本機所有英文語音（✓ 可用、✗ 失敗，結果只在這次開啟有效）</span>
+      <div class="row"><button class="btn" type="button" id="test-all">逐一測試</button><button class="btn" type="button" id="reset-voice">重設語音設定</button></div>
+      <div class="vlist" id="voice-list"></div>
+    </div>
+    <details>
+      <summary>沒有聲音？排錯步驟</summary>
+      <ul class="tips">
+        <li>先按「測試句子」。手機請確認不是靜音模式、媒體音量有打開，藍牙耳機有連上。</li>
+        <li>「英文語音 0 種」：裝置沒有安裝英文語音。Windows：設定 → 時間與語言 → 語音 → 新增語音（English (United States)）。Android：設定 → 系統 → 語言 → 文字轉語音輸出 → 選 Google 語音服務並下載英文。iPhone/iPad：設定 → 輔助使用 → 朗讀內容 → 聲音 → 英文。裝好後重開瀏覽器。</li>
+        <li>有語音但唸成中文腔：在「指定語音」選一個名稱含 English、US、UK 的語音。</li>
+        <li>某個語音偶爾沒聲音：多半是線上語音（例如 Google US English）網路不穩，換成「本機」語音即可；這頁也會自動改用下一個語音。</li>
+        <li>第一次發音沒聲音：部分瀏覽器規定要先點一下頁面才能播放，點任一個 🔊 按鈕即可。</li>
+        <li>LINE、Facebook 等 App 內建瀏覽器常常不支援語音，請改用 Chrome、Safari 或 Edge 開啟。</li>
+      </ul>
+    </details>
+    <div class="field"><span>最近的語音紀錄（回報問題時可截圖）</span><pre class="log" id="voice-log"></pre></div>
+  </div>
+</dialog>
+
+<dialog id="records-dialog" aria-labelledby="records-title">
+  <div class="dlg-h"><h2 id="records-title">學習紀錄</h2><button class="btn" type="button" data-close>關閉</button></div>
+  <div class="dlg-b">
+    <p style="margin:0;font-size:14px;color:var(--muted)">作答紀錄、錯題本與「需要加強」標記只存在這個瀏覽器（localStorage）。換電腦、換手機或清除瀏覽資料前，先匯出備份，再到另一台裝置匯入。</p>
+    <div class="row">
+      <button class="btn" type="button" id="export">⬇ 匯出紀錄</button>
+      <label class="btn" for="import-file">⬆ 匯入紀錄</label>
+      <input type="file" id="import-file" accept=".json,application/json" class="sr">
+      <button class="btn danger" type="button" id="clear-all">清除全部紀錄</button>
+    </div>
+    <div class="field"><span>各單元狀況（答錯次數多的排前面）</span><div id="rec-units" class="small"></div></div>
+    <div class="small" id="records-status"></div>
+  </div>
+</dialog>
+
+<script src="data/index.js?v=1"></script>
+<script>
+'use strict';
+const DATA_VER = '1';   // 修改 data/units/*.js 後把這個數字加 1，避免瀏覽器用舊快取
+const INDEX = window.GRAMMAR_INDEX || {categories: [], units: []};
+window.GRAMMAR_UNITS = window.GRAMMAR_UNITS || {};
+const META = new Map(INDEX.units.map((u, i) => [u.id, Object.assign({order: i}, u)]));
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const LEVEL_NAME = {1: '基礎', 2: '高中', 3: '進階'};
+
+/* ---------- storage ---------- */
+const PREFIX = 'grammar.';
+let storageOK = true;
+const memStore = {};
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(PREFIX + k); return v == null ? d : JSON.parse(v); } catch (e) { storageOK = false; return k in memStore ? memStore[k] : d; } },
+  set(k, v) { memStore[k] = v; try { localStorage.setItem(PREFIX + k, JSON.stringify(v)); } catch (e) { storageOK = false; } }
+};
+let qstats = store.get('qstats', {});      // qid -> {c: 答對次數, w: 答錯次數, last: 1|0, t}
+let ustate = store.get('units', {});       // uid -> {read: ts, star: true}
+let homePrefs = Object.assign({level: 0, starOnly: false}, store.get('home', {}));
+if (!qstats || typeof qstats !== 'object') qstats = {};
+if (!ustate || typeof ustate !== 'object') ustate = {};
+const saveQ = () => store.set('qstats', qstats);
+const saveU = () => store.set('units', ustate);
+const unitOfQ = qid => String(qid).replace(/-\d+$/, '');
+function record(qid, ok) {
+  const s = qstats[qid] || {c: 0, w: 0};
+  if (ok) s.c++; else s.w++;
+  s.last = ok ? 1 : 0; s.t = Date.now();
+  qstats[qid] = s; saveQ();
+}
+const wrongIds = () => Object.keys(qstats).filter(id => qstats[id].last === 0 && META.has(unitOfQ(id)));
+
+/* ---------- loading unit files (script tags work from file:// and GitHub Pages) ---------- */
+const loading = new Map();
+function loadUnit(id) {
+  if (window.GRAMMAR_UNITS[id]) return Promise.resolve(window.GRAMMAR_UNITS[id]);
+  if (loading.has(id)) return loading.get(id);
+  const p = new Promise((res, rej) => {
+    const s = document.createElement('script');
+    s.src = `data/units/${encodeURIComponent(id)}.js?v=${DATA_VER}`;
+    s.onload = () => window.GRAMMAR_UNITS[id] ? res(window.GRAMMAR_UNITS[id]) : rej(new Error('檔案內容不正確：' + id));
+    s.onerror = () => { loading.delete(id); rej(new Error('讀不到 data/units/' + id + '.js')); };
+    document.head.appendChild(s);
+  });
+  loading.set(id, p);
+  return p;
+}
+const loadMany = ids => Promise.all(ids.map(id => loadUnit(id).catch(() => null)));
+let allLoaded = false;
+const loadAll = () => loadMany(INDEX.units.map(u => u.id)).then(r => { allLoaded = true; return r; });
+
+/* ---------- text helpers ---------- */
+function inline(s) { return esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>'); }
+function plain(s) { return String(s || '').replace(/\*\*/g, '').replace(/\[|\]/g, ''); }
+function blockText(body) {
+  const lines = String(body || '').split('\n');
+  let html = '', list = [];
+  const flush = () => { if (list.length) { html += '<ul>' + list.map(l => `<li>${inline(l)}</li>`).join('') + '</ul>'; list = []; } };
+  for (const raw of lines) {
+    const l = raw.trim();
+    if (/^[-•]\s+/.test(l)) { list.push(l.replace(/^[-•]\s+/, '')); continue; }
+    flush();
+    if (l) html += `<p>${inline(l)}</p>`;
+  }
+  flush();
+  return html;
+}
+const sayBtn = (text, label) => `<button type="button" class="speak" data-say="${esc(plain(text))}" aria-label="${label || '朗讀'}">🔊</button>`;
+
+/* ---------- unit progress ---------- */
+function unitProgress(uid) {
+  const u = window.GRAMMAR_UNITS[uid];
+  const total = u ? u.questions.length : null;
+  let done = 0, mastered = 0, wrong = 0, wrongTimes = 0;
+  const prefix = uid + '-';
+  for (const [id, s] of Object.entries(qstats)) {
+    if (!id.startsWith(prefix) || unitOfQ(id) !== uid) continue;
+    done++; if (s.last === 1) mastered++; else wrong++;
+    wrongTimes += s.w || 0;
+  }
+  return {total, done, mastered, wrong, wrongTimes};
+}
+
+/* ---------- router ---------- */
+let P = null;          // current practice session
+function route() {
+  TTS.stop();
+  const h = location.hash.replace(/^#\/?/, '');
+  const [a, b] = h.split('/').map(x => { try { return decodeURIComponent(x || ''); } catch (e) { return ''; } });
+  if (a === 'unit' && META.has(b)) return viewUnit(b);
+  if (a === 'practice' && META.has(b)) return startUnitPractice(b);
+  if (a === 'mix') return viewMix();
+  if (a === 'review') return viewReview();
+  if (a === 'session' && P) return renderPractice();
+  return viewHome();
+}
+window.addEventListener('hashchange', route);
+const go = h => { if (location.hash === h) route(); else location.hash = h; };
+const view = () => $('view');
+
+/* ---------- home ---------- */
+function viewHome() {
+  document.title = '英文文法練習本';
+  const units = INDEX.units;
+  const totalQ = allLoaded ? units.reduce((n, u) => n + ((window.GRAMMAR_UNITS[u.id] || {questions: []}).questions.length), 0) : null;
+  const done = Object.keys(qstats).filter(id => META.has(unitOfQ(id))).length;
+  const mastered = Object.keys(qstats).filter(id => META.has(unitOfQ(id)) && qstats[id].last === 1).length;
+  const read = units.filter(u => ustate[u.id] && ustate[u.id].read).length;
+  const wrong = wrongIds().length;
+  const q = (homePrefs.q || '').trim().toLowerCase();
+  let html = `
+  <div class="stats">
+    <div class="panel stat"><b>${read}<small class="muted" style="font-size:14px"> / ${units.length}</small></b><span>讀過的單元</span></div>
+    <div class="panel stat"><b>${done}${totalQ ? `<small class="muted" style="font-size:14px"> / ${totalQ}</small>` : ''}</b><span>做過的題目</span></div>
+    <div class="panel stat"><b>${done ? Math.round(mastered / done * 100) + '%' : '—'}</b><span>最近一次答對的比例</span></div>
+    <div class="panel stat"><b style="color:${wrong ? 'var(--bad)' : 'inherit'}">${wrong}</b><span>錯題本</span></div>
+  </div>
+  <div class="actions">
+    <a class="btn primary" href="#/mix">🎯 綜合練習</a>
+    <a class="btn" href="#/review">📕 錯題本複習（${wrong}）</a>
+  </div>
+  <div class="panel filters row">
+    <span class="small muted">程度</span>
+    ${[0,1,2,3].map(n => `<button type="button" class="chip" data-hl="${n}" aria-pressed="${homePrefs.level === n}">${n ? LEVEL_NAME[n] : '全部'}</button>`).join('')}
+    <button type="button" class="chip star" data-hstar aria-pressed="${!!homePrefs.starOnly}">★ 需要加強</button>
+    <input class="search" id="home-search" type="search" placeholder="搜尋單元，例如 完成式、which、假設" value="${esc(homePrefs.q || '')}">
+  </div>`;
+  let shown = 0;
+  for (const c of INDEX.categories) {
+    const list = units.filter(u => u.category === c.id && (!homePrefs.level || u.level === homePrefs.level) && (!homePrefs.starOnly || (ustate[u.id] && ustate[u.id].star)) &&
+      (!q || (u.title + ' ' + u.en + ' ' + (((window.GRAMMAR_UNITS[u.id] || {}).summary) || '')).toLowerCase().includes(q)));
+    if (!list.length) continue;
+    shown += list.length;
+    html += `<h2 class="cat">${esc(c.title)}</h2><div class="units">` + list.map(u => {
+      const pr = unitProgress(u.id);
+      const st = ustate[u.id] || {};
+      const pct = pr.total ? Math.round(pr.mastered / pr.total * 100) : 0;
+      return `<a class="ucard" href="#/unit/${encodeURIComponent(u.id)}">
+        <div class="row" style="gap:6px;align-items:flex-start"><span class="t grow">${esc(u.title)}</span>${st.star ? '<span class="star-on" title="需要加強">★</span>' : ''}</div>
+        <div class="e">${esc(u.en)}</div>
+        <div class="m"><span class="lv lv${u.level}">${LEVEL_NAME[u.level]}</span>${st.read ? '<span>已讀</span>' : '<span>未讀</span>'}<span class="grow"></span><span>${pr.total ? `答對 ${pr.mastered}/${pr.total}` : (pr.done ? `做過 ${pr.done} 題` : '')}${pr.wrong ? `　<span style="color:var(--bad)">錯 ${pr.wrong}</span>` : ''}</span></div>
+        <div class="bar"><i style="width:${pct}%"></i></div>
+      </a>`;
+    }).join('') + '</div>';
+  }
+  if (!shown) html += '<div class="empty">沒有符合的單元。</div>';
+  view().innerHTML = html;
+  view().querySelectorAll('[data-hl]').forEach(b => b.addEventListener('click', () => { homePrefs.level = Number(b.dataset.hl); store.set('home', homePrefs); viewHome(); }));
+  view().querySelector('[data-hstar]').addEventListener('click', () => { homePrefs.starOnly = !homePrefs.starOnly; store.set('home', homePrefs); viewHome(); });
+  const s = $('home-search');
+  let t = 0;
+  s.addEventListener('input', () => { clearTimeout(t); t = setTimeout(() => { homePrefs.q = s.value; store.set('home', homePrefs); viewHome(); const n = $('home-search'); n.focus(); n.setSelectionRange(n.value.length, n.value.length); }, 250); });
+  if (!allLoaded) loadAll().then(() => { if (!location.hash.replace(/^#\/?/, '')) viewHome(); });
+}
+
+/* ---------- lesson ---------- */
+function renderSection(s) {
+  const title = s.title ? `<h3>${inline(s.title)}</h3>` : '';
+  switch (s.type) {
+    case 'text': return `<section class="sec">${title}${blockText(s.body)}</section>`;
+    case 'tip': return `<section class="sec tip"><h3>💡 ${inline(s.title || '考試技巧')}</h3>${blockText(s.body)}</section>`;
+    case 'pattern': return `<section class="sec">${title}<div class="pattern">${(s.items || []).map(it => `<div><div class="f">${inline(it.form)}</div>${it.note ? `<div class="n">${inline(it.note)}</div>` : ''}</div>`).join('')}</div></section>`;
+    case 'table': return `<section class="sec">${title}<div class="tbl"><table><thead><tr>${(s.columns || []).map(c => `<th>${inline(c)}</th>`).join('')}</tr></thead><tbody>${(s.rows || []).map(r => `<tr>${r.map(c => `<td>${inline(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div></section>`;
+    case 'examples': return `<section class="sec">${title || '<h3>例句</h3>'}<div class="exs">${(s.items || []).map(it => `<div class="ex">${sayBtn(it.en, '朗讀例句')}<div class="t"><p class="en">${inline(it.en)}</p><div class="zh">${esc(it.zh)}</div>${it.note ? `<div class="nt">${inline(it.note)}</div>` : ''}</div></div>`).join('')}</div></section>`;
+    case 'mistakes': return `<section class="sec">${title || '<h3>常見錯誤</h3>'}<div class="mistakes">${(s.items || []).map(it => `<div class="mk"><div class="w">${inline(it.wrong)}</div><div class="r">${inline(it.right)} ${sayBtn(it.right, '朗讀正確句')}</div><div class="y">${inline(it.why)}</div></div>`).join('')}</div></section>`;
+    default: return '';
+  }
+}
+async function viewUnit(id) {
+  const meta = META.get(id);
+  view().innerHTML = '<div class="empty">載入中…</div>';
+  let u;
+  try { u = await loadUnit(id); } catch (e) { view().innerHTML = `<div class="empty">${esc(e.message)}</div>`; return; }
+  document.title = meta.title + '｜英文文法練習本';
+  ustate[id] = Object.assign({}, ustate[id], {read: Date.now()}); saveU();
+  const pr = unitProgress(id);
+  const i = meta.order, prev = INDEX.units[i - 1], next = INDEX.units[i + 1];
+  const star = !!(ustate[id] && ustate[id].star);
+  view().innerHTML = `
+  <div class="crumb"><a href="#/">← 所有單元</a></div>
+  <article class="panel lesson">
+    <div class="row"><span class="lv lv${meta.level}">${LEVEL_NAME[meta.level]}</span><span class="small muted">${esc((INDEX.categories.find(c => c.id === meta.category) || {}).title || '')}</span><span class="grow"></span>
+      <button type="button" class="chip star" id="star" aria-pressed="${star}">${star ? '★ 需要加強' : '☆ 標記需要加強'}</button></div>
+    <h1>${esc(u.title)}</h1>
+    <div class="en">${esc(meta.en)}</div>
+    <div class="summary">${inline(u.summary)}</div>
+    ${(u.sections || []).map(renderSection).join('')}
+    <div class="lesson-end">
+      <a class="btn primary" href="#/practice/${encodeURIComponent(id)}">✏️ 開始練習（${u.questions.length} 題${pr.done ? `，答對 ${pr.mastered}` : ''}）</a>
+      ${pr.wrong ? `<button type="button" class="btn" id="practice-wrong">只練這單元的錯題（${pr.wrong}）</button>` : ''}
+      <span class="grow"></span>
+      ${prev ? `<a class="btn" href="#/unit/${encodeURIComponent(prev.id)}">← ${esc(prev.title)}</a>` : ''}
+      ${next ? `<a class="btn" href="#/unit/${encodeURIComponent(next.id)}">${esc(next.title)} →</a>` : ''}
+    </div>
+  </article>`;
+  window.scrollTo(0, 0);
+  $('star').addEventListener('click', () => {
+    const s = Object.assign({}, ustate[id]); s.star = !s.star; ustate[id] = s; saveU();
+    $('star').setAttribute('aria-pressed', String(s.star)); $('star').textContent = s.star ? '★ 需要加強' : '☆ 標記需要加強';
+  });
+  const pw = $('practice-wrong');
+  if (pw) pw.addEventListener('click', () => {
+    const items = u.questions.filter(q => qstats[q.id] && qstats[q.id].last === 0).map(q => ({uid: id, q}));
+    beginSession(items, `${u.title}・錯題`, '#/unit/' + encodeURIComponent(id));
+  });
+}
+
+/* ---------- practice ---------- */
+function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+async function startUnitPractice(id) {
+  view().innerHTML = '<div class="empty">載入中…</div>';
+  let u;
+  try { u = await loadUnit(id); } catch (e) { view().innerHTML = `<div class="empty">${esc(e.message)}</div>`; return; }
+  beginSession(u.questions.map(q => ({uid: id, q})), u.title, '#/unit/' + encodeURIComponent(id), true);
+}
+function beginSession(items, title, back, replace) {
+  if (!items.length) { toast('沒有題目可以練習。'); return; }
+  P = {items: items.map(it => prepare(it)), i: 0, results: [], title, back};
+  if (replace) { try { history.replaceState(null, '', '#/session'); } catch (e) {} renderPractice(); }
+  else go('#/session');
+}
+function prepare(it) {
+  const q = it.q;
+  const order = q.options ? q.options.map((_, k) => k) : [];
+  const fixed = q.type === 'choice' && q.options.some(o => /\b(both|all of the above|none of the above|neither)\b/i.test(o));
+  if (q.type === 'choice' && !fixed) shuffle(order);
+  return {uid: it.uid, q, order, chosen: null};
+}
+function correctSentence(q) {
+  if (q.type === 'error') { let k = 0; return q.q.replace(/\[([^\[\]]+)\]/g, (m, t) => (k++ === q.answer ? q.fix : t)); }
+  const ans = q.options[q.answer];
+  if (q.q.includes('___')) return q.q.replace(/_{2,}/, ans);
+  return /^[A-Z].*[.?!]$/.test(ans.trim()) ? ans : '';
+}
+function renderPractice() {
+  if (!P) return viewHome();
+  if (P.i >= P.items.length) return renderResult();
+  const it = P.items[P.i], q = it.q, meta = META.get(it.uid);
+  const answered = it.chosen !== null;
+  const n = P.items.length;
+  const okCount = P.results.filter(Boolean).length;
+  let qtext, opts;
+  if (q.type === 'error') {
+    let k = 0;
+    qtext = esc(q.q).replace(/\[([^\[\]]+)\]/g, (m, t) => { const L = 'ABCD'[k]; const cls = answered && k === q.answer ? ' hit' : ''; k++; return `<span class="seg${cls}">${t}<sub>${L}</sub></span>`; });
+    const segs = [...q.q.matchAll(/\[([^\[\]]+)\]/g)].map(m => m[1]);
+    opts = segs.map((s, k) => ({k, label: 'ABCD'[k], text: s}));
+  } else {
+    qtext = esc(q.q).replace(/_{2,}/, answered ? `<span class="blank filled">${esc(q.options[q.answer])}</span>` : '<span class="blank">&nbsp;</span>');
+    opts = it.order.map((k, pos) => ({k, label: 'ABCD'[pos], text: q.options[k]}));
+  }
+  const ok = answered && it.chosen === q.answer;
+  const full = answered ? correctSentence(q) : '';
+  view().innerHTML = `
+  <div class="pbar"><a href="${esc(P.back)}" class="btn">✕ 離開</a><b class="small">${esc(P.title)}</b><div class="bar"><i style="width:${Math.round(P.i / n * 100)}%"></i></div><span class="small muted">${P.i + 1} / ${n}　答對 ${okCount}</span></div>
+  <div class="panel qcard">
+    <div class="qmeta"><span class="lv lv${meta.level}">${LEVEL_NAME[meta.level]}</span><a href="#/unit/${encodeURIComponent(it.uid)}">${esc(meta.title)}</a><span>・${q.type === 'error' ? '找出錯誤的部分' : '選出正確答案'}</span>${qstats[q.id] && qstats[q.id].last === 0 ? '<span style="color:var(--bad)">・上次答錯</span>' : ''}</div>
+    <div class="qtext">${qtext}</div>
+    <div class="opts">${opts.map(o => {
+      let cls = '';
+      if (answered && o.k === q.answer) cls = ' right';
+      else if (answered && o.k === it.chosen) cls = ' wrong';
+      return `<button type="button" class="opt${cls}" data-k="${o.k}" ${answered ? 'disabled' : ''}><span class="k">${o.label}</span><span>${esc(o.text)}</span></button>`;
+    }).join('')}</div>
+    ${answered ? `<div class="feedback ${ok ? 'ok' : 'no'}">
+      <div class="verdict">${ok ? '✓ 答對了' : '✗ 答錯了'}${q.type === 'error' ? `　<span style="font-weight:400">應改為：<b>${esc(q.fix)}</b></span>` : ''}</div>
+      ${full ? `<div class="full">${sayBtn(full, '朗讀正確句子')}<div class="s"><div>${esc(full)}</div>${q.zh ? `<div class="small muted">${esc(q.zh)}</div>` : ''}</div></div>` : (q.zh ? `<div class="small muted">${esc(q.zh)}</div>` : '')}
+      <div class="exp">${blockText(q.explain)}</div>
+    </div>` : ''}
+    <div class="pnav">
+      <span class="grow"></span>
+      ${answered ? `<button type="button" class="btn primary" id="next">${P.i + 1 >= n ? '看結果 →' : '下一題 →'}</button>` : ''}
+    </div>
+    <div class="kbd">快捷鍵：<kbd>1</kbd>–<kbd>4</kbd> 或 <kbd>A</kbd>–<kbd>D</kbd> 作答　<kbd>Enter</kbd> 下一題　<kbd>S</kbd> 朗讀正確句子</div>
+  </div>`;
+  view().querySelectorAll('.opt').forEach(b => b.addEventListener('click', () => answer(Number(b.dataset.k))));
+  const nx = $('next'); if (nx) { nx.addEventListener('click', nextQ); nx.focus({preventScroll: true}); }
+  if (answered && full && prefs.auto === 'answer' && P.justAnswered) TTS.speak(full);
+  P.justAnswered = false;
+}
+function answer(k) {
+  const it = P.items[P.i]; if (it.chosen !== null) return;
+  it.chosen = k;
+  const ok = k === it.q.answer;
+  P.results[P.i] = ok;
+  record(it.q.id, ok);
+  P.justAnswered = true;
+  renderPractice();
+}
+function nextQ() { P.i++; renderPractice(); window.scrollTo({top: 0}); }
+function renderResult() {
+  const n = P.items.length, ok = P.results.filter(Boolean).length;
+  const wrongItems = P.items.filter((it, i) => !P.results[i]);
+  view().innerHTML = `
+  <div class="panel result">
+    <div class="muted">${esc(P.title)}</div>
+    <div class="score">${ok} / ${n}</div>
+    <div>${ok === n ? '全部答對！' : ok / n >= .8 ? '很不錯，把錯的再看一次。' : ok / n >= .5 ? '有基礎了，建議回去複習講解再練一次。' : '建議先讀完講解再練習。'}</div>
+    <div class="row" style="justify-content:center;margin-top:14px">
+      ${wrongItems.length ? '<button type="button" class="btn primary" id="redo-wrong">再練一次答錯的（' + wrongItems.length + '）</button>' : ''}
+      <button type="button" class="btn" id="redo-all">全部重做</button>
+      <a class="btn" href="${esc(P.back)}">返回</a>
+      <a class="btn" href="#/">所有單元</a>
+    </div>
+    ${wrongItems.length ? `<div class="wlist">${wrongItems.map(it => `<div class="witem"><div class="u">${esc(META.get(it.uid).title)}</div><div>${esc(correctSentence(it.q) || plain(it.q.q))}</div><div class="small muted">${q2short(it.q)}</div></div>`).join('')}</div>` : ''}
+  </div>`;
+  const rw = $('redo-wrong'); if (rw) rw.addEventListener('click', () => beginSession(wrongItems.map(it => ({uid: it.uid, q: it.q})), P.title + '・答錯的題目', P.back, true));
+  $('redo-all').addEventListener('click', () => beginSession(P.items.map(it => ({uid: it.uid, q: it.q})), P.title, P.back, true));
+}
+function q2short(q) { return q.type === 'error' ? '正確：' + esc(q.fix) : '答案：' + esc(q.options[q.answer]); }
+document.addEventListener('keydown', e => {
+  if (e.ctrlKey || e.metaKey || e.altKey || document.querySelector('dialog[open]')) return;
+  const tag = (e.target.tagName || '').toLowerCase();
+  if (tag === 'input' || tag === 'select' || tag === 'textarea') return;
+  if (!P || !location.hash.startsWith('#/session') || P.i >= P.items.length) return;
+  const it = P.items[P.i];
+  const key = e.key.toLowerCase();
+  const pos = '1234'.indexOf(key) >= 0 ? '1234'.indexOf(key) : 'abcd'.indexOf(key);
+  if (it.chosen === null && pos >= 0) {
+    const btn = view().querySelectorAll('.opt')[pos];
+    if (btn) { e.preventDefault(); btn.click(); }
+  } else if (it.chosen !== null && (key === 'enter' || key === 'arrowright' || key === ' ')) { e.preventDefault(); nextQ(); }
+  else if (key === 's' && it.chosen !== null) { const f = correctSentence(it.q); if (f) TTS.speak(f); }
+});
+
+/* ---------- mixed practice ---------- */
+function viewMix() {
+  document.title = '綜合練習｜英文文法練習本';
+  const saved = store.get('mix', {units: null, count: 20, priority: true});
+  const sel = new Set(saved.units || INDEX.units.filter(u => ustate[u.id] && ustate[u.id].read).map(u => u.id));
+  view().innerHTML = `
+  <div class="crumb"><a href="#/">← 所有單元</a></div>
+  <div class="panel setup">
+    <h2 style="margin:0;font-size:20px">🎯 綜合練習</h2>
+    <div class="row">
+      <button type="button" class="btn" data-pick="all">全選</button>
+      <button type="button" class="btn" data-pick="none">全不選</button>
+      <button type="button" class="btn" data-pick="read">已讀的單元</button>
+      <button type="button" class="btn" data-pick="star">★ 需要加強</button>
+      <button type="button" class="btn" data-pick="wrong">有錯題的單元</button>
+    </div>
+    <div class="uchecks">${INDEX.categories.map(c => `<h4>${esc(c.title)}</h4>` + INDEX.units.filter(u => u.category === c.id).map(u => `<label><input type="checkbox" value="${esc(u.id)}" ${sel.has(u.id) ? 'checked' : ''}><span>${esc(u.title)}${ustate[u.id] && ustate[u.id].star ? ' <span class="star-on">★</span>' : ''}</span></label>`).join('')).join('')}</div>
+    <div class="row">
+      <label class="field" style="min-width:140px"><span>題數</span>
+        <select id="mix-count">${[10, 20, 30, 50, 0].map(n => `<option value="${n}" ${Number(saved.count) === n ? 'selected' : ''}>${n || '全部'}</option>`).join('')}</select></label>
+      <label class="toggle" style="margin-top:18px"><input type="checkbox" id="mix-priority" ${saved.priority ? 'checked' : ''}> 優先出沒做過和答錯過的題目</label>
+    </div>
+    <div class="row"><button type="button" class="btn primary" id="mix-start" style="min-height:48px;padding:8px 24px">開始練習</button><span class="small muted" id="mix-note"></span></div>
+  </div>`;
+  const boxes = () => [...view().querySelectorAll('.uchecks input')];
+  const note = () => { const n = boxes().filter(b => b.checked).length; $('mix-note').textContent = `已選 ${n} 個單元`; };
+  note();
+  view().querySelector('.uchecks').addEventListener('change', note);
+  view().querySelectorAll('[data-pick]').forEach(b => b.addEventListener('click', () => {
+    const k = b.dataset.pick;
+    const wrongUnits = new Set(wrongIds().map(unitOfQ));
+    boxes().forEach(x => { x.checked = k === 'all' ? true : k === 'none' ? false : k === 'read' ? !!(ustate[x.value] && ustate[x.value].read) : k === 'star' ? !!(ustate[x.value] && ustate[x.value].star) : wrongUnits.has(x.value); });
+    note();
+  }));
+  $('mix-start').addEventListener('click', async () => {
+    const ids = boxes().filter(b => b.checked).map(b => b.value);
+    if (!ids.length) { $('mix-note').textContent = '請至少選一個單元。'; return; }
+    const count = Number($('mix-count').value), priority = $('mix-priority').checked;
+    store.set('mix', {units: ids, count, priority});
+    $('mix-note').textContent = '載入題目中…';
+    await loadMany(ids);
+    let pool = [];
+    for (const id of ids) { const u = window.GRAMMAR_UNITS[id]; if (u) for (const q of u.questions) pool.push({uid: id, q}); }
+    shuffle(pool);
+    if (priority) {
+      const rank = it => { const s = qstats[it.q.id]; return !s ? 1 : s.last === 0 ? 0 : 2; };
+      pool.sort((a, b) => rank(a) - rank(b));
+    }
+    if (count) pool = pool.slice(0, count);
+    beginSession(shuffle(pool), '綜合練習', '#/mix');
+  });
+}
+
+/* ---------- review (wrong book) ---------- */
+async function viewReview() {
+  document.title = '錯題本｜英文文法練習本';
+  view().innerHTML = '<div class="empty">載入中…</div>';
+  const ids = wrongIds();
+  await loadMany([...new Set(ids.map(unitOfQ))]);
+  const items = [];
+  for (const qid of ids) {
+    const u = window.GRAMMAR_UNITS[unitOfQ(qid)];
+    const q = u && u.questions.find(x => x.id === qid);
+    if (q) items.push({uid: u.id, q});
+  }
+  items.sort((a, b) => META.get(a.uid).order - META.get(b.uid).order || (qstats[b.q.id].w - qstats[a.q.id].w));
+  let html = `<div class="crumb"><a href="#/">← 所有單元</a></div>
+  <div class="panel setup">
+    <h2 style="margin:0;font-size:20px">📕 錯題本</h2>
+    <div class="small muted">最近一次答錯的題目會留在這裡；複習時答對就會自動移出。</div>
+    ${items.length ? `<div class="row"><button type="button" class="btn primary" id="review-start" style="min-height:48px;padding:8px 24px">開始複習（${items.length} 題，隨機順序）</button></div>` : '<div class="empty">錯題本是空的。</div>'}
+  </div>`;
+  let lastU = '';
+  for (const it of items) {
+    if (it.uid !== lastU) { lastU = it.uid; html += `<h2 class="cat"><a href="#/unit/${encodeURIComponent(it.uid)}">${esc(META.get(it.uid).title)}</a></h2>`; }
+    const s = qstats[it.q.id];
+    html += `<div class="witem" style="margin-bottom:8px"><div>${esc(plain(it.q.q))}</div><div class="small muted">${q2short(it.q)}　·　答錯 ${s.w} 次${s.c ? `、答對 ${s.c} 次` : ''}　<button type="button" class="btn" style="min-height:28px;padding:0 8px;font-size:12.5px" data-rm="${esc(it.q.id)}">移出</button></div></div>`;
+  }
+  view().innerHTML = html;
+  const st = $('review-start');
+  if (st) st.addEventListener('click', () => beginSession(shuffle(items.slice()), '錯題本複習', '#/review'));
+  view().querySelectorAll('[data-rm]').forEach(b => b.addEventListener('click', () => { const s = qstats[b.dataset.rm]; if (s) { s.last = 1; s.removed = 1; saveQ(); } viewReview(); }));
+}
+
+/* ---------- records dialog ---------- */
+async function renderRecords() {
+  await loadAll();
+  const rows = INDEX.units.map(u => ({u, p: unitProgress(u.id)})).filter(x => x.p.done).sort((a, b) => b.p.wrongTimes - a.p.wrongTimes);
+  $('rec-units').innerHTML = rows.length ? `<div class="tbl"><table><thead><tr><th>單元</th><th>做過</th><th>目前答對</th><th>累計答錯</th></tr></thead><tbody>${rows.map(x => `<tr><td><a href="#/unit/${encodeURIComponent(x.u.id)}" data-close-link>${esc(x.u.title)}</a></td><td>${x.p.done}/${x.p.total}</td><td>${x.p.mastered}</td><td>${x.p.wrongTimes}</td></tr>`).join('')}</tbody></table></div>` : '還沒有作答紀錄。';
+  $('rec-units').querySelectorAll('[data-close-link]').forEach(a => a.addEventListener('click', () => $('records-dialog').close()));
+}
+$('open-records').addEventListener('click', () => { $('records-status').textContent = ''; $('records-dialog').showModal(); renderRecords(); });
+$('export').addEventListener('click', () => {
+  const data = {app: 'grammar-notebook', version: 1, exported_at: new Date().toISOString(), qstats, units: ustate, voice: prefs};
+  const blob = new Blob([JSON.stringify(data, null, 1)], {type: 'application/json'});
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob);
+  const d = new Date(); a.download = `grammar-backup-${d.getFullYear()}${String(d.getMonth() + 1).padStart(2, '0')}${String(d.getDate()).padStart(2, '0')}.json`;
+  document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+  $('records-status').textContent = '已匯出。';
+});
+$('import-file').addEventListener('change', async e => {
+  const f = e.target.files[0]; e.target.value = ''; if (!f) return;
+  try {
+    const js = JSON.parse(await f.text());
+    if (!js || js.app !== 'grammar-notebook' || typeof js.qstats !== 'object') throw new Error('不是這個網站匯出的檔案');
+    let n = 0;
+    for (const [id, s] of Object.entries(js.qstats || {})) {
+      if (!s || typeof s !== 'object') continue;
+      const cur = qstats[id];
+      if (!cur || (Number(s.t) || 0) > (Number(cur.t) || 0)) { qstats[id] = {c: Math.max(Number(s.c) || 0, cur ? cur.c : 0), w: Math.max(Number(s.w) || 0, cur ? cur.w : 0), last: s.last === 0 ? 0 : 1, t: Number(s.t) || Date.now()}; n++; }
+    }
+    for (const [id, s] of Object.entries(js.units || {})) if (s && typeof s === 'object') ustate[id] = Object.assign({}, ustate[id], s);
+    saveQ(); saveU(); renderRecords(); route();
+    $('records-status').textContent = `匯入完成：更新 ${n} 題的紀錄（同一題以較新的作答為準）。`;
+  } catch (err) { $('records-status').textContent = '匯入失敗：' + err.message; }
+});
+$('clear-all').addEventListener('click', () => {
+  if (!confirm('清除全部作答紀錄、錯題本與「需要加強」標記？建議先匯出備份。')) return;
+  qstats = {}; ustate = {}; saveQ(); saveU(); renderRecords(); route();
+});
+
+/* ---------- TTS with fallbacks (same engine as the vocabulary site) ---------- */
+const voiceDefaults = {accent: 'en-US', voiceURI: '', rate: 0.9, auto: 'off', online: true, warm: false};
+let prefs = Object.assign({}, voiceDefaults, store.get('voice', {}));
+if (!['en-US', 'en-GB', 'any'].includes(prefs.accent)) prefs.accent = 'en-US';
+if (!['off', 'answer'].includes(prefs.auto)) prefs.auto = 'off';
+if (!(prefs.rate >= .5 && prefs.rate <= 1.3)) prefs.rate = .9;
+function savePrefs() { store.set('voice', prefs); }
+let toastTimer = 0;
+function toast(msg, err) {
+  const el = $('tts-status'); el.textContent = msg || ''; el.classList.toggle('err', !!err); el.classList.toggle('show', !!msg);
+  clearTimeout(toastTimer); if (msg) toastTimer = setTimeout(() => el.classList.remove('show'), err ? 8000 : 3000);
+}
+
+const TTS = {
+  synth: ('speechSynthesis' in window) ? window.speechSynthesis : null,
+  supported: ('speechSynthesis' in window) && typeof window.SpeechSynthesisUtterance === 'function',
+  voices: [], run: 0, bad: new Set(), fails: new Map(), lastGood: store.get('lastVoice', ''), logLines: [], current: null, media: null, onlineCache: new Map(),
+  log(msg) { const t = new Date(); const s = `${String(t.getHours()).padStart(2,'0')}:${String(t.getMinutes()).padStart(2,'0')}:${String(t.getSeconds()).padStart(2,'0')} ${msg}`; this.logLines.push(s); if (this.logLines.length > 40) this.logLines.shift(); const el = $('voice-log'); if (el) el.textContent = this.logLines.slice().reverse().join('\n'); },
+  status(msg, err) { toast(msg, err); const v = $('voice-diag-status'); if (v) { v.textContent = msg || ''; v.className = err ? 'bad' : ''; } },
+  norm(lang) { return String(lang || '').replace(/_/g, '-').toLowerCase(); },
+  load() { try { this.voices = this.supported ? (this.synth.getVoices() || []) : []; } catch (e) { this.voices = []; } return this.voices; },
+  english() { return this.voices.filter(v => /^en(-|$)/.test(this.norm(v.lang))); },
+  waitVoices(ms) {
+    return new Promise(res => {
+      if (!this.supported || this.load().length) return res();
+      const t0 = Date.now();
+      const iv = setInterval(() => { if (this.load().length || Date.now() - t0 > ms) { clearInterval(iv); res(); } }, 150);
+    });
+  },
+  candidates() {
+    const en = this.english();
+    const acc = prefs.accent.toLowerCase();
+    const score = v => {
+      const l = this.norm(v.lang); let s = 0;
+      if (prefs.voiceURI && v.voiceURI === prefs.voiceURI) s += 1000;
+      if (this.lastGood && v.voiceURI === this.lastGood) s += 300;
+      if (acc !== 'any' && l === acc) s += 120;
+      if (l === 'en-us' || l === 'en-gb') s += 25;
+      if (/natural|neural|enhanced|premium|google|siri/i.test(v.name)) s += 12;
+      if (v.localService) s += 8;
+      if (v.default) s += 3;
+      const f = this.fails.get(v.voiceURI) || 0;
+      if (this.bad.has(v.voiceURI) || f >= 2) s -= 2000; else s -= f * 60;
+      return s;
+    };
+    const list = en.slice().sort((a, b) => score(b) - score(a)).slice(0, 6);
+    list.push(null);
+    return list;
+  },
+  stop() {
+    this.run++;
+    try { this.synth && this.synth.cancel(); } catch (e) {}
+    if (this.media) { try { this.media.pause(); } catch (e) {} this.media = null; }
+  },
+  async warmUp() {
+    if (!prefs.warm) return;
+    const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return;
+    try {
+      const ctx = new AC(), osc = ctx.createOscillator(), g = ctx.createGain();
+      g.gain.value = 0.0008; osc.connect(g); g.connect(ctx.destination); osc.start();
+      await Promise.race([ctx.resume(), sleep(400)]); await sleep(350);
+      osc.stop(); setTimeout(() => ctx.close().catch(() => {}), 1500);
+    } catch (e) {}
+  },
+  tryOne(text, v, rate, run) {
+    return new Promise(res => {
+      let started = false, settled = false, t1 = 0, t2 = 0;
+      const t0 = Date.now();
+      const done = r => { if (settled) return; settled = true; clearTimeout(t1); clearTimeout(t2); res(run !== this.run ? 'cancelled' : r); };
+      let u;
+      try { u = new SpeechSynthesisUtterance(text); } catch (e) { return done('fail:create'); }
+      u.lang = v ? String(v.lang).replace(/_/g, '-') : (prefs.accent === 'any' ? 'en-US' : prefs.accent);
+      if (v) u.voice = v;
+      u.rate = rate; u.pitch = 1; u.volume = 1;
+      const maxDur = 4000 + text.length * 160 / rate;
+      u.onstart = () => { started = true; clearTimeout(t1); t2 = setTimeout(() => done('ok'), maxDur); };
+      u.onend = () => done(started || Date.now() - t0 > 150 ? 'ok' : 'fail:silent-end');
+      u.onerror = e => { const er = (e && e.error) || 'error'; done(er === 'interrupted' || er === 'canceled' ? (run !== this.run ? 'cancelled' : 'fail:' + er) : 'fail:' + er); };
+      const startWait = v && !v.localService ? 4500 : 2500;
+      t1 = setTimeout(() => {
+        if (started) return;
+        let speaking = false; try { speaking = this.synth.speaking; } catch (e) {}
+        if (speaking) { started = true; t2 = setTimeout(() => done('ok'), maxDur); }
+        else done('fail:timeout');
+      }, startWait);
+      this.current = u;
+      try { if (this.synth.paused) this.synth.resume(); this.synth.speak(u); } catch (e) { done('fail:speak'); }
+    });
+  },
+  async speakOnce(text, opt, run) {
+    const rate = (opt && opt.rate) || prefs.rate;
+    if (!this.supported) { this.log('此瀏覽器沒有 speechSynthesis'); return this.online(text, run, '此瀏覽器不支援語音合成'); }
+    if (!this.voices.length) await this.waitVoices(1500);
+    if (run !== this.run) return 'cancelled';
+    for (const v of this.candidates()) {
+      if (run !== this.run) return 'cancelled';
+      const name = v ? `${v.name} (${v.lang}${v.localService ? '，本機' : '，線上'})` : `瀏覽器預設語音 (${prefs.accent === 'any' ? 'en-US' : prefs.accent})`;
+      this.status('🔊 ' + name);
+      const r = await this.tryOne(text, v, rate, run);
+      if (r === 'cancelled') return r;
+      if (r === 'ok') {
+        if (v) { this.fails.delete(v.voiceURI); if (this.lastGood !== v.voiceURI) { this.lastGood = v.voiceURI; store.set('lastVoice', v.voiceURI); } }
+        return 'ok';
+      }
+      this.log(`失敗 ${r}：${name}`);
+      if (r === 'fail:not-allowed') { this.status('瀏覽器擋下自動播放：請直接點 🔊 按鈕。', true); return 'blocked'; }
+      if (v) this.fails.set(v.voiceURI, (this.fails.get(v.voiceURI) || 0) + 1);
+      try { this.synth.cancel(); } catch (e) {}
+      await sleep(120);
+    }
+    return this.online(text, run, '本機語音都無法發音');
+  },
+  async online(text, run, reason) {
+    const word = String(text).trim();
+    if (!prefs.online || !/^[A-Za-z][A-Za-z'\-]*$/.test(word)) {
+      this.status(reason + '。請開啟「🔊 語音設定」依排錯步驟檢查。', true); return 'fail';
+    }
+    this.status('改用線上真人錄音…');
+    try {
+      const key = word.toLowerCase();
+      let urls = this.onlineCache.get(key);
+      if (urls === undefined) {
+        const order = prefs.accent === 'en-GB' ? ['uk', 'us', 'au'] : ['us', 'uk', 'au'];
+        const titles = order.map(a => `File:En-${a}-${key}.ogg`);
+        const api = 'https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&prop=videoinfo&viprop=url%7Cderivatives&titles=' + encodeURIComponent(titles.join('|'));
+        const ctl = ('AbortController' in window) ? new AbortController() : null;
+        const tm = setTimeout(() => ctl && ctl.abort(), 7000);
+        const r = await fetch(api, ctl ? {signal: ctl.signal} : {});
+        clearTimeout(tm);
+        urls = [];
+        if (r.ok) {
+          const js = await r.json();
+          const pages = Object.values((js.query && js.query.pages) || {});
+          const norm = t => String(t || '').replace(/_/g, ' ').toLowerCase();
+          for (const t of titles) {
+            const pg = pages.find(p => norm(p.title) === norm(t));
+            const vi = pg && pg.videoinfo && pg.videoinfo[0];
+            if (!vi) continue;
+            const mp3 = (vi.derivatives || []).find(d => /audio\/mpeg/.test(d.type || ''));
+            if (mp3) urls.push(mp3.src);
+            if (vi.url) urls.push(vi.url);
+          }
+        }
+        this.onlineCache.set(key, urls);
+      }
+      if (run !== this.run) return 'cancelled';
+      if (!urls.length) throw new Error('線上錄音庫沒有這個字');
+      let lastErr = null;
+      for (const url of urls) {
+        if (run !== this.run) return 'cancelled';
+        try { const a = new Audio(url); this.media = a; await a.play(); this.status('🔊 線上真人錄音（Wikimedia Commons）'); this.log('使用線上錄音：' + word); return 'ok'; }
+        catch (e) { lastErr = e; }
+      }
+      throw lastErr || new Error('無法播放');
+    } catch (e) {
+      if (run !== this.run) return 'cancelled';
+      this.log('線上音檔失敗：' + (e && e.message || e));
+      this.status(reason + '，線上音檔也失敗（可能沒有網路）。請開啟「🔊 語音設定」排錯。', true);
+      return 'fail';
+    }
+  },
+  busy() { try { return !!(this.synth && (this.synth.speaking || this.synth.pending)); } catch (e) { return false; } },
+  async speak(text, opt) {
+    if (!text) return;
+    const busy = this.busy();
+    this.stop(); const run = this.run;
+    if (prefs.warm) await this.warmUp();
+    if (busy) await sleep(60);
+    if (run !== this.run) return;
+    return this.speakOnce(String(text), opt, run);
+  }
+};
+if (TTS.supported) {
+  TTS.load();
+  document.addEventListener('pointerdown', () => { try { if (!TTS.busy()) { const u = new SpeechSynthesisUtterance(' '); u.volume = 0; TTS.synth.speak(u); } } catch (e) {} }, {once: true, capture: true});
+  try { TTS.synth.addEventListener('voiceschanged', () => { TTS.load(); if ($('voice-dialog').open) renderVoiceDialog(); }); } catch (e) { TTS.synth.onvoiceschanged = () => TTS.load(); }
+}
+document.addEventListener('click', e => { const b = e.target.closest('[data-say]'); if (b) TTS.speak(b.dataset.say); });
+
+/* ---------- voice dialog ---------- */
+const testResults = new Map();
+function renderVoiceDialog() {
+  const en = TTS.english();
+  const local = en.filter(v => v.localService).length;
+  const inApp = /Line\/|FBAN|FBAV|Instagram|MicroMessenger/i.test(navigator.userAgent);
+  const last = TTS.voices.find(v => v.voiceURI === TTS.lastGood);
+  $('voice-diag').innerHTML =
+    `瀏覽器語音合成：${TTS.supported ? '<span class="ok">支援</span>' : '<span class="bad">不支援</span>'}<br>` +
+    `英文語音：${en.length ? `<span class="ok">${en.length} 種</span>（本機 ${local}／線上 ${en.length - local}）` : '<span class="bad">0 種</span>（裝置沒有英文語音，句子可能無法朗讀）'}　全部語音 ${TTS.voices.length} 種<br>` +
+    `上次成功的語音：${last ? esc(last.name + ' · ' + last.lang) : '—'}` +
+    (inApp ? '<br><span class="bad">偵測到 App 內建瀏覽器，語音常無法使用，建議改用 Chrome／Safari 開啟。</span>' : '') +
+    (storageOK ? '' : '<br><span class="bad">瀏覽器不允許 localStorage（可能是無痕模式），紀錄關閉頁面後會消失。</span>') +
+    `<br>狀態：<span id="voice-diag-status"></span>`;
+  const sel = $('pref-voice');
+  sel.innerHTML = '<option value="">自動選擇（推薦）</option>' + en.map(v => `<option value="${esc(v.voiceURI)}">${esc(v.name)} · ${esc(v.lang)} · ${v.localService ? '本機' : '線上'}</option>`).join('');
+  if (prefs.voiceURI && !en.some(v => v.voiceURI === prefs.voiceURI)) sel.insertAdjacentHTML('beforeend', `<option value="${esc(prefs.voiceURI)}">（這台裝置沒有，自動備援）${esc(prefs.voiceURI)}</option>`);
+  sel.value = prefs.voiceURI;
+  $('pref-accent').value = prefs.accent;
+  $('pref-rate').value = prefs.rate; $('rate-label').textContent = Number(prefs.rate).toFixed(2) + '×';
+  $('pref-auto').value = prefs.auto;
+  $('pref-online').checked = !!prefs.online;
+  $('pref-warm').checked = !!prefs.warm;
+  $('voice-list').innerHTML = en.length ? en.map((v, i) => {
+    const r = testResults.get(v.voiceURI);
+    return `<div class="vrow"><span class="res">${r === undefined ? '' : r ? '<span style="color:var(--ok)">✓</span>' : '<span style="color:var(--bad)">✗</span>'}</span><span class="vn" title="${esc(v.name)}">${esc(v.name)} · ${esc(v.lang)} · ${v.localService ? '本機' : '線上'}</span><button type="button" class="speak" data-vi="${i}">▶</button></div>`;
+  }).join('') : '<div class="vrow">沒有偵測到英文語音。</div>';
+  $('voice-log').textContent = TTS.logLines.slice().reverse().join('\n') || '（尚無紀錄）';
+}
+$('open-voice').addEventListener('click', async () => { $('voice-dialog').showModal(); renderVoiceDialog(); await TTS.waitVoices(1500); renderVoiceDialog(); });
+$('pref-accent').addEventListener('change', e => { prefs.accent = e.target.value; savePrefs(); });
+$('pref-voice').addEventListener('change', e => { prefs.voiceURI = e.target.value; TTS.bad.delete(prefs.voiceURI); savePrefs(); TTS.speak('Hello. This is the voice you selected.'); });
+$('pref-rate').addEventListener('input', e => { $('rate-label').textContent = Number(e.target.value).toFixed(2) + '×'; });
+$('pref-rate').addEventListener('change', e => { prefs.rate = Number(e.target.value); savePrefs(); });
+$('pref-auto').addEventListener('change', e => { prefs.auto = e.target.value; savePrefs(); });
+$('pref-online').addEventListener('change', e => { prefs.online = e.target.checked; savePrefs(); });
+$('pref-warm').addEventListener('change', e => { prefs.warm = e.target.checked; savePrefs(); });
+$('test-word').addEventListener('click', () => TTS.speak('grammar'));
+$('test-sentence').addEventListener('click', () => TTS.speak('If I had studied harder, I would have passed the exam.'));
+$('reload-voices').addEventListener('click', async () => { TTS.bad.clear(); TTS.fails.clear(); testResults.clear(); TTS.load(); await TTS.waitVoices(2000); TTS.log(`重新偵測：共 ${TTS.voices.length} 種語音，英文 ${TTS.english().length} 種`); renderVoiceDialog(); });
+$('reset-voice').addEventListener('click', () => { prefs = Object.assign({}, voiceDefaults); savePrefs(); TTS.bad.clear(); TTS.fails.clear(); TTS.lastGood = ''; store.set('lastVoice', ''); renderVoiceDialog(); });
+$('voice-list').addEventListener('click', async e => {
+  const b = e.target.closest('[data-vi]'); if (!b) return;
+  e.stopPropagation();
+  const v = TTS.english()[Number(b.dataset.vi)]; if (!v) return;
+  TTS.stop(); const run = TTS.run;
+  const r = await TTS.tryOne('Hello, how are you?', v, prefs.rate, run);
+  if (r !== 'cancelled') { testResults.set(v.voiceURI, r === 'ok'); TTS.log(`測試 ${v.name}：${r}`); renderVoiceDialog(); }
+});
+$('test-all').addEventListener('click', async () => {
+  TTS.stop(); const run = TTS.run;
+  for (const v of TTS.english()) {
+    if (run !== TTS.run || !$('voice-dialog').open) return;
+    TTS.status('測試中：' + v.name);
+    const r = await TTS.tryOne('Test.', v, 1, run);
+    if (r === 'cancelled') return;
+    testResults.set(v.voiceURI, r === 'ok');
+    if (r === 'ok') TTS.bad.delete(v.voiceURI); else TTS.bad.add(v.voiceURI);
+    TTS.log(`測試 ${v.name}：${r}`);
+    renderVoiceDialog();
+    try { TTS.synth.cancel(); } catch (e) {}
+    await sleep(150);
+  }
+  const ok = [...testResults.values()].filter(Boolean).length;
+  TTS.status(`測試完成：${ok} / ${testResults.size} 種語音可用`, ok === 0);
+});
+$('voice-dialog').addEventListener('close', () => TTS.stop());
+document.querySelectorAll('dialog [data-close]').forEach(b => b.addEventListener('click', () => b.closest('dialog').close()));
+document.querySelectorAll('dialog').forEach(d => d.addEventListener('click', e => { if (e.target === d) d.close(); }));
+
+/* ---------- start ---------- */
+(function init() {
+  if (typeof HTMLDialogElement !== 'function') document.querySelectorAll('dialog').forEach(d => { d.showModal = () => d.setAttribute('open', ''); d.close = () => d.removeAttribute('open'); });
+  if (!INDEX.units.length) { view().innerHTML = '<div class="empty">讀不到 data/index.js。請確認 index.html 與 data 資料夾放在一起。</div>'; return; }
+  if (location.hash.startsWith('#/session')) { try { history.replaceState(null, '', '#/'); } catch (e) {} }
+  route();
+  setTimeout(() => {
+    const ban = [];
+    if (!storageOK) ban.push('這個瀏覽器不允許儲存資料（可能是無痕模式），作答紀錄關閉頁面後會消失。');
+    if (!TTS.supported) ban.push('這個瀏覽器不支援語音合成，例句無法朗讀。');
+    $('banner').innerHTML = ban.map(t => `<div class="banner">${esc(t)}</div>`).join('');
+  }, 300);
+})();
+</script>
+</body>
+</html>
