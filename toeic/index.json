@@ -1,0 +1,112 @@
+{
+  "categories": [
+    { "id": "samples", "title": "歷史・範例考題" },
+    { "id": "news", "title": "新聞（美國為主）" },
+    { "id": "news/general", "title": "新聞・綜合" },
+    { "id": "news/finance", "title": "新聞・金融股市" },
+    { "id": "news/politics", "title": "新聞・政治" },
+    { "id": "news/technology", "title": "新聞・科技業" },
+    { "id": "generated", "title": "全 AI 生成" },
+    { "id": "technical", "title": "技術文章" }
+  ],
+  "tests": [
+    {
+      "path": "question/samples/20261209-ets-sample",
+      "category": "samples",
+      "title": "TOEIC Practice Test V7 — ETS Sample + AI",
+      "description": "60 ETS ST-05 sample questions and 140 original AI-generated practice questions. Not an official ETS full-length test.",
+      "question_count": 200
+    },
+    {
+      "path": "question/samples/20261210-faustacademy01",
+      "category": "samples",
+      "title": "TOEIC Practice Test 01 — Faust Academy",
+      "description": "Faust Academy TOEIC Listening & Reading Practice Test 01 (200 questions). Independent practice material, not published or reviewed by ETS. Part 1 pictures are illustrations drawn from the booklet's descriptions.",
+      "question_count": 200
+    },
+    {
+      "path": "question/samples/20261210-faustacademy02",
+      "category": "samples",
+      "title": "TOEIC Practice Test 02 — Faust Academy",
+      "description": "Faust Academy TOEIC Listening & Reading Practice Test 02 (200 questions). Independent practice material, not published or reviewed by ETS. Listening scripts were machine-transcribed from the audio; Part 1 pictures are illustrations drawn from the booklet's descriptions.",
+      "question_count": 200
+    },
+    {
+      "path": "question/samples/20261210-faustacademy03",
+      "category": "samples",
+      "title": "TOEIC Practice Test 03 — Faust Academy",
+      "description": "Faust Academy TOEIC Listening & Reading Practice Test 03 (200 questions). Independent practice material, not published or reviewed by ETS. Listening scripts were machine-transcribed from the audio; Part 1 pictures are illustrations drawn from the booklet's descriptions.",
+      "question_count": 200
+    },
+    {
+      "path": "question/samples/20261210-faustacademy04",
+      "category": "samples",
+      "title": "TOEIC Practice Test 04 — Faust Academy",
+      "description": "Faust Academy TOEIC Listening & Reading Practice Test 04 (200 questions). Independent practice material, not published or reviewed by ETS. Listening scripts were machine-transcribed from the audio; Part 1 pictures are illustrations drawn from the booklet's descriptions.",
+      "question_count": 200
+    },
+    {
+      "path": "question/samples/20261210-faustacademy05",
+      "category": "samples",
+      "title": "TOEIC Practice Test 05 — Faust Academy",
+      "description": "Faust Academy TOEIC Listening & Reading Practice Test 05 (200 questions). Independent practice material, not published or reviewed by ETS. Listening scripts were machine-transcribed from the audio; Part 1 pictures are illustrations drawn from the booklet's descriptions.",
+      "question_count": 200
+    },
+    {
+      "path": "question/samples/20261210-faustacademy06",
+      "category": "samples",
+      "title": "TOEIC Practice Test 06 — Faust Academy",
+      "description": "Faust Academy TOEIC Listening & Reading Practice Test 06 (200 questions). Independent practice material, not published or reviewed by ETS. Listening scripts were machine-transcribed from the audio; Part 1 pictures are illustrations drawn from the booklet's descriptions.",
+      "question_count": 200
+    },
+    {
+      "path": "question/samples/20261210-faustacademy07",
+      "category": "samples",
+      "title": "TOEIC Practice Test 07 — Faust Academy",
+      "description": "Faust Academy TOEIC Listening & Reading Practice Test 07 (200 questions). Independent practice material, not published or reviewed by ETS. Listening scripts were machine-transcribed from the audio; Part 1 pictures are illustrations drawn from the booklet's descriptions.",
+      "question_count": 200
+    },
+    {
+      "path": "question/news/general/20261211-news01",
+      "category": "news/general",
+      "title": "TOEIC Practice Test — Market & Tech News (Dec 7–10, 2026)",
+      "description": "Original TOEIC-style practice test (200 questions) written by AI from 11 news articles on the Dec 10 stock sell-off, the Fed's rate hike and tech-company news. Not published or reviewed by ETS. Each explanation lists its source articles.",
+      "question_count": 200
+    },
+    {
+      "path": "question/news/finance/20261211-yields",
+      "category": "news/finance",
+      "title": "TOEIC Practice Test — Finance & Markets News (Dec 4–10, 2026)",
+      "description": "Original TOEIC-style practice test (200 questions) written by AI from U.S. finance and stock-market news published December 4–10, 2026: Treasury yields above 5 percent, the surprise November job losses, bitcoin's slide, mortgage rates above 7 percent, JPMorgan's 2027 expense outlook, Verizon's deal for Fidium, Costco and Adobe earnings, and moves in oil and gold. Not published or reviewed by ETS. Each explanation lists its source articles.",
+      "question_count": 200
+    },
+    {
+      "path": "question/news/politics/20261211-funding",
+      "category": "news/politics",
+      "title": "TOEIC Practice Test — U.S. Policy & Politics News (Dec 6–10, 2026)",
+      "description": "Original TOEIC-style practice test (200 questions) written by AI from U.S. political news published December 6–10, 2026: Congress's race to pass a short-term funding bill before the December 11 deadline, the farm bill deal, the federal hemp THC ban, the Connected Vehicle Security Act and January 1 minimum-wage increases in 16 states. Not published or reviewed by ETS. Each explanation lists its source articles.",
+      "question_count": 200
+    },
+    {
+      "path": "question/news/technology/20261211-glasses",
+      "category": "news/technology",
+      "title": "TOEIC Practice Test — Tech Industry News (Dec 4–10, 2026)",
+      "description": "Original TOEIC-style practice test (200 questions) written by AI from tech-industry news published December 4–10, 2026, centred on the launch of Google's Intelligent Eyewear smart glasses, plus Meta's Muse integrations, Apple's HomeView update and App Store charts, YouTube's books hub, Cloudflare in Belgium, the DoorDash and FBI data breaches, Microsoft's December Patch Tuesday and TSMC's extra $100 billion for Arizona. Not published or reviewed by ETS. Each explanation lists its source articles.",
+      "question_count": 200
+    },
+    {
+      "path": "question/technical/20261211-openvino",
+      "category": "technical",
+      "title": "TOEIC Practice Test — OpenVINO Technical Reading",
+      "description": "Original TOEIC-style practice test (200 questions) written by AI from technical documentation about Intel's OpenVINO toolkit (version 2026.5): model conversion, the inference workflow, CPU/GPU/NPU/AUTO device selection, NNCF quantization, OpenVINO Model Server, GenAI pipelines, installation and edge-AI use cases, set in ordinary workplaces at fictional companies. Not published or reviewed by ETS, and not reviewed by Intel. Each explanation lists its source documents.",
+      "question_count": 200
+    },
+    {
+      "path": "question/generated/20261211-office",
+      "category": "generated",
+      "title": "TOEIC Practice Test — Business Workplace (AI Original)",
+      "description": "Original TOEIC-style practice test (200 questions) written entirely by AI, set in everyday business workplaces: offices and meetings, business travel, hiring and HR, customer service, purchasing, facilities, marketing, finance, company events, and restaurants and hotels used for business. All companies and people are fictional. Not published or reviewed by ETS.",
+      "question_count": 200
+    }
+  ]
+}

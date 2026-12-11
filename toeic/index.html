@@ -1,0 +1,1343 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>TOEIC 練習本</title>
+<style>
+:root {
+  color-scheme:light;
+  --ink:#192f2e; --muted:#526865; --paper:#fff; --ground:#f3f7f5;
+  --line:#d9e5df; --teal:#126254; --deep:#123d38; --wash:#e7f4ed;
+  --correct:#245a92; --correct-wash:#e5effb; --correct-line:#a9c5e3; --wrong:#97450e; --wrong-wash:#fce8d5; --wrong-line:#c58242;
+  font-family:"Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;
+}
+* {box-sizing:border-box}
+[hidden] {display:none!important}
+body {margin:0;background:var(--ground);color:var(--ink)}
+button, input {font:inherit}
+button {cursor:pointer}
+button:disabled {cursor:default;opacity:.48}
+button:focus-visible, input:focus-visible, summary:focus-visible {outline:3px solid #0b8371;outline-offset:3px}
+h1,h2,h3,p {margin:0}
+.top {background:#fff;border-bottom:1px solid var(--line)}
+.top-inner {max-width:1380px;margin:auto;padding:16px 34px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand {display:flex;align-items:center;gap:12px;font-size:1.18rem;font-weight:800;letter-spacing:.02em}
+.brand-mark {display:grid;place-items:center;width:38px;height:38px;border-radius:11px;background:var(--deep);color:white}
+.button {display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:9px 16px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--ink);font-size:.9rem;font-weight:730;text-align:center}
+.button:hover:not(:disabled) {border-color:#71a598;background:#f0f9f5}
+.button.primary {background:var(--teal);color:white;border-color:var(--teal)}
+.button.primary:hover:not(:disabled) {background:var(--deep)}
+.layout {max-width:1380px;margin:auto;padding:32px 34px 52px;display:grid;grid-template-columns:228px minmax(0,1fr) 228px;gap:24px;align-items:start}
+.sidebar,.overview {background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:17px}
+.panel-heading {font-size:.78rem;color:var(--muted);font-weight:800;margin:0 0 12px;letter-spacing:.08em}
+.part-list {display:grid;gap:4px}
+.part-button {border:1px solid transparent;border-radius:9px;background:transparent;text-align:left;color:var(--ink);padding:9px 8px;display:grid;grid-template-columns:35px 1fr auto;gap:8px;align-items:center;width:100%;font-size:.85rem;font-weight:700}
+.part-button:hover {background:#f2f7f4}
+.part-button[aria-pressed="true"] {border-color:#c6e4d8;background:var(--wash);color:#124c40}
+.part-id {font-size:.7rem;color:var(--teal);font-weight:800;white-space:nowrap}
+.part-count {font-size:.71rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.nav-section {margin-top:14px;border-top:1px solid var(--line);padding:13px 0 3px;font-size:.76rem;color:var(--muted)}
+.hero {background:var(--deep);color:white;border-radius:17px;padding:23px 26px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.hero h1 {font-size:clamp(1.25rem, 2.5vw, 1.8rem);letter-spacing:.015em;line-height:1.3}
+.hero p {margin-top:5px;color:#c8e2d9;font-size:.86rem}
+.hero .count {font-size:.85rem;border:1px solid #66918a;border-radius:100px;padding:7px 12px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.timer-panel {display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;padding:11px 13px;margin:12px 0;background:white;border:1px solid var(--line);border-radius:12px}
+.timer-readouts,.timer-actions {display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+.timer-readout {min-width:88px;display:grid;gap:1px}
+.timer-readout span {font-size:.8rem;font-weight:700;color:var(--muted)}
+.timer-readout strong {font-size:1.3rem;line-height:1.3;font-variant-numeric:tabular-nums}
+.timer-readout strong.time-low {color:var(--wrong)}
+.timer-actions {margin-left:auto;gap:6px}
+.timer-actions .button {min-height:36px;padding:6px 11px}
+.timer-status {color:var(--wrong);font-size:.85rem;font-weight:750}
+.timer-status:empty {display:none}
+@media (max-width:520px) {.timer-actions {margin-left:0}}
+.progress {height:7px;background:#e1ebe5;border-radius:100px;overflow:hidden;margin:12px 0 19px}
+.progress div {height:100%;background:#248369}
+.card {padding:24px 26px;background:white;border:1px solid var(--line);border-radius:17px}
+.meta {display:flex;align-items:center;gap:10px;flex-wrap:wrap;color:var(--muted);font-size:.82rem}
+.pill {display:inline-flex;background:var(--wash);color:var(--teal);padding:4px 9px;border-radius:6px;font-weight:800}
+.question {font-size:clamp(1.15rem,2vw,1.45rem);font-weight:760;margin:13px 0 18px;line-height:1.45;white-space:pre-line;overflow-wrap:anywhere}
+details {margin:0 0 14px;color:var(--muted);font-size:.88rem;line-height:1.55}
+details summary {cursor:pointer;font-weight:700}
+details p {margin-top:7px}
+.materials {display:grid;gap:10px;margin:14px 0 16px}
+.materials section {padding:14px 15px;border:1px solid var(--line);background:#f8fbf9;border-radius:10px;line-height:1.6;overflow-wrap:anywhere}
+.materials p {white-space:pre-wrap}
+.materials figure {margin:0;display:flex;justify-content:center;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px}
+.materials img {display:block;max-width:100%;height:auto;object-fit:contain}
+.material-label {font-size:.75rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--teal);margin-bottom:6px}
+.material-card h3 {font-size:1.13rem;margin:0 0 8px;line-height:1.4}
+.material-card h4 {margin:12px 0 3px;font-size:1rem}
+.material-subtitle {font-weight:700;margin-bottom:9px}
+.card-note {border-top:1px solid var(--line);margin-top:10px;padding-top:10px}
+.ad-items {margin:0;padding-inline-start:22px}
+.ad-items li {margin-block:4px}
+.message-headers {display:grid;grid-template-columns:auto minmax(0,1fr);gap:5px 14px;margin:0 0 12px;padding-bottom:9px;border-bottom:1px solid var(--line)}
+.message-headers dd {margin:0}
+.message-headers dt {font-weight:750;color:var(--muted)}
+.message-list {display:grid;gap:8px;list-style:none;padding:0;margin:0}
+.message {width:fit-content;max-width:min(90%,555px);padding:8px 12px;border:1px solid var(--line);border-radius:11px;background:white}
+.message.reply {justify-self:end;background:var(--wash)}
+.message-meta {display:flex;justify-content:space-between;align-items:baseline;gap:10px;color:var(--muted);font-size:.83rem;line-height:1.4}
+.message-meta span {white-space:nowrap;font-variant-numeric:tabular-nums}
+.table-scroll {overflow:auto}
+.material-table {width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.material-table th,.material-table td {text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);white-space:pre-line}
+.material-table th {background:var(--wash)}
+.material-table tr:last-child td {border-bottom:0}
+.asset-missing {color:var(--wrong)}
+.audio {margin:11px 0 18px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.audio-status {color:var(--muted);font-size:.85rem}
+.choices {display:grid;gap:9px}
+.choice {width:100%;display:flex;align-items:center;gap:12px;padding:9px 11px;min-height:52px;text-align:left;background:#fff;border:1px solid var(--line);border-radius:10px;color:var(--ink);line-height:1.4}
+.choice:hover:not(:disabled) {border-color:#77a698;background:#f7fbf8}
+.choice[aria-pressed="true"] {border-color:var(--teal);background:var(--wash)}
+.choice:disabled {opacity:1}
+.choice .letter {display:grid;place-items:center;flex:0 0 30px;height:30px;border:1px solid var(--line);border-radius:7px;background:white;font-size:.85rem;font-weight:800}
+.choice.correct {color:var(--correct);border-color:var(--correct-line);background:var(--correct-wash)}
+.choice.incorrect {color:var(--wrong);border-color:var(--wrong-line);border-width:2px;background:var(--wrong-wash)}
+.result {padding:11px 13px;margin-top:12px;background:var(--correct-wash);border-radius:8px;color:var(--correct);font-weight:720}
+.result.incorrect {background:var(--wrong-wash);color:var(--wrong)}
+.footer {display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:18px;border-top:1px solid var(--line);padding-top:16px}
+.footer-actions {display:flex;gap:8px;flex-wrap:wrap}
+.stats {display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-bottom:14px}
+.stat {background:var(--ground);padding:10px;border-radius:9px}
+.stat strong {display:block;font-size:1.28rem;font-variant-numeric:tabular-nums}
+.stat span {font-size:.75rem;color:var(--muted)}
+.score-panel {border:1px solid var(--line);background:#f8fbf9;border-radius:10px;padding:10px;margin-bottom:15px}
+.score-panel h2 {font-size:.82rem;color:var(--muted);margin:0 0 4px}
+.score-total {display:block;font-size:1.25rem;font-weight:800;color:var(--deep);font-variant-numeric:tabular-nums}
+.score-status,.score-stat small {font-size:.76rem;color:var(--muted);line-height:1.45}
+.score-sections {margin:9px 0}
+.score-stat {padding:7px 0;border-top:1px solid var(--line)}
+.score-stat dt {font-weight:750;font-size:.84rem}
+.score-stat dd {margin:2px 0 0;font-size:.8rem;font-variant-numeric:tabular-nums}
+.score-stat small {display:block}
+.score-panel details {margin:0;font-size:.75rem}
+.number-grid {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.number {border:1px solid var(--line);background:white;border-radius:7px;padding:7px 1px;min-height:34px;font-size:.76rem;font-weight:740;color:var(--ink);font-variant-numeric:tabular-nums}
+.number:hover {border-color:var(--teal)}
+.number.correct {color:var(--correct);background:var(--correct-wash);border-color:var(--correct-line)}
+.number.incorrect {color:var(--wrong);background:var(--wrong-wash);border:2px solid var(--wrong-line)}
+.number[aria-current="true"] {outline:2px solid var(--teal);outline-offset:1px}
+.number-filters {display:flex;gap:6px;margin:0 0 9px}.number-filters .button {flex:1;min-width:0;padding:7px 4px;font-size:.78rem}.number-filters .button[aria-pressed="true"] {background:var(--wash);border-color:var(--teal);color:var(--deep)}.number-filters #filter-wrong[aria-pressed="true"] {background:var(--wrong-wash);border-color:var(--wrong-line);color:var(--wrong)}
+.overview-actions {margin-top:12px;display:grid;gap:7px}
+.text-button {background:transparent;border:0;color:var(--teal);font-weight:750;text-align:center;font-size:.85rem;padding:7px 2px}
+.text-button:hover {text-decoration:underline}
+.bank-status {font-size:.8rem;color:var(--muted);margin-top:14px;overflow-wrap:anywhere}
+.alert {max-width:700px;margin:12px auto;padding:0 16px;color:var(--wrong);font-size:.9rem}
+.welcome {max-width:690px;margin:64px auto;padding:0 18px}
+.welcome-inner {padding:34px;border-radius:17px;background:white;border:1px solid var(--line)}
+.welcome h1 {font-size:1.9rem;margin-bottom:12px}
+.welcome p {color:var(--muted);line-height:1.65;margin-bottom:19px}
+dialog {width:min(440px,calc(100% - 36px));padding:24px;border:1px solid var(--line);border-radius:14px;color:var(--ink)}
+dialog::backdrop {background:#0d2826aa}
+dialog p {margin:12px 0 20px;color:var(--muted)}
+dialog form {display:flex;justify-content:flex-end;gap:8px}
+@media (max-width:1080px) {
+  .layout {grid-template-columns:189px minmax(0,1fr) 180px;gap:14px;padding-inline:20px}
+  .sidebar,.overview {padding:12px}
+  .part-button {grid-template-columns:30px 1fr;gap:5px}
+  .part-count {display:none}
+}
+@media (max-width:820px) {
+  .layout {grid-template-columns:176px minmax(0,1fr)}
+  .overview {grid-column:1/-1}
+  .number-grid {grid-template-columns:repeat(auto-fill,minmax(39px,1fr))}
+  .top-inner {padding-inline:20px}
+}
+@media (max-width:560px) {
+  .layout {display:flex;flex-direction:column;gap:12px;padding:14px 12px 32px}
+  .layout > * {width:100%;min-width:0}
+  .top-inner {padding:10px 12px}
+  .brand {font-size:1rem;gap:7px}
+  .brand-mark {width:33px;height:33px}
+  .part-list {display:flex;overflow-x:auto;padding:3px 2px;gap:4px}
+  .part-button {display:flex;flex:0 0 auto;width:auto;padding:7px}
+  .part-list .nav-section {display:none}
+  .sidebar .panel-heading {margin-bottom:4px}
+  .hero,.card {padding:16px}
+  .hero .count {padding:5px 8px}
+  .welcome {margin:28px auto}
+  .welcome-inner {padding:24px}
+}
+#voice-dialog {width:min(540px,90vw);max-height:85vh;overflow:auto} #voice-dialog label {display:block;margin:12px 0} #voice-dialog select {display:block;width:100%;padding:8px;margin-top:4px;font:inherit} #voice-dialog input[type=range] {width:100%} #voice-dialog .voice-actions {display:flex;gap:8px;flex-wrap:wrap} .top-inner {flex-wrap:wrap}
+
+.catalog-panel {max-width:1380px;margin:12px auto;padding:12px 34px}
+.catalog-controls,.settings-tabs,.settings-actions {display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+#bank-select,#category-select,#voice-dialog select {font:inherit;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:9px;min-height:42px;padding:9px 16px;font-size:.9rem;font-weight:730}
+#bank-select {flex:1;min-width:0;max-width:100%;width:100%;cursor:pointer}
+.catalog-controls {flex-wrap:nowrap}
+#category-select {flex:0 0 auto;width:13em;max-width:40%;cursor:pointer}
+@media(max-width:560px){.catalog-controls{flex-wrap:wrap}#category-select{width:100%;max-width:100%}}
+#catalog-status,#bank-description {font-size:.85rem;color:var(--muted);margin-top:8px}
+#voice-dialog {width:min(600px,calc(100% - 28px));max-height:85vh}
+.settings-tabs {margin:18px 0;border-bottom:1px solid var(--line);padding-bottom:12px}
+.settings-tabs button[aria-selected=true] {background:var(--wash);border-color:var(--teal);color:var(--teal)}
+.settings-actions {margin-top:16px}.settings-footer {display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid var(--line);margin-top:20px;padding-top:14px;font-size:.8rem;color:var(--muted)}
+#settings-status {font-size:.85rem;overflow-wrap:anywhere}.danger-action {color:var(--wrong)}
+[hidden]{display:none!important;}
+
+.teaching-panel{margin-top:16px;border:1px solid #a8b8b5;border-radius:12px;padding:14px;min-width:0}.teaching-panel summary{cursor:pointer;font-weight:700}.teaching-body{padding-top:12px}.teaching-copy{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.65}.teaching-section{border-top:1px solid #a8b8b5;padding-top:10px;margin-top:12px}.teaching-section h4{margin:0 0 8px}.teaching-scroll{overflow-x:auto}.teaching-scroll table{border-collapse:collapse;width:100%}.teaching-scroll th,.teaching-scroll td{padding:8px;border:1px solid #a8b8b5;text-align:left}.teaching-group{margin-top:12px}.teaching-topic{font-weight:600}
+
+/* V8 responsive layout */
+.layout > *, .hero > div, .materials > *, .choice > span:last-child {min-width:0}
+.choice > span:last-child,.hero h1,.hero p,.teaching-section {overflow-wrap:anywhere}
+.table-scroll,.teaching-scroll {max-width:100%;overscroll-behavior-x:contain}
+.mobile-tools {display:none}
+#question-card {scroll-margin-top:12px}
+@media(min-width:1101px){.sidebar,.overview{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto;scrollbar-width:thin}}
+@media(max-width:1100px){
+.layout{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;padding:12px 20px 32px}.layout > *{width:100%}
+.part-list{display:flex;overflow-x:auto;gap:6px;padding:3px}.part-button{display:flex;flex:0 0 auto;width:auto;min-height:44px;padding:8px 12px}.part-count,.part-list .nav-section{display:none}
+.bank-status{margin-top:6px}.overview{grid-column:auto}.number-grid{grid-template-columns:repeat(auto-fill,minmax(44px,1fr))}.number{min-height:44px}
+.mobile-tools{display:flex;margin-bottom:10px}.mobile-tools .button{width:100%}.overview.mobile-collapsed{display:none}
+.catalog-panel{padding:8px 20px;margin:8px auto}.button,.timer-actions .button{min-height:44px}
+.footer{position:sticky;bottom:0;z-index:2;background:var(--paper);padding:10px 0 calc(10px + env(safe-area-inset-bottom,0px));box-shadow:0 -5px 10px #fff}.footer-actions{flex:1;justify-content:flex-end}.choice{min-height:54px}
+}
+@media(max-width:560px){
+.layout{padding:8px 10px 24px;gap:10px}.catalog-panel{padding:6px 12px}.sidebar,.overview{padding:10px}.hero,.card{padding:14px}.hero h1{font-size:1.15rem}.hero .count{font-size:.75rem}
+.timer-panel{gap:8px;padding:10px;margin:10px 0}.timer-readouts{width:100%;display:grid;grid-template-columns:1fr 1fr;gap:8px}.timer-readout{min-width:0}.timer-actions{width:100%;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.timer-actions .button{padding:6px 3px;font-size:.8rem}
+.question{font-size:1.15rem}.materials section{padding:10px}.message{max-width:96%}.message-meta{flex-wrap:wrap;gap:4px}.material-table th,.material-table td,.teaching-scroll th,.teaching-scroll td{padding:7px;min-width:70px}.teaching-panel{padding:10px}
+.footer,.footer-actions{gap:6px;flex-wrap:nowrap}.footer .button{padding:8px 9px;font-size:.85rem}
+dialog,#voice-dialog{width:calc(100% - 20px);max-height:85dvh;padding:16px;overflow:auto}.settings-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.settings-tabs .button{padding:8px 3px;font-size:.8rem}.settings-actions .button{width:100%}#voice-dialog select,#bank-select,#category-select{font-size:16px}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 5.5h5A3.5 3.5 0 0 1 12 9v10a3.5 3.5 0 0 0-3.5-3.5h-5zM20.5 5.5h-5A3.5 3.5 0 0 0 12 9v10a3.5 3.5 0 0 1 3.5-3.5h5z"/></svg></span>
+      TOEIC 練習本
+    </div>
+    <button class="button" id="voice-settings" type="button">⚙ 設定</button>
+    <input id="bank-file" type="file" accept=".json,application/json" hidden>
+  </div>
+</header>
+<section class="catalog-panel" id="catalog-panel" aria-label="題庫管理" hidden>
+<div class="catalog-controls"><select id="category-select" aria-label="選擇考題類別"><option value="">全部類別</option></select><select id="bank-select" aria-label="選擇題庫"><option value="">選擇題庫</option></select></div>
+<input type="file" id="folder-input" webkitdirectory multiple hidden><input type="file" id="progress-file" accept=".json" hidden>
+<p id="catalog-status" role="status"></p><div id="bank-description"></div></section>
+<p class="alert" id="error" role="alert" hidden></p>
+<section class="welcome" id="welcome">
+  <div class="welcome-inner">
+    <h1>開始多益練習</h1>
+    <p id="welcome-message">請選擇含 index.json 的題庫根目錄。</p>
+    <button type="button" class="button primary" id="open-bank">載入題庫索引</button>
+  </div>
+</section>
+<main class="layout" id="app" hidden>
+  <aside class="sidebar">
+    <p class="panel-heading">練習範圍</p>
+    <nav class="part-list" id="parts" aria-label="練習範圍"></nav>
+    <p id="bank-status" class="bank-status"></p>
+  </aside>
+  <div>
+    <div class="mobile-tools"><button class="button" id="mobile-overview" type="button" aria-controls="overview-panel" aria-expanded="false">題號與成績</button></div>
+    <div class="hero">
+      <div><h1 id="scope-title"></h1><p id="scope-details"></p></div>
+      <span class="count" id="scope-progress"></span>
+    </div>
+    <section class="timer-panel" aria-label="考試計時">
+      <div class="timer-readouts">
+        <div class="timer-readout"><span id="total-time-label">總時間倒數</span><strong id="total-time" role="timer" aria-labelledby="total-time-label"></strong></div>
+        <div class="timer-readout"><span id="question-time-label">本題建議倒數</span><strong id="question-time" role="timer" aria-labelledby="question-time-label"></strong></div>
+      </div>
+      <span id="timer-status" class="timer-status" role="status"></span>
+      <div class="timer-actions">
+        <button type="button" class="button" id="timer-toggle">開始計時</button>
+        <button type="button" class="button" id="timer-reset">重設計時</button>
+        <button type="button" class="button primary" id="submit-scope">交卷</button>
+      </div>
+    </section>
+    <div class="progress" aria-hidden="true"><div id="progress-bar"></div></div>
+    <article class="card" id="question-card" aria-label="練習題目"></article>
+  </div>
+  <aside class="overview mobile-collapsed" id="overview-panel">
+    <div class="mobile-tools"><button class="button" id="mobile-overview-close" type="button">返回題目</button></div><p class="panel-heading">整份題庫</p>
+    <div class="stats">
+      <div class="stat"><strong id="total-answered"></strong><span>已作答</span></div>
+      <div class="stat"><strong id="accuracy"></strong><span>正確率</span></div>
+    </div>
+    <section class="score-panel" aria-labelledby="score-title">
+      <h2 id="score-title">模考參考分數</h2>
+      <strong class="score-total" id="score-total" aria-live="polite"></strong>
+      <p class="score-status" id="score-status"></p>
+      <dl class="score-sections">
+        <div class="score-stat"><dt>聽力</dt><dd><span id="score-listening-count"></span><small id="score-listening-range"></small></dd></div>
+        <div class="score-stat"><dt>閱讀</dt><dd><span id="score-reading-count"></span><small id="score-reading-range"></small></dd></div>
+      </dl>
+      <details><summary>換算方式</summary><p id="score-method"></p></details>
+    </section>
+    <p class="panel-heading">本範圍題號</p>
+    <div class="number-filters" role="group" aria-label="題號篩選"><button type="button" class="button" id="filter-all" aria-pressed="true">全部</button><button type="button" class="button" id="filter-wrong" aria-pressed="false">錯題</button></div><p id="filter-empty" class="bank-status" hidden>本範圍沒有錯題。</p>
+    <nav class="number-grid" id="numbers" aria-label="本範圍題號"></nav>
+    <div class="overview-actions">
+      <button type="button" class="button" id="review-button">重練錯題</button>
+      <button type="button" class="text-button" id="reset-button">清除作答記錄</button>
+    </div>
+  </aside>
+</main>
+<dialog id="reset-dialog">
+  <h2>清除作答記錄？</h2><p>本題庫的作答與進度將重新開始。</p>
+  <form method="dialog">
+    <button class="button" value="cancel" autofocus>取消</button>
+    <button class="button primary" value="reset">清除</button>
+  </form>
+</dialog>
+<dialog id="voice-dialog">
+<h2>設定</h2><div class="settings-tabs" role="tablist" aria-label="設定分類"><button class="button" role="tab" aria-selected="true" data-tab="voice">語音設定</button><button class="button" role="tab" aria-selected="false" data-tab="bank">題庫管理</button><button class="button" role="tab" aria-selected="false" data-tab="data">紀錄管理</button></div><section id="settings-voice" role="tabpanel">
+<label>語音來源<select id="voice-mode"><option value="auto">自動（本機優先）</option><option value="offline">僅本機</option><option value="online">線上優先</option></select></label>
+<label>英文口音<select id="voice-accent"><option value="mixed">混合口音（TOEIC）</option><option value="en-us">美國</option><option value="en-gb">英國</option><option value="en-au">澳洲</option><option value="en-ca">加拿大</option></select></label>
+<label>預設男聲<select id="voice-male"></select></label>
+<label>預設女聲<select id="voice-female"></select></label>
+<label>語速 <output id="voice-rate-label"></output><input id="voice-rate" type="range" min="0.5" max="1.5" step="0.05"></label>
+<p id="voice-count"></p><p id="voice-preview-status" role="status"></p>
+<div class="voice-actions"><button class="button" id="preview-male">試聽男聲</button><button class="button" id="preview-female">試聽女聲</button><button class="button" id="voice-reset">恢復預設</button></div></section>
+<section id="settings-bank" role="tabpanel" hidden><p>本機請選擇含 index.json 的根目錄，以授權讀取索引列出的題庫及素材。</p><div class="settings-actions"><button class="button" id="reload-catalog">重新載入網站索引</button><button class="button" id="local-catalog">載入本機題庫索引</button><button class="button" id="compat-catalog">相容資料夾匯入</button><button class="button" id="import-button">匯入單一 test.json</button></div></section>
+<section id="settings-data" role="tabpanel" hidden><p>管理本機瀏覽器的作答紀錄。</p><div class="settings-actions"><button class="button" id="export-progress">匯出紀錄</button><button class="button" id="import-progress">匯入紀錄</button><button class="button danger-action" id="clear-current">清除目前題庫紀錄</button><button class="button danger-action" id="clear-all">清除所有作答紀錄</button></div></section>
+<p id="settings-status" role="status"></p><div class="settings-footer"><span>語音設定自動儲存</span><button class="button primary" id="voice-close">完成</button></div>
+</dialog>
+<script>
+// V8.1: only HTTP(S) uses the web catalog. Android content: uses local import.
+const isWeb = location.protocol === 'http:' || location.protocol === 'https:';
+'use strict';
+const partNames = {
+  1:'照片描述', 2:'應答問題', 3:'簡短對話', 4:'簡短獨白',
+  5:'句子填空', 6:'段落填空', 7:'閱讀理解'
+};
+const element = id => document.getElementById(id);
+const bankInput = element('bank-file');
+const synth = window.speechSynthesis;
+synth?.getVoices();
+let bank, storageKey, filename;
+const blankAnswer = 'submitted-blank';
+let answers = {};
+let submission = null;
+let scope = 'all';
+let number = null;
+let selected = null;
+let wrongOnly = false;
+let reviewNumbers = [];
+let reviewAttempts = {};
+let speechRun = 0;
+let importRun = 0;
+
+function node(tag, classes, text) {
+  const item = document.createElement(tag);
+  if (classes) item.className = classes;
+  if (text !== undefined) item.textContent = text;
+  return item;
+}
+function button(text, classes, run) {
+  const item = node('button', classes, text);
+  item.type = 'button';
+  item.addEventListener('click', run);
+  return item;
+}
+function showError(message) {
+  element('error').textContent = message;
+  element('error').hidden = !message;
+}
+function validateBank(data) {
+  if (![1,2,3].includes(data?.schema_version) || !Array.isArray(data.questions) || !data.questions.length ||
+      !Array.isArray(data.parts) || !data.groups) {
+    throw new Error('題庫格式需使用 schema_version 1、2 或 3，並含有題型、題目及題組。');
+  }
+  function validMaterial(material) {
+    if (!material || typeof material !== 'object') return false;
+    material = normalizeMaterial(material);
+    if (material.type === 'image') return ['asset_id','path','data_url'].some(k => typeof material[k] === 'string');
+    if (material.type === 'composite') return Array.isArray(material.blocks) && material.blocks.length > 0 && material.blocks.every(m => m.type !== 'transcript' && validMaterial(m));
+    if (material.type === 'chart') return ['bar','line','pie'].includes(material.chart_type) && Array.isArray(material.values) && material.values.length > 0 && material.values.every(v => typeof v.label === 'string' && Number.isFinite(v.value) && v.value >= 0);
+    if (material.type === 'map') return Array.isArray(material.rooms) && material.rooms.length > 0 && material.rooms.every(r => typeof r.label === 'string' && ['x','y','width','height'].every(k => Number.isFinite(r[k])) && r.x >= 0 && r.y >= 0 && r.width > 0 && r.height > 0 && r.x+r.width <= 100 && r.y+r.height <= 100);
+    if (material.type === 'calendar') return Number.isInteger(material.year) && material.year >= 1900 && material.year <= 2200 && Number.isInteger(material.month) && material.month >= 1 && material.month <= 12;
+    if (['form','receipt','ticket','schedule','menu','invoice'].includes(material.type)) return validMaterial({...material,type:'table'});
+    if (material.type === 'audio') return typeof material.path === 'string' || typeof material.asset_id === 'string';
+    if (material.type === 'transcript') return Array.isArray(material.turns) &&
+      material.turns.length > 0 && material.turns.every(turn => typeof turn?.text === 'string');
+    if (material.type === 'chat') return Array.isArray(material.messages) &&
+      material.messages.every(m => typeof m?.sender === 'string' && typeof m.text === 'string');
+    if (material.type === 'table') return Array.isArray(material.columns) && material.columns.length > 0 &&
+      material.columns.every(c => typeof c === 'string') && Array.isArray(material.rows) &&
+      material.rows.every(row => Array.isArray(row) && row.length === material.columns.length);
+    return typeof material.text === 'string' &&
+      (material.items === undefined || (Array.isArray(material.items) &&
+        material.items.every(item => Array.isArray(item) && item.length === 2 && item.every(x => typeof x === 'string'))));
+  }
+  const ids = new Set();
+  for (const q of data.questions) {
+    const labels = q?.part === 2 ? 'ABC' : 'ABCD';
+    if (!q || !Number.isInteger(q.number) || ids.has(q.number) || !Object.hasOwn(partNames, q.part) || !q.choices ||
+        !Object.keys(q.choices).every(key => labels.includes(key) && key.length === 1) ||
+        Object.keys(q.choices).length !== labels.length || !Object.hasOwn(q.choices, q.answer) ||
+        !Object.values(q.choices).every(choice => typeof choice === 'string' && choice.trim()) ||
+        (q.group_id != null && !Object.hasOwn(data.groups, q.group_id)) ||
+        (q.materials != null && (!Array.isArray(q.materials) || !q.materials.every(validMaterial)))) {
+      throw new Error('題目、選項或題組資料有誤。');
+    }
+    ids.add(q.number);
+  }
+  if (Object.values(data.groups).some(group => !Array.isArray(group?.materials) || !group.materials.every(validMaterial))) {
+    throw new Error('題組素材有誤。');
+  }
+  return data;
+}
+function hashText(text) {
+  let hash = 2166136261;
+  for (let i = 0; i < text.length; i++) hash = Math.imul(hash ^ text.charCodeAt(i), 16777619);
+  return (hash >>> 0).toString(16);
+}
+function loadBank(text, name, base = location.href, files = new Map(), directory = null) {
+  const data = validateBank(JSON.parse(text));
+  stopAudio();
+  const bankHash = hashText(text);
+  const previousHash = bankHash;
+  storageKey = data.test_id ? 'toeic-v6:progress:'+encodeURIComponent(data.test_id)+':'+(data.test_version||1) : 'toeic-practice:v1:' + previousHash;
+  for(const url of objectURLs) URL.revokeObjectURL(url); objectURLs=[]; assetBase=base; assetFiles=files; assetDirectory=directory; assetCache=new Map(); assetGeneration++;
+  filename = name;
+  bank = data;
+  teachingCache = null;
+  describeBank(data,name);
+  answers = {};
+  submission = null;
+  scope = 'all';
+  wrongOnly = false;
+  selected = null;
+  reviewNumbers = [];
+  reviewAttempts = {};
+  number = data.questions[0].number;
+  try {
+    const saved = JSON.parse(localStorage.getItem(storageKey) || memoryProgress[storageKey] || '{}' );
+    if (saved && typeof saved === 'object') {
+      for (const q of data.questions) {
+        const choice = saved.answers?.[q.number];
+        if (choice === blankAnswer || Object.hasOwn(q.choices,choice)) answers[q.number] = choice;
+      }
+      if ((saved.scope === 'all' || data.questions.some(q => q.part === saved.scope)) &&
+          data.questions.some(q => q.number === saved.number && (saved.scope === 'all' || saved.scope === q.part))) {
+        scope = saved.scope;
+        number = saved.number;
+      }
+    }
+  } catch { /* Storage may be unavailable in private or local-file contexts. */ }
+  showError('');
+  element('welcome').hidden = true;
+  element('catalog-panel').hidden = false;
+  element('app').hidden = false;
+  resetClock();
+  render();
+}
+function save() {
+  memoryProgress[storageKey]=JSON.stringify({answers,scope:scope==='review'?'all':scope,number});
+  try {
+    const savedScope = scope === 'review' ? 'all' : scope;
+    localStorage.setItem(storageKey, JSON.stringify({answers, scope:savedScope, number}));
+    element('bank-status').textContent = filename + ' · 記錄已儲存';
+  } catch {
+    element('bank-status').textContent = filename + ' · 此瀏覽器無法保存進度';
+  }
+}
+function visibleAnswer(q) {
+  return scope === 'review' ? reviewAttempts[q.number] : answers[q.number];
+}
+function questionList() {
+  if (scope === 'review') return bank.questions.filter(q => reviewNumbers.includes(q.number));
+  if (scope === 'all') return bank.questions;
+  return bank.questions.filter(q => q.part === scope);
+}
+function wrongQuestions(list) {
+  return list.filter(q => visibleAnswer(q) && visibleAnswer(q) !== q.answer);
+}
+function navigationList(list) { return wrongOnly ? wrongQuestions(list) : list; }
+function setWrongFilter(active) {
+  const list = questionList();
+  wrongOnly = active;
+  const filtered = navigationList(list);
+  if (active && filtered.length && !filtered.some(q => q.number === number)) selectQuestion(filtered[0].number);
+  else render();
+}
+// Suggested pace by part, in seconds. A standard distribution of 100 listening
+// and 100 reading questions adds up to 45 and 75 minutes, respectively.
+const secondsPerPart = {1:30, 2:18, 3:30, 4:30, 5:30, 6:45, 7:160 / 3};
+const timing = {
+  budgetMs:0,
+  leftMs:0,
+  lastTick:null,
+  job:null,
+  spentByQuestion:new Map()
+};
+function formatCountdown(milliseconds) {
+  const seconds = Math.ceil(milliseconds / 1000);
+  return String(Math.floor(seconds / 60)).padStart(2,'0') + ':' + String(seconds % 60).padStart(2,'0');
+}
+function stopClock() {
+  clearInterval(timing.job);
+  timing.job = null;
+  timing.lastTick = null;
+}
+function resetClock() {
+  stopClock();
+  const seconds = questionList().reduce((total,q) => total + secondsPerPart[q.part],0);
+  timing.budgetMs = Math.round(seconds * 1000);
+  timing.leftMs = timing.budgetMs;
+  timing.spentByQuestion.clear();
+}
+function advanceClock() {
+  if (timing.lastTick === null) return;
+  const now = Date.now();
+  const elapsed = Math.min(timing.leftMs,Math.max(0,now - timing.lastTick));
+  timing.lastTick = Math.max(now,timing.lastTick);
+  timing.leftMs -= elapsed;
+  if (number !== null && !visibleAnswer({number})) {
+    timing.spentByQuestion.set(number,(timing.spentByQuestion.get(number) || 0) + elapsed);
+  }
+  if (timing.leftMs === 0) submitScope('timeout');
+}
+function renderClock(list) {
+  const current = list.find(q => q.number === number);
+  const alreadyAnswered = current && visibleAnswer(current);
+  const questionBudget = current ? Math.round(secondsPerPart[current.part] * 1000) : 0;
+  const questionLeft = Math.max(0,questionBudget - (timing.spentByQuestion.get(number) || 0));
+  const clockRunning = timing.lastTick !== null;
+  const exhausted = timing.budgetMs > 0 && timing.leftMs === 0;
+  element('total-time').textContent = formatCountdown(timing.leftMs);
+  element('total-time').classList.toggle('time-low', exhausted || (clockRunning && timing.leftMs <= 60000));
+  element('question-time').textContent = !current ? '—' :
+    alreadyAnswered === blankAnswer ? '空白計錯' : alreadyAnswered ? '已作答' : formatCountdown(questionLeft);
+  element('question-time').classList.toggle('time-low',
+    !!current && !alreadyAnswered && (questionLeft === 0 || (clockRunning && questionLeft <= 5000)));
+  element('question-time').title = current ? '本題建議 ' + formatCountdown(questionBudget) : '';
+  const toggle = element('timer-toggle');
+  toggle.textContent = clockRunning ? '暫停計時' : timing.leftMs < timing.budgetMs ? '繼續計時' : '開始計時';
+  toggle.disabled = Boolean(submission) || exhausted || !timing.budgetMs;
+  element('timer-reset').disabled = Boolean(submission) || (!clockRunning && timing.leftMs === timing.budgetMs);
+  const submit = element('submit-scope');
+  submit.textContent = submission ? '已交卷' : '交卷';
+  submit.disabled = Boolean(submission) || !list.length;
+  const message = submission ? submission.message : '';
+  const status = element('timer-status');
+  if (status.textContent !== message) status.textContent = message;
+}
+function tickClock() {
+  advanceClock();
+  renderClock(questionList());
+}
+function toggleClock() {
+  if (timing.lastTick !== null) {
+    advanceClock();
+    stopClock();
+  } else if (!submission && timing.leftMs > 0) {
+    timing.lastTick = Date.now();
+    timing.job = setInterval(tickClock,250);
+  }
+  renderClock(questionList());
+}
+
+function submitScope(reason) {
+  const list = questionList();
+  if (submission || !list.length) return;
+  stopClock();
+  stopAudio();
+  for (const q of list) {
+    if (visibleAnswer(q)) continue;
+    const choice = q.number === number && Object.hasOwn(q.choices,selected) ? selected : blankAnswer;
+    if (scope === 'review') {
+      reviewAttempts[q.number] = choice;
+      if (choice !== blankAnswer) answers[q.number] = choice;
+    } else {
+      answers[q.number] = choice;
+    }
+  }
+  selected = null;
+  const correct = list.filter(q => visibleAnswer(q) === q.answer).length;
+  const blanks = list.filter(q => visibleAnswer(q) === blankAnswer).length;
+  const prefix = reason === 'timeout' ? '時間到，已自動交卷' : '已交卷';
+  submission = {message:prefix + ' · 本範圍答對 ' + correct + '／' + list.length + ' 題 · 空白 ' + blanks + ' 題計錯'};
+  render();
+  save();
+}
+
+function focusQuestion() {
+  const title = document.getElementById('question-title');
+  title?.focus({preventScroll:true});
+  if (title && (title.getBoundingClientRect().top < 5 || title.getBoundingClientRect().top > window.innerHeight - 100)) {
+    element('question-card').scrollIntoView({block:'start'});
+  }
+}
+function selectScope(next) {
+  stopAudio();
+  advanceClock();
+  const changed = scope !== next || next === 'review';
+  scope = next;
+  wrongOnly = false;
+  if (changed) {
+    submission = null;
+    resetClock();
+  }
+  const list = questionList();
+  number = (list.find(q => !visibleAnswer(q)) || list[0])?.number ?? null;
+  selected = null;
+  render();
+  save();
+  focusQuestion();
+}
+function selectQuestion(next) {
+  stopAudio();
+  advanceClock();
+  number = next;
+  selected = null;
+  render();
+  save();
+  focusQuestion();
+}
+function markAnswer(q, key) {
+  advanceClock();
+  if (visibleAnswer(q) || !Object.hasOwn(q.choices, key)) return;
+  stopAudio();
+  answers[q.number] = key;
+  if (scope === 'review') reviewAttempts[q.number] = key;
+  selected = null;
+  render();
+  save();
+  document.getElementById('answer-result')?.focus({preventScroll:true});
+}
+function renderParts() {
+  const nav = element('parts');
+  nav.replaceChildren();
+  function add(part, label, list) {
+    const control = button('', 'part-button', () => selectScope(part));
+    control.setAttribute('aria-pressed', String(scope === part));
+    const done = list.filter(q => Object.hasOwn(q.choices,answers[q.number])).length;
+    control.setAttribute('aria-label', (part === 'all' ? '' : 'Part ' + part + ' ') + label + '，已作答 ' + done + ' 題，共 ' + list.length + ' 題');
+    control.append(node('span','part-id', part === 'all' ? '全部' : 'P' + part),
+      node('span','',label), node('span','part-count', done + '/' + list.length));
+    nav.append(control);
+  }
+  add('all', '全題庫', bank.questions);
+  for (const [key, name] of Object.entries(partNames)) {
+    const part = Number(key);
+    const items = bank.questions.filter(q => q.part === part);
+    if (!items.length) continue;
+    if (part === 1 || part === 5) nav.append(node('p','nav-section',part === 1 ? '聽力' : '閱讀'));
+    add(part, name, items);
+  }
+}
+// IIBC TOEIC L&R practice test reference score ranges, p. 3.
+// https://www.iibc-global.org/hubfs/library/default/toeic/special/job/u-trial202303/pdf/utrial_score.pdf#page=3
+// Each row contains the upper bound of the raw-score band, then L and R ranges.
+const practiceScoreBands = [
+  [  0, [  5,  35], [  5,  15]],
+  [  5, [  5,  50], [  5,  30]],
+  [ 10, [  5,  60], [ 10,  40]],
+  [ 15, [  5,  70], [ 30,  55]],
+  [ 20, [ 30,  90], [ 45,  75]],
+  [ 25, [ 60, 115], [ 60,  95]],
+  [ 30, [ 85, 145], [ 75, 120]],
+  [ 35, [105, 175], [ 95, 150]],
+  [ 40, [130, 205], [115, 180]],
+  [ 45, [160, 230], [140, 215]],
+  [ 50, [190, 255], [170, 245]],
+  [ 55, [215, 280], [200, 275]],
+  [ 60, [240, 310], [230, 310]],
+  [ 65, [265, 335], [255, 340]],
+  [ 70, [290, 360], [285, 370]],
+  [ 75, [320, 390], [310, 390]],
+  [ 80, [345, 420], [340, 415]],
+  [ 85, [370, 450], [375, 440]],
+  [ 90, [405, 470], [400, 465]],
+  [ 95, [435, 495], [425, 490]],
+  [100, [475, 495], [460, 495]]
+];
+function scoreSection(questions, choices, bandColumn) {
+  const total = questions.length;
+  const answered = questions.filter(question => Object.hasOwn(question.choices,choices[question.number]));
+  const correct = answered.filter(question => choices[question.number] === question.answer).length;
+  const blanks = questions.filter(question => choices[question.number] === blankAnswer).length;
+  const complete = total > 0 && answered.length + blanks === total;
+  const equivalent = complete ? Math.round(100 * correct / total) : null;
+  const range = complete ? practiceScoreBands.find(band => equivalent <= band[0])[bandColumn] : null;
+  return {total, answered:answered.length, correct, blanks, equivalent, range};
+}
+function scoreText(range) {
+  return range[0] + '–' + range[1] + ' 分';
+}
+function renderScore() {
+  const listening = scoreSection(bank.questions.filter(q => q.part <= 4),answers,1);
+  const reading = scoreSection(bank.questions.filter(q => q.part >= 5),answers,2);
+  const projected = [listening,reading].some(section => section.total > 0 && section.total !== 100);
+  const total = listening.range && reading.range
+    ? [listening.range[0] + reading.range[0],listening.range[1] + reading.range[1]] : null;
+  element('score-title').textContent = projected ? '模考分數外推' : '模考參考分數';
+  element('score-total').textContent = total ? scoreText(total) : '—';
+  const status = element('score-status');
+  status.hidden = Boolean(total);
+  if (!total) {
+    status.textContent = !listening.total || !reading.total
+      ? '需有聽力與閱讀題目才可換算總分。'
+      : '完成兩科或交卷後顯示總分區間。';
+  }
+  for (const [key,section] of [['listening',listening],['reading',reading]]) {
+    const count = element('score-' + key + '-count');
+    const result = element('score-' + key + '-range');
+    const blankNote = section.blanks ? ' · 空白 ' + section.blanks + ' 題計錯' : '';
+    count.textContent = section.total ? '答對 ' + section.correct + '／' + section.total + ' 題' + blankNote : '題庫無此科題目';
+    if (section.range) {
+      const projection = section.total === 100 ? '' : '約 ' + section.equivalent + '／100 題 · ';
+      result.textContent = projection + scoreText(section.range);
+    } else {
+      result.textContent = section.total ? '已作答 ' + section.answered + '／' + section.total + ' 題' : '';
+    }
+    result.hidden = !result.textContent;
+  }
+  element('score-method').textContent = projected
+    ? '每科答完或交卷後，將答對比例外推至 100 題並四捨五入，再用 IIBC 200 題模考換算表查區間。這是練習參考，無法預測正式成績。'
+    : '用每科答對題數查 IIBC 200 題模考換算表，再將兩科區間加總。這是練習參考。';
+}
+
+function renderOverview(list) {
+  renderScore();
+  const graded = bank.questions.filter(q => answers[q.number]);
+  const answered = graded.filter(q => answers[q.number] !== blankAnswer);
+  const correct = answered.filter(q => answers[q.number] === q.answer).length;
+  element('total-answered').textContent = answered.length + '/' + bank.questions.length;
+  element('accuracy').textContent = graded.length ? Math.round(correct / graded.length * 100) + '%' : '—';
+  element('review-button').disabled = graded.length === correct;
+  element('reset-button').disabled = !graded.length;
+  const nav = element('numbers');
+  nav.replaceChildren();
+  const wrong = wrongQuestions(list);
+  element('filter-all').textContent = '全部 (' + list.length + ')';
+  element('filter-wrong').textContent = '錯題 (' + wrong.length + ')';
+  element('filter-all').setAttribute('aria-pressed',String(!wrongOnly));
+  element('filter-wrong').setAttribute('aria-pressed',String(wrongOnly));
+  element('filter-empty').hidden = !wrongOnly || wrong.length > 0;
+  for (const q of navigationList(list)) {
+    const choice = visibleAnswer(q);
+    const state = !choice ? '' : choice === q.answer ? 'correct' : 'incorrect';
+    const control = button(q.number, 'number ' + state, () => selectQuestion(q.number));
+    const result = choice === blankAnswer ? '空白計錯' : !state ? '未作答' : state === 'correct' ? '答對' : '答錯';
+    control.setAttribute('aria-label','原題 ' + q.number + '，' + result);
+    if (q.number === number) control.setAttribute('aria-current','true');
+    nav.append(control);
+  }
+}
+function normalizeMaterial(material) {
+  if (material.type === 'message') return {...material,type:'chat'};
+  if (material.type === 'text' && ['email','article','notice','ad'].includes(material.format)) {
+    return {...material, type:material.format};
+  }
+  return material;
+}
+function imageFile(material, data) {
+  const asset = data.assets?.[material.asset_id];
+  const name = material.path || asset?.path;
+  return safePath(name) ? name : null;
+}
+function renderPhoto(material) {
+  const name = imageFile(material, bank);
+  const figure = node('figure');
+  const fallback = () => figure.replaceChildren(node('p','asset-missing',
+    name ? '找不到圖片 ' + name + '。請確認題庫資料夾包含此素材。' : '這個題組缺少可用素材：' + (material.asset_id || '附圖')));
+  const embedded = material.data_url || bank.assets?.[material.asset_id]?.data_url;
+  const safeEmbedded = typeof embedded === 'string' && /^data:image\/(?:png|jpeg|webp|gif|avif);base64,[a-z0-9+/=\s]+$/i.test(embedded) ? embedded : null;
+  if (!name && !safeEmbedded) {
+    fallback();
+    return figure;
+  }
+  const image = node('img');
+  image.alt = material.description || bank.assets?.[material.asset_id]?.description || '題目附圖';
+  image.addEventListener('error', () => { if (safeEmbedded && image.src !== safeEmbedded) image.src = safeEmbedded; else fallback(); });
+  figure.append(image);
+  if(name) assetURL(name).then(url=>{if(url || safeEmbedded) image.src=url || safeEmbedded; else fallback();}).catch(()=>{if(safeEmbedded) image.src=safeEmbedded; else fallback();}); else image.src=safeEmbedded;
+  return figure;
+}
+function fillBlanks(text) {
+  return text.replace(/\{\{(\d+)\}\}/g,'［$1］＿＿＿');
+}
+function renderEmail(section, card) {
+  const lines = (card.text || '').trim().split(/\r?\n/);
+  const headers = [];
+  while (lines.length && /^(From|To|Cc|Date|Subject):\s*/i.test(lines[0])) {
+    const [, key, value] = lines.shift().match(/^(From|To|Cc|Date|Subject):\s*(.*)$/i);
+    headers.push([key,value]);
+  }
+  if (headers.length) {
+    const info = node('dl','message-headers');
+    for (const [key,value] of headers) info.append(node('dt','',key),node('dd','',value));
+    section.append(info);
+  }
+  const body = lines.join('\n').trim();
+  if (body) section.append(node('p','',fillBlanks(body)));
+}
+function renderChat(section, messages) {
+  const list = node('ol','message-list');
+  const firstSender = messages[0]?.sender;
+  for (const message of messages) {
+    const item = node('li','message' + (message.sender === firstSender ? '' : ' reply'));
+    const heading = node('div','message-meta');
+    heading.append(node('strong','',message.sender),node('span','',message.time || ''));
+    item.append(heading,node('p','',message.text));
+    list.append(item);
+  }
+  section.append(list);
+}
+function renderTable(section, card) {
+  const scroller = node('div','table-scroll');
+  scroller.tabIndex = 0;
+  const table = node('table','material-table');
+  if (card.title) table.setAttribute('aria-label',card.title);
+  const header = table.createTHead().insertRow();
+  for (const column of card.columns) {
+    const cell = node('th','',column);
+    cell.scope = 'col';
+    header.append(cell);
+  }
+  const body = table.createTBody();
+  for (const row of card.rows) {
+    const tr = body.insertRow();
+    for (const value of row) tr.append(node('td','',String(value ?? '')));
+  }
+  scroller.append(table);
+  section.append(scroller);
+}
+function renderCopy(section, card) {
+  if (card.text) section.append(node('p','',fillBlanks(card.text)));
+  if (card.items?.length) {
+    if (card.listTitle) section.append(node('h4','',card.listTitle));
+    const list = node('ol','ad-items');
+    for (const [heading,description] of card.items) {
+      const item = node('li');
+      item.append(node('strong','',heading),document.createTextNode(' — ' + description));
+      list.append(item);
+    }
+    section.append(list);
+  }
+  if (card.footer) section.append(node('p','card-note',card.footer));
+}
+function svgEl(tag, attrs, text) {
+  const el = document.createElementNS('http://www.w3.org/2000/svg',tag);
+  for (const [k,v] of Object.entries(attrs)) el.setAttribute(k,String(v));
+  if (text !== undefined) el.textContent = text;
+  return el;
+}
+function renderChart(section,card) {
+  const svg = svgEl('svg',{viewBox:'0 0 400 220',role:'img','aria-label':card.title || 'Chart',style:'width:100%;max-height:320px'});
+  const max = Math.max(1,...card.values.map(v=>v.value));
+  const total = card.values.reduce((s,v)=>s+v.value,0);
+  const colors=['#537a9e','#bd8651','#67927b','#9576a5','#a3a15d'];
+  if (card.chart_type === 'pie') {
+    let offset=0;
+    card.values.forEach((v,i)=>{const fraction=total ? v.value/total : 0; svg.append(svgEl('circle',{cx:200,cy:105,r:70,fill:'none',stroke:colors[i%colors.length],'stroke-width':70,'pathLength':1,'stroke-dasharray':`${fraction} ${1-fraction}`,'stroke-dashoffset':-offset,transform:'rotate(-90 200 105)'}));offset+=fraction;});
+  } else {
+    const step=340/card.values.length;
+    const points=card.values.map((v,i)=>[40+step*(i+.5),180-145*v.value/max]);
+    svg.append(svgEl('path',{d:'M35 20 V180 H390',fill:'none',stroke:'currentColor'}));
+    if(card.chart_type==='line') svg.append(svgEl('polyline',{points:points.map(p=>p.join(',')).join(' '),fill:'none',stroke:colors[0],'stroke-width':2}));
+    points.forEach(([x,y],i)=>{const v=card.values[i];svg.append(card.chart_type==='bar'?svgEl('rect',{x:x-step*.3,y,width:step*.6,height:180-y,fill:colors[0]}):svgEl('circle',{cx:x,cy:y,r:3,fill:colors[0]}));svg.append(svgEl('text',{x,y:y-5,'text-anchor':'middle','font-size':11,fill:'currentColor'},v.value),svgEl('text',{x,y:195,'text-anchor':'middle','font-size':10,fill:'currentColor'},v.label));});
+  }
+  section.append(svg);
+  renderTable(section,{columns:[card.label_header || 'Category',card.value_header || 'Value'],rows:card.values.map(v=>[v.label,v.value])});
+}
+function renderMap(section,card) {
+  const svg=svgEl('svg',{viewBox:'0 0 100 100',role:'img','aria-label':card.title || 'Map',style:'width:100%;max-height:360px'});
+  for(const r of card.rooms){svg.append(svgEl('rect',{x:r.x,y:r.y,width:r.width,height:r.height,fill:'#dce8ee',stroke:'#435866','stroke-width':.4}),svgEl('text',{x:r.x+r.width/2,y:r.y+r.height/2,'text-anchor':'middle','dominant-baseline':'middle','font-size':r.font_size || 3,fill:'#182d3a'},r.label));}
+  section.append(svg);
+}
+function renderCalendar(section,card) {
+  const first=new Date(Date.UTC(card.year,card.month-1,1)).getUTCDay(), days=new Date(Date.UTC(card.year,card.month,0)).getUTCDate();
+  const cells=Array(first).fill('');
+  for(let d=1;d<=days;d++) cells.push(String(d)+(card.events?.[d]?'\n'+card.events[d]:''));
+  while(cells.length%7) cells.push('');
+  const rows=[];for(let i=0;i<cells.length;i+=7)rows.push(cells.slice(i,i+7));
+  section.append(node('p','material-subtitle',`${card.year}-${String(card.month).padStart(2,'0')}`));
+  renderTable(section,{columns:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],rows});
+}
+
+function renderMaterialCard(raw) {
+  const card = normalizeMaterial(raw);
+  if (card.type === 'image') return renderPhoto(card);
+  const section = node('section','material-card material-' + card.type);
+  section.lang = 'en';
+  const labels = {email:'Email',chat:'Messages',table:'Table',article:'Article',notice:'Notice',ad:'Advertisement',chart:'Chart',map:'Map',calendar:'Calendar',form:'Form',receipt:'Receipt',ticket:'Ticket',schedule:'Schedule',menu:'Menu',invoice:'Invoice',letter:'Letter',memo:'Memo',webpage:'Web Page'};
+  const label = labels[card.type];
+  if (label) section.append(node('div','material-label',label));
+  if (card.title) section.append(node('h3','',card.title));
+  if (card.subtitle) section.append(node('p','material-subtitle',card.subtitle));
+  if (card.type === 'email') renderEmail(section,card);
+  else if (card.type === 'chat') renderChat(section,card.messages);
+  else if (['table','form','receipt','ticket','schedule','menu','invoice'].includes(card.type)) renderTable(section,card);
+  else if (card.type === 'composite') section.append(...card.blocks.map(renderMaterialCard));
+  else if (card.type === 'chart') renderChart(section,card);
+  else if (card.type === 'map') renderMap(section,card);
+  else if (card.type === 'calendar') renderCalendar(section,card);
+  else renderCopy(section,card);
+  return section;
+}
+function renderMaterials(materials, container) {
+  const block = node('div','materials');
+  for (const material of materials) {
+    if (['transcript','audio'].includes(material.type)) continue;
+    if (material.type === 'image') {
+      block.append(renderPhoto(material));
+    } else {
+      block.append(renderMaterialCard(material));
+    }
+  }
+  if (block.childElementCount) container.append(block);
+}
+const voiceDefaults = {mode:'auto',accent:'mixed',male:'',female:'',rate:.95};
+let voicePrefs = {...voiceDefaults};
+try { const saved=JSON.parse(localStorage.getItem('toeic-voice-v5') || '{}');
+  for(const k of ['male','female']) if(typeof saved[k]==='string') voicePrefs[k]=saved[k];
+  if(['auto','offline','online'].includes(saved.mode)) voicePrefs.mode=saved.mode;
+  if(['mixed','en-us','en-gb','en-au','en-ca'].includes(saved.accent)) voicePrefs.accent=saved.accent;
+  if(Number.isFinite(saved.rate)) voicePrefs.rate=Math.max(.5,Math.min(1.5,saved.rate));
+} catch(e) {}
+const langOf = v => v.lang.replaceAll('_','-').toLowerCase();
+const englishVoices = () => (synth?.getVoices() || []).filter(v => /^en(?:-|$)/.test(langOf(v)));
+function voiceGender(v) {
+  if (/\b(David|Mark|George|James|Richard|Daniel|Alex|Fred|Male)\b/i.test(v.name) && !/female/i.test(v.name)) return 'male';
+  if (/\b(Zira|Hazel|Susan|Catherine|Linda|Samantha|Karen|Moira|Tessa|Female)\b/i.test(v.name)) return 'female';
+  return '';
+}
+let audioTimer = null, activeMedia=null;
+let warmAudio = null;
+function releaseWarmAudio() {
+  const a=warmAudio; warmAudio=null;
+  if(!a)return;
+  try{a.osc.stop();a.osc.disconnect();a.gain.disconnect();}catch(e){}
+  a.ctx.close().catch(()=>{});
+}
+async function prepareWarmAudio(run) {
+  const AudioCtx=window.AudioContext||window.webkitAudioContext;
+  if(!AudioCtx)return;
+  try {
+    const ctx=new AudioCtx(), osc=ctx.createOscillator(), gain=ctx.createGain();
+    warmAudio={ctx,osc,gain};
+    osc.frequency.value=440;gain.gain.value=.001;
+    osc.connect(gain);gain.connect(ctx.destination);osc.start();
+    await Promise.race([ctx.resume(),new Promise(r=>setTimeout(r,1000))]);
+    if(run!==speechRun)return;
+    if(ctx.state==='running')await new Promise(r=>setTimeout(r,1500));
+  }catch(e){if(run===speechRun)releaseWarmAudio();}
+}
+function stopAudio() {
+  speechRun++;
+  if(activeMedia){activeMedia.pause();activeMedia=null;}
+  clearTimeout(audioTimer);
+  synth?.cancel();
+  releaseWarmAudio();
+  for(const id of ['audio-status','voice-preview-status']) {const status=element(id);if(status) status.textContent='';}
+}
+function playAudio(lines,status) {
+  stopAudio();
+  if(!synth || typeof SpeechSynthesisUtterance==='undefined') {status.textContent='此瀏覽器不支援即時朗讀。';return;}
+  const run=speechRun, prefs={...voicePrefs}, assigned=new Map(), used=new Set();
+  const accents=['en-us','en-gb','en-au','en-ca'];
+  const speakerAccents=new Map();
+  let index=0;
+  function next() {
+    if(run!==speechRun)return;
+    if(index>=lines.length){releaseWarmAudio();status.textContent='朗讀完成';return;}
+    const line=lines[index], speaker=line.speaker || 'narrator';
+    const gender=line.gender==='female'||line.gender==='male'?line.gender:speaker.startsWith('W-')?'female':'male';
+    if(!speakerAccents.has(speaker))speakerAccents.set(speaker,accents[Math.floor(Math.random()*accents.length)]);
+    const legacy={Am:'en-US',Br:'en-GB',Au:'en-AU',Cn:'en-CA'}[speaker.split('-')[1]];
+    const accent=prefs.accent==='mixed'?String(line.locale || legacy || speakerAccents.get(speaker)).toLowerCase():prefs.accent;
+    const voices=englishVoices().filter(v=>prefs.mode!=='offline'||v.localService);
+    const preferred=prefs[gender];
+    function rank(v){
+      const source=prefs.mode==='online'?!v.localService:v.localService;
+      const same=langOf(v)===accent, g=voiceGender(v);
+      return (source?100:0)+(same?30:0)+(g===gender?15:g===''?5:0)+(used.has(v.voiceURI)?0:3);
+    }
+    voices.sort((a,b)=>rank(b)-rank(a));
+    const candidates=[];
+    function add(v){if(v&&!candidates.some(x=>x?.voiceURI===v.voiceURI))candidates.push(v);}
+    add(voices.find(v=>v.voiceURI===assigned.get(speaker)));
+    add(voices.find(v=>v.voiceURI===preferred));
+    voices.forEach(add);
+    if(prefs.mode!=='offline')candidates.push(null);
+    let attempt=0;
+    function tryVoice(){
+      if(run!==speechRun)return;
+      if(attempt>=candidates.length){releaseWarmAudio();status.textContent='朗讀失敗：沒有可用的英文語音。請調整語音設定後重試。';return;}
+      const v=candidates[attempt++];
+      const u=new SpeechSynthesisUtterance(String(line.text).replaceAll('//',''));
+      u.rate=prefs.rate;u.lang=v?v.lang:accent;if(v)u.voice=v;
+      let settled=false;
+      function finish(ok){
+        if(settled||run!==speechRun)return;settled=true;clearTimeout(audioTimer);
+        if(ok){if(v){assigned.set(speaker,v.voiceURI);used.add(v.voiceURI);}index++;audioTimer=setTimeout(next,Math.max(0,Math.min(60,Number(line.pause_seconds)||0))*1000);}
+        else {synth.cancel();audioTimer=setTimeout(tryVoice,100);}
+      }
+      u.onstart=()=>{if(settled||run!==speechRun)return;clearTimeout(audioTimer);audioTimer=setTimeout(()=>finish(false),Math.max(20000,u.text.length*180/prefs.rate+10000));};
+      u.onend=()=>finish(true);u.onerror=()=>finish(false);
+      status.textContent=(attempt>1?'切換備援語音 · ':'朗讀中 · ')+(v?v.name:'瀏覽器預設英文語音');
+      audioTimer=setTimeout(()=>finish(false),8000);
+      try{synth.speak(u);}catch(e){finish(false);}
+    }
+    tryVoice();
+  }
+  // Some browsers populate their voice list asynchronously.
+  status.textContent='音訊預熱中…';
+  prepareWarmAudio(run).then(()=>{
+    if(run!==speechRun)return;
+    if(!englishVoices().length){status.textContent='正在載入語音…';audioTimer=setTimeout(next,700);}else next();
+  });
+}
+function saveVoicePrefs(){try{localStorage.setItem('toeic-voice-v5',JSON.stringify(voicePrefs));}catch(e){}}
+function refreshVoiceSettings(){
+  const voices=englishVoices();
+  for(const gender of ['male','female']){
+    const select=element('voice-'+gender);select.replaceChildren(new Option('自動選擇',''));
+    for(const v of voices)select.add(new Option(v.name+' · '+(v.localService?'本機':'線上'),v.voiceURI));
+    if(voicePrefs[gender]&&!voices.some(v=>v.voiceURI===voicePrefs[gender]))select.add(new Option('目前不可用（自動備援） · '+voicePrefs[gender],voicePrefs[gender]));
+    select.value=voicePrefs[gender];
+  }
+  element('voice-mode').value=voicePrefs.mode;element('voice-accent').value=voicePrefs.accent;
+  element('voice-rate').value=voicePrefs.rate;element('voice-rate-label').textContent=voicePrefs.rate.toFixed(2)+'×';
+  element('voice-count').textContent='英文語音：本機 '+voices.filter(v=>v.localService).length+' 種 / 線上 '+voices.filter(v=>!v.localService).length+' 種。自動備援已啟用。';
+}
+for(const k of ['mode','accent','male','female','rate'])element('voice-'+k).addEventListener('change',()=>{voicePrefs[k]=k==='rate'?Number(element('voice-'+k).value):element('voice-'+k).value;saveVoicePrefs();refreshVoiceSettings();});
+element('voice-rate').addEventListener('input',()=>{element('voice-rate-label').textContent=Number(element('voice-rate').value).toFixed(2)+'×';});
+element('voice-settings').addEventListener('click',()=>{stopAudio();refreshVoiceSettings();element('voice-dialog').showModal();});
+element('voice-close').addEventListener('click',()=>element('voice-dialog').close());
+element('voice-dialog').addEventListener('close',stopAudio);
+element('voice-reset').addEventListener('click',()=>{stopAudio();voicePrefs={...voiceDefaults};saveVoicePrefs();refreshVoiceSettings();});
+for(const gender of ['male','female'])element('preview-'+gender).addEventListener('click',()=>playAudio([{gender,text:'Good morning. Welcome to the TOEIC listening practice.'}],element('voice-preview-status')));
+synth?.addEventListener('voiceschanged',refreshVoiceSettings);
+// Build listening playback independently of the question UI.
+function buildListeningLines(q, materials, group) {
+  const listening = q.listening || {};
+  const choices = Object.entries(q.choices).sort(([a],[b]) => a.localeCompare(b));
+  const lines = [];
+  const narrator = listening.prompt_speaker || listening.choice_speaker || 'narrator';
+  const answerPause = listening.pause_seconds ?? (q.part <= 2 ? 5 : 8);
+  if (q.part <= 2) {
+    lines.push({speaker:narrator,text:'Number '+q.number+'.',pause_seconds:.3});
+    const prompt = q.part === 1 ? listening.cue : q.prompt;
+    if (prompt) lines.push({speaker:narrator,text:prompt,pause_seconds:.5});
+    choices.forEach(([key,text],i)=>{
+      const speaker=listening.choice_speaker || narrator;
+      lines.push({speaker,text:key,pause_seconds:.3});
+      lines.push({speaker,text,pause_seconds:i===choices.length-1?answerPause:.8});
+    });
+  } else if (q.part <= 4) {
+    if(group?.introduction) lines.push({speaker:narrator,text:group.introduction,pause_seconds:.5});
+    for (const material of materials) if (material.type === 'transcript') lines.push(...material.turns.map(t=>({...material.speakers?.[t.speaker],...t,pause_seconds:t.pause_seconds ?? .3})));
+    lines.push({speaker:narrator,text:'Number '+q.number+'.',pause_seconds:.3});
+    const prompt = listening.spoken_prompt || q.prompt;
+    if (prompt) lines.push({speaker:narrator,text:prompt,pause_seconds:answerPause});
+  }
+  return lines;
+}
+function renderAudio(q, materials, submitted, card) {
+  const listening = q.listening || {};
+  const lines = buildListeningLines(q, materials, bank.groups[q.group_id]);
+  const audio=materials.find(m=>m.type==='audio') || (listening.audio_path?{path:listening.audio_path}:null);
+  if (!lines.length && !audio) return;
+  const bar = node('div','audio');
+  const status = node('span','audio-status');
+  status.id = 'audio-status';
+  status.setAttribute('role','status');
+  bar.append(button(q.part <= 2 ? '朗讀聽力' : '朗讀題組與題目','button',() => playRecorded(audio,lines,status)),
+    button('停止','button',stopAudio), status);
+  card.append(bar);
+  if (submitted) {
+    const details = node('details');
+    details.append(node('summary','','查看聽力文字'));
+    for (const line of lines) {
+      const text = line.speaker ? line.speaker + '　' + line.text : line.text;
+      details.append(node('p','',text));
+    }
+    card.append(details);
+  }
+}
+
+let teachingCache = null;
+const teachingObject = v => v && typeof v === 'object' && !Array.isArray(v);
+const teachingText = v => typeof v === 'string' && v.trim();
+async function readTeaching() {
+  if (teachingCache) return teachingCache;
+  const current = bank, dir = assetDirectory, files = assetFiles, base = assetBase;
+  teachingCache = (async () => {
+    try {
+      let text;
+      if (dir) text = await (await directoryFile(dir,'explanation.json')).text();
+      else if (files.has('explanation.json')) text = await files.get('explanation.json').text();
+      else if (files.size || !isWeb) return null;
+      else { const r = await fetch(new URL('explanation.json',base)); if (!r.ok) return null; text = await r.text(); }
+      const d = JSON.parse(text);
+      if (!teachingObject(d) || d.schema_version !== 1 || !current.test_id || d.test_id !== current.test_id || d.test_version !== (current.test_version || 1)) return null;
+      return d;
+    } catch(e) { console.warn('Optional teaching data unavailable',e); return null; }
+  })();
+  return teachingCache;
+}
+function teachingSection(raw) {
+  if (!teachingObject(raw)) return null;
+  const b = node('section','teaching-section');
+  if (['text','quote','example'].includes(raw.type) && teachingText(raw.content)) {
+    b.append(node(raw.type==='quote'?'blockquote':'p','teaching-copy',raw.content));
+    if(raw.type==='example' && teachingText(raw.translation)) b.append(node('p','teaching-copy',raw.translation));
+  } else if (raw.type==='list' && Array.isArray(raw.items)) {
+    const items=raw.items.filter(teachingText); if(!items.length)return null;
+    const ul=node('ul'); for(const item of items)ul.append(node('li','',item)); b.append(ul);
+  } else if(raw.type==='table' && Array.isArray(raw.columns) && raw.columns.length && raw.columns.every(teachingText) && Array.isArray(raw.rows)) {
+    const rows=raw.rows.filter(r=>Array.isArray(r)&&r.length===raw.columns.length&&r.every(v=>typeof v==='string'));if(!rows.length)return null;
+    const wrap=node('div','teaching-scroll'), table=node('table'), head=node('thead'), tr=node('tr');
+    for(const c of raw.columns)tr.append(node('th','',c));head.append(tr);table.append(head);const body=node('tbody');
+    for(const r of rows){const line=node('tr');for(const c of r)line.append(node('td','',c));body.append(line);}table.append(body);wrap.append(table);b.append(wrap);
+  } else return null;
+  if(teachingText(raw.title))b.prepend(node('h4','',raw.title));return b;
+}
+function teachingEntry(entry, target) {
+  if(!teachingObject(entry))return;
+  if(teachingText(entry.topic))target.append(node('p','teaching-topic','考點：'+entry.topic));
+  if(teachingText(entry.summary))target.append(node('p','teaching-copy',entry.summary));
+  if(Array.isArray(entry.sections))for(const raw of entry.sections){const b=teachingSection(raw);if(b)target.append(b);}
+}
+function renderTeaching(q, card) {
+  const details=node('details','teaching-panel'), summary=node('summary','','答案解析與學習建議'), content=node('div','teaching-body');
+  details.append(summary,content);card.append(details);
+  let loaded=false;
+  details.addEventListener('toggle',async()=>{
+    if(!details.open||loaded)return;loaded=true;content.textContent='載入教學資料…';
+    const current=bank, d=await readTeaching();if(current!==bank||!details.isConnected)return;
+    content.replaceChildren();
+    try {
+      teachingEntry(teachingObject(d?.questions)?d.questions[String(q.number)]:null,content);
+      if(!content.children.length)content.append(node('p','','此題尚未提供教學解析。'));
+      const group=bank.groups[q.group_id];
+      // Do not reveal answers to unanswered sibling questions in practice mode.
+      const siblings=bank.questions.filter(x=>x.group_id===q.group_id);
+      if(group && siblings.every(x=>visibleAnswer(x))) {
+        const extra=node('details','teaching-group');extra.append(node('summary','','共用題組教學'));
+        const body=node('div');teachingEntry(teachingObject(d?.groups)?d.groups[q.group_id]:null,body);
+        if(body.children.length){extra.append(body);content.append(extra);}
+      }
+      if(q.part<=4){const turns=[...(group?.materials||[]),...(q.materials||[])].filter(m=>m.type==='transcript').flatMap(m=>m.turns||[]);if(turns.length && siblings.every(x=>visibleAnswer(x))){const tr=node('details','teaching-group');tr.append(node('summary','','英文逐字稿'));for(const turn of turns)tr.append(node('p','teaching-copy',(turn.speaker?turn.speaker+': ':'')+turn.text));content.append(tr);}}
+    } catch(e){content.replaceChildren(node('p','','教學資料暫時無法顯示。'));console.warn(e);}
+  });
+}
+
+function renderQuestion(list) {
+  const card = element('question-card');
+  card.replaceChildren();
+  const position = list.findIndex(q => q.number === number);
+  const q = list[position];
+  if (!q) {
+    card.append(node('h2','question','此範圍沒有題目'));
+    return;
+  }
+  const group = bank.groups[q.group_id];
+  const already = visibleAnswer(q);
+  const meta = node('div','meta');
+  meta.append(node('span','pill','PART ' + q.part), node('span','','原題 ' + q.number),
+    node('span','',q.part <= 4 ? '聽力' : '閱讀'));
+  card.append(meta);
+  const qTitle = q.part <= 2 ? (q.part === 1 ? '聽錄音，選出符合照片的描述' : '聽錄音，選出最適合的回應')
+    : q.prompt || '選出最適合填入空格 ［' + q.number + '］ 的選項';
+  const title = node('h2','question',qTitle);
+  title.id = 'question-title';
+  title.tabIndex = -1;
+  card.append(title);
+  const partDirections = bank.parts.find(part => part.part === q.part)?.directions;
+  if (partDirections) {
+    const directions = node('details');
+    const text = node('p','',partDirections);
+    text.lang = 'en';
+    directions.append(node('summary','','作答說明'),text);
+    card.append(directions);
+  }
+  const materials = [...(group?.materials || []), ...(q.materials || [])];
+  renderMaterials(materials, card);
+  if (q.part <= 4) renderAudio(q, materials, already, card);
+  const choices = node('div','choices');
+  choices.setAttribute('role','group');
+  choices.setAttribute('aria-label','作答選項');
+  for (const [key, text] of Object.entries(q.choices).sort(([a],[b]) => a.localeCompare(b))) {
+    const state = already ? key === q.answer ? ' correct' : key === already ? ' incorrect' : '' : '';
+    const control = button('', 'choice' + state, () => {
+      advanceClock();
+      if (visibleAnswer(q)) return;
+      selected = key;
+      for (const option of choices.children) option.setAttribute('aria-pressed', String(option.dataset.choice === key));
+      document.getElementById('submit-answer').disabled = false;
+    });
+    control.dataset.choice = key;
+    control.disabled = Boolean(already);
+    control.setAttribute('aria-pressed',String((already || selected) === key));
+    const label = node('span','letter',key);
+    control.append(label);
+    if (q.part > 2 || already) {
+      const value = node('span','',text);
+      value.lang = 'en';
+      control.append(value);
+    } else {
+      control.setAttribute('aria-label','選項 ' + key);
+    }
+    choices.append(control);
+  }
+  card.append(choices);
+  if (already) {
+    const correct = already === q.answer;
+    const explanation = already === blankAnswer ? '空白計錯 · 正解 ' + q.answer :
+      correct ? '答對了 · 正解 ' + q.answer : '答錯了 · 你選 ' + already + '，正解 ' + q.answer;
+    const feedback = node('p','result' + (correct ? '' : ' incorrect'),explanation);
+    feedback.id = 'answer-result';
+    feedback.setAttribute('role','status');
+    feedback.tabIndex = -1;
+    card.append(feedback);
+    renderTeaching(q,card);
+  }
+  const footer = node('div','footer');
+  const navList = navigationList(list);
+  const prevItem = wrongOnly ? navList.filter(item => item.number < q.number).at(-1) : list[position-1];
+  const nextItem = wrongOnly ? navList.find(item => item.number > q.number) : list[position+1];
+  const previous = button(wrongOnly ? '上一個錯題' : '上一題','button',() => {if(prevItem) selectQuestion(prevItem.number);});
+  previous.disabled = !prevItem;
+  footer.append(previous);
+  const actions = node('div','footer-actions');
+  if (!already) {
+    const submit = button('確認答案','button primary',() => markAnswer(q,selected));
+    submit.id = 'submit-answer';
+    submit.disabled = selected === null;
+    actions.append(submit);
+  }
+  const next = button(wrongOnly ? '下一個錯題' : '下一題',already ? 'button primary' : 'button',() => {if(nextItem) selectQuestion(nextItem.number);});
+  next.disabled = !nextItem;
+  actions.append(next);
+  footer.append(actions);
+  card.append(footer);
+}
+function render() {
+  const list = questionList();
+  const completed = list.filter(q => visibleAnswer(q)).length;
+  element('scope-title').textContent = scope === 'all' ? '全題庫練習' : scope === 'review' ? '錯題練習' : 'Part ' + scope + ' · ' + partNames[scope];
+  element('scope-details').textContent = scope === 'all' ? 'Listening & Reading' :
+    scope === 'review' ? '依原題號重練答錯的題目' : (bank.parts.find(part => part.part === scope)?.name || '');
+  const scopeProgress = completed + ' / ' + list.length + ' 題';
+  element('scope-progress').textContent = list.some(q => visibleAnswer(q) === blankAnswer)
+    ? '已計分 ' + scopeProgress : scopeProgress;
+  element('progress-bar').style.width = (list.length ? completed / list.length * 100 : 0) + '%';
+  element('bank-status').textContent = filename;
+  renderClock(list);
+  renderParts();
+  renderQuestion(list);
+  renderOverview(list);
+}
+const mobileOverview = element('mobile-overview');
+function setMobileOverview(open) {
+  element('overview-panel').classList.toggle('mobile-collapsed', !open);
+  mobileOverview.setAttribute('aria-expanded', String(open));
+  mobileOverview.textContent = open ? '收起題號與成績' : '題號與成績';
+}
+mobileOverview.addEventListener('click', () => {
+  const open = mobileOverview.getAttribute('aria-expanded') !== 'true';
+  setMobileOverview(open);
+  if (open) element('overview-panel').scrollIntoView({block:'start'});
+});
+element('mobile-overview-close').addEventListener('click', () => {setMobileOverview(false);element('question-card').scrollIntoView({block:'start'});});
+element('timer-toggle').addEventListener('click',toggleClock);
+element('submit-scope').addEventListener('click',() => {
+  advanceClock();
+  submitScope('manual');
+});
+element('timer-reset').addEventListener('click',() => {
+  resetClock();
+  renderClock(questionList());
+});
+element('import-button').addEventListener('click',() => bankInput.click());
+element('open-bank').addEventListener('click',() => !isWeb ? pickCatalog() : element('bank-select').focus());
+bankInput.addEventListener('change', async () => {
+  const file = bankInput.files[0];
+  if (!file) return;
+  const run = ++importRun;
+  bankInput.value = '';
+  try {
+    const text = await file.text();
+    if (run === importRun) {loadBank(text,file.name);element('bank-select').value='';element('voice-dialog').close();element('catalog-status').textContent='已匯入單一題庫；外部素材需透過索引載入。';}
+  } catch (error) {
+    if (run === importRun) showError('無法載入題庫。' + (error instanceof SyntaxError ? 'JSON 格式有誤。' : error.message));
+  }
+});
+element('filter-all').addEventListener('click',()=>setWrongFilter(false));
+element('filter-wrong').addEventListener('click',()=>setWrongFilter(true));
+element('review-button').addEventListener('click',() => {
+  advanceClock();
+  const wrong = bank.questions.filter(q => answers[q.number] && answers[q.number] !== q.answer);
+  if (!wrong.length) return;
+  reviewNumbers = wrong.map(q => q.number);
+  reviewAttempts = {};
+  selectScope('review');
+});
+const resetDialog = element('reset-dialog');
+element('reset-button').addEventListener('click',() => {
+  resetDialog.returnValue = '';
+  resetDialog.showModal();
+});
+resetDialog.addEventListener('close',() => {
+  if (resetDialog.returnValue !== 'reset') return;
+  answers = {};
+  submission = null;
+  reviewNumbers = [];
+  reviewAttempts = {};
+  scope = 'all';
+  resetClock();
+  selectScope('all');
+});
+
+let assetBase=location.href,assetFiles=new Map(),assetDirectory=null,assetCache=new Map(),assetGeneration=0,objectURLs=[],memoryProgress={};
+const safePath=p=>typeof p==='string' && p.split('/').every(v=>v && v!=='.' && v!=='..' && /^[\w .-]+$/.test(v));
+async function directoryFile(root,path){if(!safePath(path))throw Error('Invalid path');const parts=path.split('/');const name=parts.pop();for(const part of parts)root=await root.getDirectoryHandle(part);return (await root.getFileHandle(name)).getFile();}
+async function assetURL(path){if(!safePath(path))return null;const generation=assetGeneration;if(assetCache.has(path))return assetCache.get(path);const task=(async()=>{let file;if(assetDirectory)file=await directoryFile(assetDirectory,path);else if(assetFiles.has(path))file=assetFiles.get(path);else if(assetFiles.size)return null;else return new URL(path.split('/').map(encodeURIComponent).join('/'),assetBase).href;if(generation!==assetGeneration)return null;const u=URL.createObjectURL(file);objectURLs.push(u);return u;})();assetCache.set(path,task);try{return await task;}catch(e){if(generation===assetGeneration)assetCache.delete(path);return null;}}
+function describeBank(data,name){const m=data.metadata||{},el=element('bank-description');el.replaceChildren(node('h3','',m.title||data.title||name),node('p','',m.description||''),node('p','',[m.type,m.difficulty,...(Array.isArray(m.tags)?m.tags:[])].filter(Boolean).join(' · ')),node('p','',data.questions.length+' 題 · 聽力 '+data.questions.filter(q=>q.part<=4).length+' · 閱讀 '+data.questions.filter(q=>q.part>=5).length));for(const src of m.sources||[]){const p=node('p','', [src.title,src.publisher,src.published_at].filter(Boolean).join(' · '));if(/^https?:\/\//i.test(src.url||'')){const a=node('a','','來源');a.href=src.url;a.target='_blank';a.rel='noopener noreferrer';p.append(' ',a);}el.append(p);}}
+async function playRecorded(audio,lines,status){if(!audio){playAudio(lines,status);return;}stopAudio();const run=speechRun;const path=audio.path||bank.assets?.[audio.asset_id]?.path;const url=await assetURL(path);if(run!==speechRun)return;const fallback=()=>{if(run!==speechRun)return;if(lines.length)playAudio(lines,status);else status.textContent='音訊無法播放，且沒有 TTS 逐字稿。';};if(!url){fallback();return;}const a=new Audio(url);activeMedia=a;let settled=false;const fail=()=>{if(settled||run!==speechRun)return;settled=true;clearTimeout(audioTimer);a.pause();fallback();};a.onerror=fail;a.onplaying=()=>clearTimeout(audioTimer);a.onended=()=>{if(run===speechRun){settled=true;status.textContent='播放完成';activeMedia=null;}};status.textContent='播放錄音';audioTimer=setTimeout(fail,10000);a.play().catch(fail);}
+const catalog=new Map();
+let catalogRun=0;
+let catalogSource=null;
+function indexEntries(idx){if(!Array.isArray(idx.tests))throw Error('index.json 缺少 tests 陣列');const seen=new Set();return idx.tests.map(v=>typeof v==='string'?{path:v,title:v}:v).filter(v=>{if(!v||!safePath(v.path)||seen.has(v.path))return false;seen.add(v.path);return true;});}
+// V15: tests live under question/<category>[/<subcategory>]/<test>. A category id is a
+// path prefix such as "news" or "news/general"; choosing "news" also lists its subcategories.
+const validCategory=c=>typeof c==='string'&&c.split('/').every(v=>/^[\w.-]+$/.test(v));
+function itemCategory(item){if(validCategory(item.category))return item.category;const parts=item.path.split('/');if(parts[0]==='question')parts.shift();parts.pop();return parts.join('/');}
+const inCategory=(item,id)=>!id||itemCategory(item)===id||itemCategory(item).startsWith(id+'/');
+let catalogCategories=[];
+function renderCatalogOptions(){const id=element('category-select').value,select=element('bank-select'),current=select.value;select.replaceChildren(new Option('選擇題庫',''));let count=0;for(const item of catalog.values()){if(!inCategory(item,id))continue;count++;select.add(new Option((item.title||item.path)+(Number.isInteger(item.question_count)?' ('+item.question_count+' 題)':''),item.path));}select.value=[...select.options].some(o=>o.value===current)?current:'';return count;}
+function installCatalog(idx,source){const items=indexEntries(idx);catalogSource=source;catalog.clear();for(const item of items)catalog.set(item.path,item);
+  const seen=new Set();catalogCategories=[];
+  for(const c of Array.isArray(idx.categories)?idx.categories:[]){const id=typeof c==='string'?c:c?.id;if(!validCategory(id)||seen.has(id))continue;seen.add(id);catalogCategories.push({id,title:(typeof c==='object'&&c.title)||id});}
+  for(const item of items){const id=itemCategory(item);if(id&&!seen.has(id)){seen.add(id);catalogCategories.push({id,title:id});}}
+  const catSelect=element('category-select');let saved='';try{saved=localStorage.getItem('toeic-catalog-category')||'';}catch{}
+  catSelect.replaceChildren(new Option('全部類別 ('+items.length+')',''));
+  for(const c of catalogCategories){const n=items.filter(item=>inCategory(item,c.id)).length;const o=new Option(c.title+' ('+n+')',c.id);o.disabled=!n;catSelect.add(o);}
+  catSelect.value=catalogCategories.some(c=>c.id===saved&&items.some(item=>inCategory(item,c.id)))?saved:'';
+  catSelect.hidden=catalogCategories.length===0;
+  renderCatalogOptions();element('catalog-panel').hidden=false;element('welcome').hidden=true;element('catalog-status').textContent='可用題庫 '+items.length+' 份；請先選擇類別，再選擇題庫。';}
+element('category-select').addEventListener('change',()=>{const id=element('category-select').value;try{localStorage.setItem('toeic-catalog-category',id);}catch{}const n=renderCatalogOptions();element('catalog-status').textContent=(id?(catalogCategories.find(c=>c.id===id)?.title||id)+'：':'全部類別：')+n+' 份題庫。';});
+async function initCatalog(){const run=++catalogRun,prior=++importRun;const local=!isWeb;element('open-bank').hidden=!local;if(!local&&!bank&&!catalogSource)element('welcome-message').textContent='正在載入題庫索引…';if(local){element('catalog-status').textContent='本機模式：請授權含 index.json 的根目錄。';if(!bank&&!catalogSource)element('welcome-message').textContent='請選擇含 index.json 的題庫根目錄。';return;}try{const url=new URL('./index.json',location.href);const r=await fetch(url);if(!r.ok)throw Error('HTTP '+r.status);const idx=await r.json();if(run===catalogRun&&prior===importRun)installCatalog(idx,{kind:'web',url});}catch(e){if(run===catalogRun){element('catalog-status').textContent='網站索引載入失敗：'+e.message;if(!bank&&!catalogSource)element('welcome-message').textContent='網站索引載入失敗：'+e.message+'；請由設定重新載入。';}}}
+async function selectCatalog(){const item=catalog.get(element('bank-select').value);if(!item)return;const run=++importRun,source=catalogSource;try{element('catalog-status').textContent='載入 '+(item.title||item.path)+'…'+(item.description?' '+item.description:'');let text,base=location.href,files=new Map(),directory=null;const path=item.path+'/test.json';if(source.kind==='web'){base=new URL(path.split('/').map(encodeURIComponent).join('/'),source.url).href;const r=await fetch(base);if(!r.ok)throw Error('HTTP '+r.status);text=await r.text();}else if(source.kind==='directory'){directory=source.root;for(const part of item.path.split('/'))directory=await directory.getDirectoryHandle(part);text=await (await (await directory.getFileHandle('test.json')).getFile()).text();}else{const f=source.files.get(path);if(!f)throw Error('缺少 '+path);text=await f.text();const prefix=item.path+'/';files=new Map([...source.files].filter(([k])=>k.startsWith(prefix)).map(([k,v])=>[k.slice(prefix.length),v]));}if(run!==importRun)return;loadBank(text,item.path.split('/').pop(),base,files,directory);element('catalog-status').textContent='已載入 '+(item.title||item.path)+'；共 '+catalog.size+' 份題庫。';}catch(e){if(run===importRun){element('catalog-status').textContent='題庫載入失敗：'+e.message;showError(e.message);}}}
+element('bank-select').addEventListener('change',selectCatalog);
+async function pickCatalog(){if(typeof window.showDirectoryPicker!=='function'){element('folder-input').click();return;}const run=++catalogRun,prior=++importRun;try{const root=await window.showDirectoryPicker({mode:'read'});const idx=JSON.parse(await (await directoryFile(root,'index.json')).text());if(run!==catalogRun||prior!==importRun)return;element('voice-dialog').close();installCatalog(idx,{kind:'directory',root});}catch(e){if(e.name==='AbortError')return;element('settings-status').textContent=e.message;element('catalog-status').textContent='目錄授權失敗：'+e.message+'；可使用設定中的相容匯入。';if(!bank&&!catalogSource)element('welcome-message').textContent=element('catalog-status').textContent;}}
+element('local-catalog').onclick=pickCatalog;element('compat-catalog').onclick=()=>element('folder-input').click();
+element('reload-catalog').onclick=()=>{element('voice-dialog').close();initCatalog();};
+element('folder-input').onchange=async e=>{const files=[...e.target.files];e.target.value='';if(!files.length)return;const run=++catalogRun,prior=++importRun;try{const index=files.find(f=>f.webkitRelativePath.split('/').length===2&&f.name==='index.json');if(!index)throw Error('請選擇含 index.json 的題庫根目錄。');const root=index.webkitRelativePath.slice(0,-index.name.length);const map=new Map(files.map(f=>[f.webkitRelativePath.slice(root.length),f]));const idx=JSON.parse(await index.text());if(run!==catalogRun||prior!==importRun)return;element('voice-dialog').close();installCatalog(idx,{kind:'files',files:map});}catch(e){element('settings-status').textContent=e.message;showError(e.message);}};
+for(const tab of document.querySelectorAll('[data-tab]'))tab.onclick=()=>{stopAudio();for(const t of document.querySelectorAll('[data-tab]')){const active=t===tab;t.setAttribute('aria-selected',String(active));element('settings-'+t.dataset.tab).hidden=!active;}element('settings-status').textContent='';};
+function clearRecords(all){if(!all&&!bank){element('settings-status').textContent='請先選擇題庫。';return;}if(!confirm(all?'確定清除所有作答紀錄？語音設定會保留。':'確定清除目前題庫作答紀錄？'))return;const match=k=>all?(k.startsWith('toeic-v6:progress:')||k.startsWith('toeic-practice:v1:')):k===storageKey;try{for(const k of Object.keys(localStorage))if(match(k))localStorage.removeItem(k);}catch(e){element('settings-status').textContent='無法清除瀏覽器儲存：'+e.message;return;}for(const k of Object.keys(memoryProgress))if(match(k))delete memoryProgress[k];if(bank){answers={};submission=null;reviewNumbers=[];reviewAttempts={};scope='all';wrongOnly=false;selected=null;number=bank.questions[0].number;resetClock();render();}element('settings-status').textContent='作答紀錄已清除。';}
+element('clear-current').onclick=()=>clearRecords(false);element('clear-all').onclick=()=>clearRecords(true);
+const isProgressKey=k=>k.startsWith('toeic-v6:progress:')||k.startsWith('toeic-practice:v1:')||k==='toeic-voice-v5';
+element('export-progress').onclick=()=>{const records={...memoryProgress};try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(isProgressKey(k))records[k]=localStorage.getItem(k);}}catch{}records['toeic-voice-v5']=JSON.stringify(voicePrefs);const u=URL.createObjectURL(new Blob([JSON.stringify({format:'toeic-backup-v1',records},null,2)],{type:'application/json'}));const a=node('a');a.href=u;a.download='toeic-backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);};
+element('import-progress').onclick=()=>element('progress-file').click();
+element('progress-file').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;try{const b=JSON.parse(await f.text());if(b.format!=='toeic-backup-v1'||!b.records||typeof b.records!=='object')throw Error('備份格式錯誤');if(!confirm('匯入會覆蓋同名紀錄，確定？'))return;for(const [k,v] of Object.entries(b.records)){if(!isProgressKey(k)||typeof v!=='string')continue;JSON.parse(v);localStorage.setItem(k,v);}element('settings-status').textContent='紀錄已匯入，請重新整理頁面。';element('catalog-status').textContent='紀錄已匯入，請重新整理頁面。';}catch(e){showError('匯入失敗（可能部分寫入）：'+e.message);}};
+initCatalog();
+
+</script>
+</body>
+</html>
