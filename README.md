@@ -8,11 +8,11 @@
 
 | 工具 | 功能 | 說明文件 |
 |---|---|---|
-| [發音 IPA 音標](pronunciation/) | 學 41 個美式 IPA 音標，用最小對比聽辨、重音和字尾練習來練耳朵 | [README](pronunciation/README.md) |
-| [單字 6000](vocabulary/) | 依大考中心高中 6000 字，按字母或隨機背單字，可以發音、看例句，也能標記不熟的字 | [README](vocabulary/README.md) |
-| [文法練習本](grammar/) | 32 個文法單元，有重點講解、512 題選擇題與找錯題，答錯的題目會自動收進錯題本 | [README](grammar/README.md) |
-| [英文文章閱讀](articles/) | 讀英文新聞和技術文章，可以切換中英對照、點單字查中文，也能逐段或整篇朗讀 | [README](articles/README.md) |
-| [TOEIC 練習本](toeic/) | 多益聽力與閱讀模擬測驗，聽力用語音朗讀，附中文解析 | [README](toeic/README.md) |
+| [發音 IPA 音標](https://taicun-lin.github.io/learning/pronunciation/index.html) | 學 41 個美式 IPA 音標，用最小對比聽辨、重音和字尾練習來練耳朵 | [pronunciation](https://github.com/taicun-lin/learning/tree/main/pronunciation) |
+| [單字 6000](https://taicun-lin.github.io/learning/vocabulary/index.html) | 依大考中心高中 6000 字，按字母或隨機背單字，可以發音、看例句，也能標記不熟的字 | [vocabulary](https://github.com/taicun-lin/learning/tree/main/vocabulary) |
+| [文法練習本](https://taicun-lin.github.io/learning/grammar/index.html) | 32 個文法單元，有重點講解、512 題選擇題與找錯題，答錯的題目會自動收進錯題本 | [grammar](https://github.com/taicun-lin/learning/tree/main/grammar) |
+| [英文文章閱讀](https://taicun-lin.github.io/learning/articles/index.html) | 讀英文新聞和技術文章，可以切換中英對照、點單字查中文，也能逐段或整篇朗讀 | [articles](https://github.com/taicun-lin/learning/tree/main/articles) |
+| [TOEIC 練習本](https://taicun-lin.github.io/learning/toeic/index.html) | 多益聽力與閱讀模擬測驗，聽力用語音朗讀，附中文解析 | [toeic](https://github.com/taicun-lin/learning/tree/main/toeic) |
 
 網站首頁是 [index.html](index.html)（線上是 <https://taicun-lin.github.io/learning/>），裡面列出各工具的連結、建議的學習順序，以及你在這個瀏覽器的學習進度。
 
