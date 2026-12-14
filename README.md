@@ -1,6 +1,8 @@
 # 英文學習工具箱
 
-純靜態的英文學習網頁，不需要後端也不需要安裝，可以直接用 GitHub Pages 託管線上使用。
+純靜態的英文學習網頁，不需要後端也不需要安裝，用 GitHub Pages 託管，也可以在本機直接開檔案。
+
+線上網址：<https://taicun-lin.github.io/learning/>（這個資料夾就是 `learning` repo 的內容）
 
 ## 工具
 
@@ -12,15 +14,14 @@
 | [英文文章閱讀](articles/) | 讀英文新聞和技術文章，可以切換中英對照、點單字查中文，也能逐段或整篇朗讀 | [README](articles/README.md) |
 | [TOEIC 練習本](toeic/) | 多益聽力與閱讀模擬測驗，聽力用語音朗讀，附中文解析 | [README](toeic/README.md) |
 
-網站首頁是 [index.html](index.html)，裡面列出各工具的連結、建議的學習順序，以及你在這個瀏覽器的學習進度。
+網站首頁是 [index.html](index.html)（線上是 <https://taicun-lin.github.io/learning/>），裡面列出各工具的連結、建議的學習順序，以及你在這個瀏覽器的學習進度。
 
 ## 使用方式
 
 | 方式 | 說明 |
 |---|---|
-| GitHub Pages | 在 repo 的 Settings → Pages 選擇要發布的分支和資料夾，發布後打開網址就能使用。所有功能都可以用。 |
-| 本機伺服器 | 在這個資料夾執行 `python -m http.server 8000`，再打開 `http://localhost:8000/`。 |
-| 直接雙擊 html | 發音、單字、文法可以直接使用。文章閱讀和 TOEIC 要先選資料夾，瀏覽器才允許讀取檔案。 |
+| GitHub Pages | 打開 <https://taicun-lin.github.io/learning/>。所有功能都可以用。push 到 `learning` repo 後，Pages 會自動更新。 |
+| 本機直接開檔案 | 發音、單字、文法可以直接使用。文章閱讀和 TOEIC 要先選資料夾，瀏覽器才允許讀取檔案。 |
 
 ## 共通說明
 
