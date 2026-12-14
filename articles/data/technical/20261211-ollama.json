@@ -1,0 +1,179 @@
+{
+  "title": "Running AI Models on Your Own Computer: A Practical Guide to Ollama",
+  "title_zh": "在自己的電腦上跑 AI 模型：Ollama 實用指南",
+  "date": "2026-12-11",
+  "category": "technical",
+  "summary_zh": "這篇指南帶你從安裝 Ollama、執行第一個模型、常用指令、依記憶體挑選模型大小，一路到使用 REST API、用 Modelfile 自訂模型、設定環境變數與排除常見問題。",
+  "tags": ["AI", "LLM", "user guide", "Ollama", "local AI"],
+  "level": "B2",
+  "sources": [
+    {"title": "Quickstart", "publisher": "Ollama", "url": "https://docs.ollama.com/quickstart"},
+    {"title": "CLI Reference", "publisher": "Ollama", "url": "https://docs.ollama.com/cli"},
+    {"title": "FAQ", "publisher": "Ollama", "url": "https://docs.ollama.com/faq"},
+    {"title": "Modelfile Reference", "publisher": "Ollama", "url": "https://docs.ollama.com/modelfile"},
+    {"title": "OpenAI Compatibility", "publisher": "Ollama", "url": "https://docs.ollama.com/api/openai-compatibility"},
+    {"title": "Troubleshooting", "publisher": "Ollama", "url": "https://docs.ollama.com/troubleshooting"},
+    {"title": "Download Ollama", "publisher": "Ollama", "url": "https://ollama.com/download"},
+    {"title": "gemma4 model page", "publisher": "Ollama", "url": "https://ollama.com/library/gemma4"},
+    {"title": "ollama/ollama repository", "publisher": "GitHub", "url": "https://github.com/ollama/ollama"}
+  ],
+  "note_zh": "本文依下列官方文件以英文改寫整理，非原文。",
+  "blocks": [
+    {"type": "p", "sentences": [
+      {"en": "Ollama is a free tool that lets you download and run large language models on your own computer.", "zh": "Ollama 是一套免費工具，讓你在自己的電腦上下載並執行大型語言模型。"},
+      {"en": "Your prompts stay on your machine, so you do not need an API key or an internet connection once a model is downloaded.", "zh": "你的提示詞會留在自己的機器上，所以模型下載完成後，就不需要 API 金鑰，也不需要網路連線。"},
+      {"en": "It is both a command-line tool that you use in a terminal and a background server that other programs can talk to.", "zh": "它既是你在終端機裡使用的命令列工具，也是其他程式可以連線的背景伺服器。"}
+    ]},
+    {"type": "h", "sentences": [{"en": "Step 1: Install Ollama", "zh": "步驟一：安裝 Ollama"}]},
+    {"type": "p", "sentences": [
+      {"en": "The official download page offers an installer for each major operating system.", "zh": "官方下載頁面為每個主要作業系統都提供了安裝程式。"}
+    ]},
+    {"type": "list", "sentences": [
+      {"en": "On Windows, run the PowerShell command below, or download `OllamaSetup.exe` and double-click it.", "zh": "在 Windows 上，執行下方的 PowerShell 指令，或下載 `OllamaSetup.exe` 後按兩下執行。"},
+      {"en": "On macOS, download `Ollama.dmg` and drag the app into Applications, or use the same shell script as Linux.", "zh": "在 macOS 上，下載 `Ollama.dmg` 並把應用程式拖進「應用程式」資料夾，或使用和 Linux 相同的 shell 腳本。"},
+      {"en": "On Linux, the one-line script installs Ollama and usually sets it up as a system service.", "zh": "在 Linux 上，這行腳本會安裝 Ollama，通常也會把它設定成系統服務。"}
+    ]},
+    {"type": "code", "code": "irm https://ollama.com/install.ps1 | iex", "zh": "Windows（PowerShell）安裝指令"},
+    {"type": "code", "code": "curl -fsSL https://ollama.com/install.sh | sh", "zh": "Linux 與 macOS 安裝指令"},
+    {"type": "p", "sentences": [
+      {"en": "After installation, open a new terminal and type `ollama` to confirm that the command works.", "zh": "安裝完成後，開一個新的終端機並輸入 `ollama`，確認指令可以運作。"},
+      {"en": "On Linux, if the server is not already running, start it with `ollama serve`.", "zh": "在 Linux 上，如果伺服器還沒啟動，請用 `ollama serve` 啟動它。"}
+    ]},
+    {"type": "h", "sentences": [{"en": "Step 2: Run Your First Model", "zh": "步驟二：執行你的第一個模型"}]},
+    {"type": "p", "sentences": [
+      {"en": "The quickest way to start is the `ollama run` command.", "zh": "最快的入門方式是 `ollama run` 指令。"},
+      {"en": "If the model is not on your computer yet, Ollama downloads it first and then opens a chat prompt.", "zh": "如果模型還不在你的電腦上，Ollama 會先下載，然後開啟對話提示。"},
+      {"en": "The example below uses the small E2B version of Google's Gemma 4.", "zh": "下面的範例使用 Google Gemma 4 的小型 E2B 版本。"}
+    ]},
+    {"type": "code", "code": "ollama run gemma4:e2b", "zh": "下載並執行 Gemma 4 E2B 模型"},
+    {"type": "p", "sentences": [
+      {"en": "The part after the colon is called a tag, and it selects a specific size or variant of the model.", "zh": "冒號後面的部分叫做標籤，用來選擇模型的特定大小或變體。"},
+      {"en": "If you leave out the tag, Ollama uses the `latest` tag.", "zh": "如果省略標籤，Ollama 會使用 `latest` 標籤。"},
+      {"en": "To write a message over several lines, wrap it in triple quotes.", "zh": "若要輸入多行訊息，請用三個引號把它包起來。"},
+      {"en": "Type `/bye` when you want to leave the chat.", "zh": "想離開對話時，輸入 `/bye`。"}
+    ]},
+    {"type": "h", "sentences": [{"en": "Step 3: Learn the Core Commands", "zh": "步驟三：學會核心指令"}]},
+    {"type": "p", "sentences": [
+      {"en": "A handful of commands cover most daily work.", "zh": "少數幾個指令就涵蓋了大部分的日常工作。"}
+    ]},
+    {"type": "list", "sentences": [
+      {"en": "`ollama pull` downloads a model without starting a chat.", "zh": "`ollama pull` 只下載模型，不會開始對話。"},
+      {"en": "`ollama list` (or `ollama ls`) shows every model stored on your disk.", "zh": "`ollama list`（或 `ollama ls`）會列出存放在磁碟上的所有模型。"},
+      {"en": "`ollama ps` shows which models are currently loaded in memory.", "zh": "`ollama ps` 會顯示目前載入在記憶體中的模型。"},
+      {"en": "`ollama stop` will unload a running model right away.", "zh": "`ollama stop` 會立即卸載正在執行的模型。"},
+      {"en": "`ollama rm` deletes a model from your disk.", "zh": "`ollama rm` 會把模型從磁碟刪除。"},
+      {"en": "`ollama show` prints details about a model, such as its parameters and license.", "zh": "`ollama show` 會印出模型的詳細資訊，例如參數與授權。"},
+      {"en": "`ollama cp` copies a model under a new name.", "zh": "`ollama cp` 會用新名稱複製一份模型。"},
+      {"en": "`ollama create` builds a custom model from a Modelfile.", "zh": "`ollama create` 會根據 Modelfile 建立自訂模型。"}
+    ]},
+    {"type": "code", "code": "ollama pull gemma4:e2b\nollama list\nollama ps\nollama stop gemma4:e2b\nollama show gemma4:e2b\nollama cp gemma4:e2b my-gemma\nollama rm my-gemma", "zh": "核心指令範例"},
+    {"type": "h", "sentences": [{"en": "Step 4: Choose a Model Size That Fits Your Hardware", "zh": "步驟四：選擇適合硬體的模型大小"}]},
+    {"type": "p", "sentences": [
+      {"en": "The biggest factor in speed is whether the whole model fits in your graphics card's memory.", "zh": "影響速度最大的因素，是整個模型能否放進顯示卡的記憶體。"},
+      {"en": "Models in the library are usually stored with quantization, which shrinks the weights to save space.", "zh": "模型庫裡的模型通常經過量化儲存，也就是把權重縮小以節省空間。"},
+      {"en": "As a rough rule, you want more free VRAM or unified memory than the download size of the model.", "zh": "粗略來說，你可用的 VRAM 或統一記憶體應該要大於模型的下載大小。"},
+      {"en": "The extra room is needed for the context window, which grows as the conversation gets longer.", "zh": "多出來的空間是給上下文視窗用的，它會隨著對話變長而增加。"}
+    ]},
+    {"type": "list", "sentences": [
+      {"en": "On a laptop with about 8 GB of VRAM or unified memory, start with `gemma4:e2b` or `gemma4:e4b`.", "zh": "在大約有 8 GB VRAM 或統一記憶體的筆電上，先從 `gemma4:e2b` 或 `gemma4:e4b` 開始。"},
+      {"en": "With 24 GB or more, you can try larger tags such as `gemma4:26b` or `gemma4:31b`, which are roughly 16 to 20 GB to download.", "zh": "如果有 24 GB 以上，可以試試 `gemma4:26b` 或 `gemma4:31b` 這類較大的標籤，下載大小約 16 到 20 GB。"},
+      {"en": "Without a strong GPU, a model can still run on the CPU, but it will be much slower.", "zh": "沒有強大的 GPU 時，模型仍可以在 CPU 上執行，但速度會慢很多。"}
+    ]},
+    {"type": "p", "sentences": [
+      {"en": "Run `ollama ps` while a model is loaded and check the PROCESSOR column.", "zh": "在模型載入時執行 `ollama ps`，並查看 PROCESSOR 欄位。"},
+      {"en": "A value of `100% GPU` is ideal, while a split between CPU and GPU means the model did not fully fit.", "zh": "顯示 `100% GPU` 最為理想；若是 CPU 與 GPU 各占一部分，就表示模型沒有完全放進顯示卡。"}
+    ]},
+    {"type": "h", "sentences": [{"en": "Step 5: Call the REST API", "zh": "步驟五：呼叫 REST API"}]},
+    {"type": "p", "sentences": [
+      {"en": "While Ollama is running, it listens on `http://localhost:11434`.", "zh": "Ollama 執行時，會在 `http://localhost:11434` 上監聽。"},
+      {"en": "The `/api/chat` endpoint takes a list of messages, just like a chat app.", "zh": "`/api/chat` 端點接受一串訊息，就像聊天應用程式一樣。"},
+      {"en": "Setting `stream` to false returns the whole answer in a single JSON response.", "zh": "把 `stream` 設為 false，就會在單一 JSON 回應中傳回完整答案。"}
+    ]},
+    {"type": "code", "code": "curl http://localhost:11434/api/chat -d '{\n  \"model\": \"gemma4:e2b\",\n  \"messages\": [{\"role\": \"user\", \"content\": \"Why is the sky blue?\"}],\n  \"stream\": false\n}'", "zh": "用 curl 呼叫 /api/chat"},
+    {"type": "p", "sentences": [
+      {"en": "For a single prompt without chat history, use the `/api/generate` endpoint with a `prompt` field instead.", "zh": "如果只是單一提示、不需要對話紀錄，改用 `/api/generate` 端點並提供 `prompt` 欄位即可。"},
+      {"en": "Ollama also offers an OpenAI-compatible endpoint under `http://localhost:11434/v1/`.", "zh": "Ollama 也在 `http://localhost:11434/v1/` 底下提供與 OpenAI 相容的端點。"},
+      {"en": "This means many existing tools and SDKs can switch to a local model by changing only the base URL.", "zh": "這代表許多現有的工具和 SDK 只要改掉基礎網址，就能改用本機模型。"},
+      {"en": "The client library may require an API key, but Ollama ignores it, so any placeholder such as `ollama` will do.", "zh": "用戶端函式庫可能會要求 API 金鑰，但 Ollama 會忽略它，所以填入 `ollama` 之類的佔位字串就行了。"}
+    ]},
+    {"type": "code", "code": "from openai import OpenAI\n\nclient = OpenAI(base_url=\"http://localhost:11434/v1/\", api_key=\"ollama\")\nreply = client.chat.completions.create(\n    model=\"gemma4:e2b\",\n    messages=[{\"role\": \"user\", \"content\": \"Say hello in one sentence.\"}],\n)\nprint(reply.choices[0].message.content)", "zh": "透過 OpenAI Python SDK 連到本機 Ollama"},
+    {"type": "h", "sentences": [{"en": "Step 6: Customize a Model with a Modelfile", "zh": "步驟六：用 Modelfile 自訂模型"}]},
+    {"type": "p", "sentences": [
+      {"en": "A Modelfile is a small text file that describes a new model built on top of an existing one.", "zh": "Modelfile 是一個小型文字檔，用來描述以現有模型為基礎所建立的新模型。"},
+      {"en": "The `FROM` line names the base model and is required.", "zh": "`FROM` 這一行指定基礎模型，而且是必填的。"},
+      {"en": "Each `PARAMETER` line changes a setting, such as `temperature` for creativity or `num_ctx` for the context size.", "zh": "每一行 `PARAMETER` 會調整一項設定，例如控制創意程度的 `temperature`，或控制上下文大小的 `num_ctx`。"},
+      {"en": "The `SYSTEM` line sets a system prompt that shapes every reply.", "zh": "`SYSTEM` 這一行設定系統提示詞，會影響每一次的回覆。"}
+    ]},
+    {"type": "code", "code": "FROM gemma4:e2b\nPARAMETER temperature 0.3\nPARAMETER num_ctx 8192\nSYSTEM \"\"\"You are a patient English tutor. Explain grammar in simple terms.\"\"\"", "zh": "Modelfile 範例"},
+    {"type": "code", "code": "ollama create english-tutor -f ./Modelfile\nollama run english-tutor", "zh": "建立並執行自訂模型"},
+    {"type": "p", "sentences": [
+      {"en": "To see how an existing model is configured, run `ollama show --modelfile` followed by the model name.", "zh": "若想知道現有模型的設定方式，請執行 `ollama show --modelfile` 並在後面加上模型名稱。"}
+    ]},
+    {"type": "h", "sentences": [{"en": "Step 7: Set Useful Environment Variables", "zh": "步驟七：設定實用的環境變數"}]},
+    {"type": "p", "sentences": [
+      {"en": "The Ollama server reads its settings from environment variables.", "zh": "Ollama 伺服器會從環境變數讀取設定。"},
+      {"en": "You must restart Ollama after changing them.", "zh": "修改之後，必須重新啟動 Ollama。"}
+    ]},
+    {"type": "list", "sentences": [
+      {"en": "`OLLAMA_HOST` sets the address and port, which default to `127.0.0.1:11434`.", "zh": "`OLLAMA_HOST` 設定位址與連接埠，預設是 `127.0.0.1:11434`。"},
+      {"en": "Setting it to `0.0.0.0:11434` will expose Ollama to other devices on your network, so only do this on a network you trust.", "zh": "把它設成 `0.0.0.0:11434` 會讓網路上的其他裝置也能存取 Ollama，所以只能在你信任的網路上這麼做。"},
+      {"en": "`OLLAMA_MODELS` moves model storage to another folder, which helps when your system drive is nearly full.", "zh": "`OLLAMA_MODELS` 可以把模型存放位置移到其他資料夾，在系統磁碟快滿時很有幫助。"},
+      {"en": "`OLLAMA_CONTEXT_LENGTH` changes the default context window, which is 4096 tokens.", "zh": "`OLLAMA_CONTEXT_LENGTH` 可以變更預設的上下文視窗，預設是 4096 個 token。"},
+      {"en": "`OLLAMA_KEEP_ALIVE` controls how long an idle model stays in memory, and the default is five minutes.", "zh": "`OLLAMA_KEEP_ALIVE` 控制閒置模型留在記憶體中的時間，預設是五分鐘。"}
+    ]},
+    {"type": "p", "sentences": [
+      {"en": "On Windows, quit Ollama, edit the variables for your user account in System Properties, and then start Ollama again.", "zh": "在 Windows 上，先結束 Ollama，到系統內容中編輯你帳戶的環境變數，再重新啟動 Ollama。"},
+      {"en": "On macOS, use `launchctl setenv` and then restart the app.", "zh": "在 macOS 上，使用 `launchctl setenv`，然後重新啟動應用程式。"},
+      {"en": "On Linux, add the variables to the systemd service, as shown below.", "zh": "在 Linux 上，把環境變數加進 systemd 服務，如下所示。"}
+    ]},
+    {"type": "code", "code": "sudo systemctl edit ollama.service\n\n[Service]\nEnvironment=\"OLLAMA_HOST=0.0.0.0:11434\"\n\nsudo systemctl daemon-reload\nsudo systemctl restart ollama", "zh": "在 Linux 的 systemd 服務中設定環境變數"},
+    {"type": "h", "sentences": [{"en": "Step 8: Troubleshoot Common Problems", "zh": "步驟八：排除常見問題"}]},
+    {"type": "list", "sentences": [
+      {"en": "If a command says it cannot connect, the server is probably not running, so open the app or run `ollama serve`.", "zh": "如果指令顯示無法連線，大概是伺服器沒有在執行，請開啟應用程式或執行 `ollama serve`。"},
+      {"en": "If answers are very slow, check `ollama ps` and switch to a smaller model if the model is running partly on the CPU.", "zh": "如果回答非常慢，請檢查 `ollama ps`；若模型有一部分在 CPU 上執行，就改用較小的模型。"},
+      {"en": "If the model seems to forget the start of a long document, increase the context window with `num_ctx`.", "zh": "如果模型好像忘了長文件的開頭，請用 `num_ctx` 加大上下文視窗。"},
+      {"en": "If your GPU is not detected, update your graphics driver first.", "zh": "如果偵測不到 GPU，請先更新顯示卡驅動程式。"}
+    ]},
+    {"type": "p", "sentences": [
+      {"en": "When you need more detail, read the server log.", "zh": "需要更多細節時，請查看伺服器日誌。"},
+      {"en": "On macOS, it is in `~/.ollama/logs/server.log`.", "zh": "在 macOS 上，日誌位於 `~/.ollama/logs/server.log`。"},
+      {"en": "On Windows, look for `server.log` inside `%LOCALAPPDATA%\\Ollama`.", "zh": "在 Windows 上，請到 `%LOCALAPPDATA%\\Ollama` 裡找 `server.log`。"},
+      {"en": "On Linux, view it with the `journalctl` command below.", "zh": "在 Linux 上，請用下方的 `journalctl` 指令查看。"},
+      {"en": "Setting `OLLAMA_DEBUG` to 1 adds extra detail, which is especially helpful for GPU problems.", "zh": "把 `OLLAMA_DEBUG` 設為 1 會加入額外的細節，對排查 GPU 問題特別有幫助。"}
+    ]},
+    {"type": "code", "code": "journalctl -u ollama --no-pager --follow --pager-end", "zh": "在 Linux 上查看 Ollama 日誌"},
+    {"type": "h", "sentences": [{"en": "Final Thoughts", "zh": "結語"}]},
+    {"type": "p", "sentences": [
+      {"en": "With a few commands, Ollama turns your computer into a private AI workstation.", "zh": "只要幾個指令，Ollama 就能把你的電腦變成一台私人的 AI 工作站。"},
+      {"en": "Start with a small model, watch your memory use, and move to larger models as your hardware allows.", "zh": "先從小模型開始，留意記憶體用量，再視硬體條件換成更大的模型。"}
+    ]}
+  ],
+  "glossary": [
+    {"term": "large language models", "zh": "大型語言模型", "pos": "n.", "ipa": "/lɑrdʒ ˈlæŋɡwɪdʒ ˈmɑdəl/"},
+    {"term": "terminal", "zh": "終端機", "pos": "n.", "ipa": "/ˈtɝmənəl/"},
+    {"term": "command-line tool", "zh": "命令列工具", "pos": "n."},
+    {"term": "background server", "zh": "背景伺服器（在背後持續執行的服務程式）", "pos": "n."},
+    {"term": "installer", "zh": "安裝程式", "pos": "n.", "ipa": "/ɪnˈstɔlɚ/"},
+    {"term": "system service", "zh": "系統服務（開機自動執行的背景程式）", "pos": "n."},
+    {"term": "tag", "zh": "標籤（指定模型大小或版本的名稱）", "pos": "n.", "ipa": "/tæɡ/"},
+    {"term": "variant", "zh": "變體；不同版本", "pos": "n.", "ipa": "/ˈvɛriənt/"},
+    {"term": "unload", "zh": "卸載（從記憶體移除）", "pos": "v.", "ipa": "/ʌnˈloʊd/"},
+    {"term": "quantization", "zh": "量化（降低數值精度以縮小模型）", "pos": "n.", "ipa": "/ˌkwɑntəˈzeɪʃən/"},
+    {"term": "weights", "zh": "權重（模型學到的參數數值）", "pos": "n.", "ipa": "/weɪts/"},
+    {"term": "VRAM", "zh": "顯示卡記憶體", "pos": "n.", "ipa": "/ˈviˌræm/"},
+    {"term": "unified memory", "zh": "統一記憶體（CPU 與 GPU 共用的記憶體）", "pos": "n."},
+    {"term": "context window", "zh": "上下文視窗（模型一次能處理的內容長度）", "pos": "n."},
+    {"term": "endpoint", "zh": "端點（API 的特定網址）", "pos": "n.", "ipa": "/ˈɛndˌpɔɪnt/"},
+    {"term": "OpenAI-compatible", "zh": "與 OpenAI 相容的", "pos": "adj."},
+    {"term": "base URL", "zh": "基礎網址", "pos": "n."},
+    {"term": "placeholder", "zh": "佔位字串；暫代的值", "pos": "n.", "ipa": "/ˈpleɪsˌhoʊldɚ/"},
+    {"term": "system prompt", "zh": "系統提示詞（設定模型角色與行為的指示）", "pos": "n."},
+    {"term": "environment variables", "zh": "環境變數", "pos": "n."},
+    {"term": "idle", "zh": "閒置的", "pos": "adj.", "ipa": "/ˈaɪdəl/"},
+    {"term": "expose", "zh": "開放（讓外部可以存取）", "pos": "v.", "ipa": "/ɪkˈspoʊz/"},
+    {"term": "troubleshoot", "zh": "排除（故障）；疑難排解", "pos": "v.", "ipa": "/ˈtrʌbəlˌʃut/"},
+    {"term": "driver", "zh": "驅動程式", "pos": "n.", "ipa": "/ˈdraɪvɚ/"},
+    {"term": "log", "zh": "日誌；記錄檔", "pos": "n.", "ipa": "/lɔɡ/"},
+    {"term": "workstation", "zh": "工作站", "pos": "n.", "ipa": "/ˈwɝkˌsteɪʃən/"}
+  ]
+}

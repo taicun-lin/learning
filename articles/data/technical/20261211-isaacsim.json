@@ -1,0 +1,127 @@
+{
+  "title": "An Introduction to NVIDIA Isaac Sim",
+  "title_zh": "NVIDIA Isaac Sim 入門介紹",
+  "date": "2026-12-11",
+  "category": "technical",
+  "summary_zh": "Isaac Sim 是 NVIDIA 以 Omniverse 與 OpenUSD 為基礎的開源機器人模擬平台，可用於機器人測試、合成資料產生、感測器模擬與強化學習。本文介紹它的技術基礎、常見用途、工作流程、硬體需求與安裝方式，以及使用時要注意的限制。",
+  "tags": ["robotics", "simulation", "NVIDIA", "Isaac Sim", "reinforcement learning"],
+  "level": "B2",
+  "sources": [
+    {"title": "Isaac Sim Documentation (Overview)", "publisher": "NVIDIA", "url": "https://docs.isaacsim.omniverse.nvidia.com/latest/index.html"},
+    {"title": "Isaac Sim Requirements", "publisher": "NVIDIA", "url": "https://docs.isaacsim.omniverse.nvidia.com/latest/installation/requirements.html"},
+    {"title": "Quick Install", "publisher": "NVIDIA", "url": "https://docs.isaacsim.omniverse.nvidia.com/latest/installation/quick-install.html"},
+    {"title": "Python Environment Installation", "publisher": "NVIDIA", "url": "https://docs.isaacsim.omniverse.nvidia.com/latest/installation/install_python.html"},
+    {"title": "Isaac Sim 6.2.0 Release Notes", "publisher": "NVIDIA", "url": "https://docs.isaacsim.omniverse.nvidia.com/6.2.0/overview/release_notes.html"},
+    {"title": "NVIDIA Isaac Sim (product page)", "publisher": "NVIDIA", "url": "https://developer.nvidia.com/isaac/sim"},
+    {"title": "isaac-sim/IsaacSim (GitHub repository)", "publisher": "NVIDIA", "url": "https://github.com/isaac-sim/IsaacSim"}
+  ],
+  "note_zh": "本文依下列官方文件以英文改寫整理，非原文。版本與硬體需求以 2026 年 12 月官方文件為準，日後可能變動。",
+  "blocks": [
+    {"type": "p", "sentences": [
+      {"en": "Training a robot in the real world is slow, expensive, and sometimes dangerous.", "zh": "在真實世界中訓練機器人既緩慢又昂貴，有時還很危險。"},
+      {"en": "A robot arm can break a part, and a mobile robot can crash into a wall.", "zh": "機械手臂可能弄壞零件，移動式機器人也可能撞上牆壁。"},
+      {"en": "This is why many robotics teams now do much of their work inside a simulator first.", "zh": "這就是為什麼現在許多機器人團隊會先在模擬器裡完成大部分工作。"},
+      {"en": "NVIDIA Isaac Sim is one of the most widely used tools for this job.", "zh": "NVIDIA Isaac Sim 是這類工作中使用最廣泛的工具之一。"}
+    ]},
+    {"type": "h", "sentences": [{"en": "What is Isaac Sim?", "zh": "Isaac Sim 是什麼？"}]},
+    {"type": "p", "sentences": [
+      {"en": "Isaac Sim is a robotics simulation application for designing, testing, and training robots in virtual environments.", "zh": "Isaac Sim 是一套機器人模擬應用程式，用來在虛擬環境中設計、測試與訓練機器人。"},
+      {"en": "It is free to use and released as open source under the Apache 2.0 license, with its code hosted on GitHub.", "zh": "它可以免費使用，並以 Apache 2.0 授權開源釋出，程式碼放在 GitHub 上。"},
+      {"en": "You can bring in robot models from formats such as URDF, MJCF, CAD files, or USD, and then add physics, materials, and sensors to them.", "zh": "你可以從 URDF、MJCF、CAD 檔或 USD 等格式匯入機器人模型，再替它們加上物理特性、材質與感測器。"},
+      {"en": "In practice, Isaac Sim often serves as a digital twin of a real robot and the space it works in.", "zh": "實務上，Isaac Sim 常被當作真實機器人及其工作空間的數位分身。"}
+    ]},
+    {"type": "h", "sentences": [{"en": "What it is built on", "zh": "它的技術基礎"}]},
+    {"type": "p", "sentences": [
+      {"en": "Isaac Sim is not a standalone engine written from scratch.", "zh": "Isaac Sim 並不是從零寫起的獨立引擎。"},
+      {"en": "Instead, it sits on top of several NVIDIA technologies.", "zh": "它是建立在好幾項 NVIDIA 技術之上。"}
+    ]},
+    {"type": "list", "sentences": [
+      {"en": "Omniverse and the Kit SDK provide the application framework, the user interface, and the extension system.", "zh": "Omniverse 與 Kit SDK 提供應用程式框架、使用者介面與擴充套件系統。"},
+      {"en": "OpenUSD is the scene format, so robots, sensors, and environments are all described in one shared structure.", "zh": "OpenUSD 是場景格式，因此機器人、感測器與環境都以同一套共用結構來描述。"},
+      {"en": "PhysX is the default physics engine, and recent versions also let you switch to the newer Newton physics backend.", "zh": "PhysX 是預設的物理引擎，而較新的版本也能切換到較新的 Newton 物理後端。"},
+      {"en": "RTX rendering uses ray tracing to produce realistic images and to simulate how light reaches cameras and other sensors.", "zh": "RTX 渲染利用光線追蹤產生逼真的影像，並模擬光線如何抵達相機與其他感測器。"},
+      {"en": "Replicator handles synthetic data generation, and OmniGraph offers a visual way to connect logic without much code.", "zh": "Replicator 負責合成資料的產生，而 OmniGraph 提供一種視覺化方式，不必寫太多程式就能串接邏輯。"}
+    ]},
+    {"type": "h", "sentences": [{"en": "Common use cases", "zh": "常見用途"}]},
+    {"type": "list", "sentences": [
+      {"en": "Robot simulation: engineers check how an arm, a wheeled robot, or a humanoid moves before touching real hardware.", "zh": "機器人模擬：工程師在接觸真實硬體之前，先確認機械手臂、輪型機器人或人形機器人的動作。"},
+      {"en": "Synthetic data generation: Isaac Sim can randomize lighting, colors, and object positions, then output labeled images with bounding boxes and segmentation masks.", "zh": "合成資料產生：Isaac Sim 可以隨機變換光線、顏色與物體位置，再輸出附有邊界框與分割遮罩標註的影像。"},
+      {"en": "Sensor simulation: virtual cameras, depth sensors, and lidar produce data that looks much like the output of real devices.", "zh": "感測器模擬：虛擬相機、深度感測器與光達產生的資料，看起來和真實裝置的輸出相當接近。"},
+      {"en": "Reinforcement learning: Isaac Lab, an open-source framework built on Isaac Sim, trains robot policies across many parallel environments on the GPU.", "zh": "強化學習：Isaac Lab 是建立在 Isaac Sim 上的開源框架，可在 GPU 上以大量平行環境訓練機器人策略。"},
+      {"en": "Software-in-the-loop testing: a ROS 2 bridge lets your existing robot software talk to the simulated robot as if it were real.", "zh": "軟體在環測試：ROS 2 橋接功能讓你現有的機器人軟體能和模擬機器人溝通，就像面對真的機器人一樣。"}
+    ]},
+    {"type": "h", "sentences": [{"en": "A typical workflow", "zh": "典型的工作流程"}]},
+    {"type": "p", "sentences": [
+      {"en": "A project usually starts by importing a robot model and converting it to USD.", "zh": "一個專案通常從匯入機器人模型並轉換成 USD 開始。"},
+      {"en": "Next, you tune its joints, add sensors, and place it in a scene such as a warehouse or a kitchen.", "zh": "接著調整它的關節、加上感測器，並把它放進倉庫或廚房之類的場景。"},
+      {"en": "You then control the robot through Python scripts, OmniGraph, or ROS 2 messages.", "zh": "然後透過 Python 腳本、OmniGraph 或 ROS 2 訊息來控制機器人。"},
+      {"en": "Depending on your goal, you either collect synthetic data, test your software stack, or hand the robot to Isaac Lab for training.", "zh": "依照目標不同，你可以收集合成資料、測試軟體堆疊，或把機器人交給 Isaac Lab 進行訓練。"},
+      {"en": "The final step is sim-to-real transfer, where the trained model or tested software is moved onto physical hardware.", "zh": "最後一步是從模擬到現實的轉移，也就是把訓練好的模型或測試過的軟體搬到實體硬體上。"}
+    ]},
+    {"type": "h", "sentences": [{"en": "System requirements", "zh": "系統需求"}]},
+    {"type": "p", "sentences": [
+      {"en": "Isaac Sim is demanding, because physics and ray tracing both run on the GPU.", "zh": "Isaac Sim 對硬體要求很高，因為物理運算和光線追蹤都在 GPU 上執行。"},
+      {"en": "The official documentation lists Ubuntu 22.04 or 24.04 and Windows 11 as supported desktop systems, and Ubuntu 22.04 support is already marked as deprecated.", "zh": "官方文件列出的支援桌面系統為 Ubuntu 22.04 或 24.04 以及 Windows 11，而 Ubuntu 22.04 的支援已被標示為即將淘汰。"},
+      {"en": "You need an NVIDIA RTX graphics card, and the suggested minimum is roughly a GeForce RTX 4080 with 16 GB of VRAM.", "zh": "你需要一張 NVIDIA RTX 顯示卡，建議的最低規格大約是具備 16 GB 顯示記憶體的 GeForce RTX 4080。"},
+      {"en": "Data center GPUs without RT cores, such as the A100 and H100, are not supported.", "zh": "沒有 RT 核心的資料中心 GPU，例如 A100 和 H100，並不受支援。"},
+      {"en": "The minimum system also calls for 32 GB of RAM and at least 50 GB of free SSD space, and larger training jobs need more.", "zh": "最低配置還需要 32 GB 記憶體與至少 50 GB 的 SSD 可用空間，規模較大的訓練工作則需要更多。"}
+    ]},
+    {"type": "h", "sentences": [{"en": "Getting started", "zh": "如何開始"}]},
+    {"type": "p", "sentences": [
+      {"en": "As of December 2026, the latest documented release is Isaac Sim 6.2.", "zh": "截至 2026 年 12 月，官方文件記載的最新版本是 Isaac Sim 6.2。"},
+      {"en": "The quickest option is to download the standalone package, unzip it, and run a post-install script.", "zh": "最快的方式是下載獨立安裝套件，解壓縮後執行安裝後腳本。"},
+      {"en": "On Linux, you then start the application like this.", "zh": "在 Linux 上，接著可以這樣啟動應用程式。"}
+    ]},
+    {"type": "code", "code": "./post_install.sh\n./isaac-sim.sh", "zh": "在 Linux 的解壓縮資料夾中執行安裝後腳本並啟動 Isaac Sim（Windows 使用 .bat 檔）"},
+    {"type": "p", "sentences": [
+      {"en": "The first launch can take several minutes, because shaders have to be compiled and cached.", "zh": "第一次啟動可能要花好幾分鐘，因為著色器需要先編譯並建立快取。"},
+      {"en": "If you prefer a Python-first workflow, you can install Isaac Sim with pip into a Python 3.12 environment.", "zh": "如果你偏好以 Python 為主的工作方式，可以用 pip 把 Isaac Sim 安裝到 Python 3.12 環境中。"}
+    ]},
+    {"type": "code", "code": "pip install isaacsim[all,extscache]==6.2.0.0 --extra-index-url https://pypi.nvidia.com", "zh": "以 pip 安裝 Isaac Sim 6.2（需先安裝對應版本的 PyTorch）"},
+    {"type": "p", "sentences": [
+      {"en": "Other options include a Docker container for Linux servers, cloud deployment, and building from source on GitHub.", "zh": "其他選項還包括在 Linux 伺服器上使用 Docker 容器、部署到雲端，以及從 GitHub 原始碼自行建置。"},
+      {"en": "On a remote or headless machine, you can stream the interface to another computer over WebRTC.", "zh": "在遠端或沒有螢幕的機器上，可以透過 WebRTC 把操作介面串流到另一台電腦。"}
+    ]},
+    {"type": "h", "sentences": [{"en": "Things to keep in mind", "zh": "使用時要注意的事"}]},
+    {"type": "list", "sentences": [
+      {"en": "The hardware cost is high, and laptops or older GPUs may struggle with complex scenes.", "zh": "硬體成本很高，筆電或較舊的 GPU 在處理複雜場景時可能會很吃力。"},
+      {"en": "A simulation is never a perfect copy of reality, so friction, sensor noise, and timing can differ from the real robot.", "zh": "模擬永遠無法完美複製現實，因此摩擦力、感測器雜訊與時序都可能和真實機器人不同。"},
+      {"en": "Techniques such as domain randomization help close this gap, but real-world testing is still necessary.", "zh": "領域隨機化之類的技巧有助於縮小這個落差，但仍然必須在真實世界中測試。"},
+      {"en": "Many sample assets are downloaded over the internet, which can be a problem on restricted company networks.", "zh": "許多範例資產需要透過網路下載，在有限制的公司網路上可能會造成問題。"},
+      {"en": "Versions change quickly, so always check the release notes before you upgrade a project.", "zh": "版本更新很快，所以在升級專案之前一定要先查看版本說明。"}
+    ]},
+    {"type": "p", "sentences": [
+      {"en": "For teams that already use ROS 2 or want to train robots at scale, Isaac Sim is a powerful place to start.", "zh": "對於已經在使用 ROS 2、或想大規模訓練機器人的團隊來說，Isaac Sim 是一個很強大的起點。"}
+    ]}
+  ],
+  "glossary": [
+    {"term": "simulator", "zh": "模擬器", "pos": "n.", "ipa": "/ˈsɪmjəˌleɪtɚ/"},
+    {"term": "open source", "zh": "開放原始碼；開源", "pos": "adj."},
+    {"term": "digital twin", "zh": "數位分身（與實體對應的虛擬模型）", "pos": "n."},
+    {"term": "extension", "zh": "擴充套件", "pos": "n.", "ipa": "/ɪkˈstɛnʃən/"},
+    {"term": "physics engine", "zh": "物理引擎", "pos": "n."},
+    {"term": "backend", "zh": "後端（實際執行運算的底層模組）", "pos": "n.", "ipa": "/ˈbækˌɛnd/"},
+    {"term": "ray tracing", "zh": "光線追蹤", "pos": "n."},
+    {"term": "synthetic data", "zh": "合成資料（由電腦產生而非實際蒐集的資料）", "pos": "n."},
+    {"term": "randomize", "zh": "隨機變換；隨機化", "pos": "v.", "ipa": "/ˈrændəˌmaɪz/"},
+    {"term": "bounding boxes", "zh": "邊界框（標出物體位置的方框）", "pos": "n."},
+    {"term": "segmentation", "zh": "（影像）分割", "pos": "n.", "ipa": "/ˌsɛɡmɛnˈteɪʃən/"},
+    {"term": "lidar", "zh": "光達（雷射測距感測器）", "pos": "n.", "ipa": "/ˈlaɪˌdɑr/"},
+    {"term": "reinforcement learning", "zh": "強化學習", "pos": "n."},
+    {"term": "policies", "zh": "策略（決定機器人動作的模型）", "pos": "n.", "ipa": "/ˈpɑləsiz/"},
+    {"term": "parallel", "zh": "平行的；同時進行的", "pos": "adj.", "ipa": "/ˈpærəˌlɛl/"},
+    {"term": "software-in-the-loop", "zh": "軟體在環（以模擬取代硬體來測試軟體）", "pos": "adj."},
+    {"term": "bridge", "zh": "橋接（連接兩套系統的元件）", "pos": "n.", "ipa": "/brɪdʒ/"},
+    {"term": "software stack", "zh": "軟體堆疊", "pos": "n."},
+    {"term": "sim-to-real transfer", "zh": "從模擬到現實的轉移", "pos": "n."},
+    {"term": "deprecated", "zh": "已不建議使用、即將淘汰的", "pos": "adj.", "ipa": "/ˈdɛprəˌkeɪtɪd/"},
+    {"term": "VRAM", "zh": "顯示記憶體", "pos": "n.", "ipa": "/ˈviˌræm/"},
+    {"term": "RT cores", "zh": "RT 核心（專門加速光線追蹤的 GPU 單元）", "pos": "n."},
+    {"term": "standalone", "zh": "獨立的（不需其他程式即可執行）", "pos": "adj.", "ipa": "/ˈstændəˌloʊn/"},
+    {"term": "shaders", "zh": "著色器", "pos": "n.", "ipa": "/ˈʃeɪdɚz/"},
+    {"term": "container", "zh": "容器（如 Docker 的封裝執行環境）", "pos": "n.", "ipa": "/kənˈteɪnɚ/"},
+    {"term": "headless", "zh": "無螢幕的；無圖形介面的", "pos": "adj.", "ipa": "/ˈhɛdləs/"},
+    {"term": "domain randomization", "zh": "領域隨機化", "pos": "n."},
+    {"term": "release notes", "zh": "版本說明", "pos": "n."}
+  ]
+}

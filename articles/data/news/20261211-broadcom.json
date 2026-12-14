@@ -1,0 +1,128 @@
+{
+  "title": "Broadcom's AI Chip Sales More Than Triple as Revenue Nearly Doubles",
+  "title_zh": "Broadcom AI 晶片營收成長逾兩倍，總營收幾乎翻倍",
+  "date": "2026-12-11",
+  "category": "news",
+  "summary_zh": "美國晶片公司 Broadcom 公布上一季營收達 354 億美元，年增 97%，其中 AI 晶片營收大增 245%，並預估本季營收將再翻倍；不過市場對 AI 投資熱潮能否持續仍有疑慮。",
+  "tags": ["technology", "semiconductors", "AI", "earnings", "Broadcom"],
+  "level": "B2",
+  "sources": [
+    {
+      "title": "Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend",
+      "publisher": "Broadcom (press release, via Finviz)",
+      "url": "https://finviz.com/news/431954/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend",
+      "published_at": "2026-12-09"
+    },
+    {
+      "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+      "publisher": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+      "published_at": "2026-12-09"
+    },
+    {
+      "title": "Broadcom forecasts $38.7B quarter as AI chip revenue more than triples",
+      "publisher": "StockAnalysis",
+      "url": "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/",
+      "published_at": "2026-12-09"
+    }
+  ],
+  "note_zh": "本文依下列來源以英文改寫，非原文。",
+  "blocks": [
+    {
+      "type": "p",
+      "sentences": [
+        {"en": "Broadcom, the US company that designs custom chips for some of the world's biggest technology firms, reported another record quarter on December 9.", "zh": "替全球多家大型科技公司設計客製化晶片的美國企業 Broadcom，於 12 月 9 日公布又一季創紀錄的成績。"},
+        {"en": "Revenue for the three months ending November 1 reached $35.4 billion, up 97% from a year earlier.", "zh": "截至 11 月 1 日的這一季，營收達到 354 億美元，比去年同期成長 97%。"},
+        {"en": "That was better than the roughly $34.9 billion that analysts had expected, according to LSEG data.", "zh": "根據 LSEG 的資料，這個數字優於分析師原本預期的約 349 億美元。"},
+        {"en": "Adjusted earnings came in at $3.91 per share, also ahead of forecasts.", "zh": "調整後每股盈餘為 3.91 美元，同樣高於預測。"}
+      ]
+    },
+    {
+      "type": "p",
+      "sentences": [
+        {"en": "The main driver of this growth was artificial intelligence.", "zh": "推動這波成長的主要動力是人工智慧。"},
+        {"en": "Sales of Broadcom's AI chips jumped 245% to $22.3 billion, more than three times the level of a year ago.", "zh": "Broadcom 的 AI 晶片營收大增 245%，達到 223 億美元，是一年前的三倍以上。"},
+        {"en": "That figure was also higher than the $21.7 billion the company itself had predicted in September.", "zh": "這個數字也高於公司自己在 9 月時預估的 217 億美元。"},
+        {"en": "\"The fundamentals of our AI business continue to be strong,\" chief executive Hock Tan said in a statement.", "zh": "執行長 Hock Tan（陳福陽）在聲明中表示：「我們 AI 業務的基本面依然強勁。」"}
+      ]
+    },
+    {
+      "type": "h",
+      "sentences": [
+        {"en": "Custom chips for big tech", "zh": "為大型科技公司打造客製化晶片"}
+      ]
+    },
+    {
+      "type": "p",
+      "sentences": [
+        {"en": "Much of Broadcom's AI business comes from helping large customers build chips designed for their own needs.", "zh": "Broadcom 的 AI 業務，有很大一部分來自協助大客戶打造符合其自身需求的晶片。"},
+        {"en": "Google is one of its best-known customers.", "zh": "Google 是它最知名的客戶之一。"},
+        {"en": "Broadcom's semiconductor business as a whole grew 140% to $26.5 billion and now makes up about three-quarters of total revenue.", "zh": "Broadcom 的整體半導體業務成長 140%，達到 265 億美元，目前約占總營收的四分之三。"},
+        {"en": "Its software unit, which is largely built on VMware, grew 28% to $8.9 billion.", "zh": "它的軟體部門主要以 VMware 為基礎，營收成長 28%，達到 89 億美元。"}
+      ]
+    },
+    {
+      "type": "p",
+      "sentences": [
+        {"en": "Broadcom expects the strong growth to continue.", "zh": "Broadcom 預期這股強勁成長將會持續。"},
+        {"en": "For the current quarter, which ends in late January, it forecast revenue of about $38.7 billion, double the figure from a year ago.", "zh": "對於 1 月底結束的本季，公司預估營收約為 387 億美元，是去年同期的兩倍。"},
+        {"en": "Analysts had been expecting around $37.2 billion.", "zh": "分析師原本預期約為 372 億美元。"},
+        {"en": "The company said AI chip sales alone should reach $26 billion in the quarter.", "zh": "公司表示，光是 AI 晶片營收本季就可望達到 260 億美元。"}
+      ]
+    },
+    {
+      "type": "p",
+      "sentences": [
+        {"en": "For the full 2026 fiscal year, revenue rose 67% to $106.5 billion.", "zh": "以 2026 整個會計年度來看，營收成長 67%，達到 1,065 億美元。"},
+        {"en": "Broadcom also announced plans to return more cash to its shareholders.", "zh": "Broadcom 也宣布計畫將更多現金回饋給股東。"},
+        {"en": "It raised its quarterly dividend by 11% to 72 cents per share.", "zh": "公司將季度股利調高 11%，達到每股 72 美分。"},
+        {"en": "Its board also approved a share buyback program of up to $20 billion that runs until the end of 2027.", "zh": "董事會也核准了一項最高 200 億美元的股票回購計畫，執行期間至 2027 年底。"}
+      ]
+    },
+    {
+      "type": "h",
+      "sentences": [
+        {"en": "Investors remain nervous", "zh": "投資人仍然不安"}
+      ]
+    },
+    {
+      "type": "p",
+      "sentences": [
+        {"en": "The strong report comes at a difficult time for AI-related stocks.", "zh": "這份亮眼的財報，出現在 AI 相關股票處境艱難的時刻。"},
+        {"en": "Broadcom's share price has fallen by more than a third since hitting a record high in June.", "zh": "Broadcom 的股價自 6 月創下歷史新高以來，已下跌超過三分之一。"},
+        {"en": "Many investors are questioning how long the huge spending on AI data centers can last.", "zh": "許多投資人質疑，對 AI 資料中心的龐大支出還能持續多久。"},
+        {"en": "In November, the stock dropped 11% in a single day after an analyst said Google had cut its 2027 orders for an AI chip that Broadcom designs.", "zh": "11 月時，一位分析師指出 Google 已削減 2027 年對一款由 Broadcom 設計的 AI 晶片的訂單，該股因此單日重挫 11%。"}
+      ]
+    },
+    {
+      "type": "p",
+      "sentences": [
+        {"en": "This time, the market's first reaction was positive, and the shares moved higher in after-hours trading.", "zh": "這一次，市場的初步反應正面，股價在盤後交易中走高。"},
+        {"en": "The results suggest that demand for custom AI chips is still growing quickly.", "zh": "這份財報顯示，市場對客製化 AI 晶片的需求仍在快速成長。"},
+        {"en": "However, the bigger question is whether large tech companies will keep spending on AI at the same pace next year.", "zh": "然而，更大的問題在於，大型科技公司明年是否會維持同樣的 AI 投資步調。"}
+      ]
+    }
+  ],
+  "glossary": [
+    {"term": "custom chips", "zh": "客製化晶片（為特定客戶需求設計的晶片）", "pos": "n.", "ipa": "/ˈkʌstəm tʃɪps/"},
+    {"term": "record quarter", "zh": "創紀錄的一季（業績）", "pos": "n.", "ipa": "/ˈrɛkɚd ˈkwɔrtɚ/"},
+    {"term": "revenue", "zh": "營收；營業收入", "pos": "n.", "ipa": "/ˈrɛvəˌnu/"},
+    {"term": "analysts", "zh": "（金融）分析師", "pos": "n.", "ipa": "/ˈænəlɪsts/"},
+    {"term": "adjusted earnings", "zh": "調整後盈餘", "pos": "n.", "ipa": "/əˈdʒʌstɪd ˈɝnɪŋz/"},
+    {"term": "per share", "zh": "每股", "pos": "phr.", "ipa": "/pɚ ʃɛr/"},
+    {"term": "driver", "zh": "推動因素；成長動力", "pos": "n.", "ipa": "/ˈdraɪvɚ/"},
+    {"term": "fundamentals", "zh": "基本面", "pos": "n.", "ipa": "/ˌfʌndəˈmɛntəlz/"},
+    {"term": "semiconductor", "zh": "半導體", "pos": "n.", "ipa": "/ˌsɛmikənˈdʌktɚ/"},
+    {"term": "makes up", "zh": "占（比例）；構成", "pos": "phr.", "ipa": "/meɪks ʌp/"},
+    {"term": "forecast", "zh": "預估；預測", "pos": "v.", "ipa": "/ˈfɔrˌkæst/"},
+    {"term": "fiscal year", "zh": "會計年度", "pos": "n.", "ipa": "/ˈfɪskəl jɪr/"},
+    {"term": "shareholders", "zh": "股東", "pos": "n.", "ipa": "/ˈʃɛrˌhoʊldɚz/"},
+    {"term": "dividend", "zh": "股利；股息", "pos": "n.", "ipa": "/ˈdɪvɪˌdɛnd/"},
+    {"term": "share buyback", "zh": "股票回購；庫藏股", "pos": "n.", "ipa": "/ʃɛr ˈbaɪˌbæk/"},
+    {"term": "share price", "zh": "股價", "pos": "n.", "ipa": "/ʃɛr praɪs/"},
+    {"term": "record high", "zh": "歷史新高", "pos": "n.", "ipa": "/ˈrɛkɚd haɪ/"},
+    {"term": "data centers", "zh": "資料中心", "pos": "n.", "ipa": "/ˈdeɪtə ˈsɛntɚz/"},
+    {"term": "after-hours trading", "zh": "盤後交易", "pos": "n.", "ipa": "/ˌæftɚ ˈaʊɚz ˈtreɪdɪŋ/"},
+    {"term": "at the same pace", "zh": "以同樣的速度／步調", "pos": "phr.", "ipa": "/æt ðə seɪm peɪs/"}
+  ]
+}
