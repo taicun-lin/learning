@@ -1,0 +1,3286 @@
+{
+ "schema_version": 1,
+ "test_id": "20261211-funding",
+ "test_version": 1,
+ "explanation_version": 1,
+ "sources": [
+  {
+   "id": "S01",
+   "title": "Thune says Senate will vote on House-passed bill to fund government and avoid shutdown",
+   "publisher": "CBS News",
+   "author": "Kaia Hubbard",
+   "published_at": "2026-12-10",
+   "url": "https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/"
+  },
+  {
+   "id": "S02",
+   "title": "House unveils short-term funding bill to avoid shutdown as Senate eyes broader deal",
+   "publisher": "CBS News",
+   "author": "Kaia Hubbard, Caitlin Yilek",
+   "published_at": "2026-12-08",
+   "url": "https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/"
+  },
+  {
+   "id": "S03",
+   "title": "Hemp, Iran War, food stamps: what is in play as U.S. Congress weighs 'mega bill' to avert shutdown",
+   "publisher": "Reuters (via CP24)",
+   "author": "David Morgan",
+   "published_at": "2026-12-07",
+   "url": "https://www.cp24.com/news/world/2026/12/07/hemp-iran-war-food-stamps-what-is-in-play-as-us-congress-weighs-mega-bill-to-avert-shutdown/"
+  },
+  {
+   "id": "S04",
+   "title": "This week: Funding deadline sets stage for end-of-year legislative frenzy",
+   "publisher": "Roll Call",
+   "author": "Niels Lesniewski",
+   "published_at": "2026-12-07",
+   "url": "https://rollcall.com/2026/12/07/this-week-funding-deadline-sets-stage-for-end-of-year-legislative-frenzy"
+  },
+  {
+   "id": "S05",
+   "title": "Week Ahead in Washington: December 6",
+   "publisher": "Gray DC (via KBTX)",
+   "author": "Caitrin Assaf",
+   "published_at": "2026-12-06",
+   "url": "https://www.kbtx.com/2026/12/06/week-ahead-washington-december-6/"
+  },
+  {
+   "id": "S06",
+   "title": "Congress Unveils Farm Bill Deal With E15, Beef Labeling and SNAP Concessions",
+   "publisher": "DTN/Progressive Farmer",
+   "author": "Jake Zajkowski",
+   "published_at": "2026-12-07",
+   "url": "https://www.dtnpf.com/agriculture/web/ag/livestock/article/2026/12/07/congress-unveils-farm-bill-deal-e15-2"
+  },
+  {
+   "id": "S07",
+   "title": "U.S. farm bill text released, calls for food-aid program renewal",
+   "publisher": "Reuters (via MPR News)",
+   "author": "Reuters",
+   "published_at": "2026-12-07",
+   "url": "https://www.mprnews.org/story/2026/12/07/us-farm-bill-text-released-calls-for-food-aid-program-renewal"
+  },
+  {
+   "id": "S08",
+   "title": "A federal ban on hemp THC products begins this week. Can states keep the industry alive?",
+   "publisher": "Harvest Public Media / IPM Newsroom",
+   "author": "Molly Ashford",
+   "published_at": "2026-12-10",
+   "url": "https://ipmnewsroom.org/a-federal-ban-on-hemp-thc-products-begins-this-week-can-states-keep-the-industry-alive/"
+  },
+  {
+   "id": "S09",
+   "title": "House votes this week on 15-year ban on Chinese cars, even US-built ones",
+   "publisher": "Electrek",
+   "author": "Fred Lambert",
+   "published_at": "2026-12-07",
+   "url": "https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/"
+  },
+  {
+   "id": "S10",
+   "title": "These 16 states are boosting minimum wage for millions of workers in 2027",
+   "publisher": "FOX 9 Minneapolis-St. Paul",
+   "author": "Mark Richardson",
+   "published_at": "2026-12-07",
+   "url": "https://www.fox9.com/news/16-states-boosting-minimum-wage"
+  }
+ ],
+ "questions": {
+  "1": {
+   "topic": "照片描述",
+   "summary": "一位女士站在講台後方說話＝A woman is standing behind a podium。畫面沒有觀眾 (A 錯)；麥克風固定在講台上，她手上沒有拿麥克風 (B 錯)；旗子掛在旗桿上，沒有人在摺 (D 錯)。",
+   "sections": []
+  },
+  "2": {
+   "topic": "照片描述",
+   "summary": "穿圍裙的男子正把瓶子放上貨架＝placing items on a shelf。畫面沒有購物車 (B 錯)；貨架上擺滿商品，並非空的 (C 錯)；沒有收銀台也沒有顧客 (D 錯)。",
+   "sections": []
+  },
+  "3": {
+   "topic": "照片描述",
+   "summary": "曳引機停在紅色穀倉旁，車上沒有人＝A tractor has been parked near a barn（現在完成被動式描述靜止狀態）。沒有人在開車 (A 錯)；沒有卡車也沒有人在裝貨 (B 錯)；田裡沒有動物 (C 錯)。",
+   "sections": []
+  },
+  "4": {
+   "topic": "照片描述",
+   "summary": "男子手持油槍插入車子加油口＝filling up a vehicle。他沒有在洗車窗 (A 錯)；加油機旁只有一輛車 (C 錯)；後車廂是關著的 (D 錯)。",
+   "sections": []
+  },
+  "5": {
+   "topic": "照片描述",
+   "summary": "三人圍著會議桌坐著看文件與筆電＝seated around a table。畫面沒有白板 (A 錯)；椅子有人坐，沒有堆在牆邊 (B 錯)；沒有人握手 (C 錯)。",
+   "sections": []
+  },
+  "6": {
+   "topic": "照片描述",
+   "summary": "四輛車並排停放＝Some vehicles are parked side by side。畫面沒有任何人 (B 錯)；沒有修車廠也沒有人在修車 (C 錯)；停車場有車，不是空的 (D 錯)。",
+   "sections": []
+  },
+  "7": {
+   "topic": "When 問時間",
+   "summary": "When 問政府經費何時用完 → 「週五午夜」。新聞：現行經費在 12 月 12 日凌晨 12 點（即 12 月 11 日週五午夜）到期。B 答篇幅、C 用 run 的同音陷阱且用 Yes 回答 WH 問句。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Thune says Senate will vote on House-passed bill to fund government and avoid shutdown — CBS News（2026-12-10）｜https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/",
+      "S02｜House unveils short-term funding bill to avoid shutdown as Senate eyes broader deal — CBS News（2026-12-08）｜https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/"
+     ]
+    }
+   ]
+  },
+  "8": {
+   "topic": "Yes/No 問句（現在完成式）",
+   "summary": "問參議院投票了沒 → 「還沒，預計週五」。新聞：Thune 已安排參議院就眾議院通過的法案進行表決，報導指投票訂在週五。A 把 bill（法案）當帳單；C 答地點。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Thune says Senate will vote on House-passed bill to fund government and avoid shutdown — CBS News（2026-12-10）｜https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/"
+     ]
+    }
+   ]
+  },
+  "9": {
+   "topic": "Why 問原因",
+   "summary": "問為什麼把送貨延到下週 → 「供應商在等國會的決定」。A 重複 move 但意思不同；B 答重量。",
+   "sections": []
+  },
+  "10": {
+   "topic": "Who 問人物",
+   "summary": "問誰負責明天報紙的農業法案報導 → 「Dana 主動要寫」。A 答地點、B 答價格。新聞：參眾兩院農業委員會公布了 2018 年以來首個兩黨農業法案協議。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜Congress Unveils Farm Bill Deal With E15, Beef Labeling and SNAP Concessions — DTN/Progressive Farmer（2026-12-07）｜https://www.dtnpf.com/agriculture/web/ag/livestock/article/2026/12/07/congress-unveils-farm-bill-deal-e15-2"
+     ]
+    }
+   ]
+  },
+  "11": {
+   "topic": "選擇疑問句",
+   "summary": "A or B 選擇問句 → 選一邊回答「零食通常賣得比較快」。選擇疑問句不能用 Yes 回答 (C 錯)；A 只重複 holidays。",
+   "sections": []
+  },
+  "12": {
+   "topic": "否定疑問句",
+   "summary": "否定問句確認新的最低工資是否 1 月 1 日生效 → 「是，所以要更新薪資系統」。新聞：16 個州的最低工資將在 1 月 1 日調漲。B 重複 minimum、C 用 effect/effective 字形陷阱。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S10｜These 16 states are boosting minimum wage for millions of workers in 2027 — FOX 9 Minneapolis-St. Paul（2026-12-07）｜https://www.fox9.com/news/16-states-boosting-minimum-wage"
+     ]
+    }
+   ]
+  },
+  "13": {
+   "topic": "Where 問地點",
+   "summary": "問在哪裡找到眾議院法案全文 → 「貼在委員會網站上」。A 答內容、B 答時間。",
+   "sections": []
+  },
+  "14": {
+   "topic": "How long 問期間",
+   "summary": "問臨時撥款法案（stopgap）效期多長 → 「到 3 月 19 日」。新聞：眾議院版本讓政府經費延續到 3 月 19 日。A 答交通時間；B 把 long 理解成物品太長。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Thune says Senate will vote on House-passed bill to fund government and avoid shutdown — CBS News（2026-12-10）｜https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/",
+      "S02｜House unveils short-term funding bill to avoid shutdown as Senate eyes broader deal — CBS News（2026-12-08）｜https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/"
+     ]
+    }
+   ]
+  },
+  "15": {
+   "topic": "直述句回應",
+   "summary": "直述句：店裡週五前必須把大麻（hemp）飲料下架 → 「我今天下午就把它們搬到倉庫」。新聞：聯邦對多數含 THC 大麻產品的禁令 12 月 11 日週五生效。B 重複 pull、C 重複 shelf 且答非所問。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S08｜A federal ban on hemp THC products begins this week. Can states keep the industry alive? — Harvest Public Media / IPM Newsroom（2026-12-10）｜https://ipmnewsroom.org/a-federal-ban-on-hemp-thc-products-begins-this-week-can-states-keep-the-industry-alive/"
+     ]
+    }
+   ]
+  },
+  "16": {
+   "topic": "提議",
+   "summary": "Would you like me to...? 提議幫忙打給供應商詢問新的燃料混合油 → 「謝謝，那會很有幫助」。A 重複 call、C 重複 blend 的字形。",
+   "sections": []
+  },
+  "17": {
+   "topic": "Which 問人物",
+   "summary": "問哪些參議員提出伊朗相關修正案 → 「一群參議院民主黨議員」。新聞：一群參院民主黨人提出修正案，除防禦目的外禁止國防部經費用於這場衝突。B 答時間、C 重複 propose。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S02｜House unveils short-term funding bill to avoid shutdown as Senate eyes broader deal — CBS News（2026-12-08）｜https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/"
+     ]
+    }
+   ]
+  },
+  "18": {
+   "topic": "附加問句",
+   "summary": "附加問句確認車行是否在徵人 → 「是，他們還需要兩位業務」。A 用 hiring/higher 同音陷阱、C 重複 fifth。",
+   "sections": []
+  },
+  "19": {
+   "topic": "What time 問時間",
+   "summary": "問記者會幾點開始 → 「十點半，在 B 會議室」。A 重複 start、B 重複 conference。",
+   "sections": []
+  },
+  "20": {
+   "topic": "建議",
+   "summary": "Why don't we...? 是建議，不是問原因 → 「好主意，我認識願意的人」。B 用 Because 回答是陷阱；A 答非所問。",
+   "sections": []
+  },
+  "21": {
+   "topic": "How 問影響",
+   "summary": "問農業法案會如何影響加油站 → 「可以全年販售 E15」。新聞：協議允許全國全年販售含 15% 乙醇的汽油（E15）。B 答距離、C 把 bill 當帳單。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜Congress Unveils Farm Bill Deal With E15, Beef Labeling and SNAP Concessions — DTN/Progressive Farmer（2026-12-07）｜https://www.dtnpf.com/agriculture/web/ag/livestock/article/2026/12/07/congress-unveils-farm-bill-deal-e15-2",
+      "S07｜U.S. farm bill text released, calls for food-aid program renewal — Reuters (via MPR News)（2026-12-07）｜https://www.mprnews.org/story/2026/12/07/us-farm-bill-text-released-calls-for-food-aid-program-renewal"
+     ]
+    }
+   ]
+  },
+  "22": {
+   "topic": "間接問句",
+   "summary": "問是否知道眾議院通過汽車法案 → 「我今天還沒看新聞」，間接表示不知道。A 用 car/park 聯想、C 重複 passed。新聞：眾議院預計在 12 月 7 日那週表決《聯網車輛安全法》。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S09｜House votes this week on 15-year ban on Chinese cars, even US-built ones — Electrek（2026-12-07）｜https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/"
+     ]
+    }
+   ]
+  },
+  "23": {
+   "topic": "請求",
+   "summary": "Can you...? 請對方寄更新後的工資表 → 「午餐後馬上寄給你」。A 重複 schedule、C 回答 Sure 但內容不合。",
+   "sections": []
+  },
+  "24": {
+   "topic": "Who 問人物",
+   "summary": "問 Ortiz 女士休假期間誰代理 → 「大概是丹佛辦公室的人」。A 用 leave/leaving 陷阱、C 答價格。",
+   "sections": []
+  },
+  "25": {
+   "topic": "否定疑問句",
+   "summary": "否定問句確認國防法案是否超過四千頁 → 「是，非常龐大」。新聞：眾議院公布的 NDAA 文本超過 4,000 頁。A、B 只重複 page 與數字。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S02｜House unveils short-term funding bill to avoid shutdown as Senate eyes broader deal — CBS News（2026-12-08）｜https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/"
+     ]
+    }
+   ]
+  },
+  "26": {
+   "topic": "Where 問地點",
+   "summary": "問這幾箱大麻軟糖要放哪裡 → 「先放後面房間，等我們決定怎麼處理」。B 答原因、C 用 No 回答 WH 問句。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S08｜A federal ban on hemp THC products begins this week. Can states keep the industry alive? — Harvest Public Media / IPM Newsroom（2026-12-10）｜https://ipmnewsroom.org/a-federal-ban-on-hemp-thc-products-begins-this-week-can-states-keep-the-industry-alive/"
+     ]
+    }
+   ]
+  },
+  "27": {
+   "topic": "Why 問原因",
+   "summary": "問國家公園行程為何暫停 → 「政府可能關門」。A 答數量、B 重複 hold。",
+   "sections": []
+  },
+  "28": {
+   "topic": "When 問時間",
+   "summary": "問銀行何時決定貸款申請 → 「下週末前」。A 答金額、C 答地點。",
+   "sections": []
+  },
+  "29": {
+   "topic": "否定疑問句（建議）",
+   "summary": "Shouldn't we...? 建議等最終表決再改價 → 「那大概是最保險的計畫」。B 重複 prices、C 重複 wait。",
+   "sections": []
+  },
+  "30": {
+   "topic": "直述句回應",
+   "summary": "直述句：聽說 16 個州 1 月調漲最低工資 → 「我們州就是其中之一」。新聞：16 州將在 1 月 1 日提高最低工資，約 660 萬名勞工受惠。A 重複 minimum、B 用 raising/raining 陷阱。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S10｜These 16 states are boosting minimum wage for millions of workers in 2027 — FOX 9 Minneapolis-St. Paul（2026-12-07）｜https://www.fox9.com/news/16-states-boosting-minimum-wage"
+     ]
+    }
+   ]
+  },
+  "31": {
+   "topic": "選擇疑問句",
+   "summary": "選擇問句開車還是搭飛機 → 「其實我會搭火車」，提出第三種選項。選擇疑問句不用 Yes 回答 (C 錯)；A 重複 show。",
+   "sections": []
+  },
+  "32": {
+   "topic": "主旨",
+   "summary": "開頭 They're worried the parks will close if the government shuts down → 討論客人對政府可能關門的擔憂。沒有談新景點、員工班表或飯店問題。",
+   "sections": []
+  },
+  "33": {
+   "topic": "細節（日期）",
+   "summary": "keep the government open until March nineteenth → 3 月 19 日。12 月 12 日是現行經費到期後的日子；其他日期未提到。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Thune says Senate will vote on House-passed bill to fund government and avoid shutdown — CBS News（2026-12-10）｜https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/",
+      "S02｜House unveils short-term funding bill to avoid shutdown as Senate eyes broader deal — CBS News（2026-12-08）｜https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/"
+     ]
+    }
+   ]
+  },
+  "34": {
+   "topic": "下一步動作",
+   "summary": "Why don't I write a short e-mail... → 他要寫信給客人，女子也同意。行程照常，不是取消 (B)；沒提到打給公園或上網站。",
+   "sections": []
+  },
+  "35": {
+   "topic": "說話者身分",
+   "summary": "Gloria from Hillside Fuel、converting two pumps at our highway station → 經營加油站的人。",
+   "sections": []
+  },
+  "36": {
+   "topic": "細節",
+   "summary": "we have to stop selling it from June first to September fifteenth → 一年中有一段時間不能賣。新聞也指出《清淨空氣法》目前禁止 6/1–9/15 販售 E15。其他選項未提到。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S07｜U.S. farm bill text released, calls for food-aid program renewal — Reuters (via MPR News)（2026-12-07）｜https://www.mprnews.org/story/2026/12/07/us-farm-bill-text-released-calls-for-food-aid-program-renewal"
+     ]
+    }
+   ]
+  },
+  "37": {
+   "topic": "細節",
+   "summary": "keep in mind that the bill still has to pass both chambers. Nothing is final yet → 法案尚未通過。",
+   "sections": []
+  },
+  "38": {
+   "topic": "推論（工作地點）",
+   "summary": "Let's plan Friday's evening newscast、I'll be at the Capitol all afternoon（去採訪）→ 電視台。五金行只是要訪問的對象 (D)。",
+   "sections": []
+  },
+  "39": {
+   "topic": "說話者意圖",
+   "summary": "Helen 問 broader package 是否可能回來 → I wouldn't count on it（別指望）＋民主黨已擋下、領袖改推較短法案 → 他認為不太可能。count 不是指計算 (A)。新聞：參院民主黨要求加入禁止國防部經費用於伊朗戰爭攻擊性用途的文字，並以此作為支持條件，擋下了參院的更大方案。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Thune says Senate will vote on House-passed bill to fund government and avoid shutdown — CBS News（2026-12-10）｜https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/"
+     ]
+    }
+   ]
+  },
+  "40": {
+   "topic": "提議",
+   "summary": "Helen 說 I could interview a local business owner → D。去國會的是男記者 (C)。",
+   "sections": []
+  },
+  "41": {
+   "topic": "細節",
+   "summary": "whether we'll still be able to sell the electric model... next year → 某車款明年是否還能買到。",
+   "sections": []
+  },
+  "42": {
+   "topic": "說話者意圖",
+   "summary": "Nina 說店裡不賣該品牌（似乎無關）→ That's not the whole story ＋ 法案也涵蓋聯網軟硬體、店內車款零件可能受影響 → 法案可能以其他方式影響公司。新聞：法案禁止與中國等國相關的聯網軟體與硬體。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S09｜House votes this week on 15-year ban on Chinese cars, even US-built ones — Electrek（2026-12-07）｜https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/"
+     ]
+    }
+   ]
+  },
+  "43": {
+   "topic": "要求",
+   "summary": "Why don't you join it (online briefing) and take notes → 參加線上說明會。",
+   "sections": []
+  },
+  "44": {
+   "topic": "主旨",
+   "summary": "sixteen states are raising their minimum wage on January first → 討論最低工資調漲對餐廳的影響。新聞：16 州 1 月 1 日調漲，約 660 萬名勞工受惠。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S10｜These 16 states are boosting minimum wage for millions of workers in 2027 — FOX 9 Minneapolis-St. Paul（2026-12-07）｜https://www.fox9.com/news/16-states-boosting-minimum-wage"
+     ]
+    }
+   ]
+  },
+  "45": {
+   "topic": "推論（原因）",
+   "summary": "Eleven? I thought it was only six or seven → 受影響人數比他預期的多。",
+   "sections": []
+  },
+  "46": {
+   "topic": "建議",
+   "summary": "We could cut food waste or adjust the weekend schedule before we touch prices → 先找其他節省方式再考慮漲價。她是調整週末班表，不是週末關店 (C)。",
+   "sections": []
+  },
+  "47": {
+   "topic": "細節",
+   "summary": "That appearance... is in a classified setting, so we won't have much to report → 以機密形式進行。新聞：Nvidia 執行長黃仁勳週四在機密場合出席眾議院情報委員會。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S04｜This week: Funding deadline sets stage for end-of-year legislative frenzy — Roll Call（2026-12-07）｜https://rollcall.com/2026/12/07/this-week-funding-deadline-sets-stage-for-end-of-year-legislative-frenzy"
+     ]
+    }
+   ]
+  },
+  "48": {
+   "topic": "圖表題",
+   "summary": "女子說 Thursday's topic 不妥，男子問 Should we drop it?，她說 I think so → 表格中週四是 Jensen Huang testimony。農業法案反而要多做一集 (A)。",
+   "sections": []
+  },
+  "49": {
+   "topic": "下一步動作",
+   "summary": "Can you send her an invitation this afternoon? → Sure, right after lunch → 寄邀請給記者。",
+   "sections": []
+  },
+  "50": {
+   "topic": "目的",
+   "summary": "talk about your plans for a new grain storage building、loan program → 討論新建築的貸款融資。",
+   "sections": []
+  },
+  "51": {
+   "topic": "說話者意圖",
+   "summary": "緊接 The bill still has to pass Congress and be signed → 上限調高還不確定。申請尚未送出，談不上被拒 (A)。",
+   "sections": []
+  },
+  "52": {
+   "topic": "要求",
+   "summary": "Get updated cost estimates from your builder → D。",
+   "sections": []
+  },
+  "53": {
+   "topic": "細節",
+   "summary": "make hot rotisserie chicken an eligible purchase under SNAP → A。新聞：協議讓熱烤雞成為 SNAP 可購買品項。標示規定是針對進口牛肉，不是雞肉 (C)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜Congress Unveils Farm Bill Deal With E15, Beef Labeling and SNAP Concessions — DTN/Progressive Farmer（2026-12-07）｜https://www.dtnpf.com/agriculture/web/ag/livestock/article/2026/12/07/congress-unveils-farm-bill-deal-e15-2"
+     ]
+    }
+   ]
+  },
+  "54": {
+   "topic": "細節",
+   "summary": "On weekends we already sell out by four o'clock → C。",
+   "sections": []
+  },
+  "55": {
+   "topic": "要求",
+   "summary": "could you record how many chickens we sell each day → D。買烤箱要等法案通過 (A)。",
+   "sections": []
+  },
+  "56": {
+   "topic": "推論",
+   "summary": "Allied Contractors Association、member companies bid on projects at military bases → 營造公司。",
+   "sections": []
+  },
+  "57": {
+   "topic": "圖表題",
+   "summary": "replace that call (the defense bill call) with an open question-and-answer session → 表格中 Defense policy bill 在 3:00 P.M.。新聞：國防法案文本超過 4,000 頁，未納入眾院臨時法案。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S02｜House unveils short-term funding bill to avoid shutdown as Senate eyes broader deal — CBS News（2026-12-08）｜https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/"
+     ]
+    }
+   ]
+  },
+  "58": {
+   "topic": "下一步動作",
+   "summary": "I'll update the schedule on our member Web page → C。",
+   "sections": []
+  },
+  "59": {
+   "topic": "擔憂",
+   "summary": "my crew keeps asking whether we'll be working at the federal building next week → B。",
+   "sections": []
+  },
+  "60": {
+   "topic": "細節",
+   "summary": "the Senate is expected to vote on it Friday → D。March 是經費延續的期限，不是開會時間 (C)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Thune says Senate will vote on House-passed bill to fund government and avoid shutdown — CBS News（2026-12-10）｜https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/"
+     ]
+    }
+   ]
+  },
+  "61": {
+   "topic": "要求",
+   "summary": "put together a list of private clients who might want extra cleaning → A。",
+   "sections": []
+  },
+  "62": {
+   "topic": "細節",
+   "summary": "before we sign the order for the new delivery trucks → B。",
+   "sections": []
+  },
+  "63": {
+   "topic": "圖表題",
+   "summary": "each of our new trucks weighs more than ten thousand pounds, and heavy trucks get more time → 表格 Trucks over 10,000 pounds：End of 2032。新聞：超過一萬磅的卡車可延到 2032 年底。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S09｜House votes this week on 15-year ban on Chinese cars, even US-built ones — Electrek（2026-12-07）｜https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/"
+     ]
+    }
+   ]
+  },
+  "64": {
+   "topic": "下一步動作",
+   "summary": "I'll ask the dealer for a quote on a different tracking system → C。",
+   "sections": []
+  },
+  "65": {
+   "topic": "細節",
+   "summary": "it attaches full-year appropriations for military construction and Veterans Affairs → C。新聞：眾院法案附上立法部門、軍事工程與退伍軍人事務等的全年撥款。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S02｜House unveils short-term funding bill to avoid shutdown as Senate eyes broader deal — CBS News（2026-12-08）｜https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/"
+     ]
+    }
+   ]
+  },
+  "66": {
+   "topic": "細節",
+   "summary": "our bid on the barracks project at the air base → B。",
+   "sections": []
+  },
+  "67": {
+   "topic": "下一步動作",
+   "summary": "I'll talk to our subcontractors this week → D。投標截止是 1 月 15 日 (A)。",
+   "sections": []
+  },
+  "68": {
+   "topic": "細節",
+   "summary": "the new federal hemp rules take effect on Friday → B。新聞：聯邦對多數 hemp THC 產品的限制於 12 月 11 日週五生效。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S08｜A federal ban on hemp THC products begins this week. Can states keep the industry alive? — Harvest Public Media / IPM Newsroom（2026-12-10）｜https://ipmnewsroom.org/a-federal-ban-on-hemp-thc-products-begins-this-week-can-states-keep-the-industry-alive/"
+     ]
+    }
+   ]
+  },
+  "69": {
+   "topic": "圖表題",
+   "summary": "上限是 0.4 milligrams of total THC per container，表格中只有 Lavender CBD Lotion（0.2 mg）低於上限。新聞：新定義把每容器總 THC 上限訂為 0.4 毫克。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S08｜A federal ban on hemp THC products begins this week. Can states keep the industry alive? — Harvest Public Media / IPM Newsroom（2026-12-10）｜https://ipmnewsroom.org/a-federal-ban-on-hemp-thc-products-begins-this-week-can-states-keep-the-industry-alive/"
+     ]
+    }
+   ]
+  },
+  "70": {
+   "topic": "要求",
+   "summary": "Should I make a sign for customers? → Yes, please → A。",
+   "sections": []
+  },
+  "71": {
+   "topic": "主旨",
+   "summary": "The federal government is one step closer to avoiding a shutdown... short-term funding bill → 聯邦撥款法案。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Thune says Senate will vote on House-passed bill to fund government and avoid shutdown — CBS News（2026-12-10）｜https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/"
+     ]
+    }
+   ]
+  },
+  "72": {
+   "topic": "細節",
+   "summary": "Senate leaders had hoped to pass a broader year-end package that would also include the farm bill and the annual defense bill → B。新聞：參院領袖原本想要含農業法案、健康條款、NDAA 的更大方案。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Thune says Senate will vote on House-passed bill to fund government and avoid shutdown — CBS News（2026-12-10）｜https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/"
+     ]
+    }
+   ]
+  },
+  "73": {
+   "topic": "下一段內容",
+   "summary": "what the short-term bill means for local businesses that rely on federal contracts → D。",
+   "sections": []
+  },
+  "74": {
+   "topic": "主旨",
+   "summary": "released a negotiated farm bill... first bipartisan farm bill deal since 2018 → 農業法案協議。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜Congress Unveils Farm Bill Deal With E15, Beef Labeling and SNAP Concessions — DTN/Progressive Farmer（2026-12-07）｜https://www.dtnpf.com/agriculture/web/ag/livestock/article/2026/12/07/congress-unveils-farm-bill-deal-e15-2"
+     ]
+    }
+   ]
+  },
+  "75": {
+   "topic": "細節",
+   "summary": "Republicans agreed to delay by two years a new requirement for states to share the cost of SNAP food benefits → A。新聞：州政府分擔成本延至 2030 財年開始。法案是恢復部分牛肉原產地標示，不是禁止進口 (B)；E15 是放寬全年販售 (D)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜Congress Unveils Farm Bill Deal With E15, Beef Labeling and SNAP Concessions — DTN/Progressive Farmer（2026-12-07）｜https://www.dtnpf.com/agriculture/web/ag/livestock/article/2026/12/07/congress-unveils-farm-bill-deal-e15-2"
+     ]
+    }
+   ]
+  },
+  "76": {
+   "topic": "邀請",
+   "summary": "join our call-in show tonight at seven → D。",
+   "sections": []
+  },
+  "77": {
+   "topic": "聽者身分",
+   "summary": "Before we open、after we close, I need everyone to stay... to pull those products from the shelves → 商店員工。",
+   "sections": []
+  },
+  "78": {
+   "topic": "要求",
+   "summary": "on Thursday evening, after we close, I need everyone to stay for about an hour to pull those products → C。",
+   "sections": []
+  },
+  "79": {
+   "topic": "細節",
+   "summary": "nobody's hours will be cut this month → A。",
+   "sections": []
+  },
+  "80": {
+   "topic": "細節",
+   "summary": "bar Chinese-controlled companies from building, selling, or importing vehicles → D。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S09｜House votes this week on 15-year ban on Chinese cars, even US-built ones — Electrek（2026-12-07）｜https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/"
+     ]
+    }
+   ]
+  },
+  "81": {
+   "topic": "細節",
+   "summary": "In 2030, that threshold drops to fifteen percent → 持股門檻從 20% 降到 15%。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S09｜House votes this week on 15-year ban on Chinese cars, even US-built ones — Electrek（2026-12-07）｜https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/"
+     ]
+    }
+   ]
+  },
+  "82": {
+   "topic": "下一段內容",
+   "summary": "Tomorrow, we'll hear from local car dealers about how they're preparing → C。",
+   "sections": []
+  },
+  "83": {
+   "topic": "說話者身分",
+   "summary": "說明最低工資對員工的影響、要求經理檢視班表、回答薪資單問題 → 人資主管。",
+   "sections": []
+  },
+  "84": {
+   "topic": "說話者意圖",
+   "summary": "the federal minimum wage is still $7.25 an hour, where it's been since 2009 → 說明聯邦最低工資上次調整的時間。新聞：聯邦最低工資最後一次調漲是 2009 年 7 月 24 日。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S10｜These 16 states are boosting minimum wage for millions of workers in 2027 — FOX 9 Minneapolis-St. Paul（2026-12-07）｜https://www.fox9.com/news/16-states-boosting-minimum-wage"
+     ]
+    }
+   ]
+  },
+  "85": {
+   "topic": "要求",
+   "summary": "Please review your January schedules by next Wednesday → B。",
+   "sections": []
+  },
+  "86": {
+   "topic": "主旨",
+   "summary": "It's a packed week in Washington → 介紹本週國會行程。股票交易是議員交易規範的法案，不是股價 (A)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S04｜This week: Funding deadline sets stage for end-of-year legislative frenzy — Roll Call（2026-12-07）｜https://rollcall.com/2026/12/07/this-week-funding-deadline-sets-stage-for-end-of-year-legislative-frenzy"
+     ]
+    }
+   ]
+  },
+  "87": {
+   "topic": "細節",
+   "summary": "let members sell stock if they give public notice seven to fourteen days in advance → A。三分之二是暫停規則程序的門檻，不是對所有法案 (D)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S04｜This week: Funding deadline sets stage for end-of-year legislative frenzy — Roll Call（2026-12-07）｜https://rollcall.com/2026/12/07/this-week-funding-deadline-sets-stage-for-end-of-year-legislative-frenzy"
+     ]
+    }
+   ]
+  },
+  "88": {
+   "topic": "下一段內容",
+   "summary": "explain how a bill passes under what's called a suspension of the rules → D。",
+   "sections": []
+  },
+  "89": {
+   "topic": "目的",
+   "summary": "several guests have asked what happens if the federal government shuts down → 回應對政府關門的疑慮。",
+   "sections": []
+  },
+  "90": {
+   "topic": "細節",
+   "summary": "we'll replace those visits with stops at private museums and give you a partial refund → C。",
+   "sections": []
+  },
+  "91": {
+   "topic": "細節",
+   "summary": "If you'd prefer to change your departure date at no charge, please call us back by Saturday → A。",
+   "sections": []
+  },
+  "92": {
+   "topic": "目的",
+   "summary": "welcome to tonight's information night on the farm bill deal → D。",
+   "sections": []
+  },
+  "93": {
+   "topic": "圖表題",
+   "summary": "牛肉標示講者（7:30 的 Mark Dawson）與農貸及保育講者（8:15 的 Judy Kim）對調 → 7:30 改由 Judy Kim 主講。",
+   "sections": []
+  },
+  "94": {
+   "topic": "要求",
+   "summary": "Please fill one (survey card) out before you leave → C。",
+   "sections": []
+  },
+  "95": {
+   "topic": "推論（工作地點）",
+   "summary": "Thanks for all your hard work on the phones、small-business owners have kept us busy、Help Line Calls → 小企業諮詢專線。",
+   "sections": []
+  },
+  "96": {
+   "topic": "圖表題",
+   "summary": "the topic with the second-highest number of calls → 圖表第二高是 Hemp product rules（35 通）。且 those rules take effect on Friday 也符合 hemp 新規 12 月 11 日生效。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S08｜A federal ban on hemp THC products begins this week. Can states keep the industry alive? — Harvest Public Media / IPM Newsroom（2026-12-10）｜https://ipmnewsroom.org/a-federal-ban-on-hemp-thc-products-begins-this-week-can-states-keep-the-industry-alive/"
+     ]
+    }
+   ]
+  },
+  "97": {
+   "topic": "原因",
+   "summary": "I expect those calls to drop off soon, since the Senate is expected to vote on the House bill by Friday → A。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Thune says Senate will vote on House-passed bill to fund government and avoid shutdown — CBS News（2026-12-10）｜https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/"
+     ]
+    }
+   ]
+  },
+  "98": {
+   "topic": "聽者身分",
+   "summary": "Midwest Manufacturers Delegation、share your concerns... with lawmakers' offices → 企業代表團成員。",
+   "sections": []
+  },
+  "99": {
+   "topic": "圖表題",
+   "summary": "參院幕僚會面要改到下午，與 guided tour 對調 → 原 10:30 的會面改 3:00，參觀改為 10:30。",
+   "sections": []
+  },
+  "100": {
+   "topic": "細節",
+   "summary": "please make sure you have a government-issued photo ID with you at all times → C。",
+   "sections": []
+  },
+  "101": {
+   "topic": "介系詞",
+   "summary": "表示「持續到某時間點為止」用 until。during 後接期間名詞（during the holidays）；since 表「自從」，搭配完成式；among 表「在…之中」。新聞：眾院法案讓政府運作到 3 月 19 日。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "眾議院通過了一項短期撥款法案，可讓聯邦政府運作到 3 月 19 日。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "The House approved a short-term funding bill that would keep the federal government open until March 19."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Thune says Senate will vote on House-passed bill to fund government and avoid shutdown — CBS News（2026-12-10）｜https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/",
+      "S02｜House unveils short-term funding bill to avoid shutdown as Senate eyes broader deal — CBS News（2026-12-08）｜https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/"
+     ]
+    }
+   ]
+  },
+  "102": {
+   "topic": "介系詞",
+   "summary": "throughout the year＝一整年、全年。along 沿著；between 需兩者；beside 在旁邊。新聞：協議允許全國全年販售 E15。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "如果農業法案成為法律，加油站將獲准全年販售 E15。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "If the farm bill becomes law, gas stations will be allowed to sell E15 throughout the year."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜Congress Unveils Farm Bill Deal With E15, Beef Labeling and SNAP Concessions — DTN/Progressive Farmer（2026-12-07）｜https://www.dtnpf.com/agriculture/web/ag/livestock/article/2026/12/07/congress-unveils-farm-bill-deal-e15-2",
+      "S07｜U.S. farm bill text released, calls for food-aid program renewal — Reuters (via MPR News)（2026-12-07）｜https://www.mprnews.org/story/2026/12/07/us-farm-bill-text-released-calls-for-food-aid-program-renewal"
+     ]
+    }
+   ]
+  },
+  "103": {
+   "topic": "詞性（副詞）",
+   "summary": "修飾動詞 are waiting 用副詞 anxiously。anxious 形容詞、anxiety / anxiousness 名詞。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "許多企業主正焦急地等待，看國會是否會延長政府經費。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "Many business owners are waiting anxiously to see whether Congress will extend government funding."
+    }
+   ]
+  },
+  "104": {
+   "topic": "關係代名詞",
+   "summary": "先行詞 rules 是物，逗號後的非限定子句用 which 作主詞。what 不接先行詞；who 指人；whose 後須接名詞。新聞：新定義每容器總 THC 上限 0.4 毫克，12 月 11 日生效。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "新的聯邦大麻規定將於 12 月 11 日生效，把每個容器的總 THC 限制在 0.4 毫克。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "The new federal hemp rules, which take effect on December 11, limit total THC to 0.4 milligrams per container."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S08｜A federal ban on hemp THC products begins this week. Can states keep the industry alive? — Harvest Public Media / IPM Newsroom（2026-12-10）｜https://ipmnewsroom.org/a-federal-ban-on-hemp-thc-products-begins-this-week-can-states-keep-the-industry-alive/"
+     ]
+    }
+   ]
+  },
+  "105": {
+   "topic": "時態",
+   "summary": "next week 表未來 → will update。updated 過去式、has updated 現在完成式都不能接 next week；updating 不能單獨當動詞。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "胡女士下週將更新薪資系統，以反映新的州最低工資。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "Ms. Hu will update the payroll system next week to reflect the new state minimum wage."
+    }
+   ]
+  },
+  "106": {
+   "topic": "詞性（動詞原形）",
+   "summary": "urge someone to + 原形動詞 → approve。approval 名詞；approving / approved 不能接在 to 後當不定詞。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "眾議院農業委員會主席敦促同僚通過農業法案。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "The chairman of the House Agriculture Committee urged his colleagues to approve the farm bill."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜Congress Unveils Farm Bill Deal With E15, Beef Labeling and SNAP Concessions — DTN/Progressive Farmer（2026-12-07）｜https://www.dtnpf.com/agriculture/web/ag/livestock/article/2026/12/07/congress-unveils-farm-bill-deal-e15-2"
+     ]
+    }
+   ]
+  },
+  "107": {
+   "topic": "比較級",
+   "summary": "more ... than 比較句型 → more than 20 percent。then（然後）是常見拼字陷阱。新聞：2029 年前中資持股超過 20% 即視為受控，2030 年起降到 15%。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "根據該法案，若中國股東持有一家公司超過 20% 的股份，該公司即被視為受中國控制。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "Under the bill, a company is considered Chinese-controlled if Chinese owners hold more than 20 percent of it."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S09｜House votes this week on 15-year ban on Chinese cars, even US-built ones — Electrek（2026-12-07）｜https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/"
+     ]
+    }
+   ]
+  },
+  "108": {
+   "topic": "詞性（副詞）",
+   "summary": "修飾動詞 review 用副詞 thoroughly。thorough 形容詞、thoroughness 名詞、more thorough 形容詞比較級。新聞：NDAA 文本超過 4,000 頁。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "由於國防法案超過 4,000 頁，很少有幕僚人員有時間徹底審閱。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "Because the defense bill is more than 4,000 pages long, few staff members had time to review it thoroughly."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S02｜House unveils short-term funding bill to avoid shutdown as Senate eyes broader deal — CBS News（2026-12-08）｜https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/"
+     ]
+    }
+   ]
+  },
+  "109": {
+   "topic": "介系詞（期限）",
+   "summary": "「在某時間點之前完成」用 by Friday。until 表動作持續到某時；at 接時刻；within 接一段期間（within three days）。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "請在週五前繳交費用報告，以便在假期前處理。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "Please submit your expense reports by Friday so that they can be processed before the holidays."
+    }
+   ]
+  },
+  "110": {
+   "topic": "詞性（名詞）",
+   "summary": "形容詞 strong 後接名詞，express support for＝表達對…的支持。supporter 是人，語意不合；supportive 形容詞；supported 過去分詞。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "合作社成員強烈表示支持全年販售 E15 的條款。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "The cooperative's members expressed strong support for the year-round E15 provision."
+    }
+   ]
+  },
+  "111": {
+   "topic": "連接詞",
+   "summary": "語意「除非法案通過…，否則新上限不會生效」→ Unless。Because 因果相反；Although / Whereas 表讓步或對比，不合。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "除非該法案通過兩院並經總統簽署，否則新的貸款上限不會生效。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "Unless the bill passes both chambers and is signed by the President, the new loan limits will not take effect."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜Congress Unveils Farm Bill Deal With E15, Beef Labeling and SNAP Concessions — DTN/Progressive Farmer（2026-12-07）｜https://www.dtnpf.com/agriculture/web/ag/livestock/article/2026/12/07/congress-unveils-farm-bill-deal-e15-2"
+     ]
+    }
+   ]
+  },
+  "112": {
+   "topic": "連接詞（目的）",
+   "summary": "後面是完整子句，表目的「以便」→ so that。because of / in case of 後接名詞；as if 表「好像」。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "公會將在週五舉辦電話說明會，好讓會員能就法案提問。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "The association will hold briefing calls on Friday so that its members can ask questions about the bill."
+    }
+   ]
+  },
+  "113": {
+   "topic": "詞性（名詞）",
+   "summary": "冠詞 a + 形容詞 revised 後接單數名詞 → quote（報價）。quotes 是複數，不能接 a；quoting / quoted 不是名詞。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "Romero 女士請供應商針對 E15 的交貨寄送一份修正後的報價。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "Ms. Romero asked the supplier to send a revised quote for the E15 delivery."
+    }
+   ]
+  },
+  "114": {
+   "topic": "動詞用法",
+   "summary": "後面直接接人（reporters）再接 that 子句 → tell someone that。said 要用 said to reporters 或 said that；spoke / talked 不接 that 子句。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "多數黨領袖告訴記者，參議院將投票讓政府維持運作。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "The majority leader told reporters that the Senate would vote to keep the government open."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Thune says Senate will vote on House-passed bill to fund government and avoid shutdown — CBS News（2026-12-10）｜https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/"
+     ]
+    }
+   ]
+  },
+  "115": {
+   "topic": "片語動詞",
+   "summary": "lay off staff＝裁員。take up 開始從事；put on 穿上；give in 讓步。新聞：有 hemp 業者預期關閉部分門市並裁員。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "部分大麻零售商預期，如果聯邦禁令沒有延後，他們將裁員。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "Some hemp retailers expect to lay off staff if the federal ban is not delayed."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S08｜A federal ban on hemp THC products begins this week. Can states keep the industry alive? — Harvest Public Media / IPM Newsroom（2026-12-10）｜https://ipmnewsroom.org/a-federal-ban-on-hemp-thc-products-begins-this-week-can-states-keep-the-industry-alive/"
+     ]
+    }
+   ]
+  },
+  "116": {
+   "topic": "詞性（形容詞）",
+   "summary": "修飾名詞 types 用形容詞 certain（某些）。certainly 副詞；certainty / certainties 名詞。新聞：恢復部分進口牛肉的原產地標示，並非涵蓋所有牛肉。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "新的標示規定只適用於店內販售的某些種類的進口牛肉。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "The new labeling rules would apply only to certain types of imported beef sold in stores."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜Congress Unveils Farm Bill Deal With E15, Beef Labeling and SNAP Concessions — DTN/Progressive Farmer（2026-12-07）｜https://www.dtnpf.com/agriculture/web/ag/livestock/article/2026/12/07/congress-unveils-farm-bill-deal-e15-2"
+     ]
+    }
+   ]
+  },
+  "117": {
+   "topic": "對等連接詞",
+   "summary": "Neither A nor B 固定搭配。either 才配 or；both 配 and。新聞：農業法案與國防法案等都沒有放進眾院臨時撥款法案。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "農業法案和國防法案都沒有被納入眾議院的臨時撥款法案。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "Neither the farm bill nor the defense bill was included in the House stopgap measure."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Thune says Senate will vote on House-passed bill to fund government and avoid shutdown — CBS News（2026-12-10）｜https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/"
+     ]
+    }
+   ]
+  },
+  "118": {
+   "topic": "片語介系詞",
+   "summary": "ahead of the deadline＝在期限之前。instead of 代替；in spite of 儘管；on behalf of 代表。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "參議院預計在週五午夜期限前就該法案進行表決。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "The Senate is expected to vote on the measure ahead of Friday's midnight deadline."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Thune says Senate will vote on House-passed bill to fund government and avoid shutdown — CBS News（2026-12-10）｜https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/"
+     ]
+    }
+   ]
+  },
+  "119": {
+   "topic": "分詞形容詞",
+   "summary": "人「感到驚訝」用過去分詞 surprised（be surprised by）。surprising 形容事物令人驚訝。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "幾位店主表示，他們對新規定這麼快生效感到驚訝。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "Several store owners said they were surprised by how quickly the new rules were taking effect."
+    }
+   ]
+  },
+  "120": {
+   "topic": "詞性（名詞）",
+   "summary": "of 後接名詞，talks＝會談、協商。talker 指人；talked 動詞；talkative 形容詞。新聞：協議歷經五個多月的協商。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "農業法案協議是參眾兩院談判代表歷經五個多月的協商後達成的。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "The farm bill deal was reached after more than five months of talks between House and Senate negotiators."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜Congress Unveils Farm Bill Deal With E15, Beef Labeling and SNAP Concessions — DTN/Progressive Farmer（2026-12-07）｜https://www.dtnpf.com/agriculture/web/ag/livestock/article/2026/12/07/congress-unveils-farm-bill-deal-e15-2"
+     ]
+    }
+   ]
+  },
+  "121": {
+   "topic": "時態（時間副詞子句）",
+   "summary": "as soon as 引導的時間子句用現在式代替未來 → becomes。will become 不用在時間子句；became 時態不符。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "法案一成為法律，Hale 先生就會申請貸款。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "Mr. Hale will apply for the loan as soon as the bill becomes law."
+    }
+   ]
+  },
+  "122": {
+   "topic": "連接詞（條件）",
+   "summary": "「如果公園關閉就全額退款」→ if。unless 語意相反；despite 後接名詞；whether 須搭配 or not 表選擇。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "預訂 1 月行程的客人，若國家公園關閉將獲得全額退款。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "Customers who booked January tours will receive a full refund if a national park closes."
+    }
+   ]
+  },
+  "123": {
+   "topic": "詞性（動詞原形）",
+   "summary": "plan to + 原形動詞 → convert（改裝）。conversion 名詞、convertible 形容詞、converted 過去分詞。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "Hillside Fuel 計畫改裝兩台加油機，以便販售 E15。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "Hillside Fuel plans to convert two of its pumps so that it can sell E15."
+    }
+   ]
+  },
+  "124": {
+   "topic": "固定用法",
+   "summary": "can no longer＝不再能夠。not longer、never longer、none longer 都不是正確搭配。新聞：仍販售這類產品的業者不能跨州運送。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "經理提醒員工，這些產品不能再寄送到其他州。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "The manager reminded staff that the products can no longer be shipped to other states."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S08｜A federal ban on hemp THC products begins this week. Can states keep the industry alive? — Harvest Public Media / IPM Newsroom（2026-12-10）｜https://ipmnewsroom.org/a-federal-ban-on-hemp-thc-products-begins-this-week-can-states-keep-the-industry-alive/"
+     ]
+    }
+   ]
+  },
+  "125": {
+   "topic": "動名詞",
+   "summary": "介系詞 for 後接動名詞，且後面有受詞 the company's response → coordinating。coordinator 是名詞（人），不能再接受詞。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "陳女士負責協調公司對各州新法規的因應措施。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "Ms. Chen is responsible for coordinating the company's response to new state regulations."
+    }
+   ]
+  },
+  "126": {
+   "topic": "複合關係代名詞",
+   "summary": "在兩個選項（150 萬美元或交易額五倍）中取較高者 → whichever is higher。whoever 指人；whatever 不限範圍；however 是副詞。新聞：罰款至少 150 萬美元或交易額五倍，以較高者為準。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "每次違規的罰款至少為 150 萬美元或交易價值的五倍，以較高者為準。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "The penalty for each violation would be at least $1.5 million or five times the value of the transaction, whichever is higher."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S09｜House votes this week on 15-year ban on Chinese cars, even US-built ones — Electrek（2026-12-07）｜https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/"
+     ]
+    }
+   ]
+  },
+  "127": {
+   "topic": "被動語態",
+   "summary": "主詞 e-mail 是「被寄出」→ was + 過去分詞 sent。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "旅行社的電子郵件寄給了所有預訂 1 月行程的客人。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "The travel agency's e-mail was sent to all customers who had booked trips for January."
+    }
+   ]
+  },
+  "128": {
+   "topic": "名詞子句連接詞",
+   "summary": "decide whether to + 原形動詞＝決定是否要…。if 不能直接接 to 不定詞；that / what 語意與結構都不合。新聞：農業法案是否併入撥款包裹仍未定。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "國會議員尚未決定是否把農業法案附加到政府撥款包裹中。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "Lawmakers have not yet decided whether to attach the farm bill to a government funding package."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜Congress Unveils Farm Bill Deal With E15, Beef Labeling and SNAP Concessions — DTN/Progressive Farmer（2026-12-07）｜https://www.dtnpf.com/agriculture/web/ag/livestock/article/2026/12/07/congress-unveils-farm-bill-deal-e15-2"
+     ]
+    }
+   ]
+  },
+  "129": {
+   "topic": "主詞動詞一致",
+   "summary": "複數主詞 Americans 配複數動詞 rely。relies 用於第三人稱單數；relying 缺 be 動詞；reliance 是名詞。新聞：SNAP 服務約 4,000 萬名低收入美國人。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "約 4,000 萬名低收入美國人仰賴 SNAP 補助購買食物。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "About 40 million low-income Americans rely on SNAP benefits to buy food."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S07｜U.S. farm bill text released, calls for food-aid program renewal — Reuters (via MPR News)（2026-12-07）｜https://www.mprnews.org/story/2026/12/07/us-farm-bill-text-released-calls-for-food-aid-program-renewal"
+     ]
+    }
+   ]
+  },
+  "130": {
+   "topic": "連接詞（時間）",
+   "summary": "後接完整子句，表「一旦…就」→ once。during / despite / between 都是介系詞，不能接子句。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "這份指南一經法務團隊審閱，就會張貼到網站上。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "The guide will be posted on the Web site once it has been reviewed by the legal team."
+    }
+   ]
+  },
+  "131": {
+   "topic": "時態",
+   "summary": "On Wednesday 是已發生的過去時間（信件日期 12 月 10 日週四）→ 過去式 approved。will approve 時態錯；approve 缺第三人稱或過去式；approving 不能當主要動詞。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "週三，眾議院通過了一項短期法案，可讓政府經費延續到 3 月 19 日。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "On Wednesday, the House of Representatives approved a short-term bill that would keep the government funded through March 19."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Thune says Senate will vote on House-passed bill to fund government and avoid shutdown — CBS News（2026-12-10）｜https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/"
+     ]
+    }
+   ]
+  },
+  "132": {
+   "topic": "句子插入",
+   "summary": "前句說法案提供軍工與退伍軍人事務「全年經費」，後句用 therefore 說相關工程可順利推進 → 中間應說明「因此這些計畫不必依賴 3 月的再次延長」。A、D 與上下文無關；B 雖是事實，但與 therefore 的因果連結不上。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "這表示那些計畫不必依賴 3 月的另一次延長。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "This means those programs will not depend on another extension in March. Projects paid for from these accounts should therefore be able to move forward without the usual delays."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S02｜House unveils short-term funding bill to avoid shutdown as Senate eyes broader deal — CBS News（2026-12-08）｜https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/"
+     ]
+    }
+   ]
+  },
+  "133": {
+   "topic": "詞性（形容詞比較級）",
+   "summary": "冠詞 a 與名詞 year-end package 之間需要形容詞 → broader（範圍更廣的）。broadly 副詞、broaden 動詞、breadth 名詞。新聞：參院領袖原想通過含農業法案、NDAA 等的更大包裹。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "參議院領袖原本希望把這些法案作為範圍更廣的年終包裹的一部分通過。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "Senate leaders had hoped to pass these as part of a broader year-end package."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Thune says Senate will vote on House-passed bill to fund government and avoid shutdown — CBS News（2026-12-10）｜https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/"
+     ]
+    }
+   ]
+  },
+  "134": {
+   "topic": "轉折語",
+   "summary": "「為了充分利用時間，請事先寄問題」→ To make the best use of our time。In spite of this（儘管如此）、On the other hand（另一方面）語意不合；As a result of the vote 與寄問題無因果關係。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "為了充分利用時間，請事先將您的問題寄到 dwalsh@alliedcontractors.org。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "To make the best use of our time, please send your questions in advance to dwalsh@alliedcontractors.org."
+    }
+   ]
+  },
+  "135": {
+   "topic": "時態（既定未來）",
+   "summary": "take effect＝生效。公告日期在 12 月 11 日之前，用現在簡單式表示已排定的未來事件 → take。took / have taken 表已發生，與「下文才要停售」矛盾；taking 不能當主要動詞。新聞：規定 12 月 11 日週五生效。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "新的聯邦大麻產品規定將於 12 月 11 日週五生效。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "New federal rules on hemp products take effect on Friday, December 11."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S08｜A federal ban on hemp THC products begins this week. Can states keep the industry alive? — Harvest Public Media / IPM Newsroom（2026-12-10）｜https://ipmnewsroom.org/a-federal-ban-on-hemp-thc-products-begins-this-week-can-states-keep-the-industry-alive/"
+     ]
+    }
+   ]
+  },
+  "136": {
+   "topic": "句子插入",
+   "summary": "前段說大部分 THC 產品停售，後句說符合上限的乳液、花草茶會留在架上 → 中間用 However, not every product we carry is affected 轉折最自然。其他選項與前後文無關。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "不過，並非我們販售的每項產品都受影響。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "However, not every product we carry is affected. Our lotions, balms, and herbal teas that meet the new limit will remain on our shelves."
+    }
+   ]
+  },
+  "137": {
+   "topic": "詞性（名詞）",
+   "summary": "a ___ of ... 需要名詞 → a selection of（一系列、精選）。selective 形容詞、selected 過去分詞、select 動詞。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "我們也將新增一系列無 THC 的氣泡飲料，下週到貨。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "We are also adding a selection of non-THC sparkling drinks, which will arrive next week."
+    }
+   ]
+  },
+  "138": {
+   "topic": "介系詞",
+   "summary": "For questions about...＝若有關於…的問題（請來電）。Despite 儘管；Since 自從／因為；Upon 一…就，都不合語意。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "若對既有訂單有任何疑問，請撥打 555-0193 與我們聯絡。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "For questions about existing orders, please call us at 555-0193."
+    }
+   ]
+  },
+  "139": {
+   "topic": "被動語態",
+   "summary": "主詞 bill 是「被完成」→ was completed（過去被動）。has completed 是主動，語意變成法案去完成某事；completing / to complete 不能當主要動詞。新聞：歷經五個多月協商、1,370 頁。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "這份 1,370 頁的法案歷經五個多月的協商才完成。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "The 1,370-page bill was completed after more than five months of talks."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜Congress Unveils Farm Bill Deal With E15, Beef Labeling and SNAP Concessions — DTN/Progressive Farmer（2026-12-07）｜https://www.dtnpf.com/agriculture/web/ag/livestock/article/2026/12/07/congress-unveils-farm-bill-deal-e15-2"
+     ]
+    }
+   ]
+  },
+  "140": {
+   "topic": "字彙",
+   "summary": "改革是要「允許全年販售」，可知現行法律在 6/1–9/15「禁止」販售 → prohibited。permitted（允許）與文意相反；encouraged、recorded 不合。新聞：《清淨空氣法》目前禁止夏季販售 E15。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "根據現行法律，E15 在 6 月 1 日至 9 月 15 日期間禁止販售。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "Under current law, E15 sales are prohibited from June 1 through September 15."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S07｜U.S. farm bill text released, calls for food-aid program renewal — Reuters (via MPR News)（2026-12-07）｜https://www.mprnews.org/story/2026/12/07/us-farm-bill-text-released-calls-for-food-aid-program-renewal"
+     ]
+    }
+   ]
+  },
+  "141": {
+   "topic": "轉折語",
+   "summary": "後句說明延後後的具體安排（2030 財年起、錯誤率超過 6% 的州）→ Under the agreement（根據協議）。Nevertheless 表讓步、Otherwise 表否則、In the past 指過去，皆不合。新聞：成本分擔自 2030 財年開始，適用於錯誤率超過 6% 的州。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "根據協議，支付錯誤率超過 6% 的州將自 2030 財年開始分擔成本。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "Under the agreement, cost-sharing would begin in fiscal year 2030 for states with payment error rates above 6 percent."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜Congress Unveils Farm Bill Deal With E15, Beef Labeling and SNAP Concessions — DTN/Progressive Farmer（2026-12-07）｜https://www.dtnpf.com/agriculture/web/ag/livestock/article/2026/12/07/congress-unveils-farm-bill-deal-e15-2"
+     ]
+    }
+   ]
+  },
+  "142": {
+   "topic": "句子插入",
+   "summary": "前句引用 Thompson「每個農業法案都有自己的成法之路」，後句說有議員反對、是否併入撥款包裹未定 → 中間用 However, the bill's path this year is far from certain 承上啟下。A 時間錯誤（2018 已過去）；C、D 無關。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "然而，這份法案今年的前景遠不確定。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "\"Every farm bill has its own unique path to becoming law,\" said House Agriculture Committee Chairman Glenn Thompson. However, the bill's path this year is far from certain."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜Congress Unveils Farm Bill Deal With E15, Beef Labeling and SNAP Concessions — DTN/Progressive Farmer（2026-12-07）｜https://www.dtnpf.com/agriculture/web/ag/livestock/article/2026/12/07/congress-unveils-farm-bill-deal-e15-2"
+     ]
+    }
+   ]
+  },
+  "143": {
+   "topic": "介系詞片語",
+   "summary": "all hours worked on or after January 1＝1 月 1 日當天及之後的所有工時。prior 須用 prior to；in addition 須接 to；as well as 語意不合。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "新的州最低工資適用於 1 月 1 日當天及之後的所有工時。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "The new state rate will apply to all hours worked on or after January 1."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S10｜These 16 states are boosting minimum wage for millions of workers in 2027 — FOX 9 Minneapolis-St. Paul（2026-12-07）｜https://www.fox9.com/news/16-states-boosting-minimum-wage"
+     ]
+    }
+   ]
+  },
+  "144": {
+   "topic": "句子插入",
+   "summary": "前句說薪資會「自動」調整 → 接著說這些員工不需繳交任何表格最連貫。B、C 無關；D 與文末「聯邦最低工資仍為 7.25 美元」矛盾（新聞：上次調漲是 2009 年）。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "這些員工不需要繳交任何表格。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "Employees who are currently paid less than the new rate will have their pay adjusted automatically. These employees do not need to submit any forms."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S10｜These 16 states are boosting minimum wage for millions of workers in 2027 — FOX 9 Minneapolis-St. Paul（2026-12-07）｜https://www.fox9.com/news/16-states-boosting-minimum-wage"
+     ]
+    }
+   ]
+  },
+  "145": {
+   "topic": "介系詞（期限）",
+   "summary": "「在下週末之前」完成檢視 → by the end of next week。since 搭配完成式表起點；along、among 語意不合。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "請在下週末前檢視您的 1 月員工班表。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "Please review your January staff schedules by the end of next week."
+    }
+   ]
+  },
+  "146": {
+   "topic": "比較級",
+   "summary": "兩者比較用比較級 the higher of the two。highest 用於三者以上；high 原級、highly 副詞皆不合。新聞：聯邦與州法同時適用時，適用較高的標準。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "然而，當聯邦與州法同時適用時，雇主必須支付兩者中較高的工資標準。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "However, when federal and state laws both apply, employers must pay the higher of the two rates."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S10｜These 16 states are boosting minimum wage for millions of workers in 2027 — FOX 9 Minneapolis-St. Paul（2026-12-07）｜https://www.fox9.com/news/16-states-boosting-minimum-wage"
+     ]
+    }
+   ]
+  },
+  "147": {
+   "topic": "細節（indicated）",
+   "summary": "Right now we'd have to stop selling it every summer, from June through mid-September → 目前一年中有段時間不能賣。新聞：現行規定 6/1–9/15 禁售 E15。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S07｜U.S. farm bill text released, calls for food-aid program renewal — Reuters (via MPR News)（2026-12-07）｜https://www.mprnews.org/story/2026/12/07/us-farm-bill-text-released-calls-for-food-aid-program-renewal"
+     ]
+    }
+   ]
+  },
+  "148": {
+   "topic": "意圖（訊息含意）",
+   "summary": "Ken 說夏天正是大家最常開車的時候（停售很吃虧）→ Tell me about it 是口語「可不是嘛」，表示強烈同意，不是真的要對方解釋 (A)。",
+   "sections": []
+  },
+  "149": {
+   "topic": "目的",
+   "summary": "標題 Possible Federal Shutdown: What Visitors Should Know ＋ federally operated sites... could close → 告知遊客部分景點可能關閉。",
+   "sections": []
+  },
+  "150": {
+   "topic": "細節（indicated）",
+   "summary": "City-run attractions, such as the Harbor History Museum... will keep their regular hours → 照常開放。可能關閉的是 Fort Lennox (D)。",
+   "sections": []
+  },
+  "151": {
+   "topic": "建議",
+   "summary": "should check the monument's Web site before traveling → D。",
+   "sections": []
+  },
+  "152": {
+   "topic": "對象",
+   "summary": "Is Your Shop Ready...?、Review your product list、inventory → 販售 hemp 產品的店家。",
+   "sections": []
+  },
+  "153": {
+   "topic": "細節",
+   "summary": "Book a free 30-minute phone consultation by December 18 and receive 15 percent off our full inventory review → 庫存審查折扣。",
+   "sections": []
+  },
+  "154": {
+   "topic": "目的",
+   "summary": "Many of you have asked how a bill now before Congress might affect the vehicles... → 回應顧客對法案的疑問。",
+   "sections": []
+  },
+  "155": {
+   "topic": "細節",
+   "summary": "If it becomes law, we will contact the owners of any vehicles that need software updates → D。保固是「照常履行」，不是延長 (C)。",
+   "sections": []
+  },
+  "156": {
+   "topic": "NOT 題",
+   "summary": "文中列出 farm loan limits、country-of-origin labeling for certain beef、year-round E15 sales，沒有提到農藥規定。",
+   "sections": []
+  },
+  "157": {
+   "topic": "細節（indicated）",
+   "summary": "The session will be recorded and posted on this page within two days → B。活動免費 (A)；13 是報名截止日 (D)。",
+   "sections": []
+  },
+  "158": {
+   "topic": "主旨",
+   "summary": "標題 Wage Floors Rise in 16 States、Workers in 16 states will see higher minimum wages on January 1 → D。聯邦最低工資沒有變 (A)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S10｜These 16 states are boosting minimum wage for millions of workers in 2027 — FOX 9 Minneapolis-St. Paul（2026-12-07）｜https://www.fox9.com/news/16-states-boosting-minimum-wage"
+     ]
+    }
+   ]
+  },
+  "159": {
+   "topic": "細節（數字）",
+   "summary": "Today, 30 states and Washington, D.C., set minimum wages above that level → 30。16 是 1 月 1 日調漲的州數 (A)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S10｜These 16 states are boosting minimum wage for millions of workers in 2027 — FOX 9 Minneapolis-St. Paul（2026-12-07）｜https://www.fox9.com/news/16-states-boosting-minimum-wage"
+     ]
+    }
+   ]
+  },
+  "160": {
+   "topic": "推論",
+   "summary": "After the midterm elections reshaped legislatures..., other states may also consider wage adjustments → C。文中說聯邦最低工資維持 7.25 美元，沒有提到會調漲 (A)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S10｜These 16 states are boosting minimum wage for millions of workers in 2027 — FOX 9 Minneapolis-St. Paul（2026-12-07）｜https://www.fox9.com/news/16-states-boosting-minimum-wage"
+     ]
+    }
+   ]
+  },
+  "161": {
+   "topic": "目的",
+   "summary": "SNAP 可能可買熱烤雞 → 請經理開始記錄銷量，為需求可能改變做準備。",
+   "sections": []
+  },
+  "162": {
+   "topic": "要求",
+   "summary": "start tracking daily rotisserie chicken sales, including the time of day when you sell out → C。",
+   "sections": []
+  },
+  "163": {
+   "topic": "句子插入",
+   "summary": "As a result 承接前句「SNAP 服務 4,000 萬人，且許多人在本店購物」，these shoppers 指的正是在本店購物的 SNAP 使用者 → 因此熱烤雞需求可能明顯增加，放 [2]。[1] 前面尚未提到在本店購物的人，these shoppers 沒有指涉對象。[3] 前一句是法案未通過，用 As a result 接不通。新聞：SNAP 服務約 4,000 萬名低收入美國人。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S07｜U.S. farm bill text released, calls for food-aid program renewal — Reuters (via MPR News)（2026-12-07）｜https://www.mprnews.org/story/2026/12/07/us-farm-bill-text-released-calls-for-food-aid-program-renewal"
+     ]
+    }
+   ]
+  },
+  "164": {
+   "topic": "目的",
+   "summary": "The House is scheduled to vote... a bill that would keep vehicles tied to China out of the U.S. market → 說明一項擬議的車輛禁令。尚未表決，談不上結果 (C)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S09｜House votes this week on 15-year ban on Chinese cars, even US-built ones — Electrek（2026-12-07）｜https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/"
+     ]
+    }
+   ]
+  },
+  "165": {
+   "topic": "細節",
+   "summary": "Using subsidiaries, joint ventures, or dealers as intermediaries would not get around the ban → D。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S09｜House votes this week on 15-year ban on Chinese cars, even US-built ones — Electrek（2026-12-07）｜https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/"
+     ]
+    }
+   ]
+  },
+  "166": {
+   "topic": "細節（日期）",
+   "summary": "a ban on connectivity hardware would follow on January 1, 2030 → C。軟體是 2027 年款 (B)；2032 年底是重型卡車期限 (D)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S09｜House votes this week on 15-year ban on Chinese cars, even US-built ones — Electrek（2026-12-07）｜https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/"
+     ]
+    }
+   ]
+  },
+  "167": {
+   "topic": "細節（indicated）",
+   "summary": "would expire 15 years after... unless the Secretary of Commerce certifies that it is still needed → 若經認證可延續超過 15 年。協議由四位議員宣布 (D)；尚需送參院 (C)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S09｜House votes this week on 15-year ban on Chinese cars, even US-built ones — Electrek（2026-12-07）｜https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/"
+     ]
+    }
+   ]
+  },
+  "168": {
+   "topic": "推論",
+   "summary": "The House passed the funding bill yesterday → 前一天通過。農業法案沒有納入 (B)；效期到 3 月 19 日 (C)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Thune says Senate will vote on House-passed bill to fund government and avoid shutdown — CBS News（2026-12-10）｜https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/"
+     ]
+    }
+   ]
+  },
+  "169": {
+   "topic": "要求",
+   "summary": "Marcus, please get the draft to me by 2 P.M. → D。",
+   "sections": []
+  },
+  "170": {
+   "topic": "意圖（訊息含意）",
+   "summary": "Priya 說 So nothing will change on store shelves anytime soon → You got it＝「沒錯，你理解得對」，同意短期內不會有變化。",
+   "sections": []
+  },
+  "171": {
+   "topic": "細節",
+   "summary": "the USDA would have one year to issue the regulations（牛肉標示規定）→ B。新聞：USDA 有一年時間發布牛肉標示法規。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜Congress Unveils Farm Bill Deal With E15, Beef Labeling and SNAP Concessions — DTN/Progressive Farmer（2026-12-07）｜https://www.dtnpf.com/agriculture/web/ag/livestock/article/2026/12/07/congress-unveils-farm-bill-deal-e15-2"
+     ]
+    }
+   ]
+  },
+  "172": {
+   "topic": "主旨",
+   "summary": "標題 States Weigh Options as Federal Hemp Ban Arrives，內容涵蓋禁令影響、各州因應與國會提案 → D。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S08｜A federal ban on hemp THC products begins this week. Can states keep the industry alive? — Harvest Public Media / IPM Newsroom（2026-12-10）｜https://ipmnewsroom.org/a-federal-ban-on-hemp-thc-products-begins-this-week-can-states-keep-the-industry-alive/"
+     ]
+    }
+   ]
+  },
+  "173": {
+   "topic": "細節",
+   "summary": "Under the 2018 farm bill, hemp was legal as long as it contained less than 0.3 percent delta-9 THC by dry weight → A。0.4 毫克是新定義 (C)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S08｜A federal ban on hemp THC products begins this week. Can states keep the industry alive? — Harvest Public Media / IPM Newsroom（2026-12-10）｜https://ipmnewsroom.org/a-federal-ban-on-hemp-thc-products-begins-this-week-can-states-keep-the-industry-alive/"
+     ]
+    }
+   ]
+  },
+  "174": {
+   "topic": "細節（indicated）",
+   "summary": "Missouri and Illinois recently passed laws that allow intoxicating hemp to be sold only at licensed marijuana dispensaries → C。400 億美元是全美市場 (D)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S08｜A federal ban on hemp THC products begins this week. Can states keep the industry alive? — Harvest Public Media / IPM Newsroom（2026-12-10）｜https://ipmnewsroom.org/a-federal-ban-on-hemp-thc-products-begins-this-week-can-states-keep-the-industry-alive/"
+     ]
+    }
+   ]
+  },
+  "175": {
+   "topic": "句子插入",
+   "summary": "[2] 前面談這項改變影響很大（市場規模、逾 30 萬個工作），接著說小零售商預期關店裁員最自然，之後再談繼續販售的後果。[3] 後面是各州的因應，[4] 談國會提案，都不合。新聞：有 hemp 店家預期關閉兩家門市並裁員。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S08｜A federal ban on hemp THC products begins this week. Can states keep the industry alive? — Harvest Public Media / IPM Newsroom（2026-12-10）｜https://ipmnewsroom.org/a-federal-ban-on-hemp-thc-products-begins-this-week-can-states-keep-the-industry-alive/"
+     ]
+    }
+   ]
+  },
+  "176": {
+   "topic": "主旨",
+   "summary": "The Senate is expected to vote on a House-passed bill to keep the federal government funded → A。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Thune says Senate will vote on House-passed bill to fund government and avoid shutdown — CBS News（2026-12-10）｜https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/"
+     ]
+    }
+   ]
+  },
+  "177": {
+   "topic": "細節（原因）",
+   "summary": "blocked by Democrats in a dispute over language that would bar Pentagon funds from being used for offensive operations in the war with Iran → C。更大包裹本來就包含農業法案 (B)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Thune says Senate will vote on House-passed bill to fund government and avoid shutdown — CBS News（2026-12-10）｜https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/"
+     ]
+    }
+   ]
+  },
+  "178": {
+   "topic": "同義字",
+   "summary": "continue without interruption＝不中斷地持續 → break（中斷）。noise 噪音、question 疑問、entry 進入，都不合。",
+   "sections": []
+  },
+  "179": {
+   "topic": "雙篇整合",
+   "summary": "Email：合約 continue... until at least the date the new funding runs out；文章：It would fund the government through March 19 → 至少持續到 3 月 19 日。全年經費只適用於軍工等特定部門 (C)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Thune says Senate will vote on House-passed bill to fund government and avoid shutdown — CBS News（2026-12-10）｜https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/",
+      "S02｜House unveils short-term funding bill to avoid shutdown as Senate eyes broader deal — CBS News（2026-12-08）｜https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/"
+     ]
+    }
+   ]
+  },
+  "180": {
+   "topic": "細節",
+   "summary": "crews assigned to Hollis will be moved temporarily to our private clients, so no one will lose hours → B；C 與 no one will lose hours 相反。",
+   "sections": []
+  },
+  "181": {
+   "topic": "目的",
+   "summary": "The farm bill deal... would make several changes to farm lending → C。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜Congress Unveils Farm Bill Deal With E15, Beef Labeling and SNAP Concessions — DTN/Progressive Farmer（2026-12-07）｜https://www.dtnpf.com/agriculture/web/ag/livestock/article/2026/12/07/congress-unveils-farm-bill-deal-e15-2"
+     ]
+    }
+   ]
+  },
+  "182": {
+   "topic": "細節",
+   "summary": "Both limits would be adjusted for inflation starting in fiscal year 2027 → A。REAP 是恢復，不是結束 (B)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜Congress Unveils Farm Bill Deal With E15, Beef Labeling and SNAP Concessions — DTN/Progressive Farmer（2026-12-07）｜https://www.dtnpf.com/agriculture/web/ag/livestock/article/2026/12/07/congress-unveils-farm-bill-deal-e15-2"
+     ]
+    }
+   ]
+  },
+  "183": {
+   "topic": "雙篇整合",
+   "summary": "信件：估價 240 萬美元，would fall within the new limit；文章：擔保貸款上限將提高到 300 萬美元 → 在新上限下可能符合資格。240 萬遠高於 75 萬 (B)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜Congress Unveils Farm Bill Deal With E15, Beef Labeling and SNAP Concessions — DTN/Progressive Farmer（2026-12-07）｜https://www.dtnpf.com/agriculture/web/ag/livestock/article/2026/12/07/congress-unveils-farm-bill-deal-e15-2"
+     ]
+    }
+   ]
+  },
+  "184": {
+   "topic": "雙篇整合",
+   "summary": "信件：apply once the new funding notice is issued（再生能源補助＝REAP）；文章：the agriculture secretary would have 60 days to issue a new REAP funding notice → 60 天內。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜Congress Unveils Farm Bill Deal With E15, Beef Labeling and SNAP Concessions — DTN/Progressive Farmer（2026-12-07）｜https://www.dtnpf.com/agriculture/web/ag/livestock/article/2026/12/07/congress-unveils-farm-bill-deal-e15-2"
+     ]
+    }
+   ]
+  },
+  "185": {
+   "topic": "建議",
+   "summary": "I recommend that you collect updated quotes from your builder and from a solar installer → C。",
+   "sections": []
+  },
+  "186": {
+   "topic": "目的",
+   "summary": "the association is connecting retailers with licensed dispensaries... To take part, please e-mail... → 說明受影響產品的轉售計畫。",
+   "sections": []
+  },
+  "187": {
+   "topic": "細節（日期）",
+   "summary": "please e-mail a list of the affected products... by December 16 → D。12/10 是下架期限、12/11 是生效日。",
+   "sections": []
+  },
+  "188": {
+   "topic": "多篇整合",
+   "summary": "Email：We will keep selling the one that meets the new limit；公告：上限 0.4 mg per container；清單只有 Hemp Body Balm 為 0.1 mg → C。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S08｜A federal ban on hemp THC products begins this week. Can states keep the industry alive? — Harvest Public Media / IPM Newsroom（2026-12-10）｜https://ipmnewsroom.org/a-federal-ban-on-hemp-thc-products-begins-this-week-can-states-keep-the-industry-alive/"
+     ]
+    }
+   ]
+  },
+  "189": {
+   "topic": "多篇整合（計算）",
+   "summary": "需取貨的是超過上限的三項：Sunrise Seltzer 120 ＋ Calm Chews 80 ＋ Night Drops 40 ＝ 240。300 是四項全部（含仍可販售的 Body Balm 60）。",
+   "sections": []
+  },
+  "190": {
+   "topic": "細節（原因）",
+   "summary": "Our landlord is renovating the back of the building that week, so we will lose most of our storage space → D。",
+   "sections": []
+  },
+  "191": {
+   "topic": "主旨",
+   "summary": "would phase in its rules over several years，並列出各項日期 → 擬議法律的實施時程。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S09｜House votes this week on 15-year ban on Chinese cars, even US-built ones — Electrek（2026-12-07）｜https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/"
+     ]
+    }
+   ]
+  },
+  "192": {
+   "topic": "細節（表格）",
+   "summary": "V-90 cargo van 的 Gross weight 是 8,500 lb → C。單價 47,200 美元低於卡車 (A)；有 K4 裝置 (D)。",
+   "sections": []
+  },
+  "193": {
+   "topic": "多篇整合",
+   "summary": "Email：the vans would not qualify for the same extra time；文章：只有超過 10,000 磅的卡車可延到 2032 年底；報價單：貨車 8,500 磅 → 因為貨車不到一萬磅。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S09｜House votes this week on 15-year ban on Chinese cars, even US-built ones — Electrek（2026-12-07）｜https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/"
+     ]
+    }
+   ]
+  },
+  "194": {
+   "topic": "要求",
+   "summary": "Could you send me the revised figures by December 16? → D。",
+   "sections": []
+  },
+  "195": {
+   "topic": "同義字",
+   "summary": "revised figures 指修正後的報價數字 → prices。figure 也有「身形、人物、圖表」等意思，但此處接續 quote 的語境是價格。",
+   "sections": []
+  },
+  "196": {
+   "topic": "目的",
+   "summary": "Each December, our members travel to Washington, D.C., to meet with congressional offices → 介紹年度華府拜會行程。",
+   "sections": []
+  },
+  "197": {
+   "topic": "細節",
+   "summary": "Congress faces a funding deadline on Friday, December 11 → B。參院是在「處理」103 名提名人，不是否決 (C)。新聞：參院本週處理 103 名川普提名人的包裹。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S04｜This week: Funding deadline sets stage for end-of-year legislative frenzy — Roll Call（2026-12-07）｜https://rollcall.com/2026/12/07/this-week-funding-deadline-sets-stage-for-end-of-year-legislative-frenzy",
+      "S05｜Week Ahead in Washington: December 6 — Gray DC (via KBTX)（2026-12-06）｜https://www.kbtx.com/2026/12/06/week-ahead-washington-december-6/"
+     ]
+    }
+   ]
+  },
+  "198": {
+   "topic": "多篇整合",
+   "summary": "Email：I missed the Capitol tour；行程表：Guided tour of the Capitol 在 12 月 10 日上午 11 點 → D。12/9 下午 2 點是原本的參院會面時段 (B)；他有參加 9 點的座談（稱讚很精彩）(C)。",
+   "sections": []
+  },
+  "199": {
+   "topic": "要求",
+   "summary": "Would it be possible to get a copy of the speakers' slides? → A。",
+   "sections": []
+  },
+  "200": {
+   "topic": "建議",
+   "summary": "I would suggest holding next year's visit in the spring → C。",
+   "sections": []
+  }
+ },
+ "groups": {
+  "32-34": {
+   "topic": "題組情境",
+   "summary": "旅行社兩位員工討論：三位客人擔心政府關門導致 1 月的國家公園行程取消。男子說明現行經費週五午夜到期，但眾議院週三通過短期法案，讓政府運作到 3 月 19 日，仍待參議院表決；多數報導認為關門機率已低。男子提議寫信告知行程照常，若公園真的關閉將全額退款；女子要他寄給所有 1 月訂位的客人。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重要字彙",
+     "items": [
+      "shut down 關門、停止運作",
+      "short-term bill 短期法案",
+      "reassure 使安心",
+      "full refund 全額退款"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Thune says Senate will vote on House-passed bill to fund government and avoid shutdown — CBS News（2026-12-10）｜https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/",
+      "S02｜House unveils short-term funding bill to avoid shutdown as Senate eyes broader deal — CBS News（2026-12-08）｜https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/"
+     ]
+    }
+   ]
+  },
+  "35-37": {
+   "topic": "題組情境",
+   "summary": "加油站業者 Gloria 打給燃料供應商 Dennis：週末公布的農業法案協議若通過，全國加油站可全年販售 E15（含 15% 乙醇的汽油）。目前 6 月 1 日到 9 月 15 日不得販售，所以她過去很少賣。她打算把公路旁加油站的兩台加油機改裝，請 Dennis 報價；Dennis 提醒法案還要兩院通過，並答應週四前報價。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重要字彙",
+     "items": [
+      "year-round 全年的",
+      "convert 改裝",
+      "price quote 報價",
+      "both chambers 參眾兩院"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜Congress Unveils Farm Bill Deal With E15, Beef Labeling and SNAP Concessions — DTN/Progressive Farmer（2026-12-07）｜https://www.dtnpf.com/agriculture/web/ag/livestock/article/2026/12/07/congress-unveils-farm-bill-deal-e15-2",
+      "S07｜U.S. farm bill text released, calls for food-aid program renewal — Reuters (via MPR News)（2026-12-07）｜https://www.mprnews.org/story/2026/12/07/us-farm-bill-text-released-calls-for-food-aid-program-renewal"
+     ]
+    }
+   ]
+  },
+  "38-40": {
+   "topic": "題組情境",
+   "summary": "電視台三人規劃週五晚間新聞：參議院預計就眾議院的撥款法案表決，期限是午夜。記者 (男) 會整個下午在國會，他引述多數黨領袖 Thune 表示參院會讓政府維持運作，預期法案通過。主播 Helen 問更大的年終包裹法案（含農業法案、國防法案）有沒有機會回來，記者說別指望：民主黨因伊朗戰爭相關文字的爭議擋下了那個方案，領袖們已改推較短的法案。製作人決定聚焦眾院法案內容（到 3 月 19 日、大致維持現行支出水準），Helen 提議訪問在地業者。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重要字彙",
+     "items": [
+      "newscast 新聞節目",
+      "broader package 範圍較廣的一攬子法案",
+      "count on 指望",
+      "current levels 現行水準"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Thune says Senate will vote on House-passed bill to fund government and avoid shutdown — CBS News（2026-12-10）｜https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/",
+      "S02｜House unveils short-term funding bill to avoid shutdown as Senate eyes broader deal — CBS News（2026-12-08）｜https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/"
+     ]
+    }
+   ]
+  },
+  "41-43": {
+   "topic": "題組情境",
+   "summary": "車行業務 Nina 說客人問明年還能不能買到某中資品牌的電動車。經理 Victor 說明眾議院本週表決《聯網車輛安全法》（Connected Vehicle Security Act），若成為法律，中資控制的公司自 2027 年 1 月 1 日起不得在美銷售或進口汽車。Nina 說店裡本來就沒賣那個品牌，Victor 說事情沒那麼簡單：法案也涵蓋與中國相關的聯網軟硬體，店裡賣的車的某些零件日後也可能受影響。他請 Nina 參加週四車廠為經銷商舉辦的線上說明會並做筆記。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重要字彙",
+     "items": [
+      "Chinese-owned 中資擁有的",
+      "connected software 聯網軟體",
+      "online briefing 線上說明會",
+      "take notes 做筆記"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S09｜House votes this week on 15-year ban on Chinese cars, even US-built ones — Electrek（2026-12-07）｜https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/"
+     ]
+    }
+   ]
+  },
+  "44-46": {
+   "topic": "題組情境",
+   "summary": "餐廳老闆 Owen 與會計 Ruth 討論：16 個州 1 月 1 日調漲最低工資，他們的州是其中之一；估計全國約 660 萬名勞工加薪。店裡受影響的有 11 名員工，比老闆以為的六、七人多，因為 10 月新聘的洗碗工與週末收銀員都領起薪。Ruth 會在 1 月第一個發薪期前更新薪資系統，並建議先從減少食材浪費、調整週末班表著手，而不是馬上漲價；兩人約週一一起看數字。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重要字彙",
+     "items": [
+      "minimum wage 最低工資",
+      "starting rate 起薪",
+      "payroll system 薪資系統",
+      "pay period 發薪週期",
+      "food waste 食材浪費"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S10｜These 16 states are boosting minimum wage for millions of workers in 2027 — FOX 9 Minneapolis-St. Paul（2026-12-07）｜https://www.fox9.com/news/16-states-boosting-minimum-wage"
+     ]
+    }
+   ]
+  },
+  "47-49": {
+   "topic": "題組情境",
+   "summary": "Podcast 製作人討論本週節目表。Amira 認為週四主題不妥：那場在眾議院情報委員會的出席是機密形式，能報導的內容不多。兩人決定拿掉，改做第二集農業法案（協議超過 1,300 頁，週一那集只能點到為止），男子下午會邀請一位農業政策記者上節目。對照表格：週四主題是 Jensen Huang testimony。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重要字彙",
+     "items": [
+      "classified setting 機密場合（不公開）",
+      "scratch the surface 只觸及表面",
+      "episode （節目）一集"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S04｜This week: Funding deadline sets stage for end-of-year legislative frenzy — Roll Call（2026-12-07）｜https://rollcall.com/2026/12/07/this-week-funding-deadline-sets-stage-for-end-of-year-legislative-frenzy",
+      "S06｜Congress Unveils Farm Bill Deal With E15, Beef Labeling and SNAP Concessions — DTN/Progressive Farmer（2026-12-07）｜https://www.dtnpf.com/agriculture/web/ag/livestock/article/2026/12/07/congress-unveils-farm-bill-deal-e15-2"
+     ]
+    }
+   ]
+  },
+  "50-52": {
+   "topic": "題組情境",
+   "summary": "銀行放款專員與農民 Hale 先生討論新建穀倉的融資。去年春天這個計畫超出政府擔保貸款的上限；本週公布的農業法案協議會把擔保農業貸款上限提高到 300 萬美元，足以涵蓋。但專員提醒先別抱太大期望，法案還要國會通過並簽署；她請他先向營造商取得最新估價，法案生效後即可馬上送件。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重要字彙",
+     "items": [
+      "grain storage 穀物倉儲",
+      "guaranteed loan 擔保貸款",
+      "cost estimate 成本估算",
+      "in the meantime 在此期間"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜Congress Unveils Farm Bill Deal With E15, Beef Labeling and SNAP Concessions — DTN/Progressive Farmer（2026-12-07）｜https://www.dtnpf.com/agriculture/web/ag/livestock/article/2026/12/07/congress-unveils-farm-bill-deal-e15-2"
+     ]
+    }
+   ]
+  },
+  "53-55": {
+   "topic": "題組情境",
+   "summary": "超市三人對話：店長 Carl 說農業法案會讓熱的烤雞可以用 SNAP（食物券）購買。熟食部經理 Sofia 說目前 SNAP 顧客只能買冷的雞；Carl 說 SNAP 全國約服務 4,000 萬人。Sofia 說週末烤雞四點前就賣光，可能要多烤；Ian 建議等法案真的通過再買烤箱。Carl 同意，請 Sofia 記錄接下來一個月每天賣出的烤雞數。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重要字彙",
+     "items": [
+      "rotisserie chicken 烤全雞",
+      "eligible purchase 可購買的品項",
+      "sell out 賣光",
+      "spreadsheet 試算表"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜Congress Unveils Farm Bill Deal With E15, Beef Labeling and SNAP Concessions — DTN/Progressive Farmer（2026-12-07）｜https://www.dtnpf.com/agriculture/web/ag/livestock/article/2026/12/07/congress-unveils-farm-bill-deal-e15-2",
+      "S07｜U.S. farm bill text released, calls for food-aid program renewal — Reuters (via MPR News)（2026-12-07）｜https://www.mprnews.org/story/2026/12/07/us-farm-bill-text-released-calls-for-food-aid-program-renewal"
+     ]
+    }
+   ]
+  },
+  "56-58": {
+   "topic": "題組情境",
+   "summary": "營造業公會兩名職員規劃週五會員電話說明會。眾議院法案附上軍事工程的全年經費，許多會員公司投標軍事基地工程，是好消息。國防政策法案（NDAA）不在眾院臨時撥款法案內，且文本超過 4,000 頁，週五前不會有人讀完，所以把該場改為開放問答。對照表格：國防政策法案原定 3:00 P.M.。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重要字彙",
+     "items": [
+      "stopgap 臨時撥款法案",
+      "full-year funding 全年經費",
+      "bid on 投標",
+      "question-and-answer session 問答時間"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S02｜House unveils short-term funding bill to avoid shutdown as Senate eyes broader deal — CBS News（2026-12-08）｜https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/",
+      "S01｜Thune says Senate will vote on House-passed bill to fund government and avoid shutdown — CBS News（2026-12-10）｜https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/"
+     ]
+    }
+   ]
+  },
+  "59-61": {
+   "topic": "題組情境",
+   "summary": "清潔公司主管 Luis 說員工一直問下週還能不能去聯邦大樓工作。老闆 Megan 說若政府關門，大樓會關閉、合約工作停止，員工那幾天也拿不到薪水。不過眾議院已通過讓政府經費延續到 3 月的法案，參議院預計週五表決，多數報導認為關門機率低。她仍請 Luis 列出下週可能需要加派清潔的民間客戶名單以備不時之需。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重要字彙",
+     "items": [
+      "crew 工作班組",
+      "contract work 合約工作",
+      "just in case 以防萬一",
+      "private client 民間客戶"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Thune says Senate will vote on House-passed bill to fund government and avoid shutdown — CBS News（2026-12-10）｜https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/",
+      "S02｜House unveils short-term funding bill to avoid shutdown as Senate eyes broader deal — CBS News（2026-12-08）｜https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/"
+     ]
+    }
+   ]
+  },
+  "62-64": {
+   "topic": "題組情境",
+   "summary": "物流公司兩人準備簽約購買新送貨卡車。《聯網車輛安全法》針對與中國等國相關的車輛與軟體；他們選的追蹤系統使用中國製數據機。男子指出新卡車每輛都超過一萬磅，重型卡車在法案下有較長緩衝期（表格：2032 年底）。女子仍希望選不必幾年後就更換的系統，男子會在簽約前向經銷商索取其他追蹤系統的報價。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重要字彙",
+     "items": [
+      "delivery truck 送貨卡車",
+      "tracking system 追蹤系統",
+      "modem 數據機",
+      "quote 報價"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S09｜House votes this week on 15-year ban on Chinese cars, even US-built ones — Electrek（2026-12-07）｜https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/"
+     ]
+    }
+   ]
+  },
+  "65-67": {
+   "topic": "題組情境",
+   "summary": "營造公司兩人討論眾議院撥款法案：除了短期經費外，還附上軍事工程與退伍軍人事務的全年撥款。這對他們投標空軍基地營舍工程很重要：短期法案下機關常延後新案，有全年經費，基地可能較早決標。投標截止 1 月 15 日，若提前決標，2 月可能就需要工班，女子本週會聯絡分包商確認人力。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重要字彙",
+     "items": [
+      "appropriations 撥款",
+      "barracks 營舍",
+      "award the contract 決標、授予合約",
+      "subcontractor 分包商"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S02｜House unveils short-term funding bill to avoid shutdown as Senate eyes broader deal — CBS News（2026-12-08）｜https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/"
+     ]
+    }
+   ]
+  },
+  "68-70": {
+   "topic": "題組情境",
+   "summary": "大麻產品店老闆 Tara 告訴員工 Sam：新的聯邦大麻（hemp）規定週五生效，每個容器總 THC 超過 0.4 毫克的產品不再算合法 hemp。依檢驗結果，櫃台商品只有一項可以留下（表格中 0.2 mg 的乳液），其餘週四晚上前下架、裝箱放倉庫；她正和州內有執照的大麻藥房洽談收購。她請 Sam 做告示向顧客說明，並告知下週會有不含 THC 的新飲料。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重要字彙",
+     "items": [
+      "take effect 生效",
+      "total THC 總 THC 含量",
+      "licensed dispensary 有執照的大麻藥房",
+      "stock room 倉庫"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S08｜A federal ban on hemp THC products begins this week. Can states keep the industry alive? — Harvest Public Media / IPM Newsroom（2026-12-10）｜https://ipmnewsroom.org/a-federal-ban-on-hemp-thc-products-begins-this-week-can-states-keep-the-industry-alive/"
+     ]
+    }
+   ]
+  },
+  "71-73": {
+   "topic": "題組情境",
+   "summary": "晚間新聞：聯邦政府離避免關門更近一步。眾議院週三以壓倒性票數通過短期撥款法案，讓政府運作到 3 月 19 日；現行經費週五午夜到期。參院多數黨領袖 Thune 表示參院會處理眾院版本（\"We play the hand we're dealt...\"）。參院領袖原本希望通過含農業法案與年度國防法案的更大年終包裹，但參院民主黨因伊朗戰爭相關文字的爭議擋下了該方案；少數黨領袖 Schumer 說共和黨需要「把事情搞定」。廣告後將探討短期法案對仰賴聯邦合約的在地企業有何影響。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重要字彙",
+     "items": [
+      "overwhelmingly 壓倒性地",
+      "take up 著手處理",
+      "stall 停滯",
+      "rely on 仰賴"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Thune says Senate will vote on House-passed bill to fund government and avoid shutdown — CBS News（2026-12-10）｜https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/",
+      "S02｜House unveils short-term funding bill to avoid shutdown as Senate eyes broader deal — CBS News（2026-12-08）｜https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/"
+     ]
+    }
+   ]
+  },
+  "74-76": {
+   "topic": "題組情境",
+   "summary": "農業新聞：參眾兩院農業委員會領袖週日公布協商後的農業法案，是 2018 年以來第一個兩黨農業法案協議，約 1,370 頁。重點：全國全年販售 E15；部分零售牛肉恢復原產地標示；為爭取民主黨支持，共和黨同意把各州分擔 SNAP 成本的新規定延後兩年。眾院農委會主席 Glenn Thompson 說是時候讓法案「衝過終點線」。但部分保守派眾議員反對延後，法案是否併入撥款包裹也還不確定。今晚七點有聽眾 call-in 節目。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重要字彙",
+     "items": [
+      "negotiated 協商後的",
+      "bipartisan 兩黨的",
+      "country-of-origin labeling 原產地標示",
+      "share the cost 分擔費用"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜Congress Unveils Farm Bill Deal With E15, Beef Labeling and SNAP Concessions — DTN/Progressive Farmer（2026-12-07）｜https://www.dtnpf.com/agriculture/web/ag/livestock/article/2026/12/07/congress-unveils-farm-bill-deal-e15-2",
+      "S07｜U.S. farm bill text released, calls for food-aid program renewal — Reuters (via MPR News)（2026-12-07）｜https://www.mprnews.org/story/2026/12/07/us-farm-bill-text-released-calls-for-food-aid-program-renewal"
+     ]
+    }
+   ]
+  },
+  "77-79": {
+   "topic": "題組情境",
+   "summary": "商店主管開店前對員工說明：新的聯邦 hemp 規定本週五生效，每容器總 THC 超過 0.4 毫克的產品不再算 hemp，店內幾乎所有飲料和軟糖都受影響。週四打烊後全員留下約一小時下架，Jamal 負責檢查清單。她保證本月不會減少任何人的工時，店裡將擴充無 THC 飲料與花草茶，需要人手布置新陳列；若顧客問網購，要告知不能再寄到其他州。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重要字彙",
+     "items": [
+      "definition 定義",
+      "pull ... from the shelves 下架",
+      "checklist 檢查清單",
+      "display 陳列"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S08｜A federal ban on hemp THC products begins this week. Can states keep the industry alive? — Harvest Public Media / IPM Newsroom（2026-12-10）｜https://ipmnewsroom.org/a-federal-ban-on-hemp-thc-products-begins-this-week-can-states-keep-the-industry-alive/"
+     ]
+    }
+   ]
+  },
+  "80-82": {
+   "topic": "題組情境",
+   "summary": "商業快訊：眾議院本週表決《聯網車輛安全法》，自 2027 年 1 月 1 日起禁止中資控制的公司在美國製造、銷售或進口車輛。法案以需三分之二多數的快速程序表決。中資持股超過 20%（到 2029 年）即視為中資控制，2030 年門檻降到 15%。罰款每次違規至少 150 萬美元。法案背後的協議由包括參議員 Bernie Moreno、Elissa Slotkin 在內的兩黨議員於 12 月 2 日宣布；眾院通過後仍需參院表決及總統簽署。明天將訪問在地車商。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重要字彙",
+     "items": [
+      "bar 禁止",
+      "fast-track procedure 快速程序",
+      "threshold 門檻",
+      "penalty 罰款",
+      "violation 違規"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S09｜House votes this week on 15-year ban on Chinese cars, even US-built ones — Electrek（2026-12-07）｜https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/"
+     ]
+    }
+   ]
+  },
+  "83-85": {
+   "topic": "題組情境",
+   "summary": "人資主管會議：本州是 1 月 1 日調漲最低工資的 16 州之一，全國約 660 萬名勞工加薪；公司內所有兼職倉儲人員受影響。聯邦最低工資仍是每小時 7.25 美元（自 2009 年未變），州的標準較高時適用較高者。她請各經理下週三前檢視 1 月班表，並在週五舉辦開放諮詢時段回答員工薪資單問題。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重要字彙",
+     "items": [
+      "analysis 分析",
+      "stockroom 倉庫",
+      "shift 班次",
+      "drop-in session 開放式諮詢時段",
+      "pay stub 薪資單"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S10｜These 16 states are boosting minimum wage for millions of workers in 2027 — FOX 9 Minneapolis-St. Paul（2026-12-07）｜https://www.fox9.com/news/16-states-boosting-minimum-wage"
+     ]
+    }
+   ]
+  },
+  "86-88": {
+   "topic": "題組情境",
+   "summary": "Podcast 介紹本週國會：除了週五撥款期限，參議院正在處理川普 103 名被提名人的包裹案，可能是其任內最後一大批確認；眾院共和黨預計表決議員股票交易相關法案——一案允許議員在 7 到 14 天前公開通知後賣股，另一案（Anna Paulina Luna 提出）大致禁止新買股票；週四 Nvidia 執行長黃仁勳以機密形式出席眾院情報委員會。廣告後前國會職員將解釋需要三分之二票數的「暫停規則」程序。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重要字彙",
+     "items": [
+      "nominee 被提名人",
+      "confirm 確認（任命）",
+      "public notice 公開通知",
+      "suspension of the rules 暫停規則（快速表決程序）"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S04｜This week: Funding deadline sets stage for end-of-year legislative frenzy — Roll Call（2026-12-07）｜https://rollcall.com/2026/12/07/this-week-funding-deadline-sets-stage-for-end-of-year-legislative-frenzy"
+     ]
+    }
+   ]
+  },
+  "89-91": {
+   "topic": "題組情境",
+   "summary": "旅行社 Rachel 打給 12 月 14 日出發華府假期團的客人 Brooks 先生：不少客人問政府關門怎麼辦，因為路線上部分博物館與紀念地由聯邦政府管理，關門時會關閉。目前消息樂觀：眾議院已通過讓政府經費延續到 3 月的法案，參議院預計在週五期限前表決。行程照常；若聯邦景點關閉，改去私人博物館並部分退費。若想免費改出發日，請週六前回電。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重要字彙",
+     "items": [
+      "departing 出發",
+      "monument 紀念碑、紀念地",
+      "encouraging 令人鼓舞的",
+      "partial refund 部分退款",
+      "at no charge 免費"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Thune says Senate will vote on House-passed bill to fund government and avoid shutdown — CBS News（2026-12-10）｜https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/",
+      "S02｜House unveils short-term funding bill to avoid shutdown as Senate eyes broader deal — CBS News（2026-12-08）｜https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/"
+     ]
+    }
+   ]
+  },
+  "92-94": {
+   "topic": "題組情境",
+   "summary": "農業合作社的農業法案說明會：主持人說明節目異動——牛肉標示的講者塞車，與農貸及保育的講者對調；該場會介紹較高的貸款上限，包括農場營運貸款上限 75 萬美元。提醒法案尚未通過，仍需兩院表決和總統簽署。請大家離開前填寫桌上問卷卡。對照節目表：原本 7:30 是牛肉標示（Mark Dawson），對調後 7:30 由 Judy Kim 主講。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重要字彙",
+     "items": [
+      "information night 說明會",
+      "switch places 對調",
+      "operating loan 營運貸款",
+      "survey card 問卷卡"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜Congress Unveils Farm Bill Deal With E15, Beef Labeling and SNAP Concessions — DTN/Progressive Farmer（2026-12-07）｜https://www.dtnpf.com/agriculture/web/ag/livestock/article/2026/12/07/congress-unveils-farm-bill-deal-e15-2"
+     ]
+    }
+   ]
+  },
+  "95-97": {
+   "topic": "題組情境",
+   "summary": "小企業諮詢專線主管向團隊說明：本週最多來電詢問政府撥款期限，但參議院預計週五前就眾院法案表決，相關來電應會減少。來電數第二高的主題（圖表：Hemp product rules）規定週五生效，許多業者不知道庫存怎麼處理，所以請 Marcus 週四前寫一頁指南放上網站；下週也要開始準備 1 月工資調整的問題。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重要字彙",
+     "items": [
+      "help line 諮詢專線",
+      "drop off 減少",
+      "inventory 庫存",
+      "one-page guide 一頁式指南"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Thune says Senate will vote on House-passed bill to fund government and avoid shutdown — CBS News（2026-12-10）｜https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/",
+      "S08｜A federal ban on hemp THC products begins this week. Can states keep the industry alive? — Harvest Public Media / IPM Newsroom（2026-12-10）｜https://ipmnewsroom.org/a-federal-ban-on-hemp-thc-products-begins-this-week-can-states-keep-the-industry-alive/"
+     ]
+    }
+   ]
+  },
+  "98-100": {
+   "topic": "題組情境",
+   "summary": "製造業代表團在華府拜會國會：領隊說明參議院忙於週五期限前的撥款法案，參院幕僚要求把會面移到下午，因此與國會參觀行程對調，其餘不變。提醒國會安檢嚴格，要隨身攜帶政府核發的有照片證件；巴士 20 分鐘後從正門出發。對照行程：參觀原本 3:00，改到 10:30。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重要字彙",
+     "items": [
+      "delegation 代表團",
+      "itinerary 行程表",
+      "switch 對調",
+      "government-issued photo ID 政府核發的附照片證件"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Thune says Senate will vote on House-passed bill to fund government and avoid shutdown — CBS News（2026-12-10）｜https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/"
+     ]
+    }
+   ]
+  },
+  "131-134": {
+   "topic": "題組情境",
+   "summary": "營造業公會寄給會員的電子郵件：現行聯邦經費 12 月 11 日週五午夜到期；眾議院週三通過短期法案，讓政府經費延續到 3 月 19 日，參議院預計在期限前表決。對業界最重要的是法案提供軍事工程與退伍軍人事務的全年經費，相關工程可望不受一般延誤影響。農業法案與年度國防政策法案沒有被納入，參院領袖原本希望放進更大的年終包裹。週五上午 9 點有會員電話說明會，請事先寄問題。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重要字彙",
+     "items": [
+      "expire 到期",
+      "measure 法案、措施",
+      "account （預算）帳戶、科目",
+      "in advance 事先"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Thune says Senate will vote on House-passed bill to fund government and avoid shutdown — CBS News（2026-12-10）｜https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/",
+      "S02｜House unveils short-term funding bill to avoid shutdown as Senate eyes broader deal — CBS News（2026-12-08）｜https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/"
+     ]
+    }
+   ]
+  },
+  "135-138": {
+   "topic": "題組情境",
+   "summary": "大麻產品店的顧客公告：新的聯邦 hemp 規定 12 月 11 日週五生效，每容器總 THC 超過 0.4 毫克的產品不再算 hemp，因此店家週四營業結束後停售大部分 THC 飲料與軟糖。但並非所有產品都受影響：符合新上限的乳液、香膏和花草茶照常販售，下週還會新增一系列無 THC 氣泡飲。店家不再接受寄往外州的網購訂單。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重要字彙",
+     "items": [
+      "definition 定義",
+      "end of business 營業結束",
+      "balm 香膏",
+      "existing order 既有訂單"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S08｜A federal ban on hemp THC products begins this week. Can states keep the industry alive? — Harvest Public Media / IPM Newsroom（2026-12-10）｜https://ipmnewsroom.org/a-federal-ban-on-hemp-thc-products-begins-this-week-can-states-keep-the-industry-alive/"
+     ]
+    }
+   ]
+  },
+  "139-142": {
+   "topic": "題組情境",
+   "summary": "新聞報導：參眾兩院農業領袖週日公布協商後的五年期農業法案，是 2018 年以來首個兩黨協議，1,370 頁，歷經五個多月協商完成。重點條款：全國全年販售 E15；現行法律禁止 6 月 1 日至 9 月 15 日販售 E15，玉米農與生質燃料業者長期支持修改。法案也把各州分擔 SNAP 成本的規定延後兩年，依協議，支付錯誤率超過 6% 的州自 2030 財年開始分擔。眾院農委會主席 Thompson 說每個農業法案都有自己的成法之路；但今年前景並不確定，部分保守派眾議員反對 SNAP 延後，是否併入撥款包裹也未定。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重要字彙",
+     "items": [
+      "provision 條款",
+      "blended 混合的",
+      "biofuel 生質燃料",
+      "payment error rate 支付錯誤率",
+      "fiscal year 財政年度"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜Congress Unveils Farm Bill Deal With E15, Beef Labeling and SNAP Concessions — DTN/Progressive Farmer（2026-12-07）｜https://www.dtnpf.com/agriculture/web/ag/livestock/article/2026/12/07/congress-unveils-farm-bill-deal-e15-2",
+      "S07｜U.S. farm bill text released, calls for food-aid program renewal — Reuters (via MPR News)（2026-12-07）｜https://www.mprnews.org/story/2026/12/07/us-farm-bill-text-released-calls-for-food-aid-program-renewal"
+     ]
+    }
+   ]
+  },
+  "143-146": {
+   "topic": "題組情境",
+   "summary": "人資部備忘錄：本州是 1 月 1 日調漲最低工資的 16 州之一，據經濟政策研究所（EPI）分析，全國約 660 萬名勞工將加薪。新州標準適用於 1 月 1 日當天及之後的所有工時；目前時薪低於新標準的員工會自動調薪，不需繳交任何表格。請經理在下週末前檢視 1 月班表，避免不必要的加班。聯邦最低工資仍為每小時 7.25 美元，但聯邦與州法同時適用時，雇主須支付兩者中較高者。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重要字彙",
+     "items": [
+      "analysis 分析",
+      "adjust 調整",
+      "labor cost 人力成本",
+      "overtime 加班"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S10｜These 16 states are boosting minimum wage for millions of workers in 2027 — FOX 9 Minneapolis-St. Paul（2026-12-07）｜https://www.fox9.com/news/16-states-boosting-minimum-wage"
+     ]
+    }
+   ]
+  },
+  "147-148": {
+   "topic": "題組情境",
+   "summary": "兩位加油站業者的簡訊：農業法案協議將允許全國全年販售 E15。Gloria 說目前每年 6 月到 9 月中必須停售，Ken 指出那正是大家最常開車的時候；Gloria 表示同意，若法案通過，春天會改裝兩台加油機。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重要字彙",
+     "items": [
+      "convert 改裝",
+      "Tell me about it. 可不是嘛（表示強烈同意）"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜Congress Unveils Farm Bill Deal With E15, Beef Labeling and SNAP Concessions — DTN/Progressive Farmer（2026-12-07）｜https://www.dtnpf.com/agriculture/web/ag/livestock/article/2026/12/07/congress-unveils-farm-bill-deal-e15-2",
+      "S07｜U.S. farm bill text released, calls for food-aid program renewal — Reuters (via MPR News)（2026-12-07）｜https://www.mprnews.org/story/2026/12/07/us-farm-bill-text-released-calls-for-food-aid-program-renewal"
+     ]
+    }
+   ]
+  },
+  "149-151": {
+   "topic": "題組情境",
+   "summary": "市府遊客中心公告：聯邦經費 12 月 11 日週五午夜到期；眾議院已通過讓政府運作到 3 月 19 日的法案，參議院預計在期限前表決。若未及時生效，當地聯邦管理的景點（Fort Lennox 國家紀念地及其博物館）可能自 12 月 12 日週六關閉；市立景點不受影響、照常開放。持有巡山員導覽票的遊客出發前應查看紀念地網站。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重要字彙",
+     "items": [
+      "enact 制定（使成為法律）",
+      "federally operated 聯邦經營的",
+      "ranger-led tour 巡山員帶領的導覽"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Thune says Senate will vote on House-passed bill to fund government and avoid shutdown — CBS News（2026-12-10）｜https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/",
+      "S02｜House unveils short-term funding bill to avoid shutdown as Senate eyes broader deal — CBS News（2026-12-08）｜https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/"
+     ]
+    }
+   ]
+  },
+  "152-153": {
+   "topic": "題組情境",
+   "summary": "零售顧問公司廣告：新的聯邦 hemp 定義本週五生效，每容器總 THC 超過 0.4 毫克的產品不再算 hemp。公司可協助比對產品清單、規劃不合格庫存的處理方式、尋找合規替代品。12 月 18 日前預約免費 30 分鐘電話諮詢，完整庫存審查享 85 折。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重要字彙",
+     "items": [
+      "qualify as 符合…資格",
+      "compliant 合規的",
+      "consultation 諮詢"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S08｜A federal ban on hemp THC products begins this week. Can states keep the industry alive? — Harvest Public Media / IPM Newsroom（2026-12-10）｜https://ipmnewsroom.org/a-federal-ban-on-hemp-thc-products-begins-this-week-can-states-keep-the-industry-alive/"
+     ]
+    }
+   ]
+  },
+  "154-155": {
+   "topic": "題組情境",
+   "summary": "車商總經理寫給顧客的電子郵件：說明本週眾議院表決的《聯網車輛安全法》將自 2027 年 1 月 1 日起禁止中資控制公司在美銷售或進口車輛，並禁止與中國等國相關的特定聯網軟硬體。車商不賣中資品牌，現有車款不變；法案仍需參院通過與總統簽署，若成為法律，會聯絡需要軟體更新的車主，保固照常。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重要字彙",
+     "items": [
+      "lineup 產品陣容",
+      "honor a warranty 履行保固",
+      "connectivity 連網功能"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S09｜House votes this week on 15-year ban on Chinese cars, even US-built ones — Electrek（2026-12-07）｜https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/"
+     ]
+    }
+   ]
+  },
+  "156-157": {
+   "topic": "題組情境",
+   "summary": "郡推廣辦公室網頁：國會農業領袖 12 月 6 日公布兩黨農業法案協議；12 月 15 日晚上 7 點在郡展覽館由推廣經濟學家說明協議內容，包括農貸上限、部分牛肉原產地標示、全年販售 E15。免費但限 80 人，須在 12 月 13 日前報名；活動會錄影，兩天內上傳到網頁。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重要字彙",
+     "items": [
+      "extension office （農業）推廣辦公室",
+      "overview 概述",
+      "registration 報名"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜Congress Unveils Farm Bill Deal With E15, Beef Labeling and SNAP Concessions — DTN/Progressive Farmer（2026-12-07）｜https://www.dtnpf.com/agriculture/web/ag/livestock/article/2026/12/07/congress-unveils-farm-bill-deal-e15-2"
+     ]
+    }
+   ]
+  },
+  "158-160": {
+   "topic": "題組情境",
+   "summary": "新聞：根據 EPI 分析，16 州的最低工資將在 1 月 1 日提高，約 660 萬名勞工加薪；調漲來自州與地方立法者，部分州則由選民決定，多為因應生活成本上升。聯邦最低工資自 2009 年 7 月 24 日起維持每小時 7.25 美元；目前 30 州與華盛頓特區高於此標準；依勞工部指引，聯邦與州或地方法同時適用時，勞工可領較高者。期中選舉改變各州議會組成後，可能還有其他州考慮調整。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重要字彙",
+     "items": [
+      "wage floor 工資下限",
+      "cost of living 生活成本",
+      "be entitled to 有權獲得",
+      "reshape 重新塑造"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S10｜These 16 states are boosting minimum wage for millions of workers in 2027 — FOX 9 Minneapolis-St. Paul（2026-12-07）｜https://www.fox9.com/news/16-states-boosting-minimum-wage"
+     ]
+    }
+   ]
+  },
+  "161-163": {
+   "topic": "題組情境",
+   "summary": "超市營運總監給熟食部經理的備忘錄：本週公布的農業法案協議將讓熱烤雞成為 SNAP 可購買品項；SNAP 服務約 4,000 萬名低收入美國人，許多人在本店購物，因此熱烤雞需求可能明顯增加。法案尚未通過、何時通過也不確定，但仍請各熟食部開始記錄每天烤雞銷量及賣完的時間，每週一寄給總監辦公室，直到 1 月底。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重要字彙",
+     "items": [
+      "eligible purchase 可購買品項",
+      "track 追蹤記錄",
+      "sell out 賣完",
+      "figures 數字"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜Congress Unveils Farm Bill Deal With E15, Beef Labeling and SNAP Concessions — DTN/Progressive Farmer（2026-12-07）｜https://www.dtnpf.com/agriculture/web/ag/livestock/article/2026/12/07/congress-unveils-farm-bill-deal-e15-2",
+      "S07｜U.S. farm bill text released, calls for food-aid program renewal — Reuters (via MPR News)（2026-12-07）｜https://www.mprnews.org/story/2026/12/07/us-farm-bill-text-released-calls-for-food-aid-program-renewal"
+     ]
+    }
+   ]
+  },
+  "164-167": {
+   "topic": "題組情境",
+   "summary": "新聞：眾院本週表決《聯網車輛安全法》（H.R. 8730），將與中國相關的車輛擋在美國市場外；58 頁的版本反映 12 月 2 日由 Moreno、Slotkin 兩位參議員與 Moolenaar、Dingell 兩位眾議員宣布的協議。2027 年 1 月 1 日起「受關注外國實體」不得在美製造、銷售或進口車輛，透過子公司、合資或經銷商當中間人也無法規避；與中國、俄羅斯、伊朗、北韓相關的聯網與自駕軟體自 2027 年款起禁止，聯網硬體自 2030 年 1 月 1 日起禁止。例外：超過一萬磅卡車可到 2032 年底。罰款至少 150 萬美元或交易額五倍取高者。禁令在立法 15 年後到期，除非商務部長認證仍有必要。以快速程序表決需三分之二多數，之後送參院。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重要字彙",
+     "items": [
+      "intermediary 中間人",
+      "subsidiary 子公司",
+      "joint venture 合資企業",
+      "comply 遵守",
+      "certify 證明、認證"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S09｜House votes this week on 15-year ban on Chinese cars, even US-built ones — Electrek（2026-12-07）｜https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/"
+     ]
+    }
+   ]
+  },
+  "168-171": {
+   "topic": "題組情境",
+   "summary": "農牧業團體政策小組線上討論：眾議院昨天通過撥款法案（到 3 月 19 日），Hannah 請人今天寫會員通訊，Marcus 接下；農業法案未納入，簡短提及即可。Priya 說牧場會員一直問牛肉標示何時開始，Tom 說若法案通過，USDA 有一年時間發布規定；Priya 推論短期內貨架不會有變化，Tom 表示正是如此。Hannah 要 Marcus 下午兩點前交稿。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重要字彙",
+     "items": [
+      "member update 會員通訊",
+      "issue regulations 發布法規",
+      "You got it. 沒錯／就是這樣"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Thune says Senate will vote on House-passed bill to fund government and avoid shutdown — CBS News（2026-12-10）｜https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/",
+      "S06｜Congress Unveils Farm Bill Deal With E15, Beef Labeling and SNAP Concessions — DTN/Progressive Farmer（2026-12-07）｜https://www.dtnpf.com/agriculture/web/ag/livestock/article/2026/12/07/congress-unveils-farm-bill-deal-e15-2"
+     ]
+    }
+   ]
+  },
+  "172-175": {
+   "topic": "題組情境",
+   "summary": "新聞：除非國會最後一刻行動，聯邦對多數含 THC 大麻產品的禁令 12 月 11 日週五生效。2018 年農業法案規定 hemp 的 delta-9 THC 乾重須低於 0.3%；新定義把此限制擴及所有 THC，並把每容器總 THC 上限訂為 0.4 毫克。Whitney Economics 估計美國 hemp 市場近 400 億美元、支撐逾 30 萬個工作；部分小零售商預期關店裁員；繼續販售者可能失去刷卡與貸款管道，也不能跨州運送。各州因應不同：密蘇里與伊利諾只准在有執照的大麻藥房販售；明尼蘇達表示符合州規定的產品仍合法。國會方面，Klobuchar 與 Sheehy 於 11 月底提出 Hemp Guardrails Act；業界認為附在撥款法案中的延期是短期內最大希望。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重要字彙",
+     "items": [
+      "intoxicating 使人陶醉的、有致幻作用的",
+      "dry weight 乾重",
+      "dispensary 藥房（大麻零售店）",
+      "guardrail 護欄（比喻規範）"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S08｜A federal ban on hemp THC products begins this week. Can states keep the industry alive? — Harvest Public Media / IPM Newsroom（2026-12-10）｜https://ipmnewsroom.org/a-federal-ban-on-hemp-thc-products-begins-this-week-can-states-keep-the-industry-alive/"
+     ]
+    }
+   ]
+  },
+  "176-180": {
+   "topic": "題組情境",
+   "summary": "文章：參議院預計就眾院通過的撥款法案表決，現行經費 12 月 12 日週六凌晨到期前政府關門的可能性低。眾院週三以壓倒性票數通過，經費延續到 3 月 19 日，大致維持現行水準，並附立法部門、軍事工程、退伍軍人事務的全年經費。參院領袖原想要含農業法案、健康條款、國防政策法案的更大包裹，但民主黨要求加入禁止國防部經費用於伊朗戰爭攻擊性行動的文字，在此爭議下擋下了該方案。Thune 說參院會讓政府維持運作；川普稱眾院法案「非常簡單」並表示有信心避免關門；Schumer 說時間緊迫，共和黨需要「把事情搞定」。\n電子郵件：清潔公司老闆告訴員工，若法案成為法律，聯邦大樓合約至少持續到新經費到期日；若週六關門，大樓關閉，派駐該處的班組暫時改派民間客戶，不會少工時，必要時週六中午前發新班表。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重要字彙",
+     "items": [
+      "overwhelmingly 壓倒性地",
+      "dispute 爭議",
+      "offensive operations 攻擊性軍事行動",
+      "without interruption 不中斷",
+      "assigned 被指派的"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Thune says Senate will vote on House-passed bill to fund government and avoid shutdown — CBS News（2026-12-10）｜https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/",
+      "S02｜House unveils short-term funding bill to avoid shutdown as Senate eyes broader deal — CBS News（2026-12-08）｜https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/"
+     ]
+    }
+   ]
+  },
+  "181-185": {
+   "topic": "題組情境",
+   "summary": "文章：農業法案協議將調整農業貸款：農場營運貸款的最高負債額提高到 75 萬美元，農業部長擔保的貸款上限提高到 300 萬美元，兩者自 2027 財年起依通膨調整。協議也全面恢復農村能源計畫（REAP），最大補助專案規模由 2,500 萬加倍到 5,000 萬美元，法案成為法律後農業部長須在 60 天內發布新的 REAP 經費公告。但前景未定：眾院自由黨團批評延後各州分擔 SNAP 成本的條款，CBO 仍在估算成本。\n信件：銀行放款專員告訴 Hale 先生，穀倉計畫估價 240 萬美元超過目前擔保貸款上限，但在協議提出的新上限內；他想加裝太陽能板，法案生效後可在新經費公告發布時申請再生能源補助。建議先向營造商與太陽能安裝商取得最新報價。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重要字彙",
+     "items": [
+      "operating loan 營運貸款",
+      "guaranteed 擔保的",
+      "adjusted for inflation 依通膨調整",
+      "restore 恢復",
+      "funding notice 經費公告"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜Congress Unveils Farm Bill Deal With E15, Beef Labeling and SNAP Concessions — DTN/Progressive Farmer（2026-12-07）｜https://www.dtnpf.com/agriculture/web/ag/livestock/article/2026/12/07/congress-unveils-farm-bill-deal-e15-2"
+     ]
+    }
+   ]
+  },
+  "186-190": {
+   "topic": "題組情境",
+   "summary": "公告：零售商協會通知會員，新的聯邦 hemp 定義 12 月 11 日生效，每容器總 THC 超過 0.4 毫克的產品不再算 hemp，應於 12 月 10 日營業結束前下架；協會協助會員把這些產品轉給州內有執照、依州法仍可販售的大麻藥房，請在 12 月 16 日前寄產品清單（含數量與檢驗結果）。\n清單：Maple Street Wellness 四項產品及總 THC 含量。\n電子郵件：店主 Lena Park 寄出清單，除了一項符合新上限的產品外都已下架；希望藥房 12 月 20 日前取貨，因為房東那週要整修建築後方，會失去大部分倉儲空間。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重要字彙",
+     "items": [
+      "recover value 收回價值",
+      "quantity 數量",
+      "lab result 檢驗結果",
+      "pickup 取貨",
+      "renovate 整修"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S08｜A federal ban on hemp THC products begins this week. Can states keep the industry alive? — Harvest Public Media / IPM Newsroom（2026-12-10）｜https://ipmnewsroom.org/a-federal-ban-on-hemp-thc-products-begins-this-week-can-states-keep-the-industry-alive/"
+     ]
+    }
+   ]
+  },
+  "191-195": {
+   "topic": "題組情境",
+   "summary": "文章：《聯網車輛安全法》分階段實施：與中國等國相關的聯網與自駕軟體自 2027 年款起禁止，聯網硬體自 2030 年 1 月 1 日起禁止，超過一萬磅的卡車可到 2032 年底。\n報價單：六輛 T-200 廂型卡車（14,000 磅）、四輛 V-90 貨車（8,500 磅），都搭載中國製 K4 聯網裝置。\n電子郵件：車隊經理 Priya Desai 擔心 K4 裝置，卡車有較長緩衝期可暫時保留，但貨車不適用，請改報非中國製裝置，12 月 16 日前提供修正報價，仍希望 2 月底前交車十輛。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重要字彙",
+     "items": [
+      "phase in 分階段實施",
+      "gross weight 總重",
+      "connectivity unit 聯網裝置",
+      "qualify for 符合…資格",
+      "figures 數字（此指價格）"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S09｜House votes this week on 15-year ban on Chinese cars, even US-built ones — Electrek（2026-12-07）｜https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/"
+     ]
+    }
+   ]
+  },
+  "196-200": {
+   "topic": "題組情境",
+   "summary": "網頁：五大湖小企業協會每年 12 月組團赴華府拜會國會辦公室；今年適逢特別忙碌的一週：國會面臨 12 月 11 日週五的撥款期限，參議院也在處理 103 名總統提名人的包裹案，會面時間可能臨時變動。報名費 350 美元含兩晚住宿、早餐簡報與閉幕午餐，須攜帶有照片證件。\n行程表：12/9 早餐簡報、眾院辦公室、參院辦公室；12/10 上午 9 點撥款期限座談、11 點國會導覽、下午 1 點閉幕午餐。\n電子郵件：Derek Olsen 感謝主辦單位；參議員辦公室把會面從週三下午改到週四上午，所以錯過國會導覽；他想要座談簡報檔，並建議明年改在國會較不忙的春天舉辦。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重要字彙",
+     "items": [
+      "fly-in （團體）赴首都遊說拜會行程",
+      "on short notice 臨時",
+      "registration fee 報名費",
+      "panel 座談會",
+      "slides 投影片"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S04｜This week: Funding deadline sets stage for end-of-year legislative frenzy — Roll Call（2026-12-07）｜https://rollcall.com/2026/12/07/this-week-funding-deadline-sets-stage-for-end-of-year-legislative-frenzy",
+      "S05｜Week Ahead in Washington: December 6 — Gray DC (via KBTX)（2026-12-06）｜https://www.kbtx.com/2026/12/06/week-ahead-washington-december-6/"
+     ]
+    }
+   ]
+  }
+ }
+}

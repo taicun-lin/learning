@@ -1,0 +1,5126 @@
+{
+ "schema_version": 3,
+ "test_id": "20261211-openvino",
+ "test_version": 1,
+ "title": "TOEIC Practice Test — OpenVINO Technical Reading",
+ "metadata": {
+  "title": "TOEIC Practice Test — OpenVINO Technical Reading",
+  "description": "Original TOEIC-style practice test (200 questions) written by AI from technical articles about Intel's OpenVINO toolkit (version 2026.5, released November 30, 2026): what the toolkit is, converting PyTorch and ONNX models, the inference workflow, choosing CPU, GPU, NPU or AUTO, quantization with NNCF, OpenVINO Model Server, GenAI/LLM pipelines, installation and edge-AI use cases, set in ordinary workplaces at fictional companies. Not published or reviewed by ETS, and not reviewed by Intel. Source documents are linked below and in each explanation.",
+  "type": "practice",
+  "tags": [
+   "TOEIC",
+   "Technical",
+   "OpenVINO",
+   "Edge AI",
+   "Listening",
+   "Reading"
+  ],
+  "difficulty": null,
+  "created_at": "2026-12-11",
+  "sources": [
+   {
+    "title": "OpenVINO Release Notes (2026.5)",
+    "publisher": "Intel / OpenVINO documentation",
+    "published_at": "2026-11-30",
+    "url": "https://docs.openvino.ai/releasenotes"
+   },
+   {
+    "title": "openvinotoolkit/openvino (README)",
+    "publisher": "GitHub",
+    "published_at": null,
+    "url": "https://github.com/openvinotoolkit/openvino"
+   },
+   {
+    "title": "OpenVINO 2026.0.0 release",
+    "publisher": "GitHub",
+    "published_at": "2026-02-23",
+    "url": "https://github.com/openvinotoolkit/openvino/releases/tag/2026.0.0"
+   },
+   {
+    "title": "Model Preparation",
+    "publisher": "OpenVINO documentation",
+    "published_at": null,
+    "url": "https://docs.openvino.ai/2026/openvino-workflow/model-preparation.html"
+   },
+   {
+    "title": "Converting a PyTorch Model",
+    "publisher": "OpenVINO documentation",
+    "published_at": null,
+    "url": "https://docs.openvino.ai/2026/openvino-workflow/model-preparation/convert-model-pytorch.html"
+   },
+   {
+    "title": "Inference Pipeline (Running Inference with OpenVINO)",
+    "publisher": "OpenVINO documentation",
+    "published_at": null,
+    "url": "https://docs.openvino.ai/2026/openvino-workflow/running-inference.html"
+   },
+   {
+    "title": "Automatic Device Selection (AUTO)",
+    "publisher": "OpenVINO documentation",
+    "published_at": null,
+    "url": "https://docs.openvino.ai/2026/openvino-workflow/running-inference/inference-devices-and-modes/auto-device-selection.html"
+   },
+   {
+    "title": "NPU Device",
+    "publisher": "OpenVINO documentation",
+    "published_at": null,
+    "url": "https://docs.openvino.ai/2026/openvino-workflow/running-inference/inference-devices-and-modes/npu-device.html"
+   },
+   {
+    "title": "Model Optimization Guide (NNCF)",
+    "publisher": "OpenVINO documentation",
+    "published_at": null,
+    "url": "https://docs.openvino.ai/2026/openvino-workflow/model-optimization.html"
+   },
+   {
+    "title": "Basic Quantization Flow (post-training quantization)",
+    "publisher": "OpenVINO documentation",
+    "published_at": null,
+    "url": "https://docs.openvino.ai/2026/openvino-workflow/model-optimization-guide/quantizing-models-post-training/basic-quantization-flow.html"
+   },
+   {
+    "title": "What is OpenVINO Model Server",
+    "publisher": "OpenVINO documentation",
+    "published_at": null,
+    "url": "https://docs.openvino.ai/2026/model-server/ovms_what_is_openvino_model_server.html"
+   },
+   {
+    "title": "openvinotoolkit/openvino.genai (README)",
+    "publisher": "GitHub",
+    "published_at": null,
+    "url": "https://github.com/openvinotoolkit/openvino.genai"
+   },
+   {
+    "title": "OpenVINO GenAI on NPU",
+    "publisher": "OpenVINO documentation",
+    "published_at": null,
+    "url": "https://docs.openvino.ai/2026/openvino-workflow-generative/inference-with-genai/inference-with-genai-on-npu.html"
+   },
+   {
+    "title": "Install OpenVINO 2026.5.1",
+    "publisher": "OpenVINO documentation",
+    "published_at": null,
+    "url": "https://docs.openvino.ai/2026/get-started/install-openvino.html"
+   },
+   {
+    "title": "Intel Accelerates AI at the Edge Through an Open Ecosystem",
+    "publisher": "Intel Newsroom",
+    "published_at": "2025-03-19",
+    "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/intel-accelerates-ai-at-the-edge-through-open-ecosystem.html"
+   }
+  ]
+ },
+ "source": {
+  "publisher": "AI-generated from technical articles",
+  "files": [
+   "source/sources.json",
+   "source/notes.md"
+  ],
+  "note": "Original TOEIC-style questions written by AI from the OpenVINO documentation, GitHub pages and Intel article listed in metadata.sources (describing OpenVINO 2026.5). Facts about the toolkit follow those sources; companies, people, conversations, prices and test measurements are fictional. Not reviewed by ETS or Intel. Part 1 pictures are illustrations; listening uses TTS. Per-question source links are in explanation.json."
+ },
+ "question_count": 200,
+ "parts": [
+  {
+   "part": 1,
+   "name": "Photographs",
+   "section": "listening",
+   "directions": "For each question in this part, you will hear four statements about a picture in your test book. When you hear the statements, you must select the one statement that best describes what you see in the picture. Then find the number of the question on your answer sheet and mark your answer. The statements will not be printed in your test book and will be spoken only one time.",
+   "question_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "part": 2,
+   "name": "Question–Response",
+   "section": "listening",
+   "directions": "You will hear a question or statement and three responses spoken in English. They will not be printed in your test book and will be spoken only one time. Select the best response to the question or statement and mark the letter (A), (B), or (C) on your answer sheet.",
+   "question_numbers": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+   ]
+  },
+  {
+   "part": 3,
+   "name": "Conversations",
+   "section": "listening",
+   "directions": "You will hear some conversations between two or more people. You will be asked to answer three questions about what the speakers say in each conversation. Select the best response to each question and mark the letter (A), (B), (C), or (D) on your answer sheet. The conversations will not be printed in your test book and will be spoken only one time.",
+   "question_numbers": [
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70
+   ]
+  },
+  {
+   "part": 4,
+   "name": "Talks",
+   "section": "listening",
+   "directions": "You will hear some talks given by a single speaker. You will be asked to answer three questions about what the speaker says in each talk. Select the best response to each question and mark the letter (A), (B), (C), or (D) on your answer sheet. The talks will not be printed in your test book and will be spoken only one time.",
+   "question_numbers": [
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100
+   ]
+  },
+  {
+   "part": 5,
+   "name": "Incomplete Sentences",
+   "section": "reading",
+   "directions": "A word or phrase is missing in each of the sentences below. Four answer choices are given below each sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer sheet.",
+   "question_numbers": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130
+   ]
+  },
+  {
+   "part": 6,
+   "name": "Text Completion",
+   "section": "reading",
+   "directions": "Read the texts that follow. A word, phrase, or sentence is missing in parts of each text. Four answer choices for each question are given below the text. Select the best answer to complete the text. Then mark the letter (A), (B), (C), or (D) on your answer sheet.",
+   "question_numbers": [
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146
+   ]
+  },
+  {
+   "part": 7,
+   "name": "Reading Comprehension",
+   "section": "reading",
+   "directions": "In this part you will read a selection of texts, such as magazine and newspaper articles, e-mails, and instant messages. Each text or set of texts is followed by several questions. Select the best answer for each question and mark the letter (A), (B), (C), or (D) on your answer sheet.",
+   "question_numbers": [
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "number": 1,
+   "part": 1,
+   "section": "listening",
+   "prompt": null,
+   "choices": {
+    "A": "They're standing in front of a whiteboard.",
+    "B": "Two people are seated side by side at a desk.",
+    "C": "A laptop is being put into a bag.",
+    "D": "Some chairs have been stacked against a wall."
+   },
+   "answer": "B",
+   "materials": [
+    {
+     "type": "image",
+     "asset_id": "q1"
+    }
+   ],
+   "listening": {
+    "cue": "Look at the picture marked number one in your test book.",
+    "choice_speaker": "W-Am",
+    "pause_seconds": 5
+   }
+  },
+  {
+   "number": 2,
+   "part": 1,
+   "section": "listening",
+   "prompt": null,
+   "choices": {
+    "A": "A man is writing on a whiteboard.",
+    "B": "The audience is standing near the door.",
+    "C": "A projector is being installed on the ceiling.",
+    "D": "Some people are leaving the room."
+   },
+   "answer": "A",
+   "materials": [
+    {
+     "type": "image",
+     "asset_id": "q2"
+    }
+   ],
+   "listening": {
+    "cue": "Look at the picture marked number two in your test book.",
+    "choice_speaker": "M-Br",
+    "pause_seconds": 5
+   }
+  },
+  {
+   "number": 3,
+   "part": 1,
+   "section": "listening",
+   "prompt": null,
+   "choices": {
+    "A": "A technician is repairing a cable.",
+    "B": "Some boxes are piled on the floor.",
+    "C": "The doors of a cabinet are being opened.",
+    "D": "Some equipment is arranged in rows."
+   },
+   "answer": "D",
+   "materials": [
+    {
+     "type": "image",
+     "asset_id": "q3"
+    }
+   ],
+   "listening": {
+    "cue": "Look at the picture marked number three in your test book.",
+    "choice_speaker": "W-Br",
+    "pause_seconds": 5
+   }
+  },
+  {
+   "number": 4,
+   "part": 1,
+   "section": "listening",
+   "prompt": null,
+   "choices": {
+    "A": "A worker is lifting a box.",
+    "B": "A camera is lying on the floor.",
+    "C": "Some boxes have been placed on a conveyor belt.",
+    "D": "The conveyor belt is empty."
+   },
+   "answer": "C",
+   "materials": [
+    {
+     "type": "image",
+     "asset_id": "q4"
+    }
+   ],
+   "listening": {
+    "cue": "Look at the picture marked number four in your test book.",
+    "choice_speaker": "M-Am",
+    "pause_seconds": 5
+   }
+  },
+  {
+   "number": 5,
+   "part": 1,
+   "section": "listening",
+   "prompt": null,
+   "choices": {
+    "A": "A woman is pushing a shopping cart.",
+    "B": "Some shelves are being stocked.",
+    "C": "A cashier is handing over a receipt.",
+    "D": "The aisle is crowded with shoppers."
+   },
+   "answer": "A",
+   "materials": [
+    {
+     "type": "image",
+     "asset_id": "q5"
+    }
+   ],
+   "listening": {
+    "cue": "Look at the picture marked number five in your test book.",
+    "choice_speaker": "W-Au",
+    "pause_seconds": 5
+   }
+  },
+  {
+   "number": 6,
+   "part": 1,
+   "section": "listening",
+   "prompt": null,
+   "choices": {
+    "A": "The people are shaking hands.",
+    "B": "Some laptops are stacked on a shelf.",
+    "C": "A plant is being watered.",
+    "D": "A screen is mounted on the wall."
+   },
+   "answer": "D",
+   "materials": [
+    {
+     "type": "image",
+     "asset_id": "q6"
+    }
+   ],
+   "listening": {
+    "cue": "Look at the picture marked number six in your test book.",
+    "choice_speaker": "M-Cn",
+    "pause_seconds": 5
+   }
+  },
+  {
+   "number": 7,
+   "part": 2,
+   "section": "listening",
+   "prompt": "Who's leading the OpenVINO training workshop on Friday?",
+   "choices": {
+    "A": "An engineer from our Taipei office.",
+    "B": "In Room three-oh-two.",
+    "C": "Yes, it starts at nine."
+   },
+   "answer": "A",
+   "listening": {
+    "prompt_speaker": "W-Am",
+    "choice_speaker": "M-Br",
+    "pause_seconds": 5
+   }
+  },
+  {
+   "number": 8,
+   "part": 2,
+   "section": "listening",
+   "prompt": "Where can I find the installation guide?",
+   "choices": {
+    "A": "About fifteen minutes.",
+    "B": "It's on the team's internal site.",
+    "C": "I installed it in the lobby."
+   },
+   "answer": "B",
+   "listening": {
+    "prompt_speaker": "M-Am",
+    "choice_speaker": "W-Br",
+    "pause_seconds": 5
+   }
+  },
+  {
+   "number": 9,
+   "part": 2,
+   "section": "listening",
+   "prompt": "Why is the demo running so slowly today?",
+   "choices": {
+    "A": "In Conference Room B.",
+    "B": "Faster than last time.",
+    "C": "The model hasn't been optimized yet."
+   },
+   "answer": "C",
+   "listening": {
+    "prompt_speaker": "W-Br",
+    "choice_speaker": "M-Cn",
+    "pause_seconds": 5
+   }
+  },
+  {
+   "number": 10,
+   "part": 2,
+   "section": "listening",
+   "prompt": "When will the new edge computers arrive at the factory?",
+   "choices": {
+    "A": "At the loading dock.",
+    "B": "Not until next Thursday.",
+    "C": "They're quite compact."
+   },
+   "answer": "B",
+   "listening": {
+    "prompt_speaker": "M-Cn",
+    "choice_speaker": "W-Am",
+    "pause_seconds": 5
+   }
+  },
+  {
+   "number": 11,
+   "part": 2,
+   "section": "listening",
+   "prompt": "Is OpenVINO free to use, or do we need to buy licenses?",
+   "choices": {
+    "A": "Yes, I'm free after lunch.",
+    "B": "Twelve licenses per team.",
+    "C": "It's open source, so there's no fee."
+   },
+   "answer": "C",
+   "listening": {
+    "prompt_speaker": "W-Au",
+    "choice_speaker": "M-Am",
+    "pause_seconds": 5
+   }
+  },
+  {
+   "number": 12,
+   "part": 2,
+   "section": "listening",
+   "prompt": "Would you like me to convert the model, or will you do it yourself?",
+   "choices": {
+    "A": "I'd appreciate your help.",
+    "B": "The conversion rate went up.",
+    "C": "It was a great model."
+   },
+   "answer": "A",
+   "listening": {
+    "prompt_speaker": "M-Br",
+    "choice_speaker": "W-Au",
+    "pause_seconds": 5
+   }
+  },
+  {
+   "number": 13,
+   "part": 2,
+   "section": "listening",
+   "prompt": "Which device should we test first, the GPU or the NPU?",
+   "choices": {
+    "A": "Let's start with the GPU.",
+    "B": "Sure, I'll test it.",
+    "C": "A new testing lab."
+   },
+   "answer": "A",
+   "listening": {
+    "prompt_speaker": "W-Am",
+    "choice_speaker": "M-Cn",
+    "pause_seconds": 5
+   }
+  },
+  {
+   "number": 14,
+   "part": 2,
+   "section": "listening",
+   "prompt": "Have you installed the latest version on your laptop?",
+   "choices": {
+    "A": "The latest news report.",
+    "B": "Not yet. I'll do it tonight.",
+    "C": "On the top shelf."
+   },
+   "answer": "B",
+   "listening": {
+    "prompt_speaker": "M-Am",
+    "choice_speaker": "W-Br",
+    "pause_seconds": 5
+   }
+  },
+  {
+   "number": 15,
+   "part": 2,
+   "section": "listening",
+   "prompt": "The benchmark results came in this morning.",
+   "choices": {
+    "A": "The bench is in the park.",
+    "B": "Mostly in the afternoon.",
+    "C": "Great. How do they look?"
+   },
+   "answer": "C",
+   "listening": {
+    "prompt_speaker": "W-Br",
+    "choice_speaker": "M-Am",
+    "pause_seconds": 5
+   }
+  },
+  {
+   "number": 16,
+   "part": 2,
+   "section": "listening",
+   "prompt": "Can you send me the slides from yesterday's session?",
+   "choices": {
+    "A": "Sure, I'll e-mail them now.",
+    "B": "It slid off the table.",
+    "C": "At the session desk."
+   },
+   "answer": "A",
+   "listening": {
+    "prompt_speaker": "M-Cn",
+    "choice_speaker": "W-Au",
+    "pause_seconds": 5
+   }
+  },
+  {
+   "number": 17,
+   "part": 2,
+   "section": "listening",
+   "prompt": "How much memory does the quantized model use?",
+   "choices": {
+    "A": "About half as much as before.",
+    "B": "I don't remember his name.",
+    "C": "It's used every day."
+   },
+   "answer": "A",
+   "listening": {
+    "prompt_speaker": "W-Au",
+    "choice_speaker": "M-Br",
+    "pause_seconds": 5
+   }
+  },
+  {
+   "number": 18,
+   "part": 2,
+   "section": "listening",
+   "prompt": "Didn't the vendor promise to deliver the cameras by Monday?",
+   "choices": {
+    "A": "A delivery truck.",
+    "B": "Yes, but they've had a shipping delay.",
+    "C": "Monday through Friday."
+   },
+   "answer": "B",
+   "listening": {
+    "prompt_speaker": "M-Am",
+    "choice_speaker": "W-Am",
+    "pause_seconds": 5
+   }
+  },
+  {
+   "number": 19,
+   "part": 2,
+   "section": "listening",
+   "prompt": "Who approved the budget for the edge AI pilot?",
+   "choices": {
+    "A": "The pilot landed safely.",
+    "B": "About forty thousand dollars.",
+    "C": "Ms. Okafor in finance."
+   },
+   "answer": "C",
+   "listening": {
+    "prompt_speaker": "W-Br",
+    "choice_speaker": "M-Cn",
+    "pause_seconds": 5
+   }
+  },
+  {
+   "number": 20,
+   "part": 2,
+   "section": "listening",
+   "prompt": "Why don't we ask the support team for help?",
+   "choices": {
+    "A": "Good idea. I'll open a ticket.",
+    "B": "Because it helped a lot.",
+    "C": "The team won the game."
+   },
+   "answer": "A",
+   "listening": {
+    "prompt_speaker": "M-Br",
+    "choice_speaker": "W-Am",
+    "pause_seconds": 5
+   }
+  },
+  {
+   "number": 21,
+   "part": 2,
+   "section": "listening",
+   "prompt": "Should I use the AUTO setting or pick a device manually?",
+   "choices": {
+    "A": "Automatic doors are convenient.",
+    "B": "AUTO will choose a suitable one for you.",
+    "C": "Pick it up at noon."
+   },
+   "answer": "B",
+   "listening": {
+    "prompt_speaker": "W-Am",
+    "choice_speaker": "M-Br",
+    "pause_seconds": 5
+   }
+  },
+  {
+   "number": 22,
+   "part": 2,
+   "section": "listening",
+   "prompt": "What time does the model server go back online?",
+   "choices": {
+    "A": "On the second floor.",
+    "B": "The server brought our drinks.",
+    "C": "Around three, after the update."
+   },
+   "answer": "C",
+   "listening": {
+    "prompt_speaker": "M-Cn",
+    "choice_speaker": "W-Br",
+    "pause_seconds": 5
+   }
+  },
+  {
+   "number": 23,
+   "part": 2,
+   "section": "listening",
+   "prompt": "I can't get the NPU driver to install.",
+   "choices": {
+    "A": "Did you restart the computer first?",
+    "B": "The bus driver is late.",
+    "C": "The installation was beautiful."
+   },
+   "answer": "A",
+   "listening": {
+    "prompt_speaker": "W-Au",
+    "choice_speaker": "M-Am",
+    "pause_seconds": 5
+   }
+  },
+  {
+   "number": 24,
+   "part": 2,
+   "section": "listening",
+   "prompt": "Are we presenting the results to the client or to our managers?",
+   "choices": {
+    "A": "Both, actually, on different days.",
+    "B": "The present was wrapped nicely.",
+    "C": "Yes, the results are good."
+   },
+   "answer": "A",
+   "listening": {
+    "prompt_speaker": "M-Am",
+    "choice_speaker": "W-Au",
+    "pause_seconds": 5
+   }
+  },
+  {
+   "number": 25,
+   "part": 2,
+   "section": "listening",
+   "prompt": "How long did it take to convert the PyTorch model?",
+   "choices": {
+    "A": "It's a long road.",
+    "B": "Only a few minutes.",
+    "C": "By Thursday at the latest."
+   },
+   "answer": "B",
+   "listening": {
+    "prompt_speaker": "W-Br",
+    "choice_speaker": "M-Am",
+    "pause_seconds": 5
+   }
+  },
+  {
+   "number": 26,
+   "part": 2,
+   "section": "listening",
+   "prompt": "Where should we install the camera for the inspection line?",
+   "choices": {
+    "A": "Inspections are on Tuesdays.",
+    "B": "It's a high-resolution camera.",
+    "C": "Right above the conveyor belt."
+   },
+   "answer": "C",
+   "listening": {
+    "prompt_speaker": "M-Br",
+    "choice_speaker": "W-Br",
+    "pause_seconds": 5
+   }
+  },
+  {
+   "number": 27,
+   "part": 2,
+   "section": "listening",
+   "prompt": "Isn't the training workshop full already?",
+   "choices": {
+    "A": "I'm full, thanks.",
+    "B": "There are still a few seats left.",
+    "C": "It's a two-day workshop."
+   },
+   "answer": "B",
+   "listening": {
+    "prompt_speaker": "W-Am",
+    "choice_speaker": "M-Cn",
+    "pause_seconds": 5
+   }
+  },
+  {
+   "number": 28,
+   "part": 2,
+   "section": "listening",
+   "prompt": "Let's run the test again with the INT8 model.",
+   "choices": {
+    "A": "Running shoes are on sale.",
+    "B": "In the eighth row.",
+    "C": "OK, I'll start it now."
+   },
+   "answer": "C",
+   "listening": {
+    "prompt_speaker": "M-Cn",
+    "choice_speaker": "W-Am",
+    "pause_seconds": 5
+   }
+  },
+  {
+   "number": 29,
+   "part": 2,
+   "section": "listening",
+   "prompt": "Do you know which Python versions the new release supports?",
+   "choices": {
+    "A": "Yes, he's very supportive.",
+    "B": "Check the release notes. They list them.",
+    "C": "About six hundred pages."
+   },
+   "answer": "B",
+   "listening": {
+    "prompt_speaker": "W-Br",
+    "choice_speaker": "M-Br",
+    "pause_seconds": 5
+   }
+  },
+  {
+   "number": 30,
+   "part": 2,
+   "section": "listening",
+   "prompt": "When is the deadline for workshop registration?",
+   "choices": {
+    "A": "At the front desk.",
+    "B": "A registered letter.",
+    "C": "This Friday at five."
+   },
+   "answer": "C",
+   "listening": {
+    "prompt_speaker": "M-Am",
+    "choice_speaker": "W-Br",
+    "pause_seconds": 5
+   }
+  },
+  {
+   "number": 31,
+   "part": 2,
+   "section": "listening",
+   "prompt": "Could you take a look at my code before lunch?",
+   "choices": {
+    "A": "The lunch menu changed.",
+    "B": "I'm afraid I'm in meetings all morning.",
+    "C": "It looks like rain."
+   },
+   "answer": "B",
+   "listening": {
+    "prompt_speaker": "W-Au",
+    "choice_speaker": "M-Cn",
+    "pause_seconds": 5
+   }
+  },
+  {
+   "number": 32,
+   "part": 3,
+   "section": "listening",
+   "prompt": "What problem does the man mention?",
+   "choices": {
+    "A": "A software license has expired.",
+    "B": "A model is running too slowly.",
+    "C": "Some warehouse computers are broken.",
+    "D": "Some boxes were damaged."
+   },
+   "answer": "B",
+   "group_id": "32-34",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 33,
+   "part": 3,
+   "section": "listening",
+   "prompt": "What does the man ask the woman about?",
+   "choices": {
+    "A": "Where to buy new computers",
+    "B": "How to contact Intel",
+    "C": "Whether the model must be trained again",
+    "D": "When a progress report is due"
+   },
+   "answer": "C",
+   "group_id": "32-34",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 34,
+   "part": 3,
+   "section": "listening",
+   "prompt": "What will the man do this afternoon?",
+   "choices": {
+    "A": "Attend a training session",
+    "B": "Order some equipment",
+    "C": "Call a technical support line",
+    "D": "Read some instructions"
+   },
+   "answer": "D",
+   "group_id": "32-34",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 35,
+   "part": 3,
+   "section": "listening",
+   "prompt": "What will happen next month?",
+   "choices": {
+    "A": "New laptops will be distributed.",
+    "B": "An office will move to a new floor.",
+    "C": "An app will be discontinued.",
+    "D": "A training course will begin."
+   },
+   "answer": "A",
+   "group_id": "35-37",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 36,
+   "part": 3,
+   "section": "listening",
+   "prompt": "What does one of the men say about the AUTO setting?",
+   "choices": {
+    "A": "It always selects the NPU.",
+    "B": "It requires a paid upgrade.",
+    "C": "It starts working on the CPU immediately.",
+    "D": "It must be installed separately."
+   },
+   "answer": "C",
+   "group_id": "35-37",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 37,
+   "part": 3,
+   "section": "listening",
+   "prompt": "What does the woman ask Tom to do?",
+   "choices": {
+    "A": "Contact a laptop manufacturer",
+    "B": "Set up a comparison test",
+    "C": "Update a user manual",
+    "D": "Survey some employees"
+   },
+   "answer": "B",
+   "group_id": "35-37",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 38,
+   "part": 3,
+   "section": "listening",
+   "prompt": "Why is the woman calling?",
+   "choices": {
+    "A": "To complain about a software problem",
+    "B": "To ask about a job opening",
+    "C": "To change a meeting location",
+    "D": "To register colleagues for a workshop"
+   },
+   "answer": "D",
+   "group_id": "38-40",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 39,
+   "part": 3,
+   "section": "listening",
+   "prompt": "What does the man mean when he says, \"That session filled up quickly\"?",
+   "choices": {
+    "A": "The Tuesday session has no more openings.",
+    "B": "The session will be shorter than planned.",
+    "C": "The session has moved to a larger room.",
+    "D": "The fee for the session has increased."
+   },
+   "answer": "A",
+   "group_id": "38-40",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 40,
+   "part": 3,
+   "section": "listening",
+   "prompt": "What does the man say about groups of three or more people?",
+   "choices": {
+    "A": "They must attend in person.",
+    "B": "They need a manager's approval.",
+    "C": "They receive a discount.",
+    "D": "They get a free laptop."
+   },
+   "answer": "C",
+   "group_id": "38-40",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 41,
+   "part": 3,
+   "section": "listening",
+   "prompt": "What problem does the man mention?",
+   "choices": {
+    "A": "A camera has stopped working.",
+    "B": "A model is too large for some devices.",
+    "C": "A production line has been shut down.",
+    "D": "Some inspection data has been lost."
+   },
+   "answer": "B",
+   "group_id": "41-43",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 42,
+   "part": 3,
+   "section": "listening",
+   "prompt": "What does the woman say about post-training quantization?",
+   "choices": {
+    "A": "It requires thousands of images.",
+    "B": "It always improves accuracy.",
+    "C": "It is only available for cameras.",
+    "D": "It does not require retraining."
+   },
+   "answer": "D",
+   "group_id": "41-43",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 43,
+   "part": 3,
+   "section": "listening",
+   "prompt": "What will the man use tomorrow?",
+   "choices": {
+    "A": "Images from previous inspections",
+    "B": "A new type of camera",
+    "C": "A larger computer",
+    "D": "Data from another factory"
+   },
+   "answer": "A",
+   "group_id": "41-43",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 44,
+   "part": 3,
+   "section": "listening",
+   "prompt": "What does the woman's company plan to do?",
+   "choices": {
+    "A": "Open new stores",
+    "B": "Train new employees",
+    "C": "Install a shelf-monitoring system",
+    "D": "Change its delivery company"
+   },
+   "answer": "C",
+   "group_id": "44-46",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 45,
+   "part": 3,
+   "section": "listening",
+   "prompt": "What does the woman imply when she says, \"We've already been through two rounds of testing\"?",
+   "choices": {
+    "A": "She thinks the price is too high.",
+    "B": "She does not need a demonstration.",
+    "C": "She wants to test a different product.",
+    "D": "She is disappointed with the results."
+   },
+   "answer": "B",
+   "group_id": "44-46",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 46,
+   "part": 3,
+   "section": "listening",
+   "prompt": "What does the man offer to do if the woman signs by Friday?",
+   "choices": {
+    "A": "Lower the price",
+    "B": "Add more units",
+    "C": "Extend the warranty",
+    "D": "Ship the order sooner"
+   },
+   "answer": "D",
+   "group_id": "44-46",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 47,
+   "part": 3,
+   "section": "listening",
+   "prompt": "Where will the mini PCs be used?",
+   "choices": {
+    "A": "In delivery vans",
+    "B": "In a retail store",
+    "C": "In a data center",
+    "D": "In a training room"
+   },
+   "answer": "A",
+   "group_id": "47-49",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 48,
+   "part": 3,
+   "section": "listening",
+   "prompt": "Look at the graphic. Which device will the speakers most likely choose?",
+   "choices": {
+    "A": "CPU",
+    "B": "Integrated GPU",
+    "C": "NPU",
+    "D": "AUTO"
+   },
+   "answer": "C",
+   "group_id": "47-49",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 49,
+   "part": 3,
+   "section": "listening",
+   "prompt": "What does the woman ask the man to do?",
+   "choices": {
+    "A": "Buy additional batteries",
+    "B": "Prepare a summary for a meeting",
+    "C": "Test a different model",
+    "D": "Call the operations manager"
+   },
+   "answer": "B",
+   "group_id": "47-49",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 50,
+   "part": 3,
+   "section": "listening",
+   "prompt": "What problem does the first woman mention?",
+   "choices": {
+    "A": "A chatbot gives incorrect answers.",
+    "B": "A computer was damaged.",
+    "C": "A project is over budget.",
+    "D": "More departments want to use a tool."
+   },
+   "answer": "D",
+   "group_id": "50-52",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 51,
+   "part": 3,
+   "section": "listening",
+   "prompt": "According to the second woman, what is an advantage of the server?",
+   "choices": {
+    "A": "An existing app can connect to it easily.",
+    "B": "It does not require a network.",
+    "C": "It is cheaper than a cloud service.",
+    "D": "It can be installed in a few seconds."
+   },
+   "answer": "A",
+   "group_id": "50-52",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 52,
+   "part": 3,
+   "section": "listening",
+   "prompt": "What will the first woman do?",
+   "choices": {
+    "A": "Purchase a new server",
+    "B": "Write some software code",
+    "C": "Arrange access to a machine",
+    "D": "Contact another department"
+   },
+   "answer": "C",
+   "group_id": "50-52",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 53,
+   "part": 3,
+   "section": "listening",
+   "prompt": "What are the speakers mainly discussing?",
+   "choices": {
+    "A": "A new factory opening",
+    "B": "A software update",
+    "C": "A hiring plan",
+    "D": "A product recall"
+   },
+   "answer": "B",
+   "group_id": "53-55",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 54,
+   "part": 3,
+   "section": "listening",
+   "prompt": "What does the woman mean when she says, \"That's what I was afraid of\"?",
+   "choices": {
+    "A": "She is nervous about giving a presentation.",
+    "B": "She does not understand the release notes.",
+    "C": "She thinks the update is too expensive.",
+    "D": "She expected there would be a compatibility problem."
+   },
+   "answer": "D",
+   "group_id": "53-55",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 55,
+   "part": 3,
+   "section": "listening",
+   "prompt": "What will the man do tonight?",
+   "choices": {
+    "A": "Run a program to check some computers",
+    "B": "Install a new version of Python",
+    "C": "Visit a plant in Dayton",
+    "D": "Order replacement parts"
+   },
+   "answer": "A",
+   "group_id": "53-55",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 56,
+   "part": 3,
+   "section": "listening",
+   "prompt": "What concern does the legal team have?",
+   "choices": {
+    "A": "The assistant may be too expensive.",
+    "B": "Contracts may contain errors.",
+    "C": "Documents must not go to an outside service.",
+    "D": "Laptops may be too slow."
+   },
+   "answer": "C",
+   "group_id": "56-58",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 57,
+   "part": 3,
+   "section": "listening",
+   "prompt": "According to the man, what is needed for the model to run on a laptop?",
+   "choices": {
+    "A": "Compressing the model's weights",
+    "B": "Buying a cloud subscription",
+    "C": "Connecting a second monitor",
+    "D": "Hiring an outside consultant"
+   },
+   "answer": "A",
+   "group_id": "56-58",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 58,
+   "part": 3,
+   "section": "listening",
+   "prompt": "What will the woman do?",
+   "choices": {
+    "A": "Review some contracts",
+    "B": "Write a few lines of code",
+    "C": "Reserve a meeting room",
+    "D": "Invite a colleague to a demonstration"
+   },
+   "answer": "D",
+   "group_id": "56-58",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 59,
+   "part": 3,
+   "section": "listening",
+   "prompt": "What was recently tested?",
+   "choices": {
+    "A": "A delivery schedule",
+    "B": "A camera system for monitoring shelves",
+    "C": "A new store layout",
+    "D": "A customer loyalty program"
+   },
+   "answer": "B",
+   "group_id": "59-61",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 60,
+   "part": 3,
+   "section": "listening",
+   "prompt": "What does the man mean when he says, \"I wouldn't go that far\"?",
+   "choices": {
+    "A": "He does not want to travel to the stores.",
+    "B": "He thinks the project is too costly.",
+    "C": "He believes the system still has some problems.",
+    "D": "He disagrees with the vendor's schedule."
+   },
+   "answer": "C",
+   "group_id": "59-61",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 61,
+   "part": 3,
+   "section": "listening",
+   "prompt": "What does the woman decide to do?",
+   "choices": {
+    "A": "Cancel the project",
+    "B": "Replace the vendor",
+    "C": "Install brighter lights",
+    "D": "Expand the system gradually"
+   },
+   "answer": "D",
+   "group_id": "59-61",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 62,
+   "part": 3,
+   "section": "listening",
+   "prompt": "Why will the woman miss the morning sessions?",
+   "choices": {
+    "A": "She has a call with a client.",
+    "B": "She is traveling to another office.",
+    "C": "She is leading a different workshop.",
+    "D": "She has a medical appointment."
+   },
+   "answer": "A",
+   "group_id": "62-64",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 63,
+   "part": 3,
+   "section": "listening",
+   "prompt": "Look at the graphic. What time will the woman's session begin?",
+   "choices": {
+    "A": "9:00 A.M.",
+    "B": "10:30 A.M.",
+    "C": "1:00 P.M.",
+    "D": "2:30 P.M."
+   },
+   "answer": "C",
+   "group_id": "62-64",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 64,
+   "part": 3,
+   "section": "listening",
+   "prompt": "What does the man agree to do?",
+   "choices": {
+    "A": "Repair an elevator",
+    "B": "Reserve a seat for the woman",
+    "C": "Contact a client",
+    "D": "Share notes from some sessions"
+   },
+   "answer": "D",
+   "group_id": "62-64",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 65,
+   "part": 3,
+   "section": "listening",
+   "prompt": "What is the model designed to detect?",
+   "choices": {
+    "A": "Damaged products on a production line",
+    "B": "Whether workers are wearing safety helmets",
+    "C": "Empty shelves in stores",
+    "D": "Vehicles entering a parking lot"
+   },
+   "answer": "B",
+   "group_id": "65-67",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 66,
+   "part": 3,
+   "section": "listening",
+   "prompt": "Look at the graphic. Which version of the model will be used?",
+   "choices": {
+    "A": "Original (FP32)",
+    "B": "FP16",
+    "C": "INT8",
+    "D": "INT4"
+   },
+   "answer": "C",
+   "group_id": "65-67",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 67,
+   "part": 3,
+   "section": "listening",
+   "prompt": "Why will installation be delayed?",
+   "choices": {
+    "A": "New cameras have not been mounted yet.",
+    "B": "The model needs more testing.",
+    "C": "The site managers are on vacation.",
+    "D": "Some software licenses must be renewed."
+   },
+   "answer": "A",
+   "group_id": "65-67",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 68,
+   "part": 3,
+   "section": "listening",
+   "prompt": "What is the company preparing to do?",
+   "choices": {
+    "A": "Hire more technicians",
+    "B": "Open a second factory",
+    "C": "Replace some hardware",
+    "D": "Set up a model server"
+   },
+   "answer": "D",
+   "group_id": "68-70",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 69,
+   "part": 3,
+   "section": "listening",
+   "prompt": "Look at the graphic. How much will the company most likely pay per month?",
+   "choices": {
+    "A": "$400",
+    "B": "$900",
+    "C": "$1,600",
+    "D": "$2,500"
+   },
+   "answer": "C",
+   "group_id": "68-70",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 70,
+   "part": 3,
+   "section": "listening",
+   "prompt": "What does the woman ask the man to inquire about?",
+   "choices": {
+    "A": "A discount for a longer contract",
+    "B": "The cost of on-site visits",
+    "C": "The date of installation",
+    "D": "Training for technicians"
+   },
+   "answer": "A",
+   "group_id": "68-70",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 71,
+   "part": 4,
+   "section": "listening",
+   "prompt": "What is the purpose of the announcement?",
+   "choices": {
+    "A": "To promote a training event",
+    "B": "To introduce a new manager",
+    "C": "To explain a change in office hours",
+    "D": "To report the results of a survey"
+   },
+   "answer": "A",
+   "group_id": "71-73",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 72,
+   "part": 4,
+   "section": "listening",
+   "prompt": "What is required of participants?",
+   "choices": {
+    "A": "Experience with OpenVINO",
+    "B": "A manager's written approval",
+    "C": "Their own laptop computer",
+    "D": "Basic programming skills"
+   },
+   "answer": "D",
+   "group_id": "71-73",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 73,
+   "part": 4,
+   "section": "listening",
+   "prompt": "What are listeners asked to do by February twentieth?",
+   "choices": {
+    "A": "Submit a project proposal",
+    "B": "Install some software",
+    "C": "Register online",
+    "D": "Choose a lunch option"
+   },
+   "answer": "C",
+   "group_id": "71-73",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 74,
+   "part": 4,
+   "section": "listening",
+   "prompt": "Why is the speaker calling?",
+   "choices": {
+    "A": "To confirm a payment",
+    "B": "To report a delivery delay",
+    "C": "To request a product review",
+    "D": "To schedule a job interview"
+   },
+   "answer": "B",
+   "group_id": "74-76",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 75,
+   "part": 4,
+   "section": "listening",
+   "prompt": "What caused the problem?",
+   "choices": {
+    "A": "Some parts arrived late from a supplier.",
+    "B": "A truck broke down.",
+    "C": "An order form was incomplete.",
+    "D": "A software update failed."
+   },
+   "answer": "A",
+   "group_id": "74-76",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 76,
+   "part": 4,
+   "section": "listening",
+   "prompt": "What does the speaker offer to do?",
+   "choices": {
+    "A": "Reduce the price of the order",
+    "B": "Send a technician to the factory",
+    "C": "Ship some units by express mail",
+    "D": "Prepare the computers' software in advance"
+   },
+   "answer": "D",
+   "group_id": "74-76",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 77,
+   "part": 4,
+   "section": "listening",
+   "prompt": "Who is the podcast intended for?",
+   "choices": {
+    "A": "Warehouse managers",
+    "B": "Hardware sales staff",
+    "C": "Software developers",
+    "D": "University students"
+   },
+   "answer": "C",
+   "group_id": "77-79",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 78,
+   "part": 4,
+   "section": "listening",
+   "prompt": "According to the speaker, what can listeners do if they are unsure which device to use?",
+   "choices": {
+    "A": "Let the software choose automatically",
+    "B": "Ask a colleague for advice",
+    "C": "Test each device one at a time",
+    "D": "Read the hardware manual"
+   },
+   "answer": "A",
+   "group_id": "77-79",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 79,
+   "part": 4,
+   "section": "listening",
+   "prompt": "What will listeners hear after the break?",
+   "choices": {
+    "A": "A product advertisement",
+    "B": "A news report about Intel",
+    "C": "Questions from listeners",
+    "D": "An interview with an engineer"
+   },
+   "answer": "D",
+   "group_id": "77-79",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 80,
+   "part": 4,
+   "section": "listening",
+   "prompt": "What type of business does the speaker most likely work for?",
+   "choices": {
+    "A": "A software company",
+    "B": "A manufacturing company",
+    "C": "A delivery service",
+    "D": "An electronics store"
+   },
+   "answer": "B",
+   "group_id": "80-82",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 81,
+   "part": 4,
+   "section": "listening",
+   "prompt": "Look at the graphic. Which line will receive a protective cover?",
+   "choices": {
+    "A": "Line 1",
+    "B": "Line 2",
+    "C": "Line 3",
+    "D": "Line 4"
+   },
+   "answer": "C",
+   "group_id": "80-82",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 82,
+   "part": 4,
+   "section": "listening",
+   "prompt": "What does the speaker plan to do after the cover is installed?",
+   "choices": {
+    "A": "Request approval to expand the system",
+    "B": "Hire additional inspectors",
+    "C": "Move the cutting machine",
+    "D": "Send images to a remote server"
+   },
+   "answer": "A",
+   "group_id": "80-82",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 83,
+   "part": 4,
+   "section": "listening",
+   "prompt": "What does \"the edge\" refer to in the broadcast?",
+   "choices": {
+    "A": "A new line of computer chips",
+    "B": "A research firm's annual report",
+    "C": "A type of cloud service",
+    "D": "Devices located in places such as stores and factories"
+   },
+   "answer": "D",
+   "group_id": "83-85",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 84,
+   "part": 4,
+   "section": "listening",
+   "prompt": "According to the broadcast, how many industries do the Edge AI Suites cover?",
+   "choices": {
+    "A": "Two",
+    "B": "Four",
+    "C": "Five",
+    "D": "Fifty"
+   },
+   "answer": "B",
+   "group_id": "83-85",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 85,
+   "part": 4,
+   "section": "listening",
+   "prompt": "What will listeners hear next?",
+   "choices": {
+    "A": "An interview with a business owner",
+    "B": "A report about a bakery",
+    "C": "A weather report",
+    "D": "An advertisement for Intel"
+   },
+   "answer": "C",
+   "group_id": "83-85",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 86,
+   "part": 4,
+   "section": "listening",
+   "prompt": "Why has a session been moved?",
+   "choices": {
+    "A": "A piece of equipment is not working.",
+    "B": "The speaker arrived late.",
+    "C": "More people registered than expected.",
+    "D": "A room is being cleaned."
+   },
+   "answer": "A",
+   "group_id": "86-88",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 87,
+   "part": 4,
+   "section": "listening",
+   "prompt": "Look at the graphic. Where will the repeated session be held?",
+   "choices": {
+    "A": "Hall A",
+    "B": "Room 210",
+    "C": "Room 305",
+    "D": "Room 112"
+   },
+   "answer": "B",
+   "group_id": "86-88",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 88,
+   "part": 4,
+   "section": "listening",
+   "prompt": "How can attendees receive a free e-book?",
+   "choices": {
+    "A": "By attending every session",
+    "B": "By visiting a booth in Hall A",
+    "C": "By downloading a new app",
+    "D": "By completing a survey"
+   },
+   "answer": "D",
+   "group_id": "86-88",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 89,
+   "part": 4,
+   "section": "listening",
+   "prompt": "Why does the speaker recommend creating a virtual environment?",
+   "choices": {
+    "A": "To make the download faster",
+    "B": "To connect to the Wi-Fi network",
+    "C": "To keep new packages separate from other projects",
+    "D": "To check the version number"
+   },
+   "answer": "C",
+   "group_id": "89-91",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 90,
+   "part": 4,
+   "section": "listening",
+   "prompt": "Why does the speaker say, \"Don't worry if this part takes a while\"?",
+   "choices": {
+    "A": "To reassure listeners that a slow download is normal",
+    "B": "To suggest that listeners take a break",
+    "C": "To apologize for a scheduling error",
+    "D": "To explain why the exercises were canceled"
+   },
+   "answer": "A",
+   "group_id": "89-91",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 91,
+   "part": 4,
+   "section": "listening",
+   "prompt": "What should listeners do if they see an error message?",
+   "choices": {
+    "A": "Restart their computers",
+    "B": "Raise their hands",
+    "C": "Install a different package",
+    "D": "Read the online instructions"
+   },
+   "answer": "B",
+   "group_id": "89-91",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 92,
+   "part": 4,
+   "section": "listening",
+   "prompt": "Where does the speaker most likely work?",
+   "choices": {
+    "A": "At a software store",
+    "B": "At a university",
+    "C": "At a factory",
+    "D": "At a hospital"
+   },
+   "answer": "D",
+   "group_id": "92-94",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 93,
+   "part": 4,
+   "section": "listening",
+   "prompt": "Look at the graphic. Which version does the speaker recommend?",
+   "choices": {
+    "A": "2025.4.1",
+    "B": "2026.0",
+    "C": "2026.3",
+    "D": "2026.5.1"
+   },
+   "answer": "A",
+   "group_id": "92-94",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 94,
+   "part": 4,
+   "section": "listening",
+   "prompt": "What will happen on Monday?",
+   "choices": {
+    "A": "New workstations will be delivered.",
+    "B": "A training session will be held.",
+    "C": "Testing will begin on some computers.",
+    "D": "The service desk will close early."
+   },
+   "answer": "C",
+   "group_id": "92-94",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 95,
+   "part": 4,
+   "section": "listening",
+   "prompt": "What is being developed?",
+   "choices": {
+    "A": "A tool for booking meeting rooms",
+    "B": "An assistant that helps with meeting notes",
+    "C": "A new laptop for the sales team",
+    "D": "A training course for new employees"
+   },
+   "answer": "B",
+   "group_id": "95-97",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 96,
+   "part": 4,
+   "section": "listening",
+   "prompt": "According to the speaker, what caused the error messages?",
+   "choices": {
+    "A": "The laptops were not charged.",
+    "B": "Some users forgot their passwords.",
+    "C": "The NPU driver was missing.",
+    "D": "Some input text was too long."
+   },
+   "answer": "D",
+   "group_id": "95-97",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 97,
+   "part": 4,
+   "section": "listening",
+   "prompt": "What are the listeners asked to do?",
+   "choices": {
+    "A": "Try a new version and give feedback",
+    "B": "Delete a cache folder",
+    "C": "Attend a meeting on Friday",
+    "D": "Shorten their meeting transcripts"
+   },
+   "answer": "A",
+   "group_id": "95-97",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 98,
+   "part": 4,
+   "section": "listening",
+   "prompt": "What is being advertised?",
+   "choices": {
+    "A": "Computer hardware",
+    "B": "A software update",
+    "C": "Training courses",
+    "D": "A job fair"
+   },
+   "answer": "C",
+   "group_id": "98-100",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 99,
+   "part": 4,
+   "section": "listening",
+   "prompt": "How long is the OpenVINO in Practice course?",
+   "choices": {
+    "A": "One hour",
+    "B": "Three days",
+    "C": "Four weeks",
+    "D": "Three hundred hours"
+   },
+   "answer": "B",
+   "group_id": "98-100",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 100,
+   "part": 4,
+   "section": "listening",
+   "prompt": "What is offered to teams of four or more this month?",
+   "choices": {
+    "A": "A discount on laptops",
+    "B": "A tour of the Denver campus",
+    "C": "A free textbook",
+    "D": "A free consultation"
+   },
+   "answer": "D",
+   "group_id": "98-100",
+   "listening": {
+    "pause_seconds": 8
+   }
+  },
+  {
+   "number": 101,
+   "part": 5,
+   "section": "reading",
+   "prompt": "The OpenVINO toolkit helps developers run AI models more ------- on standard hardware.",
+   "choices": {
+    "A": "efficient",
+    "B": "efficiency",
+    "C": "efficiently",
+    "D": "more efficient"
+   },
+   "answer": "C"
+  },
+  {
+   "number": 102,
+   "part": 5,
+   "section": "reading",
+   "prompt": "Participants must register for the workshop ------- February 20.",
+   "choices": {
+    "A": "by",
+    "B": "until",
+    "C": "within",
+    "D": "along"
+   },
+   "answer": "A"
+  },
+  {
+   "number": 103,
+   "part": 5,
+   "section": "reading",
+   "prompt": "After the model was converted, Ms. Tanaka ------- it as a pair of XML and BIN files.",
+   "choices": {
+    "A": "save",
+    "B": "saving",
+    "C": "to save",
+    "D": "saved"
+   },
+   "answer": "D"
+  },
+  {
+   "number": 104,
+   "part": 5,
+   "section": "reading",
+   "prompt": "NNCF is installed ------- from OpenVINO, using a package manager such as pip or conda.",
+   "choices": {
+    "A": "separate",
+    "B": "separately",
+    "C": "separation",
+    "D": "separates"
+   },
+   "answer": "B"
+  },
+  {
+   "number": 105,
+   "part": 5,
+   "section": "reading",
+   "prompt": "The AUTO device begins inference on the CPU ------- the model is being compiled for the GPU.",
+   "choices": {
+    "A": "during",
+    "B": "despite",
+    "C": "unless",
+    "D": "while"
+   },
+   "answer": "D"
+  },
+  {
+   "number": 106,
+   "part": 5,
+   "section": "reading",
+   "prompt": "Please send ------- your questions about the new release before Friday's meeting.",
+   "choices": {
+    "A": "I",
+    "B": "my",
+    "C": "me",
+    "D": "mine"
+   },
+   "answer": "C"
+  },
+  {
+   "number": 107,
+   "part": 5,
+   "section": "reading",
+   "prompt": "The NPU, which was introduced with Intel Core Ultra processors, is designed for low ------- consumption.",
+   "choices": {
+    "A": "power",
+    "B": "powerful",
+    "C": "powered",
+    "D": "powerfully"
+   },
+   "answer": "A"
+  },
+  {
+   "number": 108,
+   "part": 5,
+   "section": "reading",
+   "prompt": "OpenVINO Model Server can be deployed either in a Docker container ------- directly on a Linux or Windows machine.",
+   "choices": {
+    "A": "nor",
+    "B": "or",
+    "C": "so",
+    "D": "but"
+   },
+   "answer": "B"
+  },
+  {
+   "number": 109,
+   "part": 5,
+   "section": "reading",
+   "prompt": "If the accuracy loss is -------, the team will switch to quantization-aware training.",
+   "choices": {
+    "A": "accept",
+    "B": "acceptance",
+    "C": "unacceptable",
+    "D": "accepting"
+   },
+   "answer": "C"
+  },
+  {
+   "number": 110,
+   "part": 5,
+   "section": "reading",
+   "prompt": "The vendor has agreed to ------- the delivery date by one week so that the cameras arrive before the pilot begins.",
+   "choices": {
+    "A": "arrive",
+    "B": "proceed",
+    "C": "appear",
+    "D": "advance"
+   },
+   "answer": "D"
+  },
+  {
+   "number": 111,
+   "part": 5,
+   "section": "reading",
+   "prompt": "According to the release notes, version 2026.5 ------- support for Python 3.15.",
+   "choices": {
+    "A": "adding",
+    "B": "adds",
+    "C": "add",
+    "D": "to add"
+   },
+   "answer": "B"
+  },
+  {
+   "number": 112,
+   "part": 5,
+   "section": "reading",
+   "prompt": "None of the factory PCs can be updated to the new version ------- their processors support AVX2 instructions.",
+   "choices": {
+    "A": "because",
+    "B": "unless",
+    "C": "therefore",
+    "D": "whereas"
+   },
+   "answer": "B"
+  },
+  {
+   "number": 113,
+   "part": 5,
+   "section": "reading",
+   "prompt": "Ms. Ortiz asked the integrator for a ------- estimate of the installation costs.",
+   "choices": {
+    "A": "detail",
+    "B": "detailing",
+    "C": "detailed",
+    "D": "details"
+   },
+   "answer": "C"
+  },
+  {
+   "number": 114,
+   "part": 5,
+   "section": "reading",
+   "prompt": "By default, the calibration set ------- of about 300 samples.",
+   "choices": {
+    "A": "consists",
+    "B": "contains",
+    "C": "includes",
+    "D": "composes"
+   },
+   "answer": "A"
+  },
+  {
+   "number": 115,
+   "part": 5,
+   "section": "reading",
+   "prompt": "Developers can switch between the CPU and the GPU simply ------- changing the device name in their code.",
+   "choices": {
+    "A": "at",
+    "B": "by",
+    "C": "for",
+    "D": "on"
+   },
+   "answer": "B"
+  },
+  {
+   "number": 116,
+   "part": 5,
+   "section": "reading",
+   "prompt": "The workshop was so popular that a second session was added ------- high demand.",
+   "choices": {
+    "A": "instead of",
+    "B": "as long as",
+    "C": "in case",
+    "D": "due to"
+   },
+   "answer": "D"
+  },
+  {
+   "number": 117,
+   "part": 5,
+   "section": "reading",
+   "prompt": "The legal department insisted that confidential documents ------- on company devices.",
+   "choices": {
+    "A": "remain",
+    "B": "remains",
+    "C": "remaining",
+    "D": "remained"
+   },
+   "answer": "A"
+  },
+  {
+   "number": 118,
+   "part": 5,
+   "section": "reading",
+   "prompt": "Before upgrading, the IT team ------- whether each workstation meets the system requirements.",
+   "choices": {
+    "A": "has been verified",
+    "B": "verifying",
+    "C": "to verify",
+    "D": "will verify"
+   },
+   "answer": "D"
+  },
+  {
+   "number": 119,
+   "part": 5,
+   "section": "reading",
+   "prompt": "Ms. Liu's presentation on edge AI was the most ------- of all the sessions at the conference.",
+   "choices": {
+    "A": "inform",
+    "B": "information",
+    "C": "informative",
+    "D": "informatively"
+   },
+   "answer": "C"
+  },
+  {
+   "number": 120,
+   "part": 5,
+   "section": "reading",
+   "prompt": "OpenVINO supports models from several frameworks, ------- PyTorch, TensorFlow, and ONNX.",
+   "choices": {
+    "A": "including",
+    "B": "included",
+    "C": "include",
+    "D": "includes"
+   },
+   "answer": "A"
+  },
+  {
+   "number": 121,
+   "part": 5,
+   "section": "reading",
+   "prompt": "The new laptops will be distributed to employees ------- the end of next month.",
+   "choices": {
+    "A": "since",
+    "B": "among",
+    "C": "toward",
+    "D": "beside"
+   },
+   "answer": "C"
+  },
+  {
+   "number": 122,
+   "part": 5,
+   "section": "reading",
+   "prompt": "Setting a cache directory can significantly ------- the time needed to start the application.",
+   "choices": {
+    "A": "reduction",
+    "B": "reduced",
+    "C": "reducing",
+    "D": "reduce"
+   },
+   "answer": "D"
+  },
+  {
+   "number": 123,
+   "part": 5,
+   "section": "reading",
+   "prompt": "Each team member is responsible for testing ------- own section of the code.",
+   "choices": {
+    "A": "they",
+    "B": "his or her",
+    "C": "them",
+    "D": "theirs"
+   },
+   "answer": "B"
+  },
+  {
+   "number": 124,
+   "part": 5,
+   "section": "reading",
+   "prompt": "The support technician responded to our request ------- than we had expected.",
+   "choices": {
+    "A": "quick",
+    "B": "quickest",
+    "C": "more quickly",
+    "D": "quickness"
+   },
+   "answer": "C"
+  },
+  {
+   "number": 125,
+   "part": 5,
+   "section": "reading",
+   "prompt": "The conference organizers have not ------- announced the location of next year's event.",
+   "choices": {
+    "A": "still",
+    "B": "already",
+    "C": "ever",
+    "D": "yet"
+   },
+   "answer": "D"
+  },
+  {
+   "number": 126,
+   "part": 5,
+   "section": "reading",
+   "prompt": "Applicants with ------- in Python programming are strongly encouraged to apply.",
+   "choices": {
+    "A": "experience",
+    "B": "experienced",
+    "C": "experiencing",
+    "D": "experiential"
+   },
+   "answer": "A"
+  },
+  {
+   "number": 127,
+   "part": 5,
+   "section": "reading",
+   "prompt": "Ms. Park will lead the training sessions ------- Mr. Cho's absence.",
+   "choices": {
+    "A": "during",
+    "B": "while",
+    "C": "meanwhile",
+    "D": "although"
+   },
+   "answer": "A"
+  },
+  {
+   "number": 128,
+   "part": 5,
+   "section": "reading",
+   "prompt": "The release notes provide a ------- list of the models that are newly supported.",
+   "choices": {
+    "A": "comprehend",
+    "B": "comprehensive",
+    "C": "comprehension",
+    "D": "comprehensively"
+   },
+   "answer": "B"
+  },
+  {
+   "number": 129,
+   "part": 5,
+   "section": "reading",
+   "prompt": "Please ------- the attached form and return it to the facilities office.",
+   "choices": {
+    "A": "completion",
+    "B": "completely",
+    "C": "completes",
+    "D": "complete"
+   },
+   "answer": "D"
+  },
+  {
+   "number": 130,
+   "part": 5,
+   "section": "reading",
+   "prompt": "Had the vendor shipped the cameras on time, the pilot ------- last month.",
+   "choices": {
+    "A": "will finish",
+    "B": "finishes",
+    "C": "would have finished",
+    "D": "has finished"
+   },
+   "answer": "C"
+  },
+  {
+   "number": 131,
+   "part": 6,
+   "section": "reading",
+   "prompt": null,
+   "choices": {
+    "A": "prepare",
+    "B": "preparing",
+    "C": "prepared",
+    "D": "preparation"
+   },
+   "answer": "A",
+   "group_id": "131-134",
+   "blank": "{{131}}"
+  },
+  {
+   "number": 132,
+   "part": 6,
+   "section": "reading",
+   "prompt": null,
+   "choices": {
+    "A": "The workshop has been postponed until further notice.",
+    "B": "If you also plan to join the language-model exercises, install the openvino-genai package as well.",
+    "C": "Our office will be closed for the holiday.",
+    "D": "Lunch orders must be submitted by noon."
+   },
+   "answer": "B",
+   "group_id": "131-134",
+   "blank": "{{132}}"
+  },
+  {
+   "number": 133,
+   "part": 6,
+   "section": "reading",
+   "prompt": null,
+   "choices": {
+    "A": "completion",
+    "B": "completing",
+    "C": "completely",
+    "D": "complete"
+   },
+   "answer": "D",
+   "group_id": "131-134",
+   "blank": "{{133}}"
+  },
+  {
+   "number": 134,
+   "part": 6,
+   "section": "reading",
+   "prompt": null,
+   "choices": {
+    "A": "However",
+    "B": "Finally",
+    "C": "Instead",
+    "D": "Otherwise"
+   },
+   "answer": "B",
+   "group_id": "131-134",
+   "blank": "{{134}}"
+  },
+  {
+   "number": 135,
+   "part": 6,
+   "section": "reading",
+   "prompt": null,
+   "choices": {
+    "A": "actually",
+    "B": "actual",
+    "C": "actuality",
+    "D": "actualize"
+   },
+   "answer": "A",
+   "group_id": "135-138",
+   "blank": "{{135}}"
+  },
+  {
+   "number": 136,
+   "part": 6,
+   "section": "reading",
+   "prompt": null,
+   "choices": {
+    "A": "Most cameras are installed on the ceiling.",
+    "B": "The tool was first released last week.",
+    "C": "The result is a smaller model that usually runs faster.",
+    "D": "Larger models are always more accurate."
+   },
+   "answer": "C",
+   "group_id": "135-138",
+   "blank": "{{136}}"
+  },
+  {
+   "number": 137,
+   "part": 6,
+   "section": "reading",
+   "prompt": null,
+   "choices": {
+    "A": "who",
+    "B": "where",
+    "C": "what",
+    "D": "which"
+   },
+   "answer": "D",
+   "group_id": "135-138",
+   "blank": "{{137}}"
+  },
+  {
+   "number": 138,
+   "part": 6,
+   "section": "reading",
+   "prompt": null,
+   "choices": {
+    "A": "recommends",
+    "B": "recommending",
+    "C": "recommendation",
+    "D": "to recommend"
+   },
+   "answer": "A",
+   "group_id": "135-138",
+   "blank": "{{138}}"
+  },
+  {
+   "number": 139,
+   "part": 6,
+   "section": "reading",
+   "prompt": null,
+   "choices": {
+    "A": "unite",
+    "B": "units",
+    "C": "united",
+    "D": "unity"
+   },
+   "answer": "B",
+   "group_id": "139-142",
+   "blank": "{{139}}"
+  },
+  {
+   "number": 140,
+   "part": 6,
+   "section": "reading",
+   "prompt": null,
+   "choices": {
+    "A": "automatically",
+    "B": "automatic",
+    "C": "automate",
+    "D": "automation"
+   },
+   "answer": "A",
+   "group_id": "139-142",
+   "blank": "{{140}}"
+  },
+  {
+   "number": 141,
+   "part": 6,
+   "section": "reading",
+   "prompt": null,
+   "choices": {
+    "A": "The finance department will move to the fifth floor next year.",
+    "B": "Scanning is no longer required for receipts.",
+    "C": "Many of you mentioned this delay in last year's staff survey.",
+    "D": "The NPU is the fastest device for every task."
+   },
+   "answer": "C",
+   "group_id": "139-142",
+   "blank": "{{141}}"
+  },
+  {
+   "number": 142,
+   "part": 6,
+   "section": "reading",
+   "prompt": null,
+   "choices": {
+    "A": "adjustment",
+    "B": "adjusted",
+    "C": "adjusting",
+    "D": "adjust"
+   },
+   "answer": "D",
+   "group_id": "139-142",
+   "blank": "{{142}}"
+  },
+  {
+   "number": 143,
+   "part": 6,
+   "section": "reading",
+   "prompt": null,
+   "choices": {
+    "A": "when",
+    "B": "which",
+    "C": "what",
+    "D": "whose"
+   },
+   "answer": "A",
+   "group_id": "143-146",
+   "blank": "{{143}}"
+  },
+  {
+   "number": 144,
+   "part": 6,
+   "section": "reading",
+   "prompt": null,
+   "choices": {
+    "A": "Nevertheless",
+    "B": "As a result",
+    "C": "In addition",
+    "D": "For example"
+   },
+   "answer": "C",
+   "group_id": "143-146",
+   "blank": "{{144}}"
+  },
+  {
+   "number": 145,
+   "part": 6,
+   "section": "reading",
+   "prompt": null,
+   "choices": {
+    "A": "Our offices have moved to a new location downtown.",
+    "B": "The upgrade will be carried out one server at a time.",
+    "C": "Video calls with customers are not supported.",
+    "D": "The previous version was never released to the public."
+   },
+   "answer": "B",
+   "group_id": "143-146",
+   "blank": "{{145}}"
+  },
+  {
+   "number": 146,
+   "part": 6,
+   "section": "reading",
+   "prompt": null,
+   "choices": {
+    "A": "cooperate",
+    "B": "cooperative",
+    "C": "cooperatively",
+    "D": "cooperation"
+   },
+   "answer": "D",
+   "group_id": "143-146",
+   "blank": "{{146}}"
+  },
+  {
+   "number": 147,
+   "part": 7,
+   "section": "reading",
+   "prompt": "What will take place at 2:00 P.M.?",
+   "choices": {
+    "A": "A job interview",
+    "B": "A demonstration for a client",
+    "C": "A software installation",
+    "D": "A team lunch"
+   },
+   "answer": "B",
+   "group_id": "147-148"
+  },
+  {
+   "number": 148,
+   "part": 7,
+   "section": "reading",
+   "prompt": "At 9:20 A.M., what does Ms. Lin most likely mean when she writes, \"Then I'll handle the slides\"?",
+   "choices": {
+    "A": "She wants to review the test results herself.",
+    "B": "She will prepare the presentation so Mr. Price can keep testing.",
+    "C": "She thinks the demonstration should be postponed.",
+    "D": "She needs Mr. Price to send her the slides by noon."
+   },
+   "answer": "B",
+   "group_id": "147-148"
+  },
+  {
+   "number": 149,
+   "part": 7,
+   "section": "reading",
+   "prompt": "What is the purpose of the notice?",
+   "choices": {
+    "A": "To announce an informational session",
+    "B": "To introduce a new employee",
+    "C": "To advertise a software product for sale",
+    "D": "To explain a change to a lunch menu"
+   },
+   "answer": "A",
+   "group_id": "149-151"
+  },
+  {
+   "number": 150,
+   "part": 7,
+   "section": "reading",
+   "prompt": "What is indicated about OpenVINO?",
+   "choices": {
+    "A": "It was developed by Harwell Engineering.",
+    "B": "It can be used without paying a fee.",
+    "C": "It works only with PyTorch models.",
+    "D": "It requires a technical background to install."
+   },
+   "answer": "B",
+   "group_id": "149-151"
+  },
+  {
+   "number": 151,
+   "part": 7,
+   "section": "reading",
+   "prompt": "What will be provided to attendees?",
+   "choices": {
+    "A": "Lunch",
+    "B": "A printed manual",
+    "C": "A parking pass",
+    "D": "Beverages"
+   },
+   "answer": "D",
+   "group_id": "149-151"
+  },
+  {
+   "number": 152,
+   "part": 7,
+   "section": "reading",
+   "prompt": "What is a feature of the EdgeBox 7?",
+   "choices": {
+    "A": "It includes a large display screen.",
+    "B": "It is designed for use in data centers.",
+    "C": "It comes with software already installed.",
+    "D": "It has a five-year warranty."
+   },
+   "answer": "C",
+   "group_id": "152-153"
+  },
+  {
+   "number": 153,
+   "part": 7,
+   "section": "reading",
+   "prompt": "What will customers who order ten or more units receive?",
+   "choices": {
+    "A": "A discount on future orders",
+    "B": "A free consultation",
+    "C": "An extended warranty",
+    "D": "Free shipping"
+   },
+   "answer": "B",
+   "group_id": "152-153"
+  },
+  {
+   "number": 154,
+   "part": 7,
+   "section": "reading",
+   "prompt": "What is the purpose of the Web page?",
+   "choices": {
+    "A": "To announce a new product launch",
+    "B": "To request feedback on a chatbot",
+    "C": "To explain how to install Python",
+    "D": "To summarize changes in a software release"
+   },
+   "answer": "D",
+   "group_id": "154-155"
+  },
+  {
+   "number": 155,
+   "part": 7,
+   "section": "reading",
+   "prompt": "According to the Web page, what should teams that use Python 3.10 do?",
+   "choices": {
+    "A": "Upgrade Python before updating OpenVINO",
+    "B": "Continue using the previous release permanently",
+    "C": "Contact the OpenVINO team directly",
+    "D": "Switch to the GGUF file format"
+   },
+   "answer": "A",
+   "group_id": "154-155"
+  },
+  {
+   "number": 156,
+   "part": 7,
+   "section": "reading",
+   "prompt": "Why was the e-mail sent?",
+   "choices": {
+    "A": "To announce a schedule change",
+    "B": "To request a payment",
+    "C": "To confirm a registration",
+    "D": "To introduce a new instructor"
+   },
+   "answer": "C",
+   "group_id": "156-157"
+  },
+  {
+   "number": 157,
+   "part": 7,
+   "section": "reading",
+   "prompt": "What is indicated about the participants?",
+   "choices": {
+    "A": "They received a reduced price.",
+    "B": "They will attend the workshop in person.",
+    "C": "They must bring their own Wi-Fi equipment.",
+    "D": "They will receive a link on November 5."
+   },
+   "answer": "A",
+   "group_id": "156-157"
+  },
+  {
+   "number": 158,
+   "part": 7,
+   "section": "reading",
+   "prompt": "For whom is the article most likely intended?",
+   "choices": {
+    "A": "Hardware sales representatives",
+    "B": "Developers who are new to OpenVINO",
+    "C": "Managers planning a training budget",
+    "D": "Students learning to use Python"
+   },
+   "answer": "B",
+   "group_id": "158-160"
+  },
+  {
+   "number": 159,
+   "part": 7,
+   "section": "reading",
+   "prompt": "What is stated about the ovc tool?",
+   "choices": {
+    "A": "It is the only way to save a model in IR format.",
+    "B": "It must be installed separately from OpenVINO.",
+    "C": "It runs faster than the convert_model function.",
+    "D": "It cannot be used to convert PyTorch models."
+   },
+   "answer": "D",
+   "group_id": "158-160"
+  },
+  {
+   "number": 160,
+   "part": 7,
+   "section": "reading",
+   "prompt": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"Random values usually work fine for this purpose.\"",
+   "choices": {
+    "A": "[1]",
+    "B": "[2]",
+    "C": "[3]",
+    "D": "[4]"
+   },
+   "answer": "C",
+   "group_id": "158-160"
+  },
+  {
+   "number": 161,
+   "part": 7,
+   "section": "reading",
+   "prompt": "Why was the memo written?",
+   "choices": {
+    "A": "To explain plans for a software upgrade",
+    "B": "To announce the opening of a new plant",
+    "C": "To introduce a new IT coordinator",
+    "D": "To request a larger equipment budget"
+   },
+   "answer": "A",
+   "group_id": "161-163"
+  },
+  {
+   "number": 162,
+   "part": 7,
+   "section": "reading",
+   "prompt": "How many computers will be replaced before the upgrade?",
+   "choices": {
+    "A": "Three",
+    "B": "Ten",
+    "C": "Fourteen",
+    "D": "Twenty"
+   },
+   "answer": "C",
+   "group_id": "161-163"
+  },
+  {
+   "number": 163,
+   "part": 7,
+   "section": "reading",
+   "prompt": "What is suggested about the design team's laptops?",
+   "choices": {
+    "A": "They will be upgraded in January.",
+    "B": "They will continue to use an older version for now.",
+    "C": "They will be moved to the Dayton plant.",
+    "D": "They will be switched to Ubuntu."
+   },
+   "answer": "B",
+   "group_id": "161-163"
+  },
+  {
+   "number": 164,
+   "part": 7,
+   "section": "reading",
+   "prompt": "Why did Mr. Kumar contact customer support?",
+   "choices": {
+    "A": "Some units were damaged during shipping.",
+    "B": "He wanted to order additional units.",
+    "C": "He could not install the shelf-monitoring app.",
+    "D": "An application was not using the processor he expected."
+   },
+   "answer": "D",
+   "group_id": "164-167"
+  },
+  {
+   "number": 165,
+   "part": 7,
+   "section": "reading",
+   "prompt": "At 10:14 A.M., what does Mr. Kumar most likely mean when he writes, \"That explains it\"?",
+   "choices": {
+    "A": "He thinks the instructions in the manual are clear.",
+    "B": "He now understands why the NPU was not being used.",
+    "C": "He agrees that the units should be replaced.",
+    "D": "He believes the support agent made a mistake."
+   },
+   "answer": "B",
+   "group_id": "164-167"
+  },
+  {
+   "number": 166,
+   "part": 7,
+   "section": "reading",
+   "prompt": "What does Ms. Vasquez suggest doing to shorten startup time?",
+   "choices": {
+    "A": "Using the GPU instead of the NPU",
+    "B": "Restarting the units every day",
+    "C": "Setting a cache directory",
+    "D": "Installing the app on fewer units"
+   },
+   "answer": "C",
+   "group_id": "164-167"
+  },
+  {
+   "number": 167,
+   "part": 7,
+   "section": "reading",
+   "prompt": "What will Mr. Kumar most likely do next?",
+   "choices": {
+    "A": "Test an updated driver on a single unit",
+    "B": "Send eleven units back to Corvex Systems",
+    "C": "Visit the Corvex Systems support office",
+    "D": "Change the AUTO setting on all twelve units at once"
+   },
+   "answer": "A",
+   "group_id": "164-167"
+  },
+  {
+   "number": 168,
+   "part": 7,
+   "section": "reading",
+   "prompt": "What is the article mainly about?",
+   "choices": {
+    "A": "The growing use of AI on devices at business locations",
+    "B": "A merger between two technology companies",
+    "C": "The rising cost of cloud computing services",
+    "D": "A new law about protecting customer data"
+   },
+   "answer": "A",
+   "group_id": "168-171"
+  },
+  {
+   "number": 169,
+   "part": 7,
+   "section": "reading",
+   "prompt": "According to the article, what do the Edge AI Suites include?",
+   "choices": {
+    "A": "Free computer hardware",
+    "B": "Training courses for technicians",
+    "C": "Cloud storage space",
+    "D": "Sample code"
+   },
+   "answer": "D",
+   "group_id": "168-171"
+  },
+  {
+   "number": 170,
+   "part": 7,
+   "section": "reading",
+   "prompt": "What is indicated about the Open Edge Platform?",
+   "choices": {
+    "A": "It is available only to retail companies.",
+    "B": "It can deliver software to remote devices without on-site visits.",
+    "C": "It replaces the need for AI models.",
+    "D": "It was developed by Gartner."
+   },
+   "answer": "B",
+   "group_id": "168-171"
+  },
+  {
+   "number": 171,
+   "part": 7,
+   "section": "reading",
+   "prompt": "In paragraph 3, line 1, the word \"cited\" is closest in meaning to",
+   "choices": {
+    "A": "summoned",
+    "B": "ignored",
+    "C": "mentioned",
+    "D": "corrected"
+   },
+   "answer": "C",
+   "group_id": "168-171"
+  },
+  {
+   "number": 172,
+   "part": 7,
+   "section": "reading",
+   "prompt": "What is the discussion mainly about?",
+   "choices": {
+    "A": "Hiring staff for the help desk",
+    "B": "Replacing the lab's servers",
+    "C": "Making a chatbot available to more departments",
+    "D": "Moving the HR team to a new office"
+   },
+   "answer": "C",
+   "group_id": "172-175"
+  },
+  {
+   "number": 173,
+   "part": 7,
+   "section": "reading",
+   "prompt": "What does Ms. Tan say she did last week?",
+   "choices": {
+    "A": "Tested a version of the chat app with the server's API",
+    "B": "Ordered a new GPU for the lab",
+    "C": "Met with the finance team",
+    "D": "Installed Docker on Mr. Cole's desktop"
+   },
+   "answer": "A",
+   "group_id": "172-175"
+  },
+  {
+   "number": 174,
+   "part": 7,
+   "section": "reading",
+   "prompt": "At 3:41 P.M., what does Mr. Ortega most likely mean when he writes, \"I'm on it\"?",
+   "choices": {
+    "A": "He is already in the lab.",
+    "B": "He is using the chatbot now.",
+    "C": "He disagrees with the plan.",
+    "D": "He will arrange access right away."
+   },
+   "answer": "D",
+   "group_id": "172-175"
+  },
+  {
+   "number": 175,
+   "part": 7,
+   "section": "reading",
+   "prompt": "According to the discussion, what will happen by Monday?",
+   "choices": {
+    "A": "The finance team will receive new laptops.",
+    "B": "A test server will be ready for the HR team to try.",
+    "C": "Mr. Cole's desktop will be replaced.",
+    "D": "A Docker training session will be held."
+   },
+   "answer": "B",
+   "group_id": "172-175"
+  },
+  {
+   "number": 176,
+   "part": 7,
+   "section": "reading",
+   "prompt": "Why did Mr. Tanaka write the e-mail?",
+   "choices": {
+    "A": "To request a larger budget",
+    "B": "To report the results of some tests",
+    "C": "To complain about a cabinet design",
+    "D": "To invite Ms. Shaw to a gallery opening"
+   },
+   "answer": "B",
+   "group_id": "176-180"
+  },
+  {
+   "number": 177,
+   "part": 7,
+   "section": "reading",
+   "prompt": "Where will the assistant most likely be used?",
+   "choices": {
+    "A": "At a hotel front desk",
+    "B": "In a hospital waiting room",
+    "C": "At an airport",
+    "D": "In a museum"
+   },
+   "answer": "D",
+   "group_id": "176-180"
+  },
+  {
+   "number": 178,
+   "part": 7,
+   "section": "reading",
+   "prompt": "Which processor does Mr. Tanaka most likely plan to use?",
+   "choices": {
+    "A": "CPU",
+    "B": "GPU",
+    "C": "NPU",
+    "D": "A combination of all three"
+   },
+   "answer": "C",
+   "group_id": "176-180"
+  },
+  {
+   "number": 179,
+   "part": 7,
+   "section": "reading",
+   "prompt": "What is indicated about the first launch of the assistant?",
+   "choices": {
+    "A": "It took longer because the model had to be compiled.",
+    "B": "It failed because the kiosk overheated.",
+    "C": "It required a technician to be present.",
+    "D": "It was faster on the CPU than on the GPU."
+   },
+   "answer": "A",
+   "group_id": "176-180"
+  },
+  {
+   "number": 180,
+   "part": 7,
+   "section": "reading",
+   "prompt": "What does Mr. Tanaka ask Ms. Shaw to do?",
+   "choices": {
+    "A": "Contact the facilities team",
+    "B": "Approve an installation",
+    "C": "Visit the East Gallery",
+    "D": "Send him a spreadsheet"
+   },
+   "answer": "B",
+   "group_id": "176-180"
+  },
+  {
+   "number": 181,
+   "part": 7,
+   "section": "reading",
+   "prompt": "What is indicated about Cloudline Integrators' service?",
+   "choices": {
+    "A": "Models can be updated without stopping the server.",
+    "B": "It works only with models stored on local computers.",
+    "C": "Support plans are included in every package.",
+    "D": "It is available only in the cloud."
+   },
+   "answer": "A",
+   "group_id": "181-185"
+  },
+  {
+   "number": 182,
+   "part": 7,
+   "section": "reading",
+   "prompt": "What does the Web page indicate about Kubernetes?",
+   "choices": {
+    "A": "It is required for all installations.",
+    "B": "It is offered for a monthly fee.",
+    "C": "It is available only with the Scale package.",
+    "D": "It cannot be used with OpenVINO Model Server."
+   },
+   "answer": "C",
+   "group_id": "181-185"
+  },
+  {
+   "number": 183,
+   "part": 7,
+   "section": "reading",
+   "prompt": "Why did Ms. Price write the e-mail?",
+   "choices": {
+    "A": "To complain about a late delivery",
+    "B": "To apply for a job at Cloudline Integrators",
+    "C": "To report a problem with a chatbot",
+    "D": "To ask about a service for her company"
+   },
+   "answer": "D",
+   "group_id": "181-185"
+  },
+  {
+   "number": 184,
+   "part": 7,
+   "section": "reading",
+   "prompt": "Which package will Ms. Price most likely choose?",
+   "choices": {
+    "A": "Starter",
+    "B": "Growth",
+    "C": "Scale",
+    "D": "Custom"
+   },
+   "answer": "B",
+   "group_id": "181-185"
+  },
+  {
+   "number": 185,
+   "part": 7,
+   "section": "reading",
+   "prompt": "In the e-mail, the word \"handle\" in paragraph 2, line 1, is closest in meaning to",
+   "choices": {
+    "A": "touch",
+    "B": "lift",
+    "C": "sell",
+    "D": "manage"
+   },
+   "answer": "D",
+   "group_id": "181-185"
+  },
+  {
+   "number": 186,
+   "part": 7,
+   "section": "reading",
+   "prompt": "What is stated about the course in the notice?",
+   "choices": {
+    "A": "It can be attended remotely.",
+    "B": "It is free for teams of four or more.",
+    "C": "It is intended for people with no programming experience.",
+    "D": "It includes lunch for all participants."
+   },
+   "answer": "A",
+   "group_id": "186-190"
+  },
+  {
+   "number": 187,
+   "part": 7,
+   "section": "reading",
+   "prompt": "According to the notice, who will receive a certificate?",
+   "choices": {
+    "A": "Anyone who pays the full fee",
+    "B": "Participants who attend every session",
+    "C": "Teams of four or more people",
+    "D": "Participants who attend in person"
+   },
+   "answer": "B",
+   "group_id": "186-190"
+  },
+  {
+   "number": 188,
+   "part": 7,
+   "section": "reading",
+   "prompt": "Who taught the session that Mr. Adler found most useful?",
+   "choices": {
+    "A": "Priya Nair",
+    "B": "Grace Holm",
+    "C": "Tomás Reyes",
+    "D": "Lorena Park"
+   },
+   "answer": "C",
+   "group_id": "186-190"
+  },
+  {
+   "number": 189,
+   "part": 7,
+   "section": "reading",
+   "prompt": "Which session did Mr. Adler miss?",
+   "choices": {
+    "A": "Installing OpenVINO and Running Your First Inference",
+    "B": "Choosing Devices: CPU, GPU, NPU, and AUTO",
+    "C": "Generative AI Pipelines on AI PCs",
+    "D": "Serving Models with OpenVINO Model Server"
+   },
+   "answer": "D",
+   "group_id": "186-190"
+  },
+  {
+   "number": 190,
+   "part": 7,
+   "section": "reading",
+   "prompt": "Why does Mr. Adler believe his team qualifies for a consultation?",
+   "choices": {
+    "A": "They paid for the course in advance.",
+    "B": "Four people from his company attended.",
+    "C": "They attended the course in person.",
+    "D": "He completed a feedback survey."
+   },
+   "answer": "B",
+   "group_id": "186-190"
+  },
+  {
+   "number": 191,
+   "part": 7,
+   "section": "reading",
+   "prompt": "What is the purpose of the article?",
+   "choices": {
+    "A": "To compare laptops from different manufacturers",
+    "B": "To announce a new version of a driver",
+    "C": "To explain how to run a language model on a particular processor",
+    "D": "To advertise a training course on Python"
+   },
+   "answer": "C",
+   "group_id": "191-195"
+  },
+  {
+   "number": 192,
+   "part": 7,
+   "section": "reading",
+   "prompt": "According to the article, what is the default maximum prompt length on the NPU?",
+   "choices": {
+    "A": "1,024 tokens",
+    "B": "128 tokens",
+    "C": "4,096 tokens",
+    "D": "8,000 tokens"
+   },
+   "answer": "A",
+   "group_id": "191-195"
+  },
+  {
+   "number": 193,
+   "part": 7,
+   "section": "reading",
+   "prompt": "Why does Mr. Haddad suggest that Ms. Fischer export the model again?",
+   "choices": {
+    "A": "The model was downloaded from the wrong Web site.",
+    "B": "She forgot to install the NPU driver.",
+    "C": "The model's weights were not compressed.",
+    "D": "She used a setting meant for smaller models."
+   },
+   "answer": "D",
+   "group_id": "191-195"
+  },
+  {
+   "number": 194,
+   "part": 7,
+   "section": "reading",
+   "prompt": "What problem does Ms. Fischer mention in the chat?",
+   "choices": {
+    "A": "The assistant cannot run on the NPU.",
+    "B": "Long documents cause an error.",
+    "C": "The legal team rejected the summaries.",
+    "D": "Her laptop's battery drains quickly."
+   },
+   "answer": "B",
+   "group_id": "191-195"
+  },
+  {
+   "number": 195,
+   "part": 7,
+   "section": "reading",
+   "prompt": "What is indicated in the e-mail?",
+   "choices": {
+    "A": "The model has been replaced with a smaller one.",
+    "B": "The legal team has already seen a demonstration.",
+    "C": "The assistant now starts much faster after the first launch.",
+    "D": "Contracts must now be split into short sections."
+   },
+   "answer": "C",
+   "group_id": "191-195"
+  },
+  {
+   "number": 196,
+   "part": 7,
+   "section": "reading",
+   "prompt": "What does the invoice indicate about the EdgeBox 7?",
+   "choices": {
+    "A": "It is sold with software already installed.",
+    "B": "It is no longer being manufactured.",
+    "C": "It is shipped without a power cable.",
+    "D": "It costs less when ordered in large quantities."
+   },
+   "answer": "A",
+   "group_id": "196-200"
+  },
+  {
+   "number": 197,
+   "part": 7,
+   "section": "reading",
+   "prompt": "Which amount does Ms. Huang ask to have removed from the invoice?",
+   "choices": {
+    "A": "$240.00",
+    "B": "$525.00",
+    "C": "$900.00",
+    "D": "$17,700.00"
+   },
+   "answer": "C",
+   "group_id": "196-200"
+  },
+  {
+   "number": 198,
+   "part": 7,
+   "section": "reading",
+   "prompt": "Why was the software setup supposed to be free?",
+   "choices": {
+    "A": "Ms. Huang ordered more than ten units.",
+    "B": "The shipment had been delayed.",
+    "C": "Ms. Huang's team installed the software itself.",
+    "D": "The units were sold at a promotional price."
+   },
+   "answer": "B",
+   "group_id": "196-200"
+  },
+  {
+   "number": 199,
+   "part": 7,
+   "section": "reading",
+   "prompt": "According to the memo, what will happen on December 2?",
+   "choices": {
+    "A": "The old computers will be collected.",
+    "B": "The edge computers will be delivered.",
+    "C": "Payment for the invoice will be due.",
+    "D": "Employees will receive training."
+   },
+   "answer": "D",
+   "group_id": "196-200"
+  },
+  {
+   "number": 200,
+   "part": 7,
+   "section": "reading",
+   "prompt": "What are staff asked to do during the first two weeks?",
+   "choices": {
+    "A": "Record incorrect alerts in a shared log",
+    "B": "Send images to the server room",
+    "C": "Work an extra morning shift",
+    "D": "Contact the vendor directly about problems"
+   },
+   "answer": "A",
+   "group_id": "196-200"
+  }
+ ],
+ "groups": {
+  "32-34": {
+   "part": 3,
+   "question_numbers": [
+    32,
+    33,
+    34
+   ],
+   "introduction": "Questions 32 through 34 refer to the following conversation.",
+   "materials": [
+    {
+     "type": "transcript",
+     "turns": [
+      {
+       "speaker": "M-Am",
+       "text": "Priya, the package-sorting model we trained is too slow on the warehouse computers. It takes almost a full second to check each box."
+      },
+      {
+       "speaker": "W-Br",
+       "text": "Are you still running it directly in PyTorch? You should try converting it with OpenVINO. It's a free toolkit from Intel that's designed to make trained models run faster on ordinary hardware."
+      },
+      {
+       "speaker": "M-Am",
+       "text": "Would I have to train the model all over again?"
+      },
+      {
+       "speaker": "W-Br",
+       "text": "No, you just convert the model you already have. One function call turns it into an OpenVINO model, and then you can save it as two files, an X M L file and a bin file."
+      },
+      {
+       "speaker": "M-Am",
+       "text": "That sounds simple enough. Is there a guide?"
+      },
+      {
+       "speaker": "W-Br",
+       "text": "The documentation has a step-by-step tutorial. Oh, and when you convert a PyTorch model, give the function a sample input. It helps the conversion go smoothly."
+      },
+      {
+       "speaker": "M-Am",
+       "text": "Thanks. I'll read through the tutorial this afternoon and try it on a copy of the model."
+      }
+     ]
+    }
+   ]
+  },
+  "35-37": {
+   "part": 3,
+   "question_numbers": [
+    35,
+    36,
+    37
+   ],
+   "introduction": "Questions 35 through 37 refer to the following conversation with three speakers.",
+   "materials": [
+    {
+     "type": "transcript",
+     "turns": [
+      {
+       "speaker": "W-Am",
+       "text": "We're handing out the new laptops with Intel Core Ultra processors next month. Kenji, can our document-scanning app use the built-in NPU?"
+      },
+      {
+       "speaker": "M-Cn",
+       "text": "It can, but we'd have to ask for it specifically. With the AUTO setting, OpenVINO chooses between the GPU and the CPU on its own, but it leaves the NPU out unless you request it."
+      },
+      {
+       "speaker": "M-Br",
+       "text": "AUTO does have one nice feature, though. It starts processing on the CPU right away while it gets the model ready for the GPU in the background. So users don't have to wait for the first result."
+      },
+      {
+       "speaker": "W-Am",
+       "text": "That matters. People complained about the delay every time they opened the old app."
+      },
+      {
+       "speaker": "M-Cn",
+       "text": "The NPU is attractive for battery life, though. It's designed to use very little power."
+      },
+      {
+       "speaker": "W-Am",
+       "text": "Then let's compare the two. Tom, could you set up a test on two of the laptops by Wednesday?"
+      },
+      {
+       "speaker": "M-Br",
+       "text": "Sure. I'll install the NPU driver first, since the app can't use the NPU without it."
+      }
+     ]
+    }
+   ]
+  },
+  "38-40": {
+   "part": 3,
+   "question_numbers": [
+    38,
+    39,
+    40
+   ],
+   "introduction": "Questions 38 through 40 refer to the following conversation.",
+   "materials": [
+    {
+     "type": "transcript",
+     "turns": [
+      {
+       "speaker": "W-Au",
+       "text": "Hi, I'm calling about the Introduction to Edge AI with OpenVINO workshop. I'd like to sign up three people from my team for the Tuesday session."
+      },
+      {
+       "speaker": "M-Am",
+       "text": "Thanks for calling. That session filled up quickly, I'm afraid. But we're offering the same workshop online on Thursday morning."
+      },
+      {
+       "speaker": "W-Au",
+       "text": "Online could work. Will participants need to install anything beforehand?"
+      },
+      {
+       "speaker": "M-Am",
+       "text": "Yes, they should install OpenVINO on their laptops. The easiest way is with pip, Python's package installer. The steps are in the welcome e-mail."
+      },
+      {
+       "speaker": "W-Au",
+       "text": "Our laptops all run Windows. Is that a problem?"
+      },
+      {
+       "speaker": "M-Am",
+       "text": "Not at all. It runs on Windows, Linux, and macOS."
+      },
+      {
+       "speaker": "W-Au",
+       "text": "Great. And is there a discount for groups?"
+      },
+      {
+       "speaker": "M-Am",
+       "text": "Yes, groups of three or more get fifteen percent off. I'll send you the registration link right now."
+      }
+     ]
+    }
+   ]
+  },
+  "41-43": {
+   "part": 3,
+   "question_numbers": [
+    41,
+    42,
+    43
+   ],
+   "introduction": "Questions 41 through 43 refer to the following conversation.",
+   "materials": [
+    {
+     "type": "transcript",
+     "turns": [
+      {
+       "speaker": "M-Am",
+       "text": "Grace, the defect-detection model is still too big for the cameras on the production line."
+      },
+      {
+       "speaker": "W-Br",
+       "text": "Have you tried quantizing it? NNCF, the compression tool that works with OpenVINO, can change the model to use eight-bit numbers instead of thirty-two-bit ones. That makes it smaller and faster."
+      },
+      {
+       "speaker": "M-Am",
+       "text": "Won't we have to retrain it? We really don't have time for that."
+      },
+      {
+       "speaker": "W-Br",
+       "text": "Not with post-training quantization. You just need a small set of sample images for calibration. Around three hundred is the usual default."
+      },
+      {
+       "speaker": "M-Am",
+       "text": "We have thousands of images, so that's easy. What about accuracy?"
+      },
+      {
+       "speaker": "W-Br",
+       "text": "It may drop a little. If the drop is too big, there's another method called quantization-aware training, but let's try the simple way first."
+      },
+      {
+       "speaker": "M-Am",
+       "text": "OK. I'll pull three hundred images from last month's inspection data and run it tomorrow."
+      }
+     ]
+    }
+   ]
+  },
+  "44-46": {
+   "part": 3,
+   "question_numbers": [
+    44,
+    45,
+    46
+   ],
+   "introduction": "Questions 44 through 46 refer to the following conversation.",
+   "materials": [
+    {
+     "type": "transcript",
+     "turns": [
+      {
+       "speaker": "W-Am",
+       "text": "Hello, this is Nadia Ruiz at Fernwood Markets. I'm following up on the quote for the in-store edge computers."
+      },
+      {
+       "speaker": "M-Au",
+       "text": "Hi, Ms. Ruiz. I sent the revised quote this morning. It covers forty units with Intel Core Ultra processors, with the OpenVINO runtime already installed."
+      },
+      {
+       "speaker": "W-Am",
+       "text": "Thanks. The price looks fine, but the delivery date worries me. We want the shelf-monitoring system running in our stores before the holiday season."
+      },
+      {
+       "speaker": "M-Au",
+       "text": "I understand. Our standard lead time is six weeks. Before you order, though, I could arrange a free on-site demonstration."
+      },
+      {
+       "speaker": "W-Am",
+       "text": "We've already been through two rounds of testing."
+      },
+      {
+       "speaker": "M-Au",
+       "text": "Understood. In that case, if you sign by Friday, I can ask our warehouse to ship the units in four weeks."
+      },
+      {
+       "speaker": "W-Am",
+       "text": "That works. I'll get the purchase order approved today."
+      }
+     ]
+    }
+   ]
+  },
+  "47-49": {
+   "part": 3,
+   "question_numbers": [
+    47,
+    48,
+    49
+   ],
+   "introduction": "Questions 47 through 49 refer to the following conversation and table.",
+   "materials": [
+    {
+     "type": "table",
+     "title": "Test Results: Package Label Reader (INT8 model)",
+     "columns": [
+      "Device",
+      "Images per second",
+      "Average power"
+     ],
+     "rows": [
+      [
+       "CPU",
+       "210",
+       "28 watts"
+      ],
+      [
+       "Integrated GPU",
+       "340",
+       "22 watts"
+      ],
+      [
+       "NPU",
+       "290",
+       "9 watts"
+      ],
+      [
+       "AUTO",
+       "335",
+       "23 watts"
+      ]
+     ]
+    },
+    {
+     "type": "transcript",
+     "turns": [
+      {
+       "speaker": "M-Br",
+       "text": "Ana, I've finished testing the label reader on the new mini PCs. The results are in the table on the screen."
+      },
+      {
+       "speaker": "W-Am",
+       "text": "The GPU is clearly the fastest. But these mini PCs run on battery power in the delivery vans, don't they?"
+      },
+      {
+       "speaker": "M-Br",
+       "text": "Exactly, so power use matters more than top speed. And we only need about two hundred fifty images per second."
+      },
+      {
+       "speaker": "W-Am",
+       "text": "Then the choice is easy. Let's go with the option that uses the least power and still meets that number."
+      },
+      {
+       "speaker": "M-Br",
+       "text": "Agreed. I'll change the settings so the app asks for that device by name. It isn't picked automatically."
+      },
+      {
+       "speaker": "W-Am",
+       "text": "Good. Could you also write up the results for Thursday's meeting with the operations team?"
+      }
+     ]
+    }
+   ]
+  },
+  "50-52": {
+   "part": 3,
+   "question_numbers": [
+    50,
+    51,
+    52
+   ],
+   "introduction": "Questions 50 through 52 refer to the following conversation with three speakers.",
+   "materials": [
+    {
+     "type": "transcript",
+     "turns": [
+      {
+       "speaker": "W-Br",
+       "text": "Thanks for coming, everyone. Our help-desk chatbot works well on a single PC, but now three other departments want to use it. Ethan, any suggestions?"
+      },
+      {
+       "speaker": "M-Am",
+       "text": "I'd put the model on OpenVINO Model Server. The model runs on one machine, and other applications send it requests over the network."
+      },
+      {
+       "speaker": "W-Am",
+       "text": "And the good news is that it has an API that's compatible with OpenAI's, so our existing chat app could connect with only a few code changes."
+      },
+      {
+       "speaker": "W-Br",
+       "text": "How difficult is it to set up?"
+      },
+      {
+       "speaker": "M-Am",
+       "text": "The recommended way is to use a Docker container. There's a ready-made image for CPUs and another one for GPUs."
+      },
+      {
+       "speaker": "W-Am",
+       "text": "I could set up a test server this week. Do we have a spare machine?"
+      },
+      {
+       "speaker": "W-Br",
+       "text": "There's one in the lab on the third floor. I'll ask the facilities team to give you access."
+      }
+     ]
+    }
+   ]
+  },
+  "53-55": {
+   "part": 3,
+   "question_numbers": [
+    53,
+    54,
+    55
+   ],
+   "introduction": "Questions 53 through 55 refer to the following conversation.",
+   "materials": [
+    {
+     "type": "transcript",
+     "turns": [
+      {
+       "speaker": "M-Cn",
+       "text": "Jenna, I've just read the release notes for the newest OpenVINO version, twenty twenty-six point five. Python three point ten isn't supported anymore."
+      },
+      {
+       "speaker": "W-Au",
+       "text": "That's what I was afraid of. Half of our factory PCs still use Python three point ten."
+      },
+      {
+       "speaker": "M-Cn",
+       "text": "Then we'll need to upgrade Python on those machines before we update OpenVINO. Also, since version twenty twenty-six point oh, the CPU plugin needs processors that support AVX2 instructions."
+      },
+      {
+       "speaker": "W-Au",
+       "text": "Some of the older PCs at our Dayton plant might not have that. Could you check?"
+      },
+      {
+       "speaker": "M-Cn",
+       "text": "Sure. I'll run an inventory script tonight and send you a list of the machines that need replacing."
+      },
+      {
+       "speaker": "W-Au",
+       "text": "Thanks. Let's hold off on the update until we've seen that list."
+      }
+     ]
+    }
+   ]
+  },
+  "56-58": {
+   "part": 3,
+   "question_numbers": [
+    56,
+    57,
+    58
+   ],
+   "introduction": "Questions 56 through 58 refer to the following conversation.",
+   "materials": [
+    {
+     "type": "transcript",
+     "turns": [
+      {
+       "speaker": "W-Am",
+       "text": "Marcus, the legal team would like an assistant that can summarize contracts, but they won't allow any documents to be sent to an outside cloud service."
+      },
+      {
+       "speaker": "M-Au",
+       "text": "Then we could run a language model locally with OpenVINO GenAI. It's a library with ready-made pipelines for things like text generation, speech recognition, and image generation."
+      },
+      {
+       "speaker": "W-Am",
+       "text": "Would it run on an ordinary laptop?"
+      },
+      {
+       "speaker": "M-Au",
+       "text": "If we compress the model's weights to four bits, yes. There's a command-line tool that exports a model from Hugging Face in that format. A small model with one or two billion parameters should run fine on our new laptops."
+      },
+      {
+       "speaker": "W-Am",
+       "text": "And how much code would it take?"
+      },
+      {
+       "speaker": "M-Au",
+       "text": "Surprisingly little. A few lines create the pipeline and generate a response. I can show you a demo on Friday."
+      },
+      {
+       "speaker": "W-Am",
+       "text": "Great. I'll invite someone from the legal team to join us."
+      }
+     ]
+    }
+   ]
+  },
+  "59-61": {
+   "part": 3,
+   "question_numbers": [
+    59,
+    60,
+    61
+   ],
+   "introduction": "Questions 59 through 61 refer to the following conversation.",
+   "materials": [
+    {
+     "type": "transcript",
+     "turns": [
+      {
+       "speaker": "W-Br",
+       "text": "Victor, the shelf-camera pilot finished last week. Should we roll it out to all sixty stores?"
+      },
+      {
+       "speaker": "M-Am",
+       "text": "The results were good. Empty shelves were spotted about twice as fast as before."
+      },
+      {
+       "speaker": "W-Br",
+       "text": "So the system's perfect, then?"
+      },
+      {
+       "speaker": "M-Am",
+       "text": "I wouldn't go that far. In two of the stores, the lighting caused some false alerts."
+      },
+      {
+       "speaker": "W-Br",
+       "text": "Can that be fixed?"
+      },
+      {
+       "speaker": "M-Am",
+       "text": "The vendor says retraining the model with images from darker stores should help. They'll have an updated version in three weeks."
+      },
+      {
+       "speaker": "W-Br",
+       "text": "All right. Let's expand to twenty stores now and add the rest after the update."
+      }
+     ]
+    }
+   ]
+  },
+  "62-64": {
+   "part": 3,
+   "question_numbers": [
+    62,
+    63,
+    64
+   ],
+   "introduction": "Questions 62 through 64 refer to the following conversation and schedule.",
+   "materials": [
+    {
+     "type": "schedule",
+     "title": "OpenVINO Hands-On Day — Room 4B",
+     "columns": [
+      "Time",
+      "Session"
+     ],
+     "rows": [
+      [
+       "9:00 A.M.",
+       "Installing OpenVINO"
+      ],
+      [
+       "10:30 A.M.",
+       "Converting Models from PyTorch and ONNX"
+      ],
+      [
+       "1:00 P.M.",
+       "Quantization with NNCF"
+      ],
+      [
+       "2:30 P.M.",
+       "Serving Models with OpenVINO Model Server"
+      ]
+     ]
+    },
+    {
+     "type": "transcript",
+     "turns": [
+      {
+       "speaker": "M-Cn",
+       "text": "Rachel, are you going to the OpenVINO hands-on day tomorrow?"
+      },
+      {
+       "speaker": "W-Am",
+       "text": "Only part of it. I have a call with a client until noon."
+      },
+      {
+       "speaker": "M-Cn",
+       "text": "That's too bad. You'll miss the session on converting models."
+      },
+      {
+       "speaker": "W-Am",
+       "text": "That's fine. I've already converted our models. What I really need is a way to make them smaller so they fit on the cameras."
+      },
+      {
+       "speaker": "M-Cn",
+       "text": "Then the first afternoon session is the one for you. By the way, the elevator to the fourth floor is out of service, so take the stairs next to the cafe."
+      },
+      {
+       "speaker": "W-Am",
+       "text": "Thanks. Could you take notes for me in the morning sessions?"
+      },
+      {
+       "speaker": "M-Cn",
+       "text": "Sure. I'll put them in the team folder."
+      }
+     ]
+    }
+   ]
+  },
+  "65-67": {
+   "part": 3,
+   "question_numbers": [
+    65,
+    66,
+    67
+   ],
+   "introduction": "Questions 65 through 67 refer to the following conversation and chart.",
+   "materials": [
+    {
+     "type": "chart",
+     "chart_type": "bar",
+     "title": "Safety-Helmet Detector: Model File Size (MB)",
+     "values": [
+      {
+       "label": "Original (FP32)",
+       "value": 98
+      },
+      {
+       "label": "FP16",
+       "value": 49
+      },
+      {
+       "label": "INT8",
+       "value": 25
+      },
+      {
+       "label": "INT4",
+       "value": 14
+      }
+     ]
+    },
+    {
+     "type": "transcript",
+     "turns": [
+      {
+       "speaker": "M-Br",
+       "text": "Tara, here's the chart showing the file size of each version of our safety-helmet detector."
+      },
+      {
+       "speaker": "W-Au",
+       "text": "The smart cameras at the construction sites can only hold models under thirty megabytes, right?"
+      },
+      {
+       "speaker": "M-Br",
+       "text": "That's right. So the two larger versions are out."
+      },
+      {
+       "speaker": "W-Au",
+       "text": "What about the smallest one? It's tiny."
+      },
+      {
+       "speaker": "M-Br",
+       "text": "Unfortunately, its accuracy dropped by six percent in our tests. That's too much for a safety system."
+      },
+      {
+       "speaker": "W-Au",
+       "text": "Then we'll go with the other one. When can we start installing it?"
+      },
+      {
+       "speaker": "M-Br",
+       "text": "The site managers want to wait until the new cameras have been mounted. That should happen the week of the twelfth."
+      }
+     ]
+    }
+   ]
+  },
+  "68-70": {
+   "part": 3,
+   "question_numbers": [
+    68,
+    69,
+    70
+   ],
+   "introduction": "Questions 68 through 70 refer to the following conversation and price list.",
+   "materials": [
+    {
+     "type": "table",
+     "title": "Cloudline Integrators — Monthly Support Plans",
+     "columns": [
+      "Plan",
+      "Support hours",
+      "Contact method",
+      "On-site visits",
+      "Price per month"
+     ],
+     "rows": [
+      [
+       "Basic",
+       "Business hours",
+       "E-mail",
+       "No",
+       "$400"
+      ],
+      [
+       "Standard",
+       "Business hours",
+       "Phone and e-mail",
+       "No",
+       "$900"
+      ],
+      [
+       "Premium",
+       "24 hours",
+       "Phone and e-mail",
+       "No",
+       "$1,600"
+      ],
+      [
+       "Enterprise",
+       "24 hours",
+       "Phone and e-mail",
+       "Yes",
+       "$2,500"
+      ]
+     ]
+    },
+    {
+     "type": "transcript",
+     "turns": [
+      {
+       "speaker": "M-Am",
+       "text": "Helen, we need to choose a support plan from the integrator before they set up our model server."
+      },
+      {
+       "speaker": "W-Br",
+       "text": "Our factory runs around the clock, so we need someone who'll answer the phone at night."
+      },
+      {
+       "speaker": "M-Am",
+       "text": "Right. And do we need on-site visits?"
+      },
+      {
+       "speaker": "W-Br",
+       "text": "No, our own technicians can take care of the hardware."
+      },
+      {
+       "speaker": "M-Am",
+       "text": "OK, that narrows it down. I'll let them know which plan we want."
+      },
+      {
+       "speaker": "W-Br",
+       "text": "Also, could you ask whether they offer a discount for a two-year contract?"
+      }
+     ]
+    }
+   ]
+  },
+  "71-73": {
+   "part": 4,
+   "question_numbers": [
+    71,
+    72,
+    73
+   ],
+   "introduction": "Questions 71 through 73 refer to the following announcement.",
+   "materials": [
+    {
+     "type": "transcript",
+     "turns": [
+      {
+       "speaker": "W-Am",
+       "text": "Good morning, everyone. This is Carla Mendes from the Learning and Development team with an announcement about next month's training workshop. On March ninth and tenth, we'll hold a two-day workshop called Edge AI with OpenVINO in the training center on the second floor. OpenVINO is an open-source toolkit from Intel that helps AI models run efficiently on everyday hardware, from laptops to factory computers. On day one, you'll learn how to convert models built with PyTorch or ONNX and run them on different devices. Day two covers making models smaller and faster through quantization. No previous experience with the toolkit is required, but you should be comfortable writing basic Python code. Seats are limited to twenty-four, so please register on the training portal by February twentieth. Lunch will be provided on both days."
+      }
+     ]
+    }
+   ]
+  },
+  "74-76": {
+   "part": 4,
+   "question_numbers": [
+    74,
+    75,
+    76
+   ],
+   "introduction": "Questions 74 through 76 refer to the following telephone message.",
+   "materials": [
+    {
+     "type": "transcript",
+     "turns": [
+      {
+       "speaker": "M-Br",
+       "text": "Hi, this message is for Ms. Huang at Brightway Packaging. This is Simon Tate from Corvex Systems, calling about your order of fifteen edge computers for your inspection line. I'm sorry to say that the shipment will be about a week late. One of the components, the memory modules, arrived late from our supplier. The new delivery date is Wednesday the eighteenth. To make up for the inconvenience, we'll install the OpenVINO runtime and load your inspection model onto each unit before shipping, at no charge, so your team won't have to do it on site. If the new date doesn't work for you, please call me back at five five five, oh one four eight."
+      }
+     ]
+    }
+   ]
+  },
+  "77-79": {
+   "part": 4,
+   "question_numbers": [
+    77,
+    78,
+    79
+   ],
+   "introduction": "Questions 77 through 79 refer to the following excerpt from a podcast.",
+   "materials": [
+    {
+     "type": "transcript",
+     "turns": [
+      {
+       "speaker": "M-Am",
+       "text": "Welcome back to Code at the Edge, the podcast for developers who are building AI into real products. Today I want to walk through what happens when your application actually uses an OpenVINO model, which is what we call inference. There are only a few steps. First, you create a Core object. Think of it as the entry point to the runtime. Second, you compile the model for a device, such as the CPU, the GPU, or the NPU. If you're not sure which one to choose, you can simply pass the word AUTO and let OpenVINO decide. Third, you create an inference request, give it your input data, and run it. You can wait for the result, or you can run requests asynchronously, so your program keeps doing other work in the meantime. Finally, you read the output. That's really all there is to it. After the break, my guest, a robotics engineer, will tell us how her team uses these steps on warehouse robots."
+      }
+     ]
+    }
+   ]
+  },
+  "80-82": {
+   "part": 4,
+   "question_numbers": [
+    80,
+    81,
+    82
+   ],
+   "introduction": "Questions 80 through 82 refer to the following excerpt from a meeting and chart.",
+   "materials": [
+    {
+     "type": "chart",
+     "chart_type": "bar",
+     "title": "AI Inspection Pilot: Defects Missed per 10,000 Parts (October)",
+     "values": [
+      {
+       "label": "Line 1",
+       "value": 3
+      },
+      {
+       "label": "Line 2",
+       "value": 4
+      },
+      {
+       "label": "Line 3",
+       "value": 11
+      },
+      {
+       "label": "Line 4",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "type": "transcript",
+     "turns": [
+      {
+       "speaker": "W-Br",
+       "text": "Thanks for joining this month's operations meeting. I'd like to share the results of our AI inspection pilot. As you know, in October we installed cameras running a defect-detection model on all four of our production lines. The model runs on small computers right next to each line, so images never have to be sent to a remote server. That keeps decisions fast. Each part is checked in a fraction of a second. Overall, the results are very encouraging. The chart shows how many defects the system missed for every ten thousand parts. As you can see, one line did clearly worse than the others. We found that dust from a nearby cutting machine kept covering that camera's lens. Next week, maintenance will install a protective cover on it. Once that's done, I'll ask the board to approve extending the system to our second plant."
+      }
+     ]
+    }
+   ]
+  },
+  "83-85": {
+   "part": 4,
+   "question_numbers": [
+    83,
+    84,
+    85
+   ],
+   "introduction": "Questions 83 through 85 refer to the following broadcast.",
+   "materials": [
+    {
+     "type": "transcript",
+     "turns": [
+      {
+       "speaker": "W-Au",
+       "text": "In technology news, chipmaker Intel has been working to bring more artificial intelligence to what the industry calls the edge. That means devices in places like stores, factories, and city streets, rather than in large data centers. In an announcement in March of twenty twenty-five, the company introduced what it calls Edge AI Suites. These are software kits with sample applications and benchmarks for four industries: retail, manufacturing, smart cities, and media and entertainment. Intel also pointed to a forecast from the research firm Gartner that by the end of twenty twenty-five, half of the data managed by businesses would be processed outside traditional data centers or the cloud. Intel's open-source OpenVINO toolkit is built for exactly this kind of work, helping companies deploy AI models anywhere from the edge to the cloud. Local business owners we spoke with said that running AI on site helps them react faster and keep customer data on their own premises. Coming up after the weather, we'll visit a new bakery that has quickly become a neighborhood favorite."
+      }
+     ]
+    }
+   ]
+  },
+  "86-88": {
+   "part": 4,
+   "question_numbers": [
+    86,
+    87,
+    88
+   ],
+   "introduction": "Questions 86 through 88 refer to the following announcement and schedule.",
+   "materials": [
+    {
+     "type": "schedule",
+     "title": "Edge Developers Conference — Day 2 Sessions",
+     "columns": [
+      "Time",
+      "Session",
+      "Room"
+     ],
+     "rows": [
+      [
+       "10:00 A.M.",
+       "Getting Started with OpenVINO",
+       "Hall A"
+      ],
+      [
+       "11:00 A.M.",
+       "Running Language Models on AI PCs",
+       "Room 210"
+      ],
+      [
+       "1:30 P.M.",
+       "Deploying OpenVINO Model Server with Docker",
+       "Room 305"
+      ],
+      [
+       "3:00 P.M.",
+       "Quantization Best Practices",
+       "Room 112"
+      ]
+     ]
+    },
+    {
+     "type": "transcript",
+     "turns": [
+      {
+       "speaker": "M-Cn",
+       "text": "Attention, conference attendees. Because of a problem with the projector in Room three-oh-five, this afternoon's session on deploying the model server has been moved to Hall A. The start time has not changed. Also, because so many people signed up for it, this morning's session on running language models on AI PCs will be repeated at four o'clock this afternoon in the same room. Finally, attendees who complete the feedback survey in the conference app will receive a free e-book about edge AI. Thank you, and enjoy the rest of the conference."
+      }
+     ]
+    }
+   ]
+  },
+  "89-91": {
+   "part": 4,
+   "question_numbers": [
+    89,
+    90,
+    91
+   ],
+   "introduction": "Questions 89 through 91 refer to the following instructions.",
+   "materials": [
+    {
+     "type": "transcript",
+     "turns": [
+      {
+       "speaker": "W-Am",
+       "text": "OK, everyone, let's get OpenVINO installed so we're ready for today's exercises. First, open a terminal and create a fresh Python virtual environment. That way, the packages we install today won't interfere with your other projects. Next, type pip install openvino. If you plan to follow this afternoon's exercises on language models, also install the package called openvino-genai. Don't worry if this part takes a while. The download is fairly large, and thirty of us are sharing the same Wi-Fi network. When it finishes, check that everything worked by importing openvino in Python and printing the version number. It should start with twenty twenty-six point five. If you get an error message instead, raise your hand, and one of my assistants will come and help you."
+      }
+     ]
+    }
+   ]
+  },
+  "92-94": {
+   "part": 4,
+   "question_numbers": [
+    92,
+    93,
+    94
+   ],
+   "introduction": "Questions 92 through 94 refer to the following talk and table.",
+   "materials": [
+    {
+     "type": "table",
+     "title": "OpenVINO Versions Under Review",
+     "columns": [
+      "Version",
+      "Description"
+     ],
+     "rows": [
+      [
+       "2025.4.1",
+       "Maintenance release"
+      ],
+      [
+       "2026.0",
+       "First release of 2026"
+      ],
+      [
+       "2026.3",
+       "Mid-year release"
+      ],
+      [
+       "2026.5.1",
+       "Latest release (not long-term support)"
+      ]
+     ]
+    },
+    {
+     "type": "transcript",
+     "turns": [
+      {
+       "speaker": "M-Am",
+       "text": "Thanks for coming. As you know, we've been asked which version of OpenVINO to install on the hospital's imaging workstations. These machines have to stay stable for years, and we can't update them very often without disrupting patient care. So even though the latest release has some exciting new features, its own documentation points out that it isn't a long-term support version. Instead, I recommend the version that is listed as a maintenance release, since that line continues to receive fixes. We'll start testing it on five workstations in the radiology department on Monday. If anyone notices a problem with those machines, please report it to the service desk right away."
+      }
+     ]
+    }
+   ]
+  },
+  "95-97": {
+   "part": 4,
+   "question_numbers": [
+    95,
+    96,
+    97
+   ],
+   "introduction": "Questions 95 through 97 refer to the following excerpt from a meeting.",
+   "materials": [
+    {
+     "type": "transcript",
+     "turns": [
+      {
+       "speaker": "W-Br",
+       "text": "Before we wrap up, here's a quick update on the meeting-notes assistant we're building for the sales team. As you know, it runs a small language model on the NPU in our new laptops, so nothing ever leaves the device. During testing, some users pasted in very long meeting transcripts and got error messages. That's because, by default, the NPU pipeline accepts prompts of up to about one thousand twenty-four tokens. A token is roughly a short word or part of a word. We can raise that limit in the settings, and Felipe will make that change this week. The other complaint was that the assistant was slow to start. Setting a cache folder fixes most of that, because the prepared model is saved and reused the next time. I'd like everyone to try the updated version on Thursday and send me your comments by Friday."
+      }
+     ]
+    }
+   ]
+  },
+  "98-100": {
+   "part": 4,
+   "question_numbers": [
+    98,
+    99,
+    100
+   ],
+   "introduction": "Questions 98 through 100 refer to the following advertisement.",
+   "materials": [
+    {
+     "type": "transcript",
+     "turns": [
+      {
+       "speaker": "M-Au",
+       "text": "Is your company ready to put AI to work on the factory floor or in your stores? At Brightpath Tech Academy, our instructors have helped more than three hundred companies get started with edge AI. Our most popular course, OpenVINO in Practice, takes you from installing the toolkit to running optimized models on CPUs, GPUs, and NPUs in just three days. Courses are offered in person at our Denver campus or live online. And this month only, teams of four or more will receive a free one-hour consultation with an instructor to review their own project. Visit brightpath tech academy dot com to see our full schedule."
+      }
+     ]
+    }
+   ]
+  },
+  "131-134": {
+   "part": 6,
+   "question_numbers": [
+    131,
+    132,
+    133,
+    134
+   ],
+   "introduction": "Questions 131-134 refer to the following e-mail.",
+   "materials": [
+    {
+     "type": "email",
+     "text": "To: Workshop Participants\nFrom: Daniel Reyes, IT Services, Norvale Logistics\nDate: March 2\nSubject: Preparing your laptop for the OpenVINO workshop\n\nDear Participants,\n\nThank you for signing up for next week's Edge AI with OpenVINO workshop. To make the most of our time together, please {{131}} your laptop before the first session.\n\nFirst, create a new Python virtual environment. Then install OpenVINO by typing \"pip install openvino\" in a terminal window. The toolkit runs on Windows, Linux, and macOS, so most company laptops should work. {{132}}\n\nOnce the installation is {{133}}, open Python, import openvino, and print the version number to confirm that everything is working. If you see an error, reply to this e-mail and our team will help you resolve it.\n\n{{134}}, please bring your laptop charger, as power outlets will be available at every table.\n\nBest regards,\n\nDaniel Reyes\nIT Services"
+    }
+   ]
+  },
+  "135-138": {
+   "part": 6,
+   "question_numbers": [
+    135,
+    136,
+    137,
+    138
+   ],
+   "introduction": "Questions 135-138 refer to the following article.",
+   "materials": [
+    {
+     "type": "article",
+     "title": "Tech Notes: Making Models Smaller with Post-Training Quantization",
+     "text": "Many teams find that a trained model runs well in the lab but is too large or too slow for the devices where it will {{135}} be used, such as cameras or compact industrial computers. One solution is quantization. In simple terms, quantization stores a model's numbers using fewer bits, for example 8-bit integers instead of 32-bit floating-point values. {{136}}\n\nOpenVINO's companion tool, the Neural Network Compression Framework (NNCF), offers a straightforward way to do this. With post-training quantization, there is no need to retrain the model. Developers simply provide a small calibration dataset, around 300 samples by default, {{137}} NNCF uses to estimate how the values should be scaled.\n\nThe process may cause a small drop in accuracy. If the drop is too large for the application, the documentation {{138}} trying quantization-aware training, which typically keeps accuracy closer to that of the original model."
+    }
+   ]
+  },
+  "139-142": {
+   "part": 6,
+   "question_numbers": [
+    139,
+    140,
+    141,
+    142
+   ],
+   "introduction": "Questions 139-142 refer to the following memo.",
+   "materials": [
+    {
+     "type": "memo",
+     "title": "MEMO",
+     "text": "To: All Finance Department Staff\nFrom: Laura Bennett, IT Manager\nDate: April 14\nSubject: New laptops and the scanning app\n\nNext month, every member of the finance department will receive a new laptop with an Intel Core Ultra processor. These processors contain three types of {{139}} that can run AI tasks: a CPU, a GPU, and an NPU.\n\nOur document-scanning app has been updated to take advantage of this hardware. By default, it uses a setting called AUTO, which selects a suitable device {{140}}. One benefit is that the app starts processing on the CPU right away, so you will no longer wait several seconds for your first scan to be read. {{141}}\n\nWe are also testing whether the app should use the NPU, which consumes very little power. If the results are positive, we will {{142}} the setting in an update next quarter. You do not need to take any action at this time."
+    }
+   ]
+  },
+  "143-146": {
+   "part": 6,
+   "question_numbers": [
+    143,
+    144,
+    145,
+    146
+   ],
+   "introduction": "Questions 143-146 refer to the following notice.",
+   "materials": [
+    {
+     "type": "notice",
+     "title": "Customer Notice: OpenVINO Model Server Upgrade",
+     "text": "Cloudline Integrators will upgrade all of the OpenVINO Model Server installations that we manage to the release that accompanies OpenVINO 2026.5. The upgrade is scheduled for the night of December 19, {{143}} customer traffic is usually at its lowest.\n\nThe new release brings several improvements. Endpoints for vision-language models can now accept video input in MP4 format as well as audio files. {{144}}, new metrics such as time to first token make it easier to monitor how quickly your language models respond.\n\n{{145}} Each server will be offline for approximately fifteen minutes. Customers who prefer a different time should contact their account manager no later than December 12.\n\nWe appreciate your continued {{146}}."
+    }
+   ]
+  },
+  "147-148": {
+   "part": 7,
+   "question_numbers": [
+    147,
+    148
+   ],
+   "introduction": "Questions 147-148 refer to the following text-message chain.",
+   "materials": [
+    {
+     "type": "chat",
+     "title": "Mei Lin · Jordan Price",
+     "messages": [
+      {
+       "sender": "Mei Lin",
+       "time": "9:12 A.M.",
+       "text": "Jordan, the defect-detection demo for Halvorsen Foods is at 2:00 today. Has the converted model finished testing?"
+      },
+      {
+       "sender": "Jordan Price",
+       "time": "9:15 A.M.",
+       "text": "Almost. On the mini PC it runs about three times faster than the original, but I still want to compare its accuracy with last week's results."
+      },
+      {
+       "sender": "Mei Lin",
+       "time": "9:16 A.M.",
+       "text": "How long will that take?"
+      },
+      {
+       "sender": "Jordan Price",
+       "time": "9:18 A.M.",
+       "text": "About an hour. The client's sample images are quite large, and I haven't even started on the presentation yet."
+      },
+      {
+       "sender": "Mei Lin",
+       "time": "9:20 A.M.",
+       "text": "Then I'll handle the slides."
+      },
+      {
+       "sender": "Jordan Price",
+       "time": "9:21 A.M.",
+       "text": "That would be a huge help. I'll send you the final numbers by noon."
+      }
+     ]
+    }
+   ]
+  },
+  "149-151": {
+   "part": 7,
+   "question_numbers": [
+    149,
+    150,
+    151
+   ],
+   "introduction": "Questions 149-151 refer to the following notice.",
+   "materials": [
+    {
+     "type": "notice",
+     "title": "Lunch & Learn: What Is OpenVINO?",
+     "text": "Harwell Engineering — Applied AI Group\n\nThursday, May 7, 12:00 P.M. to 1:00 P.M., Room 5C (also streamed live on the company intranet)\n\nCurious about how our product teams are making AI models run faster on ordinary computers? Join Dr. Amara Osei of the Applied AI Group for a one-hour introduction to OpenVINO, an open-source toolkit for optimizing and deploying deep learning models.\n\nDr. Osei will explain:\n• why the toolkit is free to use (it is released under the Apache 2.0 license)\n• which model formats it accepts, including PyTorch, TensorFlow, and ONNX\n• how a single application can run on CPUs, GPUs, and NPUs\n• how our team cut the response time of the Field Inspector app by more than half\n\nNo technical background is needed. Please bring your own lunch; coffee, tea, and juice will be provided. In-person seating is limited to 40, so register on the intranet by May 5. Remote viewers do not need to register."
+    }
+   ]
+  },
+  "152-153": {
+   "part": 7,
+   "question_numbers": [
+    152,
+    153
+   ],
+   "introduction": "Questions 152-153 refer to the following advertisement.",
+   "materials": [
+    {
+     "type": "ad",
+     "title": "EdgeBox 7 by Corvex Systems",
+     "text": "Ready for AI Where Your Work Happens\n\nBring computer vision and AI assistants to the factory floor, the warehouse, or the store aisle with the EdgeBox 7 compact computer.\n\n• Intel Core Ultra processor with a built-in NPU for low-power AI processing\n• OpenVINO runtime installed and tested before shipping, so you can load your models on day one\n• Fanless, sealed case that keeps out dust in demanding environments\n• Three-year warranty with next-business-day replacement\n\nSpecial offer: Customers who order ten or more units by June 30 will receive a free two-hour setup consultation with one of our engineers.\n\nCall 555-0193 or visit our online store to request a quote."
+    }
+   ]
+  },
+  "154-155": {
+   "part": 7,
+   "question_numbers": [
+    154,
+    155
+   ],
+   "introduction": "Questions 154-155 refer to the following Web page.",
+   "materials": [
+    {
+     "type": "webpage",
+     "title": "Pellston Engineering Wiki — Toolkit Updates",
+     "text": "OpenVINO 2026.5: What Our Teams Need to Know\nPosted by the Platform Team on December 3\n\nThe OpenVINO team published version 2026.5 on November 30. The full release notes are long, so we have summarized the changes most relevant to our projects.\n\nNew: A preview feature lets the GenAI library load text models in the GGUF file format directly. The chatbot team may want to try this.\n\nFaster: On laptops with Intel Core Ultra Series 3 processors, long prompts processed on the NPU should start producing answers sooner.\n\nModel Server: Endpoints for vision-language models now accept video and audio input. The server also reports new response-time metrics, and it no longer requires a setup script to be run before it starts.\n\nPython: Version 3.15 is now supported, and version 3.10 is no longer supported. Teams still using Python 3.10 must upgrade Python before moving to this release.\n\nQuestions? Post them in the #platform channel."
+    }
+   ]
+  },
+  "156-157": {
+   "part": 7,
+   "question_numbers": [
+    156,
+    157
+   ],
+   "introduction": "Questions 156-157 refer to the following e-mail.",
+   "materials": [
+    {
+     "type": "email",
+     "text": "To: Hannah Cole <hcole@marlowdesign.com>\nFrom: Registration Office <register@brightpathtech.com>\nDate: October 28\nSubject: Registration confirmed: Introduction to Edge AI with OpenVINO (Online)\n\nDear Ms. Cole,\n\nThank you for registering three members of your team for the online session of Introduction to Edge AI with OpenVINO on Thursday, November 5, from 9:00 A.M. to 12:30 P.M. (Mountain Time).\n\nParticipants: Hannah Cole, Victor Lam, Priya Desai\nFee: $270 × 3 = $810\nGroup discount (15%): −$121.50\nTotal charged: $688.50\n\nEach participant will receive a separate e-mail with a link to the virtual classroom two days before the session. Before the workshop, please make sure each laptop has OpenVINO installed. The easiest method is to run \"pip install openvino\" in a new Python virtual environment. The toolkit can be installed on Windows, Linux, and macOS.\n\nWe look forward to seeing you online.\n\nBrightpath Tech Academy Registration Office"
+    }
+   ]
+  },
+  "158-160": {
+   "part": 7,
+   "question_numbers": [
+    158,
+    159,
+    160
+   ],
+   "introduction": "Questions 158-160 refer to the following article.",
+   "materials": [
+    {
+     "type": "article",
+     "title": "Converting a PyTorch Model in Three Steps",
+     "text": "By Lucia Ferrante, Senior Engineer, Marlow Design Tech Blog\n\nIf your team has trained a model in PyTorch and now wants it to run faster on everyday hardware, OpenVINO offers a simple path. This guide is written for developers who are trying the toolkit for the first time. — [1] —\n\nStep 1: Convert the model. In Python, call the convert_model function and pass it your PyTorch model. The function returns an OpenVINO model object that is held in memory. — [2] — The documentation recommends that you also supply an example input, which is a sample of the data the model expects. — [3] —\n\nStep 2: Save the model. Call save_model to write the model to disk in OpenVINO's own format, which is called IR. You will get two files: an .xml file that describes the model's structure and a .bin file that holds its weights. — [4] — Saved IR files load quickly because they are already prepared for OpenVINO.\n\nStep 3: Run it. Load the saved model, compile it for a device such as the CPU, and start sending it data.\n\nA note on tools: OpenVINO also includes a command-line converter called ovc. It is convenient for models from TensorFlow, ONNX, or PaddlePaddle, but it cannot convert PyTorch models, so Python is the way to go here. Some formats, such as ONNX, can even be loaded without a separate conversion step, although converting them first generally gives better performance."
+    }
+   ]
+  },
+  "161-163": {
+   "part": 7,
+   "question_numbers": [
+    161,
+    162,
+    163
+   ],
+   "introduction": "Questions 161-163 refer to the following memo.",
+   "materials": [
+    {
+     "type": "memo",
+     "title": "MEMO",
+     "text": "To: All Plant IT Coordinators\nFrom: Gerald Whitcombe, IT Infrastructure, Pellston Manufacturing\nDate: December 8\nSubject: OpenVINO upgrade plan for January\n\nIn January, we will move all of our inspection and forecasting systems from OpenVINO 2025.4 to version 2026.5. Before scheduling the work, we checked every computer against the requirements of the 2026 releases. Here is what we found.\n\nFirst, starting with version 2026.0, OpenVINO's CPU plugin requires processors that support AVX2 instructions. Fourteen of the computers at our Dayton plant do not meet this requirement, and they will be replaced with new units before the upgrade.\n\nSecond, the design team's three older Mac laptops with Intel processors cannot run the 2026 releases, because macOS on x86 processors is no longer supported. These laptops will remain on the current version until they are replaced next year.\n\nThird, Ubuntu 20.04 is no longer supported. Machines that still use it will be moved to a newer version of Ubuntu during the same maintenance period.\n\nPlease confirm by December 15 that the dates in the attached schedule work for your plant."
+    }
+   ]
+  },
+  "164-167": {
+   "part": 7,
+   "question_numbers": [
+    164,
+    165,
+    166,
+    167
+   ],
+   "introduction": "Questions 164-167 refer to the following online chat discussion.",
+   "materials": [
+    {
+     "type": "chat",
+     "title": "Corvex Systems Customer Support",
+     "messages": [
+      {
+       "sender": "Ravi Kumar",
+       "time": "10:02 A.M.",
+       "text": "Hi. We installed our shelf-monitoring app on twelve EdgeBox 7 units, but the system monitor shows the work running on the CPU and GPU. We expected it to use the NPU."
+      },
+      {
+       "sender": "Elena Vasquez (Support)",
+       "time": "10:04 A.M.",
+       "text": "Thanks for reaching out, Mr. Kumar. Which device setting does your app use?"
+      },
+      {
+       "sender": "Ravi Kumar",
+       "time": "10:06 A.M.",
+       "text": "It uses AUTO. We assumed it would pick the most power-efficient processor."
+      },
+      {
+       "sender": "Elena Vasquez (Support)",
+       "time": "10:09 A.M.",
+       "text": "That's a common assumption. By default, AUTO chooses between the GPU and the CPU. The NPU isn't on its default list, so it's used only if you request it, either by setting the device to \"NPU\" or by adding it to AUTO's list of candidate devices."
+      },
+      {
+       "sender": "Ravi Kumar",
+       "time": "10:14 A.M.",
+       "text": "That explains it. We'll change the setting. Is there anything else we should check?"
+      },
+      {
+       "sender": "Elena Vasquez (Support)",
+       "time": "10:16 A.M.",
+       "text": "Make sure the NPU driver is up to date. One is installed at the factory, but a newer version is available on our support page. Also, the first time the app compiles the model for the NPU, startup can be slow. If you set a cache directory, later startups will reuse the compiled model."
+      },
+      {
+       "sender": "Ravi Kumar",
+       "time": "10:19 A.M.",
+       "text": "Great. I'll update the driver on one unit and test it there before doing the other eleven."
+      },
+      {
+       "sender": "Elena Vasquez (Support)",
+       "time": "10:20 A.M.",
+       "text": "Sounds like a good plan. Let me know if you run into any problems."
+      }
+     ]
+    }
+   ]
+  },
+  "168-171": {
+   "part": 7,
+   "question_numbers": [
+    168,
+    169,
+    170,
+    171
+   ],
+   "introduction": "Questions 168-171 refer to the following article.",
+   "materials": [
+    {
+     "type": "article",
+     "title": "AI Moves Closer to the Customer",
+     "text": "By Sandra Whitley, Business Technology Weekly\n\nFor years, companies that wanted to use artificial intelligence sent their data to large data centers or to the cloud. That is changing. More businesses now want AI to run at the edge, meaning on computers inside stores, factories, and even traffic systems, so that decisions can be made in a fraction of a second and sensitive data can stay on site.\n\nChipmaker Intel has been one of the companies promoting this shift. In March 2025, it announced a set of industry-specific software kits called Edge AI Suites. The kits provide reference applications, sample code, and benchmarks for four industries: retail, manufacturing, smart cities, and media and entertainment. At the same time, Intel introduced the Open Edge Platform, a modular, open-source platform for building and managing edge AI applications at scale. Among other things, the platform lets companies send containerized software to remote devices without sending a technician to each location.\n\nIn its announcement, Intel cited a forecast from the research firm Gartner that by the end of 2025, half of all enterprise-managed data would be processed outside traditional data centers or the cloud. The company also said it had worked with partners on more than 100,000 real-world edge deployments. Developers who build such systems can use OpenVINO, Intel's open-source toolkit, to optimize their models and deploy them on hardware ranging from edge devices to the cloud.\n\nThe results can be practical. Tom Becker, who runs four grocery stores in Ohio, installed shelf cameras last spring. \"We used to find empty shelves during the evening count,\" he said. \"Now staff get an alert within minutes.\""
+    }
+   ]
+  },
+  "172-175": {
+   "part": 7,
+   "question_numbers": [
+    172,
+    173,
+    174,
+    175
+   ],
+   "introduction": "Questions 172-175 refer to the following online chat discussion.",
+   "materials": [
+    {
+     "type": "chat",
+     "title": "Help Desk Chatbot Project",
+     "messages": [
+      {
+       "sender": "Sofia Marsh",
+       "time": "3:30 P.M.",
+       "text": "Quick update: the finance and HR teams both want access to the help-desk chatbot by the end of the month."
+      },
+      {
+       "sender": "Ethan Cole",
+       "time": "3:32 P.M.",
+       "text": "Then we should move it to OpenVINO Model Server instead of running it on my desktop. Other apps can simply send it requests over the network."
+      },
+      {
+       "sender": "Mei Tan",
+       "time": "3:33 P.M.",
+       "text": "And since the server has an OpenAI-compatible API, our chat window needs only minor changes. I tried that out last week with a copy of the app."
+      },
+      {
+       "sender": "Sofia Marsh",
+       "time": "3:35 P.M.",
+       "text": "Great. What hardware do we need?"
+      },
+      {
+       "sender": "Ethan Cole",
+       "time": "3:37 P.M.",
+       "text": "Any of the spare lab servers would be fine for a pilot. We'd run it in a Docker container. There's a ready-made image for GPUs."
+      },
+      {
+       "sender": "Sofia Marsh",
+       "time": "3:38 P.M.",
+       "text": "Raúl, can you get Mei into the third-floor lab?"
+      },
+      {
+       "sender": "Raúl Ortega",
+       "time": "3:41 P.M.",
+       "text": "I'm on it. Her badge will open the lab door by tomorrow morning."
+      },
+      {
+       "sender": "Mei Tan",
+       "time": "3:42 P.M.",
+       "text": "Thanks! I'll have a test server running by Monday so that HR can try it out."
+      }
+     ]
+    }
+   ]
+  },
+  "176-180": {
+   "part": 7,
+   "question_numbers": [
+    176,
+    177,
+    178,
+    179,
+    180
+   ],
+   "introduction": "Questions 176-180 refer to the following e-mail and table.",
+   "materials": [
+    {
+     "type": "email",
+     "text": "To: Linda Shaw\nFrom: Hiro Tanaka\nDate: November 18\nSubject: Kiosk assistant test results\nAttachment: kiosk_tests.xlsx\n\nDear Linda,\n\nAttached are the results from last week's tests of the visitor-information assistant for our museum kiosks. As you requested, I ran the same model on each of the three processors in the kiosk computer. It is a 1.5-billion-parameter language model whose weights have been compressed to four bits.\n\nThe facilities team reminded me that the kiosk cabinets have very little ventilation, so whatever we choose must average under 15 watts. Visitors also shouldn't have to wait more than a second and a half for the assistant to start answering. Only one option meets both requirements. Note that I had to specify it by name in the settings, because the AUTO setting does not consider it unless asked.\n\nOne more thing: the first launch after installation took nearly a minute, because the model had to be compiled for the device. After I enabled a cache folder, later launches took only a few seconds.\n\nIf you approve, I'd like to install the software on the two kiosks in the East Gallery next Tuesday.\n\nBest,\nHiro"
+    },
+    {
+     "type": "table",
+     "title": "Kiosk Assistant Test Results (1.5B language model, 4-bit weights)",
+     "columns": [
+      "Processor",
+      "Time to first word",
+      "Words per second",
+      "Average power"
+     ],
+     "rows": [
+      [
+       "CPU",
+       "1.9 seconds",
+       "14",
+       "35 watts"
+      ],
+      [
+       "GPU",
+       "0.8 seconds",
+       "32",
+       "30 watts"
+      ],
+      [
+       "NPU",
+       "1.1 seconds",
+       "21",
+       "11 watts"
+      ]
+     ]
+    }
+   ]
+  },
+  "181-185": {
+   "part": 7,
+   "question_numbers": [
+    181,
+    182,
+    183,
+    184,
+    185
+   ],
+   "introduction": "Questions 181-185 refer to the following Web page and e-mail.",
+   "materials": [
+    {
+     "type": "webpage",
+     "title": "Cloudline Integrators — Managed OpenVINO Model Server",
+     "text": "Let us run your AI models so your team doesn't have to.\n\nCloudline Integrators installs and manages OpenVINO Model Server on your own premises or in the cloud. We deploy the server in Docker containers and configure it to serve language models through an OpenAI-compatible API, as well as traditional models such as image classifiers through standard gRPC and REST interfaces.\n\n• Models can be loaded from local storage, Amazon S3, Google Cloud Storage, Azure Blob Storage, or Hugging Face.\n• Updated models can be swapped in while the server keeps running, so there is no need for downtime.\n• Built-in metrics let you track performance on your existing monitoring dashboards.\n\nPackages (one-time setup fee):\nStarter — 1 server, 1 model: $1,200\nGrowth — up to 3 servers, up to 5 models: $3,000\nScale — up to 10 servers, unlimited models, Kubernetes deployment available: $7,500\nCustom — more than 10 servers: contact us for a quote\n\nMonthly support plans are sold separately. See our Support page for details."
+    },
+    {
+     "type": "email",
+     "text": "To: sales@cloudlineintegrators.com\nFrom: Helen Price <hprice@ardentfoods.com>\nDate: September 3\nSubject: Managed model server inquiry\n\nHello,\n\nOur plant in Fresno currently runs four AI models on separate desktop computers: one for detecting defects, one for reading package labels, one for forecasting demand, and a small chatbot that answers maintenance questions. We would like to move all four onto two servers so that they are easier to maintain. We do not use Kubernetes and have no plans to.\n\nCan your team handle models stored in Azure Blob Storage? That is where our data scientists keep them. Also, our models are retrained every month, so it is important that we be able to replace a model without stopping the server.\n\nFinally, please send me information about your support plans. Our plant operates around the clock.\n\nRegards,\n\nHelen Price\nOperations Manager, Ardent Foods"
+    }
+   ]
+  },
+  "186-190": {
+   "part": 7,
+   "question_numbers": [
+    186,
+    187,
+    188,
+    189,
+    190
+   ],
+   "introduction": "Questions 186-190 refer to the following notice, schedule, and e-mail.",
+   "materials": [
+    {
+     "type": "notice",
+     "title": "OpenVINO in Practice — Brightpath Tech Academy",
+     "text": "November 16-18 | Denver campus or live online\n\nIn three days, this hands-on course takes you from installing OpenVINO to serving optimized AI models on CPUs, GPUs, and NPUs. It is designed for developers and engineers who already know basic Python.\n\nFee: $1,450 per person. Lunch is included for participants attending in person.\n\nParticipants who attend all six sessions will receive a certificate of completion.\n\nTeams of four or more people from the same organization may book a free one-hour project consultation with one of our instructors within 60 days after the course ends.\n\nQuestions? Contact Lorena Park, Program Director, at lpark@brightpathtech.com."
+    },
+    {
+     "type": "schedule",
+     "title": "OpenVINO in Practice — Course Schedule",
+     "columns": [
+      "Date",
+      "Time",
+      "Session",
+      "Instructor"
+     ],
+     "rows": [
+      [
+       "November 16",
+       "9:00 A.M.-12:00 P.M.",
+       "Installing OpenVINO and Running Your First Inference",
+       "Priya Nair"
+      ],
+      [
+       "November 16",
+       "1:00 P.M.-4:00 P.M.",
+       "Converting PyTorch and ONNX Models",
+       "Priya Nair"
+      ],
+      [
+       "November 17",
+       "9:00 A.M.-12:00 P.M.",
+       "Choosing Devices: CPU, GPU, NPU, and AUTO",
+       "Tomás Reyes"
+      ],
+      [
+       "November 17",
+       "1:00 P.M.-4:00 P.M.",
+       "Making Models Smaller with NNCF Quantization",
+       "Tomás Reyes"
+      ],
+      [
+       "November 18",
+       "9:00 A.M.-12:00 P.M.",
+       "Generative AI Pipelines on AI PCs",
+       "Grace Holm"
+      ],
+      [
+       "November 18",
+       "1:00 P.M.-4:00 P.M.",
+       "Serving Models with OpenVINO Model Server",
+       "Grace Holm"
+      ]
+     ]
+    },
+    {
+     "type": "email",
+     "text": "To: Lorena Park <lpark@brightpathtech.com>\nFrom: Kevin Adler <kadler@halvorsenfoods.com>\nDate: November 20\nSubject: Thank you, and two requests\n\nDear Ms. Park,\n\nI'm writing to thank you for last week's OpenVINO in Practice course, which I attended online with three colleagues from Halvorsen Foods. The session on making models smaller was by far the most useful for us. Using what we learned, we have already reduced our inspection model to a quarter of its original size, and it now fits on the cameras on our packing line.\n\nUnfortunately, I had to leave at noon on the last day to catch a flight, so I missed the final session. Would it be possible to watch a recording of it? I understand that this may affect my certificate.\n\nAlso, since four of us from Halvorsen took part, I believe we qualify for the project consultation. Could you suggest some dates in early December?\n\nBest regards,\n\nKevin Adler\nAutomation Engineer, Halvorsen Foods"
+    }
+   ]
+  },
+  "191-195": {
+   "part": 7,
+   "question_numbers": [
+    191,
+    192,
+    193,
+    194,
+    195
+   ],
+   "introduction": "Questions 191-195 refer to the following article, online chat discussion, and e-mail.",
+   "materials": [
+    {
+     "type": "article",
+     "title": "Running a Chat Model on Your Laptop's NPU",
+     "text": "By Grace Holm, Brightpath Tech Academy Blog\n\nMany new laptops include an NPU, a processor designed to run AI tasks while using very little power. With the OpenVINO GenAI library, you can run a small language model on it in three steps.\n\n1. Prepare your system. Install the latest NPU driver, and then install the openvino-genai package with pip.\n\n2. Export the model. Use the optimum-cli tool to download a model from Hugging Face and convert it to OpenVINO format with 4-bit weights. For the NPU, the documentation calls for symmetric compression (the --sym option) and a ratio of 1.0. You also choose a group size. Group-wise compression with a group size of 128 is recommended for smaller models of up to about four to five billion parameters. Channel-wise compression (a group size of -1) generally gives the best performance, and larger models often run better with it.\n\n3. Create the pipeline. In Python, create an LLMPipeline, pass it the model folder, and set the device to \"NPU\". Then call generate with your prompt.\n\nTwo settings are worth knowing. By default, the NPU pipeline accepts prompts of up to 1,024 tokens and reserves room for at least 128 tokens in the response. Both values can be changed. Also, set a cache directory. The first start-up will still take a while, but later ones will be much faster."
+    },
+    {
+     "type": "chat",
+     "title": "Lena Fischer · Omar Haddad",
+     "messages": [
+      {
+       "sender": "Lena Fischer",
+       "time": "11:05 A.M.",
+       "text": "Omar, I exported the eight-billion-parameter model for the NPU this morning, using a group size of 128 like in my last project. It works, but it's slower than I hoped."
+      },
+      {
+       "sender": "Omar Haddad",
+       "time": "11:08 A.M.",
+       "text": "Have you read Grace Holm's article? For a model that size, a different setting is usually the better choice."
+      },
+      {
+       "sender": "Lena Fischer",
+       "time": "11:09 A.M.",
+       "text": "Ah, you're right. I'll export it again."
+      },
+      {
+       "sender": "Omar Haddad",
+       "time": "11:10 A.M.",
+       "text": "How are the contract summaries going?"
+      },
+      {
+       "sender": "Lena Fischer",
+       "time": "11:12 A.M.",
+       "text": "Short contracts are fine, but anything longer than a couple of pages produces an error."
+      },
+      {
+       "sender": "Omar Haddad",
+       "time": "11:13 A.M.",
+       "text": "That sounds like the prompt limit. You can raise it in the pipeline settings."
+      },
+      {
+       "sender": "Lena Fischer",
+       "time": "11:14 A.M.",
+       "text": "Will do. I'll send Anika an update this afternoon."
+      }
+     ]
+    },
+    {
+     "type": "email",
+     "text": "To: Anika Sorensen\nFrom: Lena Fischer\nDate: October 7\nSubject: Contract-summary assistant update\n\nHi Anika,\n\nHere's a quick update on the contract-summary assistant. After I exported the model again with the setting recommended for its size, it now generates text about 30 percent faster. I also raised the prompt limit to 4,096 tokens, so contracts of up to ten pages can now be summarized in one step.\n\nFinally, I enabled a cache directory. Apart from the very first launch, the assistant now starts in about four seconds instead of almost a minute.\n\nI'd like to give the legal team a demonstration on Thursday, if that works for you.\n\nLena"
+    }
+   ]
+  },
+  "196-200": {
+   "part": 7,
+   "question_numbers": [
+    196,
+    197,
+    198,
+    199,
+    200
+   ],
+   "introduction": "Questions 196-200 refer to the following invoice, e-mail, and memo.",
+   "materials": [
+    {
+     "type": "invoice",
+     "title": "Corvex Systems — Invoice CV-20871",
+     "subtitle": "Bill to: Brightway Packaging, Attn: Ms. Lily Huang | Invoice date: November 25 | Payment due: December 25",
+     "columns": [
+      "Item",
+      "Quantity",
+      "Unit price",
+      "Amount"
+     ],
+     "rows": [
+      [
+       "EdgeBox 7 compact computer (Intel Core Ultra, OpenVINO runtime preinstalled)",
+       "15",
+       "$1,180.00",
+       "$17,700.00"
+      ],
+      [
+       "Mounting bracket",
+       "15",
+       "$35.00",
+       "$525.00"
+      ],
+      [
+       "Software setup (customer model loaded and tested)",
+       "15",
+       "$60.00",
+       "$900.00"
+      ],
+      [
+       "Shipping",
+       "1",
+       "$240.00",
+       "$240.00"
+      ],
+      [
+       "Total",
+       "",
+       "",
+       "$19,365.00"
+      ]
+     ]
+    },
+    {
+     "type": "email",
+     "text": "To: Simon Tate <state@corvexsystems.com>\nFrom: Lily Huang <lhuang@brightwaypack.com>\nDate: November 26\nSubject: Invoice CV-20871\n\nDear Mr. Tate,\n\nThank you for delivering the fifteen EdgeBox 7 units on November 18 as promised. They arrived in good condition, and our inspection model was already running on each one, which saved my team a great deal of time.\n\nHowever, I noticed that invoice CV-20871 includes a charge for software setup. When you called to tell me that the shipment would be a week late, you offered to set up the units at no charge to make up for the delay. Could you please send a corrected invoice without that line? Once I receive it, I will arrange payment right away.\n\nBest regards,\n\nLily Huang\nProduction Manager, Brightway Packaging"
+    },
+    {
+     "type": "memo",
+     "title": "MEMO",
+     "text": "To: Inspection Line Staff\nFrom: Lily Huang, Production Manager\nDate: November 27\nSubject: New inspection computers\n\nThe fifteen new edge computers have now been installed on Lines 1 through 3. Each one runs our defect-detection model right next to the line, so images no longer have to travel to the server room.\n\nA training session on the new alert screen will be held on Wednesday, December 2, at 7:30 A.M. in the break room, before the morning shift begins.\n\nDuring the first two weeks, if the system marks a good product as defective, please record it in the shared false-alert log so that the vendor can improve the model.\n\nIT staff will collect the old inspection PCs on Friday, December 4."
+    }
+   ]
+  }
+ },
+ "assets": {
+  "q1": {
+   "type": "image",
+   "path": "q1.jpg",
+   "width": 1200,
+   "height": 800,
+   "description": "Illustration for question 1: Two people are seated side by side on office chairs behind a wooden desk, facing the viewer. An open laptop stands on the desk between them, its back toward the viewer. A small cup is on the right side of the desk, and there is a window on the wall at the left. No whiteboard and no extra chairs are in the room."
+  },
+  "q2": {
+   "type": "image",
+   "path": "q2.jpg",
+   "width": 1200,
+   "height": 800,
+   "description": "Illustration for question 2: In a meeting room, a man stands with his back half turned to the viewer, raising one arm and holding a marker against a large whiteboard on the right wall. The whiteboard shows two connected boxes and two red lines. Three people sit on chairs facing the whiteboard, seen from behind. A closed door is on the left wall. There is no projector."
+  },
+  "q3": {
+   "type": "image",
+   "path": "q3.jpg",
+   "width": 1200,
+   "height": 800,
+   "description": "Illustration for question 3: A server room with no people. Five tall dark server racks stand side by side in a front row, and a second row of smaller racks stands behind them. Each rack has many server units with small green and blue lights. The tiled floor is empty, with no boxes, and all rack doors are closed. Lights are on the ceiling."
+  },
+  "q4": {
+   "type": "image",
+   "path": "q4.jpg",
+   "width": 1200,
+   "height": 800,
+   "description": "Illustration for question 4: A conveyor belt runs across the picture with three cardboard boxes sitting on it. A gray metal frame stands over the belt; a black camera hangs from its top arm, pointing down at the belt with a pale cone of light, and a small dark-blue computer box is attached to the frame's post. No people are in the picture."
+  },
+  "q5": {
+   "type": "image",
+   "path": "q5.jpg",
+   "width": 1200,
+   "height": 800,
+   "description": "Illustration for question 5: In a supermarket aisle lined with fully stocked shelves on both sides, one woman with long brown hair and a red dress, seen from behind, is pushing a shopping cart that holds two items. A dome-shaped security camera hangs from the ceiling. No other shoppers or store staff are visible."
+  },
+  "q6": {
+   "type": "image",
+   "path": "q6.jpg",
+   "width": 1200,
+   "height": 800,
+   "description": "Illustration for question 6: A meeting room with a large screen mounted on the wall, showing a person on a video call. Below it is a long wooden table with two open laptops on it. Two people sit on chairs at the near side of the table, at opposite ends, seen from behind and facing the screen. A potted plant stands in the right corner."
+  }
+ }
+}

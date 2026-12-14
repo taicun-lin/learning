@@ -1,0 +1,3910 @@
+{
+ "schema_version": 1,
+ "test_id": "20261211-glasses",
+ "test_version": 1,
+ "explanation_version": 1,
+ "sources": [
+  {
+   "id": "S01",
+   "title": "Google Intelligent Eyewear review: The best vessel for Gemini yet",
+   "publisher": "Engadget",
+   "author": "Sam Rutherford",
+   "published_at": "2026-12-10",
+   "url": "https://www.engadget.com/2341637/google-intelligent-eyewear-review/"
+  },
+  {
+   "id": "S02",
+   "title": "Intelligent eyewear is here: 10 ways to get the most out of your frames",
+   "publisher": "Google (The Keyword blog)",
+   "author": "Juston Payne",
+   "published_at": "2026-12-10",
+   "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/"
+  },
+  {
+   "id": "S03",
+   "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+   "publisher": "TechCrunch",
+   "author": "Aisha Malik",
+   "published_at": "2026-12-10",
+   "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
+  },
+  {
+   "id": "S04",
+   "title": "HomeView 27.3 Adds AI Apps, Soundscapes, and Door Lock Fix",
+   "publisher": "MacRumors",
+   "author": "Juli Clover",
+   "published_at": "2026-12-10",
+   "url": "https://www.macrumors.com/2026/12/10/homeview-27-3-features/"
+  },
+  {
+   "id": "S05",
+   "title": "ChatGPT is once again Apple's most downloaded free iPhone app in the US",
+   "publisher": "TechCrunch",
+   "author": "Aisha Malik",
+   "published_at": "2026-12-09",
+   "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
+  },
+  {
+   "id": "S06",
+   "title": "YouTube is doubling down on BookTube with a dedicated destination page",
+   "publisher": "Tubefilter",
+   "author": "Emily Burton",
+   "published_at": "2026-12-10",
+   "url": "https://www.tubefilter.com/2026/12/10/youtube-booktube-destination-page/"
+  },
+  {
+   "id": "S07",
+   "title": "Cloudflare to ditch Belgian DNS service rather than play copyright cop",
+   "publisher": "The Register",
+   "author": "Thomas Claburn",
+   "published_at": "2026-12-10",
+   "url": "https://www.theregister.com/networks/2026/12/10/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop/5315913"
+  },
+  {
+   "id": "S08",
+   "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
+   "publisher": "TechCrunch",
+   "author": "Zack Whittaker",
+   "published_at": "2026-12-10",
+   "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+  },
+  {
+   "id": "S09",
+   "title": "DoorDash data breach leaks over 273M users' addresses",
+   "publisher": "TechCrunch",
+   "author": "Zack Whittaker",
+   "published_at": "2026-12-07",
+   "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
+  },
+  {
+   "id": "S10",
+   "title": "Microsoft December Patch Tuesday covers 1,329 vulnerabilities, including two under active exploitation",
+   "publisher": "CyberScoop",
+   "author": "Greg Otto",
+   "published_at": "2026-12-08",
+   "url": "https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/"
+  },
+  {
+   "id": "S11",
+   "title": "TSMC to invest $100B more in US chip infrastructure",
+   "publisher": "SiliconANGLE",
+   "author": "Maria Deutscher",
+   "published_at": "2026-12-04",
+   "url": "https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/"
+  },
+  {
+   "id": "S12",
+   "title": "Trump joins TSMC groundbreaking for Arizona chip campus",
+   "publisher": "Al Jazeera",
+   "author": "Andy Hirschfeld",
+   "published_at": "2026-12-04",
+   "url": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
+  }
+ ],
+ "questions": {
+  "1": {
+   "topic": "照片描述",
+   "summary": "左側三層木架上擺滿各色眼鏡框＝Some eyeglass frames are displayed on shelves（be displayed 被陳列）。畫面中沒有收銀台或付款動作 (A 錯)；鏡子立在櫃台上，沒有人在搬 (C 錯)；架子上滿是鏡框，並非清空 (D 錯)。",
+   "sections": []
+  },
+  "2": {
+   "topic": "照片描述",
+   "summary": "一名男子單膝跪在打開的伺服器機櫃旁，手拿黃色線材＝A man is kneeling next to some equipment（equipment 設備，泛指機櫃）。畫面只有一人，沒有兩人搬櫃子 (A 錯)；沒有梯子 (B 錯)；機櫃固定排成一列，沒有被移動 (C 錯)。",
+   "sections": []
+  },
+  "3": {
+   "topic": "照片描述",
+   "summary": "兩名戴安全帽的工人一起拿著藍色施工圖查看＝Two workers are examining a drawing（examine 仔細查看）。他們站在地上，沒有坐在鋼樑上 (B 錯)；起重機直立著，沒有倒在地上 (C 錯)；畫面中沒有手推車 (D 錯)。",
+   "sections": []
+  },
+  "4": {
+   "topic": "照片描述",
+   "summary": "桌上有一台打開、螢幕亮著的筆電，旁邊無人＝A laptop has been left open on a desk（現在完成被動式描述狀態）。畫面沒有人，所以 A、B 這類描述人物動作的選項都錯；地板上沒有文件 (D 錯)。",
+   "sections": []
+  },
+  "5": {
+   "topic": "照片描述",
+   "summary": "站在桌邊的女子舉手指向牆上顯示長條圖的螢幕＝A woman is pointing at a screen。有一人站著，並非所有人都坐著 (A 錯)；椅子都有人坐，沒有堆疊 (B 錯)；螢幕已掛在牆上，不是正在安裝 (C 錯)。",
+   "sections": []
+  },
+  "6": {
+   "topic": "照片描述",
+   "summary": "戴藍帽的送貨員把紙箱遞給站在門口的女子＝A man is handing a box to a woman。箱子還沒打開 (A 錯)；畫面沒有車輛 (C 錯)；只有一個箱子，也沒有推車 (D 錯)。",
+   "sections": []
+  },
+  "7": {
+   "topic": "應答問題",
+   "summary": "Yes/No 問句問 Google 智慧眼鏡開賣了沒（新聞：Intelligent Eyewear 於 12 月 10 日週四開賣）→「有，週四開始販售」。B 用 glasses 聯想到 sunglasses；C 把 on sale（上市販售）誤解為「特價」。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Google Intelligent Eyewear review: The best vessel for Gemini yet — Engadget（2026-12-10）｜https://www.engadget.com/2341637/google-intelligent-eyewear-review/",
+      "S02｜Intelligent eyewear is here: 10 ways to get the most out of your frames — Google (The Keyword blog)（2026-12-10）｜https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/"
+     ]
+    }
+   ]
+  },
+  "8": {
+   "topic": "應答問題",
+   "summary": "Who 問句問誰製造硬體（Engadget：Samsung 負責大部分硬體）→ Mostly Samsung。A 用 hardware 重複字陷阱並答地點；B 答電池續航，答非所問。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Google Intelligent Eyewear review: The best vessel for Gemini yet — Engadget（2026-12-10）｜https://www.engadget.com/2341637/google-intelligent-eyewear-review/"
+     ]
+    }
+   ]
+  },
+  "9": {
+   "topic": "提議",
+   "summary": "Why don't we...? 是提議句，不是問原因 → 同意並補充理由（Google 表示眼鏡上的 Gemini 可在美國與韓國使用）。C 用 Because 回答是把提議誤當成問原因的陷阱；A 答非所問。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S02｜Intelligent eyewear is here: 10 ways to get the most out of your frames — Google (The Keyword blog)（2026-12-10）｜https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/"
+     ]
+    }
+   ]
+  },
+  "10": {
+   "topic": "應答問題",
+   "summary": "How much 問價格（Engadget：Warby Parker 款 395 美元，Gentle Monster 款 449 美元）→ 395 美元。A 回答頻率；C 用 No 回答 Wh- 問句。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Google Intelligent Eyewear review: The best vessel for Gemini yet — Engadget（2026-12-10）｜https://www.engadget.com/2341637/google-intelligent-eyewear-review/"
+     ]
+    }
+   ]
+  },
+  "11": {
+   "topic": "應答問題",
+   "summary": "問是否已安裝 12 月安全更新（微軟 12 月 Patch Tuesday 修補 1,329 個漏洞）→「還沒，等大家下班後再裝」。B 只用 Microsoft 聯想；C 回答地點。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S10｜Microsoft December Patch Tuesday covers 1,329 vulnerabilities, including two under active exploitation — CyberScoop（2026-12-08）｜https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/"
+     ]
+    }
+   ]
+  },
+  "12": {
+   "topic": "應答問題",
+   "summary": "Where 問哪裡找得到 Muse 新整合清單（Meta 新增 Adobe、HubSpot 等整合）→「在 Ken 早上分享的文章裡」。A 用 Muse/museum 音近陷阱；B 用 integrate 字形相近陷阱。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S03｜Muse now integrates with Adobe, HubSpot, and more business platforms — TechCrunch（2026-12-10）｜https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
+     ]
+    }
+   ]
+  },
+  "13": {
+   "topic": "選擇疑問句",
+   "summary": "選擇疑問句（現在連接 or 等下一季）→ 選「現在試，一開始是免費的」（TechCrunch：Muse 起始免費）。A 用 Yes 回答選擇疑問句且 connected 指建築連通；C 用 quarter（季／四分之一）同字異義。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S03｜Muse now integrates with Adobe, HubSpot, and more business platforms — TechCrunch（2026-12-10）｜https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
+     ]
+    }
+   ]
+  },
+  "14": {
+   "topic": "附加問句",
+   "summary": "附加問句確認 HomeView 更新是否今早推出（27.3 版加入第三方 AI 應用程式支援）→ Yes 並補充內容。B 用 view 聯想；C 重複 came out。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S04｜HomeView 27.3 Adds AI Apps, Soundscapes, and Door Lock Fix — MacRumors（2026-12-10）｜https://www.macrumors.com/2026/12/10/homeview-27-3-features/"
+     ]
+    }
+   ]
+  },
+  "15": {
+   "topic": "應答問題",
+   "summary": "When 問時間（MacRumors：iOS 27.3 預計下週初推出）→ Early next week。A 答地點；B 重複數字 27 的陷阱。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S04｜HomeView 27.3 Adds AI Apps, Soundscapes, and Door Lock Fix — MacRumors（2026-12-10）｜https://www.macrumors.com/2026/12/10/homeview-27-3-features/"
+     ]
+    }
+   ]
+  },
+  "16": {
+   "topic": "應答問題",
+   "summary": "Which app 問哪個應用程式下載最多（Apple 年度榜：ChatGPT 連續第二年居美國免費 iPhone 應用程式第一）→ ChatGPT。A 重複 download；C 回答時段。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S05｜ChatGPT is once again Apple's most downloaded free iPhone app in the US — TechCrunch（2026-12-09）｜https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
+     ]
+    }
+   ]
+  },
+  "17": {
+   "topic": "否定疑問句",
+   "summary": "否定疑問句確認 Gemini 是否進前十 → 「其實已升到第二名」（由第 10 名升至第 2 名）。A 用 ten 重複；B 用 top 重複字陷阱。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S05｜ChatGPT is once again Apple's most downloaded free iPhone app in the US — TechCrunch（2026-12-09）｜https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
+     ]
+    }
+   ]
+  },
+  "18": {
+   "topic": "提議",
+   "summary": "Would you like me to...? 主動提議 → Sure 並補充理由（YouTube 推出 youtube.com/books 書籍專頁，含創作者主持的讀書會）。B 用 book（預約）同字異義；C 把 channel 當成方向位置。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜YouTube is doubling down on BookTube with a dedicated destination page — Tubefilter（2026-12-10）｜https://www.tubefilter.com/2026/12/10/youtube-booktube-destination-page/"
+     ]
+    }
+   ]
+  },
+  "19": {
+   "topic": "應答問題",
+   "summary": "What should... do 問該怎麼做（Cloudflare 將於 2027 年 1 月 2 日停止在比利時提供 1.1.1.1）→「在 1 月 2 日前改用別的解析服務」。A 重複 change；C 只是新聞中的罰款金額，答非所問。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S07｜Cloudflare to ditch Belgian DNS service rather than play copyright cop — The Register（2026-12-10）｜https://www.theregister.com/networks/2026/12/10/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop/5315913"
+     ]
+    }
+   ]
+  },
+  "20": {
+   "topic": "應答問題",
+   "summary": "Why 問原因（為了避免布魯塞爾法院命令帶來的每日 10 萬歐元罰款）→ To avoid daily fines。A 用 pull 重複；B 只是相關常識，沒有回答原因。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S07｜Cloudflare to ditch Belgian DNS service rather than play copyright cop — The Register（2026-12-10）｜https://www.theregister.com/networks/2026/12/10/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop/5315913"
+     ]
+    }
+   ]
+  },
+  "21": {
+   "topic": "應答問題",
+   "summary": "問 DoorDash 是否已通知客戶資料外洩 → 「公司表示已通知受影響的人」（TechCrunch：DoorDash 已修補並通知用戶）。B 只用外送聯想；C 用 Door/doors 音近陷阱。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S09｜DoorDash data breach leaks over 273M users' addresses — TechCrunch（2026-12-07）｜https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
+     ]
+    }
+   ]
+  },
+  "22": {
+   "topic": "直述句回應",
+   "summary": "直述句表示收到密碼可能外洩的信 → 合理回應是建議立即更改密碼。A 用 leak（漏水）同字異義；C 重複 e-mail。",
+   "sections": []
+  },
+  "23": {
+   "topic": "應答問題",
+   "summary": "How many 問人數（眾議員 Raskin 表示 FBI 求職網站遭入侵，至少 10 萬人資料外洩）→ At least one hundred thousand。B 回答入侵途徑（how），不是人數；A 重複 hiring。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S08｜FBI data breach exposed personal information of 100,000 people, lawmaker says — TechCrunch（2026-12-10）｜https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+     ]
+    }
+   ]
+  },
+  "24": {
+   "topic": "應答問題",
+   "summary": "Who 問由誰通知員工 → 「IT 經理會發備忘錄」。B 用 training/train 字形相近；C 用 Yes 回答 Wh- 問句，且 secure 只是重複 security 字根。",
+   "sections": []
+  },
+  "25": {
+   "topic": "直述句回應",
+   "summary": "直述句說微軟本月修補超過 1,300 個漏洞（實際 1,329 個）→ 回應「那是破紀錄了吧？」以附加問句表達驚訝、請對方確認，是自然的回應（CyberScoop 指出微軟今年揭露的漏洞總數創紀錄）。A 用 thirteen 數字陷阱；C 用 fix（煮飯）同字異義。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S10｜Microsoft December Patch Tuesday covers 1,329 vulnerabilities, including two under active exploitation — CyberScoop（2026-12-08）｜https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/"
+     ]
+    }
+   ]
+  },
+  "26": {
+   "topic": "選擇疑問句",
+   "summary": "選擇疑問句（今晚 or 週末）→ 選 Tonight 並補充時間。A 用 critical（批評的）同字異義且以 Yes 回答選擇疑問句；B 用 patch（一小塊地）同字異義。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S10｜Microsoft December Patch Tuesday covers 1,329 vulnerabilities, including two under active exploitation — CyberScoop（2026-12-08）｜https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/"
+     ]
+    }
+   ]
+  },
+  "27": {
+   "topic": "應答問題",
+   "summary": "問台積電是否真的宣布再投資 1,000 億美元 → 「是，在鳳凰城的動土典禮上」（12 月 4 日 Fab 動土典禮，C.C. Wei 宣布）。B 用 hundred 重複；C 用 break（groundbreaking）字形陷阱。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S11｜TSMC to invest $100B more in US chip infrastructure — SiliconANGLE（2026-12-04）｜https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/",
+      "S12｜Trump joins TSMC groundbreaking for Arizona chip campus — Al Jazeera（2026-12-04）｜https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
+     ]
+    }
+   ]
+  },
+  "28": {
+   "topic": "應答問題",
+   "summary": "How many 問人數（台積電表示新園區將創造 40,000 個營建工作）→ About forty thousand。A 重複 campus；C 重複 construction。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S11｜TSMC to invest $100B more in US chip infrastructure — SiliconANGLE（2026-12-04）｜https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/",
+      "S12｜Trump joins TSMC groundbreaking for Arizona chip campus — Al Jazeera（2026-12-04）｜https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
+     ]
+    }
+   ]
+  },
+  "29": {
+   "topic": "附加問句",
+   "summary": "附加問句確認對方是否應徵鳳凰城的技術員職缺 → 間接回答「我還在更新履歷」（表示準備申請）。A 用 apply（塗抹）同字異義；B 重複 Phoenix。",
+   "sections": []
+  },
+  "30": {
+   "topic": "請求",
+   "summary": "Could you...? 請求傳送評測文章 → 「我馬上轉寄連結」。A 回答販售狀態而非處理請求；C 重複 review。",
+   "sections": []
+  },
+  "31": {
+   "topic": "應答問題",
+   "summary": "Which brand 問選哪個品牌的鏡框（智慧眼鏡由 Warby Parker 與 Gentle Monster 設計販售）→ Gentle Monster。B 用 frame（裱框）同字異義；C 重複 chose。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Google Intelligent Eyewear review: The best vessel for Gemini yet — Engadget（2026-12-10）｜https://www.engadget.com/2341637/google-intelligent-eyewear-review/"
+     ]
+    }
+   ]
+  },
+  "32": {
+   "topic": "地點推測",
+   "summary": "女子問 Do you carry them here?（你們有賣嗎），男子介紹 Warby Parker 與 Gentle Monster 鏡框與價格、可配度數鏡片 → 眼鏡行。雖然提到手機，但只是檢查相容性，不是維修中心 (B 錯)；沒有看診 (C 錯) 或研討會 (D 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Google Intelligent Eyewear review: The best vessel for Gemini yet — Engadget（2026-12-10）｜https://www.engadget.com/2341637/google-intelligent-eyewear-review/",
+      "S02｜Intelligent eyewear is here: 10 ways to get the most out of your frames — Google (The Keyword blog)（2026-12-10）｜https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/"
+     ]
+    }
+   ]
+  },
+  "33": {
+   "topic": "細節",
+   "summary": "I wear prescription lenses, though. Can I still get a pair? → 她需要配度數鏡片。收據、折扣、保固都沒提到。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Google Intelligent Eyewear review: The best vessel for Gemini yet — Engadget（2026-12-10）｜https://www.engadget.com/2341637/google-intelligent-eyewear-review/",
+      "S02｜Intelligent eyewear is here: 10 ways to get the most out of your frames — Google (The Keyword blog)（2026-12-10）｜https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/"
+     ]
+    }
+   ]
+  },
+  "34": {
+   "topic": "下一步行動",
+   "summary": "If you hand me your phone, I'll check the settings for you. → 女子把手機交給他 (here you go)，他接著要檢查手機版本（眼鏡需 iOS 26.6 以上）。其他選項沒有提到。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Google Intelligent Eyewear review: The best vessel for Gemini yet — Engadget（2026-12-10）｜https://www.engadget.com/2341637/google-intelligent-eyewear-review/",
+      "S02｜Intelligent eyewear is here: 10 ways to get the most out of your frames — Google (The Keyword blog)（2026-12-10）｜https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/"
+     ]
+    }
+   ]
+  },
+  "35": {
+   "topic": "主旨",
+   "summary": "對話圍繞 Meta 的 AI 代理 Muse 新增 HubSpot、Xero 等商業應用程式整合，以及能否用在他們的花店 → 討論一項 AI 工具。Xero 雖是記帳軟體，但沒有談會計法規 (A 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S03｜Muse now integrates with Adobe, HubSpot, and more business platforms — TechCrunch（2026-12-10）｜https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
+     ]
+    }
+   ]
+  },
+  "36": {
+   "topic": "說話者意圖",
+   "summary": "男子先擔心 AI 未經確認就發訊息給客戶，女子說「沒有使用者同意，什麼都不會發布、寄出或付款」，他回 That's the part I like → 他滿意「需經使用者核准」這一點。付費方案是之後才談的 (B 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S03｜Muse now integrates with Adobe, HubSpot, and more business platforms — TechCrunch（2026-12-10）｜https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
+     ]
+    }
+   ]
+  },
+  "37": {
+   "topic": "下一步行動",
+   "summary": "I'll link our HubSpot account to it this afternoon. → 連結軟體帳號。撰寫優惠是 Muse 可能代勞的事 (B 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S03｜Muse now integrates with Adobe, HubSpot, and more business platforms — TechCrunch（2026-12-10）｜https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
+     ]
+    }
+   ]
+  },
+  "38": {
+   "topic": "主旨",
+   "summary": "A breach exposed data on more than 273 million customers（DoorDash 資料外洩）→ 外送公司資料外洩。司機、運費、平板都沒提。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S09｜DoorDash data breach leaks over 273M users' addresses — TechCrunch（2026-12-07）｜https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
+     ]
+    }
+   ]
+  },
+  "39": {
+   "topic": "細節",
+   "summary": "Tom（M-Cn）說 DoorDash said the hackers used AI tools to get in → 利用 AI 工具入侵。其他方式都沒提到。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S09｜DoorDash data breach leaks over 273M users' addresses — TechCrunch（2026-12-07）｜https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
+     ]
+    }
+   ]
+  },
+  "40": {
+   "topic": "下一步行動",
+   "summary": "Kevin 問 Should I post a short notice on our Web site? 經理回 Please do, Kevin → 在網站上公告。檢查員工帳號雙重登入是 Tom 的工作。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S09｜DoorDash data breach leaks over 273M users' addresses — TechCrunch（2026-12-07）｜https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
+     ]
+    }
+   ]
+  },
+  "41": {
+   "topic": "細節",
+   "summary": "I'm putting together a slide for tomorrow's client meeting. → 為了客戶會議。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S05｜ChatGPT is once again Apple's most downloaded free iPhone app in the US — TechCrunch（2026-12-09）｜https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
+     ]
+    }
+   ]
+  },
+  "42": {
+   "topic": "圖表題",
+   "summary": "她要從 the app that climbed the most… moving up eight places 開始 → 表中 Up 8 places 的是 Google Gemini（由第 10 名升至第 2 名）。ChatGPT 是「頂端沒意外」的第一名，不是開場 (A 錯)；Threads 是下滑 (B 錯)；CapCut 是新進榜 (D 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S05｜ChatGPT is once again Apple's most downloaded free iPhone app in the US — TechCrunch（2026-12-09）｜https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
+     ]
+    }
+   ]
+  },
+  "43": {
+   "topic": "下一步行動",
+   "summary": "I'll e-mail you the full list of paid apps in a few minutes. → 付費應用程式完整排行。study app 是客戶的產品 (C 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S05｜ChatGPT is once again Apple's most downloaded free iPhone app in the US — TechCrunch（2026-12-09）｜https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
+     ]
+    }
+   ]
+  },
+  "44": {
+   "topic": "目的",
+   "summary": "We received your e-mail about Cloudflare. Is our office internet going to stop working? → 詢問收到的電子郵件內容。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S07｜Cloudflare to ditch Belgian DNS service rather than play copyright cop — The Register（2026-12-10）｜https://www.theregister.com/networks/2026/12/10/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop/5315913"
+     ]
+    }
+   ]
+  },
+  "45": {
+   "topic": "說話者意圖",
+   "summary": "男子說 1 月 2 日前要換解析服務，她回「那我們還有幾週時間」，並說員工正忙年底出貨 → 暗示不必馬上處理、時間還夠。B 與語意相反；C、D 沒有根據。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S07｜Cloudflare to ditch Belgian DNS service rather than play copyright cop — The Register（2026-12-10）｜https://www.theregister.com/networks/2026/12/10/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop/5315913"
+     ]
+    }
+   ]
+  },
+  "46": {
+   "topic": "提議",
+   "summary": "I can change your settings remotely one evening next week → 遠端更改設定。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S07｜Cloudflare to ditch Belgian DNS service rather than play copyright cop — The Register（2026-12-10）｜https://www.theregister.com/networks/2026/12/10/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop/5315913"
+     ]
+    }
+   ]
+  },
+  "47": {
+   "topic": "推論",
+   "summary": "That's great news for a staffing agency like ours. → 人力仲介公司。台積電是新聞主角，不是他們的公司 (A 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S11｜TSMC to invest $100B more in US chip infrastructure — SiliconANGLE（2026-12-04）｜https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/",
+      "S12｜Trump joins TSMC groundbreaking for Arizona chip campus — Al Jazeera（2026-12-04）｜https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
+     ]
+    }
+   ]
+  },
+  "48": {
+   "topic": "提議",
+   "summary": "I'd like to hold a hiring event in January → 舉辦徵才活動。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S11｜TSMC to invest $100B more in US chip infrastructure — SiliconANGLE（2026-12-04）｜https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/",
+      "S12｜Trump joins TSMC groundbreaking for Arizona chip campus — Al Jazeera（2026-12-04）｜https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
+     ]
+    }
+   ]
+  },
+  "49": {
+   "topic": "請求",
+   "summary": "Priya, could you call the college today and ask which dates are available? → 打電話給學院。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S11｜TSMC to invest $100B more in US chip infrastructure — SiliconANGLE（2026-12-04）｜https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/",
+      "S12｜Trump joins TSMC groundbreaking for Arizona chip campus — Al Jazeera（2026-12-04）｜https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
+     ]
+    }
+   ]
+  },
+  "50": {
+   "topic": "細節",
+   "summary": "Apple released HomeView 27.3 yesterday. → 軟體更新推出。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S04｜HomeView 27.3 Adds AI Apps, Soundscapes, and Door Lock Fix — MacRumors（2026-12-10）｜https://www.macrumors.com/2026/12/10/homeview-27-3-features/"
+     ]
+    }
+   ]
+  },
+  "51": {
+   "topic": "圖表題",
+   "summary": "Alicia 說她的場次是當天最後一場，提議 Why don't we switch? 男子同意 → Ben 改到 Alicia 原本的 3:00 P.M.（智慧眼鏡場）。1:00 P.M. 是他原本的時段 (C 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S04｜HomeView 27.3 Adds AI Apps, Soundscapes, and Door Lock Fix — MacRumors（2026-12-10）｜https://www.macrumors.com/2026/12/10/homeview-27-3-features/"
+     ]
+    }
+   ]
+  },
+  "52": {
+   "topic": "下一步行動",
+   "summary": "iOS 27.3 還沒推出，所以 I'll show that part with a short video instead → 用影片展示部分內容。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S04｜HomeView 27.3 Adds AI Apps, Soundscapes, and Door Lock Fix — MacRumors（2026-12-10）｜https://www.macrumors.com/2026/12/10/homeview-27-3-features/"
+     ]
+    }
+   ]
+  },
+  "53": {
+   "topic": "主旨",
+   "summary": "YouTube just launched a dedicated books page… → 討論影音網站的新書籍專頁及如何利用它推廣新書。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜YouTube is doubling down on BookTube with a dedicated destination page — Tubefilter（2026-12-10）｜https://www.tubefilter.com/2026/12/10/youtube-booktube-destination-page/"
+     ]
+    }
+   ]
+  },
+  "54": {
+   "topic": "說話者意圖",
+   "summary": "女子提議請 BookTube 創作者為新推理系列主持讀書會，他說 I'm all for it（我完全贊成），並舉去年 YouTube 影片觀看數最高佐證 → 贊同她的想法。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜YouTube is doubling down on BookTube with a dedicated destination page — Tubefilter（2026-12-10）｜https://www.tubefilter.com/2026/12/10/youtube-booktube-destination-page/"
+     ]
+    }
+   ]
+  },
+  "55": {
+   "topic": "下一步行動",
+   "summary": "Let me put together a list of creators who review mysteries. I'll have it ready by Friday. → 創作者名單。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜YouTube is doubling down on BookTube with a dedicated destination page — Tubefilter（2026-12-10）｜https://www.tubefilter.com/2026/12/10/youtube-booktube-destination-page/"
+     ]
+    }
+   ]
+  },
+  "56": {
+   "topic": "細節",
+   "summary": "video recordings stop after ninety seconds → 錄影長度受限。她說相機出奇地好 (D 錯)、電池一次約 9 小時夠用一整天 (C 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Google Intelligent Eyewear review: The best vessel for Gemini yet — Engadget（2026-12-10）｜https://www.engadget.com/2341637/google-intelligent-eyewear-review/"
+     ]
+    }
+   ]
+  },
+  "57": {
+   "topic": "細節",
+   "summary": "I'm thinking of getting a few pairs for our sales team → 給業務團隊用。工廠只是使用場所 (D 錯)；姪女是女子的家人 (B 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Google Intelligent Eyewear review: The best vessel for Gemini yet — Engadget（2026-12-10）｜https://www.engadget.com/2341637/google-intelligent-eyewear-review/"
+     ]
+    }
+   ]
+  },
+  "58": {
+   "topic": "建議",
+   "summary": "Then have them try the glasses first. The speakers aren't very loud… → 先試戴測試。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Google Intelligent Eyewear review: The best vessel for Gemini yet — Engadget（2026-12-10）｜https://www.engadget.com/2341637/google-intelligent-eyewear-review/"
+     ]
+    }
+   ]
+  },
+  "59": {
+   "topic": "細節",
+   "summary": "the attackers got in through a website vulnerability that hadn't been patched → 未修補的安全漏洞（換句話說：a security flaw that had not been fixed）。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S08｜FBI data breach exposed personal information of 100,000 people, lawmaker says — TechCrunch（2026-12-10）｜https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+     ]
+    }
+   ]
+  },
+  "60": {
+   "topic": "細節",
+   "summary": "女子問 How long do we keep them now, Sam? 由回答「Five years」的男子可知他就是 Sam；他先前說 we keep applicants' records much longer than we need to → 資料保存太久。他明確說軟體 fully up to date (B 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S08｜FBI data breach exposed personal information of 100,000 people, lawmaker says — TechCrunch（2026-12-10）｜https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+     ]
+    }
+   ]
+  },
+  "61": {
+   "topic": "下一步行動",
+   "summary": "女子問 Frank, what do you think? Frank 回答：I'll draft a new data retention policy → 撰寫新政策。刪除資料是 Sam 的建議，而且是一年後刪除，不是今天全刪 (C 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S08｜FBI data breach exposed personal information of 100,000 people, lawmaker says — TechCrunch（2026-12-10）｜https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+     ]
+    }
+   ]
+  },
+  "62": {
+   "topic": "細節",
+   "summary": "I brought the prescription with me. → 帶了驗光處方。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Google Intelligent Eyewear review: The best vessel for Gemini yet — Engadget（2026-12-10）｜https://www.engadget.com/2341637/google-intelligent-eyewear-review/"
+     ]
+    }
+   ]
+  },
+  "63": {
+   "topic": "圖表題",
+   "summary": "她上個月已驗光，不需要眼睛檢查（不付 60 美元），選 Gentle Monster 款 → 449 美元，度數鏡片安裝免費。395 是 Warby Parker 款 (B 錯)；509 是誤加檢查費 (C 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Google Intelligent Eyewear review: The best vessel for Gemini yet — Engadget（2026-12-10）｜https://www.engadget.com/2341637/google-intelligent-eyewear-review/"
+     ]
+    }
+   ]
+  },
+  "64": {
+   "topic": "下一步行動",
+   "summary": "We'll send you a text message when your glasses are ready → 傳簡訊通知。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Google Intelligent Eyewear review: The best vessel for Gemini yet — Engadget（2026-12-10）｜https://www.engadget.com/2341637/google-intelligent-eyewear-review/"
+     ]
+    }
+   ]
+  },
+  "65": {
+   "topic": "推論",
+   "summary": "Our tour guides meet visitors…, city walking tours, next month's tours → 旅遊導覽公司。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S02｜Intelligent eyewear is here: 10 ways to get the most out of your frames — Google (The Keyword blog)（2026-12-10）｜https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/"
+     ]
+    }
+   ]
+  },
+  "66": {
+   "topic": "細節",
+   "summary": "第一句：It can translate speech in more than seventy languages. → 語音翻譯（Google 官方：支援 70 多種語言）。之後才提到導航。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S02｜Intelligent eyewear is here: 10 ways to get the most out of your frames — Google (The Keyword blog)（2026-12-10）｜https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/"
+     ]
+    }
+   ]
+  },
+  "67": {
+   "topic": "決定",
+   "summary": "let's buy two pairs and try them out on next month's tours before we decide on more → 先買兩副試用。首爾辦公室已經存在 (A 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S02｜Intelligent eyewear is here: 10 ways to get the most out of your frames — Google (The Keyword blog)（2026-12-10）｜https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/"
+     ]
+    }
+   ]
+  },
+  "68": {
+   "topic": "圖表題",
+   "summary": "start with the product with the second-largest number of fixes → 圖中第二多的是 Office（220 個）。Windows 最多但會自動在夜間安裝 (A 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S10｜Microsoft December Patch Tuesday covers 1,329 vulnerabilities, including two under active exploitation — CyberScoop（2026-12-08）｜https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/"
+     ]
+    }
+   ]
+  },
+  "69": {
+   "topic": "原因",
+   "summary": ".NET Framework 的重大漏洞評分 9.8，攻擊者不需登入；Our customer Web site runs on that server, so I want to patch it tonight → 嚴重漏洞影響客戶網站所在的伺服器。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S10｜Microsoft December Patch Tuesday covers 1,329 vulnerabilities, including two under active exploitation — CyberScoop（2026-12-08）｜https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/"
+     ]
+    }
+   ]
+  },
+  "70": {
+   "topic": "下一步行動",
+   "summary": "主管請他寫公告告知網站將停機約一小時，他回 I'll post it by three o'clock. → 張貼給客戶的公告。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S10｜Microsoft December Patch Tuesday covers 1,329 vulnerabilities, including two under active exploitation — CyberScoop（2026-12-08）｜https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/"
+     ]
+    }
+   ]
+  },
+  "71": {
+   "topic": "主旨",
+   "summary": "Google's long-awaited smart glasses went on sale on Thursday → 新產品開賣。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Google Intelligent Eyewear review: The best vessel for Gemini yet — Engadget（2026-12-10）｜https://www.engadget.com/2341637/google-intelligent-eyewear-review/",
+      "S02｜Intelligent eyewear is here: 10 ways to get the most out of your frames — Google (The Keyword blog)（2026-12-10）｜https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/"
+     ]
+    }
+   ]
+  },
+  "72": {
+   "topic": "細節",
+   "summary": "The glasses have no built-in display. → A。B 錯：online and in retail stores；C 錯：Samsung 參與製造，鏡框由 Warby Parker 與 Gentle Monster 設計；D 錯：最低 395 美元。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Google Intelligent Eyewear review: The best vessel for Gemini yet — Engadget（2026-12-10）｜https://www.engadget.com/2341637/google-intelligent-eyewear-review/",
+      "S02｜Intelligent eyewear is here: 10 ways to get the most out of your frames — Google (The Keyword blog)（2026-12-10）｜https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/"
+     ]
+    }
+   ]
+  },
+  "73": {
+   "topic": "下一步",
+   "summary": "After the break, we'll hear from a local optician… → 當地驗光師的看法。Engadget 評分已在前面提過 (C 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Google Intelligent Eyewear review: The best vessel for Gemini yet — Engadget（2026-12-10）｜https://www.engadget.com/2341637/google-intelligent-eyewear-review/",
+      "S02｜Intelligent eyewear is here: 10 ways to get the most out of your frames — Google (The Keyword blog)（2026-12-10）｜https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/"
+     ]
+    }
+   ]
+  },
+  "74": {
+   "topic": "目的",
+   "summary": "I'd like to install the updates on your team's computers tomorrow evening at six. → 安排軟體更新。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S10｜Microsoft December Patch Tuesday covers 1,329 vulnerabilities, including two under active exploitation — CyberScoop（2026-12-08）｜https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/"
+     ]
+    }
+   ]
+  },
+  "75": {
+   "topic": "說話者意圖",
+   "summary": "接著說 so we can't wait until January → 說明為何不能拖延、必須盡快更新（CyberScoop：12 月更新中有兩個漏洞已遭實際利用）。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S10｜Microsoft December Patch Tuesday covers 1,329 vulnerabilities, including two under active exploitation — CyberScoop（2026-12-08）｜https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/"
+     ]
+    }
+   ]
+  },
+  "76": {
+   "topic": "請求",
+   "summary": "Please remind your team to save their work and leave their laptops plugged in at their desks → 提醒團隊把筆電留在桌上插著電。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S10｜Microsoft December Patch Tuesday covers 1,329 vulnerabilities, including two under active exploitation — CyberScoop（2026-12-08）｜https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/"
+     ]
+    }
+   ]
+  },
+  "77": {
+   "topic": "細節",
+   "summary": "announced plans to invest another one hundred billion dollars in its American operations → 在美國追加投資。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S11｜TSMC to invest $100B more in US chip infrastructure — SiliconANGLE（2026-12-04）｜https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/",
+      "S12｜Trump joins TSMC groundbreaking for Arizona chip campus — Al Jazeera（2026-12-04）｜https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
+     ]
+    }
+   ]
+  },
+  "78": {
+   "topic": "數字細節",
+   "summary": "create forty thousand construction jobs and eventually employ eighteen thousand workers → 最終雇用 18,000 人。40,000 是營建工作 (C 錯)；100,000 混淆了投資金額 (D 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S11｜TSMC to invest $100B more in US chip infrastructure — SiliconANGLE（2026-12-04）｜https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/",
+      "S12｜Trump joins TSMC groundbreaking for Arizona chip campus — Al Jazeera（2026-12-04）｜https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
+     ]
+    }
+   ]
+  },
+  "79": {
+   "topic": "細節",
+   "summary": "第一座廠每年用水約 17 億加侖，鳳凰城自 2022 年起處於乾旱警戒 → 用水問題。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S11｜TSMC to invest $100B more in US chip infrastructure — SiliconANGLE（2026-12-04）｜https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/",
+      "S12｜Trump joins TSMC groundbreaking for Arizona chip campus — Al Jazeera（2026-12-04）｜https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
+     ]
+    }
+   ]
+  },
+  "80": {
+   "topic": "原因",
+   "summary": "our design team works in Adobe, and our customer support runs on Zendesk → 公司已在使用這些工具。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S03｜Muse now integrates with Adobe, HubSpot, and more business platforms — TechCrunch（2026-12-10）｜https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
+     ]
+    }
+   ]
+  },
+  "81": {
+   "topic": "說話者意圖",
+   "summary": "前一句說付費方案最多容納 20 名團隊成員，接著說「我們有 14 人」→ 暗示方案人數上限足夠。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S03｜Muse now integrates with Adobe, HubSpot, and more business platforms — TechCrunch（2026-12-10）｜https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
+     ]
+    }
+   ]
+  },
+  "82": {
+   "topic": "下一步",
+   "summary": "I'll send everyone a login invitation this afternoon. → 登入邀請。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S03｜Muse now integrates with Adobe, HubSpot, and more business platforms — TechCrunch（2026-12-10）｜https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
+     ]
+    }
+   ]
+  },
+  "83": {
+   "topic": "聽眾",
+   "summary": "the podcast for people in the book business → 出版業人士。音樂、運動只是 YouTube 既有專頁的例子。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜YouTube is doubling down on BookTube with a dedicated destination page — Tubefilter（2026-12-10）｜https://www.tubefilter.com/2026/12/10/youtube-booktube-destination-page/"
+     ]
+    }
+   ]
+  },
+  "84": {
+   "topic": "原因",
+   "summary": "YouTube has given its own pages only to its most influential categories… so books joining that list is a big deal → 只有主要類別才有專頁。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜YouTube is doubling down on BookTube with a dedicated destination page — Tubefilter（2026-12-10）｜https://www.tubefilter.com/2026/12/10/youtube-booktube-destination-page/"
+     ]
+    }
+   ]
+  },
+  "85": {
+   "topic": "下一步",
+   "summary": "But first, a word from our sponsor. → 接下來是贊助商廣告。作者訪談在節目稍後 (A 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜YouTube is doubling down on BookTube with a dedicated destination page — Tubefilter（2026-12-10）｜https://www.tubefilter.com/2026/12/10/youtube-booktube-destination-page/"
+     ]
+    }
+   ]
+  },
+  "86": {
+   "topic": "說話者身分",
+   "summary": "I'm Helen Ward from information security. → 資訊安全部門員工。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S08｜FBI data breach exposed personal information of 100,000 people, lawmaker says — TechCrunch（2026-12-10）｜https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+      "S09｜DoorDash data breach leaks over 273M users' addresses — TechCrunch（2026-12-07）｜https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
+     ]
+    }
+   ]
+  },
+  "87": {
+   "topic": "細節",
+   "summary": "Breaches like these are often followed by a wave of fake e-mails… please be extra careful → 提防假冒郵件。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S08｜FBI data breach exposed personal information of 100,000 people, lawmaker says — TechCrunch（2026-12-10）｜https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+      "S09｜DoorDash data breach leaks over 273M users' addresses — TechCrunch（2026-12-07）｜https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
+     ]
+    }
+   ]
+  },
+  "88": {
+   "topic": "細節",
+   "summary": "We'll also run a short online quiz next Tuesday → 線上小測驗。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S08｜FBI data breach exposed personal information of 100,000 people, lawmaker says — TechCrunch（2026-12-10）｜https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+      "S09｜DoorDash data breach leaks over 273M users' addresses — TechCrunch（2026-12-07）｜https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
+     ]
+    }
+   ]
+  },
+  "89": {
+   "topic": "細節",
+   "summary": "a court order obtained by the sports rights holders DAZN and The Twelfth Player → 體育轉播版權方。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S07｜Cloudflare to ditch Belgian DNS service rather than play copyright cop — The Register（2026-12-10）｜https://www.theregister.com/networks/2026/12/10/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop/5315913"
+     ]
+    }
+   ]
+  },
+  "90": {
+   "topic": "圖表題",
+   "summary": "推薦 the service that complied with the court order by blocking the listed sites → 表中「Available (blocks court-listed sites)」的是 Google Public DNS（The Register：Google 因封鎖相關網域而仍可在比利時使用）。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S07｜Cloudflare to ditch Belgian DNS service rather than play copyright cop — The Register（2026-12-10）｜https://www.theregister.com/networks/2026/12/10/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop/5315913"
+     ]
+    }
+   ]
+  },
+  "91": {
+   "topic": "請求",
+   "summary": "If your office will be closed that week, please contact us → 聯絡講者的公司。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S07｜Cloudflare to ditch Belgian DNS service rather than play copyright cop — The Register（2026-12-10）｜https://www.theregister.com/networks/2026/12/10/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop/5315913"
+     ]
+    }
+   ]
+  },
+  "92": {
+   "topic": "圖表題",
+   "summary": "The figure that bothered me most… was the limit on recording（拍兒子足球賽一直被切斷）→ 表中「Longest video clip 90 seconds」。電池她說沒問題 (B、C 錯)；照片她很滿意 (A 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Google Intelligent Eyewear review: The best vessel for Gemini yet — Engadget（2026-12-10）｜https://www.engadget.com/2341637/google-intelligent-eyewear-review/"
+     ]
+    }
+   ]
+  },
+  "93": {
+   "topic": "建議",
+   "summary": "if you mainly want a camera, wait for a newer version → 等新版本。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Google Intelligent Eyewear review: The best vessel for Gemini yet — Engadget（2026-12-10）｜https://www.engadget.com/2341637/google-intelligent-eyewear-review/"
+     ]
+    }
+   ]
+  },
+  "94": {
+   "topic": "請求",
+   "summary": "please send me your questions by Friday → 寄問題來。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Google Intelligent Eyewear review: The best vessel for Gemini yet — Engadget（2026-12-10）｜https://www.engadget.com/2341637/google-intelligent-eyewear-review/"
+     ]
+    }
+   ]
+  },
+  "95": {
+   "topic": "地點",
+   "summary": "Welcome to tonight's smart home workshop. → 工作坊。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S04｜HomeView 27.3 Adds AI Apps, Soundscapes, and Door Lock Fix — MacRumors（2026-12-10）｜https://www.macrumors.com/2026/12/10/homeview-27-3-features/"
+     ]
+    }
+   ]
+  },
+  "96": {
+   "topic": "細節",
+   "summary": "there's no wake word, so you'll need to open the app on the screen before you start talking → 必須先開啟 App 才能使用。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S04｜HomeView 27.3 Adds AI Apps, Soundscapes, and Door Lock Fix — MacRumors（2026-12-10）｜https://www.macrumors.com/2026/12/10/homeview-27-3-features/"
+     ]
+    }
+   ]
+  },
+  "97": {
+   "topic": "下一步",
+   "summary": "I'll show you how to install the update step by step. → 示範安裝更新。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S04｜HomeView 27.3 Adds AI Apps, Soundscapes, and Door Lock Fix — MacRumors（2026-12-10）｜https://www.macrumors.com/2026/12/10/homeview-27-3-features/"
+     ]
+    }
+   ]
+  },
+  "98": {
+   "topic": "主旨",
+   "summary": "artificial intelligence is the big story → AI 應用程式。社群 App 是被 AI 聊天機器人超越的對象 (B 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S05｜ChatGPT is once again Apple's most downloaded free iPhone app in the US — TechCrunch（2026-12-09）｜https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
+     ]
+    }
+   ]
+  },
+  "99": {
+   "topic": "細節",
+   "summary": "Google Gemini jumped from tenth place to second → A。第一名仍是 ChatGPT (B 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S05｜ChatGPT is once again Apple's most downloaded free iPhone app in the US — TechCrunch（2026-12-09）｜https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
+     ]
+    }
+   ]
+  },
+  "100": {
+   "topic": "圖表題",
+   "summary": "will talk about the number one paid iPhone app → 表中 Paid iPhone app 的第一名是 Shadowrocket（一款 VPN／代理工具，與隱私話題相符）。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S05｜ChatGPT is once again Apple's most downloaded free iPhone app in the US — TechCrunch（2026-12-09）｜https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
+     ]
+    }
+   ]
+  },
+  "101": {
+   "topic": "介系詞",
+   "summary": "特定日期前用 on（on December 10）。in 用於月份／年份，at 用於時刻，by 表「最遲在……之前」，與 went on sale 這個已發生的事件不合。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "Google 的 Intelligent Eyewear 智慧眼鏡於 12 月 10 日在網路與實體零售店開賣。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "Google's Intelligent Eyewear went on sale on December 10, both online and in retail stores."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S02｜Intelligent eyewear is here: 10 ways to get the most out of your frames — Google (The Keyword blog)（2026-12-10）｜https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/"
+     ]
+    }
+   ]
+  },
+  "102": {
+   "topic": "連接詞",
+   "summary": "空格後是完整子句，且前後是「三星做硬體／兩家眼鏡品牌負責鏡框設計」的分工對照 → 對比連接詞 while。despite、because of 是介系詞，後面不能接子句；unless（除非）語意不合。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "眼鏡的大部分硬體由三星製造，而 Warby Parker 與 Gentle Monster 則負責鏡框設計。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "Samsung made most of the glasses' hardware, while Warby Parker and Gentle Monster handled the frame design."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Google Intelligent Eyewear review: The best vessel for Gemini yet — Engadget（2026-12-10）｜https://www.engadget.com/2341637/google-intelligent-eyewear-review/"
+     ]
+    }
+   ]
+  },
+  "103": {
+   "topic": "分詞修飾",
+   "summary": "iPhones running iOS 26.6 = iPhones that run iOS 26.6，現在分詞片語修飾前面名詞。句中已有動詞 can be paired，不能再放 run／runs／ran 當第二個動詞。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "根據評測，這款眼鏡可與執行 iOS 26.6 或更新版本的 iPhone 配對。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "According to the review, the glasses can be paired with iPhones running iOS 26.6 or later."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Google Intelligent Eyewear review: The best vessel for Gemini yet — Engadget（2026-12-10）｜https://www.engadget.com/2341637/google-intelligent-eyewear-review/"
+     ]
+    }
+   ]
+  },
+  "104": {
+   "topic": "副詞位置",
+   "summary": "enough 修飾形容詞時放在形容詞後面：not loud enough（不夠大聲）。too、very 要放在形容詞前；such 修飾名詞片語。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "評測者稱讚眼鏡戴起來舒適，但表示喇叭音量不夠大。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "Reviewers praised the glasses' comfort but said the speakers were not loud enough."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Google Intelligent Eyewear review: The best vessel for Gemini yet — Engadget（2026-12-10）｜https://www.engadget.com/2341637/google-intelligent-eyewear-review/"
+     ]
+    }
+   ]
+  },
+  "105": {
+   "topic": "詞性（名詞）",
+   "summary": "所有格 the user's 後面要接名詞 → approval（核准）。approve 是動詞，approving／approved 是分詞。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "Meta 表示，未經使用者核准，Muse 不會發布、寄送或花費任何東西。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "Meta says that Muse will not publish, send, or spend anything without the user's approval."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S03｜Muse now integrates with Adobe, HubSpot, and more business platforms — TechCrunch（2026-12-10）｜https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
+     ]
+    }
+   ]
+  },
+  "106": {
+   "topic": "動詞形式",
+   "summary": "begin 後接不定詞 to V 或動名詞 V-ing；選項中只有 to test 正確。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "Meta 正開始在每月 14.99 美元起的付費專業方案中測試 Muse。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "Meta is beginning to test Muse in its paid professional plans, which start at $14.99 per month."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S03｜Muse now integrates with Adobe, HubSpot, and more business platforms — TechCrunch（2026-12-10）｜https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
+     ]
+    }
+   ]
+  },
+  "107": {
+   "topic": "介系詞（慣用語）",
+   "summary": "for the first time（第一次）是固定用法。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "有了 HomeView 27.3，使用者首次可以從主畫面刪除應用程式。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "With HomeView 27.3, users can delete apps from the home screen for the first time."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S04｜HomeView 27.3 Adds AI Apps, Soundscapes, and Door Lock Fix — MacRumors（2026-12-10）｜https://www.macrumors.com/2026/12/10/homeview-27-3-features/"
+     ]
+    }
+   ]
+  },
+  "108": {
+   "topic": "連接詞",
+   "summary": "語意：「必須先開啟 App，才能和它說話」→ before。after 順序相反；until、since 語意不合。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "由於沒有喚醒詞，HomeView 使用者必須先開啟 AI 應用程式才能和它對話。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "Because there is no wake word, HomeView owners must open an AI app before they can talk to it."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S04｜HomeView 27.3 Adds AI Apps, Soundscapes, and Door Lock Fix — MacRumors（2026-12-10）｜https://www.macrumors.com/2026/12/10/homeview-27-3-features/"
+     ]
+    }
+   ]
+  },
+  "109": {
+   "topic": "字彙",
+   "summary": "for the second consecutive year（連續第二年）。lasting 持久的、frequent 頻繁的、previous 先前的，都不能表達「連續」。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "ChatGPT 連續第二年成為美國下載次數最多的免費 iPhone 應用程式。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "ChatGPT was the most downloaded free iPhone app in the United States for the second consecutive year."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S05｜ChatGPT is once again Apple's most downloaded free iPhone app in the US — TechCrunch（2026-12-09）｜https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
+     ]
+    }
+   ]
+  },
+  "110": {
+   "topic": "最高級",
+   "summary": "the ___ jump of any app 是「所有 App 中最大」的比較範圍 → 最高級 the biggest。more big 不是正確形式。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "Google Gemini 在前十名中進步幅度最大，從第十名升到第二名。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "Google Gemini made the biggest jump of any app in the top ten, rising from tenth place to second."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S05｜ChatGPT is once again Apple's most downloaded free iPhone app in the US — TechCrunch（2026-12-09）｜https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
+     ]
+    }
+   ]
+  },
+  "111": {
+   "topic": "使役動詞",
+   "summary": "let + 受詞 + 原形動詞 → lets viewers save。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "YouTube 新的書籍專頁讓觀眾可以把書加入待讀清單。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "YouTube's new books page lets viewers save titles to a to-be-read list."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜YouTube is doubling down on BookTube with a dedicated destination page — Tubefilter（2026-12-10）｜https://www.tubefilter.com/2026/12/10/youtube-booktube-destination-page/"
+     ]
+    }
+   ]
+  },
+  "112": {
+   "topic": "詞性（副詞）",
+   "summary": "修飾動詞片語 link viewers to book sales → 副詞 directly（直接地）。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "符合資格的作者與創作者可以用 YouTube Shopping 把觀眾直接連到購書頁面。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "Eligible authors and creators can use YouTube Shopping to link viewers directly to book sales."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜YouTube is doubling down on BookTube with a dedicated destination page — Tubefilter（2026-12-10）｜https://www.tubefilter.com/2026/12/10/youtube-booktube-destination-page/"
+     ]
+    }
+   ]
+  },
+  "113": {
+   "topic": "詞性（動詞）",
+   "summary": "助動詞 would 後接原形動詞 → suspend（暫停）。suspense（懸疑）、suspension 是名詞；suspended 是過去式／分詞。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "Cloudflare 表示將暫停在比利時的 1.1.1.1 服務，而不冒每天被罰 10 萬歐元的風險。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "Cloudflare said it would suspend its 1.1.1.1 service in Belgium rather than risk fines of €100,000 per day."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S07｜Cloudflare to ditch Belgian DNS service rather than play copyright cop — The Register（2026-12-10）｜https://www.theregister.com/networks/2026/12/10/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop/5315913"
+     ]
+    }
+   ]
+  },
+  "114": {
+   "topic": "詞性（形容詞）",
+   "summary": "修飾名詞 access → 形容詞 unauthorized（未經授權的）。authorization、authority 是名詞，authorize 是動詞。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "這項法院命令是由體育版權方提出的，他們想阻止未經授權存取有授權的內容。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "The court order was requested by sports rights holders who want to stop unauthorized access to licensed content."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S07｜Cloudflare to ditch Belgian DNS service rather than play copyright cop — The Register（2026-12-10）｜https://www.theregister.com/networks/2026/12/10/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop/5315913"
+     ]
+    }
+   ]
+  },
+  "115": {
+   "topic": "連接詞",
+   "summary": "空格後是子句（the fines take effect），需要連接詞 → before（在罰款生效之前）。during、within、between 是介系詞，不能接子句。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "Cloudflare 正對判決提出上訴，但上訴不會在罰款生效前審理。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "Cloudflare is appealing the decision, but the appeal will not be heard before the fines take effect."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S07｜Cloudflare to ditch Belgian DNS service rather than play copyright cop — The Register（2026-12-10）｜https://www.theregister.com/networks/2026/12/10/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop/5315913"
+     ]
+    }
+   ]
+  },
+  "116": {
+   "topic": "平行結構",
+   "summary": "and 連接兩個過去完成式動詞：had shut down … and (had) patched → patched。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "DoorDash 表示已切斷未經授權的存取，並修補受影響的系統。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "DoorDash said it had shut down the unauthorized access and patched the affected systems."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S09｜DoorDash data breach leaks over 273M users' addresses — TechCrunch（2026-12-07）｜https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
+     ]
+    }
+   ]
+  },
+  "117": {
+   "topic": "詞性（副詞）",
+   "summary": "修飾形容詞 sensitive → 副詞 especially（特別）。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "外洩的 DoorDash 資料特別敏感，因為它們透露了顧客住在哪裡或在哪裡工作。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "The leaked DoorDash records are especially sensitive because they reveal where customers live or work."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S09｜DoorDash data breach leaks over 273M users' addresses — TechCrunch（2026-12-07）｜https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
+     ]
+    }
+   ]
+  },
+  "118": {
+   "topic": "動名詞",
+   "summary": "介系詞 by 後接動名詞 → by exploiting（藉由利用）。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "據報導，駭客利用一個未修補的網站漏洞入侵 FBI 的求職網站。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "The hackers reportedly broke into the FBI's careers portal by exploiting an unpatched website vulnerability."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S08｜FBI data breach exposed personal information of 100,000 people, lawmaker says — TechCrunch（2026-12-10）｜https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+     ]
+    }
+   ]
+  },
+  "119": {
+   "topic": "慣用語",
+   "summary": "ahead of（在……之前）。prior 要用 prior to；before 直接接名詞不加 of；earlier 不與 of 連用。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "FBI 發言人表示，該局已在法定期限之前通知國會。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "An FBI spokesperson said the bureau had notified Congress ahead of the legal deadline."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S08｜FBI data breach exposed personal information of 100,000 people, lawmaker says — TechCrunch（2026-12-10）｜https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+     ]
+    }
+   ]
+  },
+  "120": {
+   "topic": "關係代名詞",
+   "summary": "逗號後的非限定關係子句，代替前面整件事 → which。that 不能用在逗號後；what 不當關係代名詞接先行詞；who 指人。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "在微軟 12 月修補的 1,329 個漏洞中，有 811 個屬於 Windows，使它成為受影響最多的產品。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "Of the 1,329 flaws Microsoft fixed in December, 811 were in Windows, which made it by far the most affected product."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S10｜Microsoft December Patch Tuesday covers 1,329 vulnerabilities, including two under active exploitation — CyberScoop（2026-12-08）｜https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/"
+     ]
+    }
+   ]
+  },
+  "121": {
+   "topic": "字彙",
+   "summary": "withhold（暫不公開、保留）符合「先不發布詳細報告」。withdraw 撤回、withstand 承受、wither 枯萎，都不合語意。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "Searchlight Cyber 已與 Cloudflare 和 Akamai 分享緩解措施，但暫時不公開該漏洞的詳細報告。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "Searchlight Cyber has shared mitigations with Cloudflare and Akamai but is withholding its detailed writeup of the flaw for now."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S10｜Microsoft December Patch Tuesday covers 1,329 vulnerabilities, including two under active exploitation — CyberScoop（2026-12-08）｜https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/"
+     ]
+    }
+   ]
+  },
+  "122": {
+   "topic": "介系詞（慣用語）",
+   "summary": "on top of（在……之外再加上）。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "台積電新的 1,000 億美元承諾，是在已承諾投資美國的 2,650 億美元之外再加上的。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "TSMC's new $100 billion pledge comes on top of the $265 billion it had already committed to the United States."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S11｜TSMC to invest $100B more in US chip infrastructure — SiliconANGLE（2026-12-04）｜https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/"
+     ]
+    }
+   ]
+  },
+  "123": {
+   "topic": "詞性（形容詞）",
+   "summary": "be 動詞 are 後接形容詞當補語 → operational（投入運作的）。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "台積電表示，等所有晶圓廠都投入運作後，亞利桑那園區將雇用 18,000 名員工。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "TSMC says the Arizona campus will employ 18,000 workers once all of its fabs are operational."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S11｜TSMC to invest $100B more in US chip infrastructure — SiliconANGLE（2026-12-04）｜https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/"
+     ]
+    }
+   ]
+  },
+  "124": {
+   "topic": "介系詞＋時態",
+   "summary": "現在完成式 has been 搭配過去時間點 2022 → since。for 接一段時間；from 須搭配 to；during 不與完成式時間起點連用。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "這項擴建在鳳凰城引發擔憂，因為該市自 2022 年起就處於乾旱警戒。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "The expansion has raised concerns in Phoenix, which has been under a drought alert since 2022."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S12｜Trump joins TSMC groundbreaking for Arizona chip campus — Al Jazeera（2026-12-04）｜https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
+     ]
+    }
+   ]
+  },
+  "125": {
+   "topic": "字彙",
+   "summary": "overnight（在夜間）安裝才不會打斷大家工作，符合 so that 子句。overall 整體的、overtime 加班、overhead 頭頂上的／經常費用，語意不合。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "Alvarez 女士要求 IT 團隊在夜間安裝更新，以免打斷任何人的工作。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "Ms. Alvarez asked the IT team to install the updates overnight so that no one's work would be interrupted."
+    }
+   ]
+  },
+  "126": {
+   "topic": "介系詞",
+   "summary": "表「最遲在……之前完成」用 by。until 表動作持續到某時；within 後接一段期間（within a month）；since 接過去起點。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "所有員工都必須在月底前完成線上資安訓練。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "All employees are required to complete the online security training by the end of the month."
+    }
+   ]
+  },
+  "127": {
+   "topic": "代名詞",
+   "summary": "修飾名詞 phones 要用所有格 their。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "購買智慧眼鏡之前，顧客應確認自己的手機是否相容。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "Before purchasing smart glasses, customers should check whether their phones are compatible."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Google Intelligent Eyewear review: The best vessel for Gemini yet — Engadget（2026-12-10）｜https://www.engadget.com/2341637/google-intelligent-eyewear-review/"
+     ]
+    }
+   ]
+  },
+  "128": {
+   "topic": "平行結構",
+   "summary": "from A to B 中，A 是動名詞 spotting，B 也要用動名詞 carrying（carry out 執行）；這裡的 to 是介系詞。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "Muse 能處理整個工作流程，從發現新機會到實際執行都包辦。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "Muse can handle entire workflows, from spotting new opportunities to carrying them out."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S03｜Muse now integrates with Adobe, HubSpot, and more business platforms — TechCrunch（2026-12-10）｜https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
+     ]
+    }
+   ]
+  },
+  "129": {
+   "topic": "介系詞",
+   "summary": "within just one week（短短一週內）表在一段期間之內。since 要接過去時間點且搭配完成式；until 表持續到某時；by 接時間點，不接「一段期間＋of」。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "Engadget 的評測者說，戴上這副眼鏡短短一週內，他使用 AI 的次數就比以往任何時候都多。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "The Engadget reviewer said that within just one week of wearing the glasses, he was using AI more than ever."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Google Intelligent Eyewear review: The best vessel for Gemini yet — Engadget（2026-12-10）｜https://www.engadget.com/2341637/google-intelligent-eyewear-review/"
+     ]
+    }
+   ]
+  },
+  "130": {
+   "topic": "字彙",
+   "summary": "water conservation measures（節水措施）是固定搭配。preservation 多指保存古蹟／食物；observation 觀察；conversation 對話。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "由於科羅拉多河供水縮減，鳳凰城計畫自 2027 年初起實施更嚴格的節水措施。"
+    },
+    {
+     "type": "quote",
+     "title": "完整句子",
+     "content": "Phoenix plans tighter water conservation measures from early 2027 because of cuts to Colorado River supplies."
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S12｜Trump joins TSMC groundbreaking for Arizona chip campus — Al Jazeera（2026-12-04）｜https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
+     ]
+    }
+   ]
+  },
+  "131": {
+   "topic": "介系詞（慣用語）",
+   "summary": "on display（陳列展示中）是固定用法：have both styles on display＝兩款都已上架展示。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Google Intelligent Eyewear review: The best vessel for Gemini yet — Engadget（2026-12-10）｜https://www.engadget.com/2341637/google-intelligent-eyewear-review/",
+      "S02｜Intelligent eyewear is here: 10 ways to get the most out of your frames — Google (The Keyword blog)（2026-12-10）｜https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/"
+     ]
+    }
+   ]
+  },
+  "132": {
+   "topic": "轉折副詞",
+   "summary": "前句「眼鏡沒有螢幕」，後句「改為對 Gemini 助理說話」→ Instead（取而代之）。Therefore 因果、Similarly 類比、Otherwise 否則，都不合。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Google Intelligent Eyewear review: The best vessel for Gemini yet — Engadget（2026-12-10）｜https://www.engadget.com/2341637/google-intelligent-eyewear-review/",
+      "S02｜Intelligent eyewear is here: 10 ways to get the most out of your frames — Google (The Keyword blog)（2026-12-10）｜https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/"
+     ]
+    }
+   ]
+  },
+  "133": {
+   "topic": "片語",
+   "summary": "be in use（正在使用中）→ the camera is in use。is using 會變成「相機在使用（某物）」，缺受詞且語意不通；use 是原形，useful 意思是「有用的」，不合。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Google Intelligent Eyewear review: The best vessel for Gemini yet — Engadget（2026-12-10）｜https://www.engadget.com/2341637/google-intelligent-eyewear-review/",
+      "S02｜Intelligent eyewear is here: 10 ways to get the most out of your frames — Google (The Keyword blog)（2026-12-10）｜https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/"
+     ]
+    }
+   ]
+  },
+  "134": {
+   "topic": "句子插入",
+   "summary": "下一句 Simply visit our Web site or call your nearest store to book a fitting（預約試戴配鏡）→ 前面應先提到可配度數鏡片、預約免費。A 說店要整修關閉，與「歡迎來店」矛盾；B、C 與上下文無關。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Google Intelligent Eyewear review: The best vessel for Gemini yet — Engadget（2026-12-10）｜https://www.engadget.com/2341637/google-intelligent-eyewear-review/",
+      "S02｜Intelligent eyewear is here: 10 ways to get the most out of your frames — Google (The Keyword blog)（2026-12-10）｜https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/"
+     ]
+    }
+   ]
+  },
+  "135": {
+   "topic": "字彙",
+   "summary": "flaws are being exploited by attackers（漏洞正被攻擊者利用）。explore 探索、explain 解釋、export 出口，都不能搭配「攻擊者利用漏洞」。CyberScoop：12 月更新中有兩個漏洞已遭實際利用。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S10｜Microsoft December Patch Tuesday covers 1,329 vulnerabilities, including two under active exploitation — CyberScoop（2026-12-08）｜https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/"
+     ]
+    }
+   ]
+  },
+  "136": {
+   "topic": "介系詞",
+   "summary": "between A and B（在 A 與 B 之間）→ between 7:00 P.M. and 9:00 P.M.。from 要搭配 to；during 後接一段期間名詞；among 用於三者以上。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S10｜Microsoft December Patch Tuesday covers 1,329 vulnerabilities, including two under active exploitation — CyberScoop（2026-12-08）｜https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/"
+     ]
+    }
+   ]
+  },
+  "137": {
+   "topic": "句子插入",
+   "summary": "前句要求下班前讓電腦保持開機 → 接著說明「若關機，則改在隔天早上更新」最連貫。A、B、D 與更新安排無關。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S10｜Microsoft December Patch Tuesday covers 1,329 vulnerabilities, including two under active exploitation — CyberScoop（2026-12-08）｜https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/"
+     ]
+    }
+   ]
+  },
+  "138": {
+   "topic": "詞性（動詞）",
+   "summary": "do not 後接原形動詞 → interrupt（中斷）。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S10｜Microsoft December Patch Tuesday covers 1,329 vulnerabilities, including two under active exploitation — CyberScoop（2026-12-08）｜https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/"
+     ]
+    }
+   ]
+  },
+  "139": {
+   "topic": "分詞修飾",
+   "summary": "book clubs (which are) hosted by their favorite creators → 讀書會「被」創作者主持，用過去分詞 hosted。hosting 表主動，與 by 不合。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜YouTube is doubling down on BookTube with a dedicated destination page — Tubefilter（2026-12-10）｜https://www.tubefilter.com/2026/12/10/youtube-booktube-destination-page/"
+     ]
+    }
+   ]
+  },
+  "140": {
+   "topic": "代名詞",
+   "summary": "先行詞 categories 是複數 → their own pages。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜YouTube is doubling down on BookTube with a dedicated destination page — Tubefilter（2026-12-10）｜https://www.tubefilter.com/2026/12/10/youtube-booktube-destination-page/"
+     ]
+    }
+   ]
+  },
+  "141": {
+   "topic": "句子插入",
+   "summary": "下一句以 TikTok's BookTok community, for example 舉例說明競爭對手的影響力 → 前句應提出「YouTube 面臨激烈競爭」。C 文中沒有根據；B、D 與上下文無關。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜YouTube is doubling down on BookTube with a dedicated destination page — Tubefilter（2026-12-10）｜https://www.tubefilter.com/2026/12/10/youtube-booktube-destination-page/"
+     ]
+    }
+   ]
+  },
+  "142": {
+   "topic": "副詞（時態搭配）",
+   "summary": "will 表未來 → soon（不久）。lately、recently 搭配完成式或過去式；formerly 表「以前」。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜YouTube is doubling down on BookTube with a dedicated destination page — Tubefilter（2026-12-10）｜https://www.tubefilter.com/2026/12/10/youtube-booktube-destination-page/"
+     ]
+    }
+   ]
+  },
+  "143": {
+   "topic": "詞性（名詞）",
+   "summary": "介系詞 without 後接名詞 → without permission（未經許可）。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S07｜Cloudflare to ditch Belgian DNS service rather than play copyright cop — The Register（2026-12-10）｜https://www.theregister.com/networks/2026/12/10/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop/5315913"
+     ]
+    }
+   ]
+  },
+  "144": {
+   "topic": "轉折語",
+   "summary": "前句說網站可能突然無法載入，後句再補充另一個問題（員工可能不知道原因）→ In addition（此外）。The Register 報導也指出許多使用者不會得到清楚的說明。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S07｜Cloudflare to ditch Belgian DNS service rather than play copyright cop — The Register（2026-12-10）｜https://www.theregister.com/networks/2026/12/10/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop/5315913"
+     ]
+    }
+   ]
+  },
+  "145": {
+   "topic": "句子插入",
+   "summary": "前句說 Nordel 會替所有客戶切換解析服務，後句說會寄信確認時間 → 中間說明「客戶不需自行處理」最自然。其他選項與通知內容無關。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S07｜Cloudflare to ditch Belgian DNS service rather than play copyright cop — The Register（2026-12-10）｜https://www.theregister.com/networks/2026/12/10/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop/5315913"
+     ]
+    }
+   ]
+  },
+  "146": {
+   "topic": "詞性（名詞）",
+   "summary": "所有格 your 後接名詞 → your patience（您的耐心）。patients 是「病人」，語意不合。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S07｜Cloudflare to ditch Belgian DNS service rather than play copyright cop — The Register（2026-12-10）｜https://www.theregister.com/networks/2026/12/10/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop/5315913"
+     ]
+    }
+   ]
+  },
+  "147": {
+   "topic": "推論",
+   "summary": "Mine says my name, phone number, and home address may have been exposed → 她收到個資可能外洩的通知。信用卡並未被提及遭竊 (C 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S09｜DoorDash data breach leaks over 273M users' addresses — TechCrunch（2026-12-07）｜https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
+     ]
+    }
+   ]
+  },
+  "148": {
+   "topic": "說話者意圖",
+   "summary": "Omar 說要小心更多詐騙電話與簡訊，她回「假期前正好需要這個」——反諷語氣，表示不高興、覺得麻煩。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S09｜DoorDash data breach leaks over 273M users' addresses — TechCrunch（2026-12-07）｜https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
+     ]
+    }
+   ]
+  },
+  "149": {
+   "topic": "主旨",
+   "summary": "Apple has published its annual lists of the most downloaded apps and games → 年度熱門應用程式排行。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S05｜ChatGPT is once again Apple's most downloaded free iPhone app in the US — TechCrunch（2026-12-09）｜https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
+     ]
+    }
+   ]
+  },
+  "150": {
+   "topic": "細節",
+   "summary": "Threads fell from second to sixth → 排名比 2025 年低。首次進榜的是 CapCut (A 錯)；維持第七的是 YouTube (D 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S05｜ChatGPT is once again Apple's most downloaded free iPhone app in the US — TechCrunch（2026-12-09）｜https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
+     ]
+    }
+   ]
+  },
+  "151": {
+   "topic": "細節",
+   "summary": "On the iPad… YouTube was the most downloaded free app, followed by ChatGPT → YouTube。ChatGPT 是 iPad 第二、iPhone 第一 (A 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S05｜ChatGPT is once again Apple's most downloaded free iPhone app in the US — TechCrunch（2026-12-09）｜https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
+     ]
+    }
+   ]
+  },
+  "152": {
+   "topic": "目的",
+   "summary": "Now Available: Google Intelligent Eyewear… Try on the new… smart glasses in our store → 告知顧客新產品上市。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Google Intelligent Eyewear review: The best vessel for Gemini yet — Engadget（2026-12-10）｜https://www.engadget.com/2341637/google-intelligent-eyewear-review/",
+      "S02｜Intelligent eyewear is here: 10 ways to get the most out of your frames — Google (The Keyword blog)（2026-12-10）｜https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/"
+     ]
+    }
+   ]
+  },
+  "153": {
+   "topic": "細節",
+   "summary": "Please bring your phone to your appointment so that our staff can help you pair it → 帶手機。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Google Intelligent Eyewear review: The best vessel for Gemini yet — Engadget（2026-12-10）｜https://www.engadget.com/2341637/google-intelligent-eyewear-review/",
+      "S02｜Intelligent eyewear is here: 10 ways to get the most out of your frames — Google (The Keyword blog)（2026-12-10）｜https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/"
+     ]
+    }
+   ]
+  },
+  "154": {
+   "topic": "細節",
+   "summary": "show you how to connect your business accounts… and use it to find new customers → 把商業帳號連結到 AI 工具。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S03｜Muse now integrates with Adobe, HubSpot, and more business platforms — TechCrunch（2026-12-10）｜https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
+     ]
+    }
+   ]
+  },
+  "155": {
+   "topic": "細節",
+   "summary": "Please bring a laptop. → 自備電腦（laptop → computer 換句話說）。工作坊免費（FREE WORKSHOP），14.99 美元是 Meta One 方案起價 (A 錯)；週四舉行 (B 錯)；在 Room 204 實體上課 (C 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S03｜Muse now integrates with Adobe, HubSpot, and more business platforms — TechCrunch（2026-12-10）｜https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
+     ]
+    }
+   ]
+  },
+  "156": {
+   "topic": "目的",
+   "summary": "Starting in January, we will stream our monthly discussions on the café's YouTube channel → 宣布讀書會改為線上直播。投票結果只是順帶一提 (D 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜YouTube is doubling down on BookTube with a dedicated destination page — Tubefilter（2026-12-10）｜https://www.tubefilter.com/2026/12/10/youtube-booktube-destination-page/"
+     ]
+    }
+   ]
+  },
+  "157": {
+   "topic": "請求",
+   "summary": "Please reply… if you would be willing to appear on camera → 回覆是否願意入鏡（appear on camera → be filmed）。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜YouTube is doubling down on BookTube with a dedicated destination page — Tubefilter（2026-12-10）｜https://www.tubefilter.com/2026/12/10/youtube-booktube-destination-page/"
+     ]
+    }
+   ]
+  },
+  "158": {
+   "topic": "目的",
+   "summary": "we will make three changes, effective January 4 → 說明處理應徵者資料的新規定。外洩發生在 FBI，不是 Delmont Health (A 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S08｜FBI data breach exposed personal information of 100,000 people, lawmaker says — TechCrunch（2026-12-10）｜https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+     ]
+    }
+   ]
+  },
+  "159": {
+   "topic": "細節",
+   "summary": "no longer be asked for Social Security numbers until a job offer has been made → 錄取通知發出後才詢問。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S08｜FBI data breach exposed personal information of 100,000 people, lawmaker says — TechCrunch（2026-12-10）｜https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+     ]
+    }
+   ]
+  },
+  "160": {
+   "topic": "細節",
+   "summary": "Security keys will be handed out at the HR team meeting on December 21 → 發放安全金鑰。新規定 1 月 4 日生效 (D 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S08｜FBI data breach exposed personal information of 100,000 people, lawmaker says — TechCrunch（2026-12-10）｜https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+     ]
+    }
+   ]
+  },
+  "161": {
+   "topic": "目的",
+   "summary": "Cloudflare says it will stop offering… 1.1.1.1, in Belgium → 報導某公司將停止在某國提供服務。上訴尚未審理 (C 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S07｜Cloudflare to ditch Belgian DNS service rather than play copyright cop — The Register（2026-12-10）｜https://www.theregister.com/networks/2026/12/10/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop/5315913"
+     ]
+    }
+   ]
+  },
+  "162": {
+   "topic": "原因",
+   "summary": "the appeal will not be heard before fines of €100,000 per day would begin, so the company has decided to suspend the service → 為避免每日高額罰款。上訴並未被駁回，只是來不及審理 (A 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S07｜Cloudflare to ditch Belgian DNS service rather than play copyright cop — The Register（2026-12-10）｜https://www.theregister.com/networks/2026/12/10/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop/5315913"
+     ]
+    }
+   ]
+  },
+  "163": {
+   "topic": "細節",
+   "summary": "Google… complied by blocking the listed domains → 遵守法院指示。Google 仍可在比利時使用，曾撤出（並預計再次撤出）的是 Cisco 的 OpenDNS (B 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S07｜Cloudflare to ditch Belgian DNS service rather than play copyright cop — The Register（2026-12-10）｜https://www.theregister.com/networks/2026/12/10/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop/5315913"
+     ]
+    }
+   ]
+  },
+  "164": {
+   "topic": "主旨",
+   "summary": "let's split up the work，接著各自認領 Exchange、Office、.NET 的更新 → 分配安全更新工作。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S10｜Microsoft December Patch Tuesday covers 1,329 vulnerabilities, including two under active exploitation — CyberScoop（2026-12-08）｜https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/"
+     ]
+    }
+   ]
+  },
+  "165": {
+   "topic": "原因",
+   "summary": "One of the two exploited flaws is in Exchange, so it should go first → 其中一個遭實際利用的漏洞在 Exchange（CyberScoop：Exchange Server 的偽冒漏洞遭利用）。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S10｜Microsoft December Patch Tuesday covers 1,329 vulnerabilities, including two under active exploitation — CyberScoop（2026-12-08）｜https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/"
+     ]
+    }
+   ]
+  },
+  "166": {
+   "topic": "說話者意圖",
+   "summary": "Already on it（已經在處理了），接著說正在備援伺服器上測試修補程式 → 已開始處理，但尚未完成 (A 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S10｜Microsoft December Patch Tuesday covers 1,329 vulnerabilities, including two under active exploitation — CyberScoop（2026-12-08）｜https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/"
+     ]
+    }
+   ]
+  },
+  "167": {
+   "topic": "推論",
+   "summary": "Grace 請她 send them a reminder today（提醒出差的業務連上 VPN 以便遠端更新）→ 聯絡同事連上網路。測試修補是 Raj (B 錯)；四點會議由 Grace 召集 (C 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S10｜Microsoft December Patch Tuesday covers 1,329 vulnerabilities, including two under active exploitation — CyberScoop（2026-12-08）｜https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/"
+     ]
+    }
+   ]
+  },
+  "168": {
+   "topic": "主旨",
+   "summary": "broke ground… and announced that it will invest an additional $100 billion → 公司擴大營運的計畫。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S11｜TSMC to invest $100B more in US chip infrastructure — SiliconANGLE（2026-12-04）｜https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/",
+      "S12｜Trump joins TSMC groundbreaking for Arizona chip campus — Al Jazeera（2026-12-04）｜https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
+     ]
+    }
+   ]
+  },
+  "169": {
+   "topic": "細節",
+   "summary": "TSMC chief executive C.C. Wei → 台積電的領導人（chief executive → head 換句話說）。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S11｜TSMC to invest $100B more in US chip infrastructure — SiliconANGLE（2026-12-04）｜https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/",
+      "S12｜Trump joins TSMC groundbreaking for Arizona chip campus — Al Jazeera（2026-12-04）｜https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
+     ]
+    }
+   ]
+  },
+  "170": {
+   "topic": "數字細節",
+   "summary": "with another 20,000 jobs created indirectly → 20,000。18,000 是直接雇用 (B 錯)；40,000 是營建工作 (C 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S11｜TSMC to invest $100B more in US chip infrastructure — SiliconANGLE（2026-12-04）｜https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/",
+      "S12｜Trump joins TSMC groundbreaking for Arizona chip campus — Al Jazeera（2026-12-04）｜https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
+     ]
+    }
+   ]
+  },
+  "171": {
+   "topic": "句子插入",
+   "summary": "[3] 後面接 Cook said Apple chip production at TSMC's Arizona fab will pass 100 million units → 先介紹 Apple 是台積電第二大客戶、已採購亞利桑那製造的晶片，再引述 Cook，最連貫。[4] 段落談的是用水問題，不合。（Al Jazeera：Nvidia 是台積電最大客戶，其次是 Apple。）",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S11｜TSMC to invest $100B more in US chip infrastructure — SiliconANGLE（2026-12-04）｜https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/",
+      "S12｜Trump joins TSMC groundbreaking for Arizona chip campus — Al Jazeera（2026-12-04）｜https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
+     ]
+    }
+   ]
+  },
+  "172": {
+   "topic": "目的",
+   "summary": "文章介紹功能、列出缺點（There are drawbacks）並下總評（Overall…）→ 評測新裝置。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Google Intelligent Eyewear review: The best vessel for Gemini yet — Engadget（2026-12-10）｜https://www.engadget.com/2341637/google-intelligent-eyewear-review/"
+     ]
+    }
+   ]
+  },
+  "173": {
+   "topic": "NOT 題",
+   "summary": "There is no display → 眼鏡沒有螢幕，無法在螢幕上顯示地圖；導航功能也要明年更新才推出。A＝take dictation；C＝translate speech；D＝save a contact from a business card，都有提到。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Google Intelligent Eyewear review: The best vessel for Gemini yet — Engadget（2026-12-10）｜https://www.engadget.com/2341637/google-intelligent-eyewear-review/"
+     ]
+    }
+   ]
+  },
+  "174": {
+   "topic": "細節",
+   "summary": "if the light is covered, the camera will not work → 相機無法使用。直播根本不支援 (D 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Google Intelligent Eyewear review: The best vessel for Gemini yet — Engadget（2026-12-10）｜https://www.engadget.com/2341637/google-intelligent-eyewear-review/"
+     ]
+    }
+   ]
+  },
+  "175": {
+   "topic": "推論",
+   "summary": "A navigation feature… is expected to arrive in an update next year → 目前還沒有。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Google Intelligent Eyewear review: The best vessel for Gemini yet — Engadget（2026-12-10）｜https://www.engadget.com/2341637/google-intelligent-eyewear-review/"
+     ]
+    }
+   ]
+  },
+  "176": {
+   "topic": "細節",
+   "summary": "Muse already worked with dozens of business apps, including Shopify and Slack → B。9 月底是開放給小型企業 (A 錯)；未經同意不會發布 (C 錯)；14.99 美元是方案起價，不是每人 (D 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S03｜Muse now integrates with Adobe, HubSpot, and more business platforms — TechCrunch（2026-12-10）｜https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
+     ]
+    }
+   ]
+  },
+  "177": {
+   "topic": "同義字",
+   "summary": "an agent with context about a company's entire operation＝掌握公司整體營運「背景資訊」的代理 → background information。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S03｜Muse now integrates with Adobe, HubSpot, and more business platforms — TechCrunch（2026-12-10）｜https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
+     ]
+    }
+   ]
+  },
+  "178": {
+   "topic": "雙篇整合",
+   "summary": "信中說 we already use Xero for our books and Gusto for payroll；文章列出的新整合包含 Gusto → C。Shopify、Slack 是原本就支援的，不是新加入的，信中也沒說有使用。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S03｜Muse now integrates with Adobe, HubSpot, and more business platforms — TechCrunch（2026-12-10）｜https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
+     ]
+    }
+   ]
+  },
+  "179": {
+   "topic": "原因",
+   "summary": "I reached the usage limit after about an hour, and our staff of six would also like to use it → 免費版使用量不夠。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S03｜Muse now integrates with Adobe, HubSpot, and more business platforms — TechCrunch（2026-12-10）｜https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
+     ]
+    }
+   ]
+  },
+  "180": {
+   "topic": "雙篇整合",
+   "summary": "她想訂付費方案；文章說 Meta One 專業方案 start at $14.99 per month → 至少每月 14.99 美元。方案最多容納 20 人，並非限定超過 20 人的公司 (B 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S03｜Muse now integrates with Adobe, HubSpot, and more business platforms — TechCrunch（2026-12-10）｜https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
+     ]
+    }
+   ]
+  },
+  "181": {
+   "topic": "目的",
+   "summary": "網頁逐項列出免手持協助、即時翻譯、導航、通話等功能 → 介紹產品功能。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S02｜Intelligent eyewear is here: 10 ways to get the most out of your frames — Google (The Keyword blog)（2026-12-10）｜https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/"
+     ]
+    }
+   ]
+  },
+  "182": {
+   "topic": "細節",
+   "summary": "Hand-gesture controls require a compatible Wear OS smartwatch → 相容的智慧手錶。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S02｜Intelligent eyewear is here: 10 ways to get the most out of your frames — Google (The Keyword blog)（2026-12-10）｜https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/"
+     ]
+    }
+   ]
+  },
+  "183": {
+   "topic": "目的",
+   "summary": "I hope the translation feature will help guides answer questions more naturally → 說明翻譯功能為何有用。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S02｜Intelligent eyewear is here: 10 ways to get the most out of your frames — Google (The Keyword blog)（2026-12-10）｜https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/"
+     ]
+    }
+   ]
+  },
+  "184": {
+   "topic": "雙篇整合",
+   "summary": "信中說 ETA 分享與 Uber 整合無法在 iPhone 上使用；網頁說這些功能 require a Pixel or Galaxy phone → A。網頁沒說 TMap 只能用 Galaxy (D 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S02｜Intelligent eyewear is here: 10 ways to get the most out of your frames — Google (The Keyword blog)（2026-12-10）｜https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/"
+     ]
+    }
+   ]
+  },
+  "185": {
+   "topic": "請求",
+   "summary": "send me your feedback after each tour by filling out the form on our intranet → 每次導覽後填表。二月是公司做決定的時間，不是開會 (C 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S02｜Intelligent eyewear is here: 10 ways to get the most out of your frames — Google (The Keyword blog)（2026-12-10）｜https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/"
+     ]
+    }
+   ]
+  },
+  "186": {
+   "topic": "細節",
+   "summary": "received $6.6 billion in grants and $5 billion in loans under the CHIPS Act → 補助與貸款。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S11｜TSMC to invest $100B more in US chip infrastructure — SiliconANGLE（2026-12-04）｜https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/",
+      "S12｜Trump joins TSMC groundbreaking for Arizona chip campus — Al Jazeera（2026-12-04）｜https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
+     ]
+    }
+   ]
+  },
+  "187": {
+   "topic": "細節",
+   "summary": "It has also proposed a $22.6 billion plant in Brazos County, Texas → 提議在德州建廠。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S11｜TSMC to invest $100B more in US chip infrastructure — SiliconANGLE（2026-12-04）｜https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/",
+      "S12｜Trump joins TSMC groundbreaking for Arizona chip campus — Al Jazeera（2026-12-04）｜https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
+     ]
+    }
+   ]
+  },
+  "188": {
+   "topic": "細節",
+   "summary": "Site Safety Coordinator: $41/hour. OSHA safety certification required → 需要證照。時薪 41 美元是最高的 (C 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S11｜TSMC to invest $100B more in US chip infrastructure — SiliconANGLE（2026-12-04）｜https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/",
+      "S12｜Trump joins TSMC groundbreaking for Arizona chip campus — Al Jazeera（2026-12-04）｜https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
+     ]
+    }
+   ]
+  },
+  "189": {
+   "topic": "雙篇整合",
+   "summary": "他沒有電工經驗，申請 the position that includes paid training；廣告中提供有薪訓練的是 Apprentice Electrician，時薪 22 美元 → B。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S11｜TSMC to invest $100B more in US chip infrastructure — SiliconANGLE（2026-12-04）｜https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/",
+      "S12｜Trump joins TSMC groundbreaking for Arizona chip campus — Al Jazeera（2026-12-04）｜https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
+     ]
+    }
+   ]
+  },
+  "190": {
+   "topic": "請求",
+   "summary": "1 月 14 日要參加姊妹婚禮，Would it be possible to schedule an interview at your office during the week of January 18 instead? → 改天面試。廣告也說無法出席者可申請到辦公室面試。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S11｜TSMC to invest $100B more in US chip infrastructure — SiliconANGLE（2026-12-04）｜https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/",
+      "S12｜Trump joins TSMC groundbreaking for Arizona chip campus — Al Jazeera（2026-12-04）｜https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
+     ]
+    }
+   ]
+  },
+  "191": {
+   "topic": "細節",
+   "summary": "Have I Been Pwned, a breach notification service… says the data of more than 273 million DoorDash customers was leaked → 外洩通報服務。議員 Raskin 談的是 FBI 事件 (C 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S08｜FBI data breach exposed personal information of 100,000 people, lawmaker says — TechCrunch（2026-12-10）｜https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+      "S09｜DoorDash data breach leaks over 273M users' addresses — TechCrunch（2026-12-07）｜https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
+     ]
+    }
+   ]
+  },
+  "192": {
+   "topic": "細節",
+   "summary": "It is the company's second known breach; in 2019 it disclosed an incident → 以前也發生過外洩。它已通知用戶 (B 錯)；使用 AI 工具的是駭客 (D 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S08｜FBI data breach exposed personal information of 100,000 people, lawmaker says — TechCrunch（2026-12-10）｜https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+      "S09｜DoorDash data breach leaks over 273M users' addresses — TechCrunch（2026-12-07）｜https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
+     ]
+    }
+   ]
+  },
+  "193": {
+   "topic": "目的",
+   "summary": "we are offering a 45-minute \"Spot the Scam\" training session… Please sign up → 鼓勵員工參加訓練。公司本身並未外洩 (B 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S08｜FBI data breach exposed personal information of 100,000 people, lawmaker says — TechCrunch（2026-12-10）｜https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+      "S09｜DoorDash data breach leaks over 273M users' addresses — TechCrunch（2026-12-07）｜https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
+     ]
+    }
+   ]
+  },
+  "194": {
+   "topic": "三篇整合",
+   "summary": "早班 6:00–15:00，須選「下班後開始的實體課」：12/14 9:00（上班中且已額滿）、12/15 2:00 P.M.（仍在班內）、12/16 4:30 P.M. 是線上課（他們沒有工作電腦）→ 只有 12/17 4:00 P.M. 在 Room A 符合。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S08｜FBI data breach exposed personal information of 100,000 people, lawmaker says — TechCrunch（2026-12-10）｜https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+      "S09｜DoorDash data breach leaks over 273M users' addresses — TechCrunch（2026-12-07）｜https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
+     ]
+    }
+   ]
+  },
+  "195": {
+   "topic": "細節",
+   "summary": "We changed its password yesterday as a precaution → 已更改密碼。信中請大家繼續使用公司帳號，所以沒有關閉 (A 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S08｜FBI data breach exposed personal information of 100,000 people, lawmaker says — TechCrunch（2026-12-10）｜https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+      "S09｜DoorDash data breach leaks over 273M users' addresses — TechCrunch（2026-12-07）｜https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
+     ]
+    }
+   ]
+  },
+  "196": {
+   "topic": "目的",
+   "summary": "What's New in HomeView 27.3… Here are the highlights → 說明軟體更新的新功能。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S04｜HomeView 27.3 Adds AI Apps, Soundscapes, and Door Lock Fix — MacRumors（2026-12-10）｜https://www.macrumors.com/2026/12/10/homeview-27-3-features/"
+     ]
+    }
+   ]
+  },
+  "197": {
+   "topic": "NOT 題",
+   "summary": "Soundscapes 列出 Fireplace, Forest, Night, Ocean, Rain, Stream, Soft Noise，沒有 Thunder（雷聲）。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S04｜HomeView 27.3 Adds AI Apps, Soundscapes, and Door Lock Fix — MacRumors（2026-12-10）｜https://www.macrumors.com/2026/12/10/homeview-27-3-features/"
+     ]
+    }
+   ]
+  },
+  "198": {
+   "topic": "雙篇整合",
+   "summary": "網頁：AI App 要等配對的 iPhone 更新到 iOS 27.3 才會出現，而 iOS 27.3 預計下週初才推出；她 12 月 10 日（昨天）更新了 hub → iPhone 還沒有所需版本。ChatGPT 在支援名單上 (B 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S04｜HomeView 27.3 Adds AI Apps, Soundscapes, and Door Lock Fix — MacRumors（2026-12-10）｜https://www.macrumors.com/2026/12/10/homeview-27-3-features/"
+     ]
+    }
+   ]
+  },
+  "199": {
+   "topic": "三篇整合",
+   "summary": "她有三台 hub 要一次設定，表單 Service 寫 all hubs；網頁收費第一台 49 美元、之後每台 20 美元 → 49＋20×2＝89 美元。$147 是誤以三台都 49 計 (D 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S04｜HomeView 27.3 Adds AI Apps, Soundscapes, and Door Lock Fix — MacRumors（2026-12-10）｜https://www.macrumors.com/2026/12/10/homeview-27-3-features/"
+     ]
+    }
+   ]
+  },
+  "200": {
+   "topic": "三篇整合",
+   "summary": "表單 Service：HomeView update and setup (all hubs)，對照信中她有廚房、客廳、臥室三台 hub → 會處理三台。日期是週六 (B 錯)；時間 9:00–10:30 為一個半小時 (C 錯)。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S04｜HomeView 27.3 Adds AI Apps, Soundscapes, and Door Lock Fix — MacRumors（2026-12-10）｜https://www.macrumors.com/2026/12/10/homeview-27-3-features/"
+     ]
+    }
+   ]
+  }
+ },
+ "groups": {
+  "32-34": {
+   "topic": "題組情境",
+   "summary": "顧客在眼鏡行詢問 12 月 10 日開賣的 Google 智慧眼鏡（Intelligent Eyewear）。店員說有 Warby Parker（395 美元）與 Gentle Monster（449 美元）兩種款式，也能配度數鏡片；但眼鏡需要較新的手機系統，iPhone 須為 iOS 26.6 以上，店員請她交出手機幫忙檢查設定。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重點字彙",
+     "items": [
+      "carry（商店）有販售",
+      "prescription lenses 度數鏡片",
+      "operating system 作業系統"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Google Intelligent Eyewear review: The best vessel for Gemini yet — Engadget（2026-12-10）｜https://www.engadget.com/2341637/google-intelligent-eyewear-review/",
+      "S02｜Intelligent eyewear is here: 10 ways to get the most out of your frames — Google (The Keyword blog)（2026-12-10）｜https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/"
+     ]
+    }
+   ]
+  },
+  "35-37": {
+   "topic": "題組情境",
+   "summary": "花店老闆與員工 Oliver 談 Meta 的 AI 代理 Muse 新增 HubSpot、Xero 等整合。店裡的客戶名單在 HubSpot、帳務在 Xero，Muse 可以找出很久沒訂花的客戶並草擬優惠。Oliver 擔心 AI 擅自發訊息，老闆說根據報導，未經使用者同意不會發布、寄送或花錢。Muse 一開始免費，Meta 也開始在每月 14.99 美元起的付費專業方案中測試 Muse；兩人決定先試免費版，Oliver 下午連結 HubSpot 帳號。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重點字彙",
+     "items": [
+      "integration 整合",
+      "bookkeeping 記帳",
+      "approval 核准"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S03｜Muse now integrates with Adobe, HubSpot, and more business platforms — TechCrunch（2026-12-10）｜https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
+     ]
+    }
+   ]
+  },
+  "38-40": {
+   "topic": "題組情境",
+   "summary": "餐廳經理和員工 Kevin、Tom 討論 DoorDash 資料外洩：超過 2.73 億名顧客的姓名、電子郵件、電話與住址外流。DoorDash 表示駭客使用 AI 工具入侵，公司已切斷存取並修補系統。餐廳自己的訂餐系統不和 DoorDash 共用資料，經理希望主動告訴顧客；Kevin 負責在網站公告，Tom 在午餐尖峰前檢查所有員工帳號是否啟用雙重登入。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重點字彙",
+     "items": [
+      "breach 資料外洩",
+      "patch 修補",
+      "two-step login 兩步驟登入",
+      "lunch rush 午餐尖峰"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S09｜DoorDash data breach leaks over 273M users' addresses — TechCrunch（2026-12-07）｜https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
+     ]
+    }
+   ]
+  },
+  "41-43": {
+   "topic": "題組情境",
+   "summary": "行銷公司兩位同事看 Apple 公布的 2026 年美國 iPhone 下載排行：ChatGPT 連續第二年居免費應用程式第一；女子準備隔天客戶會議的簡報，要從排名上升最多（上升 8 名）的應用程式開講。客戶做讀書類 App，訊息重點是「AI 助理已融入日常」。付費榜第一是 VPN 應用程式 Shadowrocket，男子會寄完整付費榜給她。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重點字彙",
+     "items": [
+      "year-end chart 年度排行",
+      "climb 上升",
+      "remarkable 驚人的"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S05｜ChatGPT is once again Apple's most downloaded free iPhone app in the US — TechCrunch（2026-12-09）｜https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
+     ]
+    }
+   ]
+  },
+  "44-46": {
+   "topic": "題組情境",
+   "summary": "布魯塞爾一家物流公司的 Claire 打電話給 IT 顧問：他們收到關於 Cloudflare 的通知。顧問說明公司網路使用 Cloudflare 的公共 DNS 解析服務 1.1.1.1，Cloudflare 將於 1 月 2 日停止在比利時提供；原因是布魯塞爾法院要求 DNS 業者封鎖部分體育串流網站，Cloudflare 雖上訴，但每天可能被罰 10 萬歐元，因此選擇暫停服務。Claire 覺得還有幾週時間，顧問建議別拖到假期，提議下週某晚遠端更改設定，對方選週三晚上。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重點字彙",
+     "items": [
+      "DNS resolver 網域名稱解析服務",
+      "appeal 上訴",
+      "suspend 暫停",
+      "remotely 遠端地"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S07｜Cloudflare to ditch Belgian DNS service rather than play copyright cop — The Register（2026-12-10）｜https://www.theregister.com/networks/2026/12/10/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop/5315913"
+     ]
+    }
+   ]
+  },
+  "47-49": {
+   "topic": "題組情境",
+   "summary": "鳳凰城一家人力仲介公司的三位員工談台積電（TSMC）再加碼 1,000 億美元投資亞利桑那州：動土典禮有川普總統與 Apple 的 Tim Cook 出席，台積電表示新園區將創造 4 萬個營建工作。他們預期電工、管線工需求大增，打算 1 月辦徵才活動；公司會議室太小，改租社區學院的禮堂（該學院有大型電工訓練課程，學生應該也會有興趣），請 Priya 今天打電話詢問可用日期。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重點字彙",
+     "items": [
+      "groundbreaking 動土典禮",
+      "staffing agency 人力仲介",
+      "pipefitter 管線工",
+      "sign up 招募、登記"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S11｜TSMC to invest $100B more in US chip infrastructure — SiliconANGLE（2026-12-04）｜https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/",
+      "S12｜Trump joins TSMC groundbreaking for Arizona chip campus — Al Jazeera（2026-12-04）｜https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
+     ]
+    }
+   ]
+  },
+  "50-52": {
+   "topic": "題組情境",
+   "summary": "電器行員工 Ben 想延長週六的 HomeView 示範：Apple 昨天推出 HomeView 27.3，可執行 ChatGPT、Claude 等 AI 助理，還有新的 Soundscapes 環境音 App，但他只有 45 分鐘。Alicia 的智慧眼鏡場次是最後一場，提議兩人交換。Alicia 提醒使用 AI App 需要配對的 iPhone 升到 iOS 27.3，而它預計下週初才推出，Ben 決定那部分改用短片展示。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重點字彙",
+     "items": [
+      "slot 時段",
+      "ambient sounds 環境音",
+      "paired 已配對的"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S04｜HomeView 27.3 Adds AI Apps, Soundscapes, and Door Lock Fix — MacRumors（2026-12-10）｜https://www.macrumors.com/2026/12/10/homeview-27-3-features/"
+     ]
+    }
+   ]
+  },
+  "53-55": {
+   "topic": "題組情境",
+   "summary": "出版社的兩位員工談 YouTube 在美國推出的書籍專頁：有類型書架、書評、創作者主持的讀書會，讀者也能把書加入「待讀清單」。女子提議請 BookTube 創作者為新推理系列辦讀書會，男子贊成；符合資格的創作者還能透過 YouTube Shopping 直接連到購書頁面。女子週五前整理一份評論推理小說的創作者名單。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重點字彙",
+     "items": [
+      "dedicated 專屬的",
+      "to-be-read list 待讀清單",
+      "eligible 符合資格的"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜YouTube is doubling down on BookTube with a dedicated destination page — Tubefilter（2026-12-10）｜https://www.tubefilter.com/2026/12/10/youtube-booktube-destination-page/"
+     ]
+    }
+   ]
+  },
+  "56-58": {
+   "topic": "題組情境",
+   "summary": "同事 Erin 買了 Google 新智慧眼鏡：大致滿意，舒適、相機很好，但錄影 90 秒就會停止，姪女的鋼琴發表會只好一直重錄新片段。電池一次充電約 9 小時，充電盒還能再充好幾次。男同事想替業務團隊買幾副，方便拜訪客戶時免手持記筆記；Erin 提醒喇叭音量不大，在吵雜工廠可能聽不清楚，建議先試戴。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重點字彙",
+     "items": [
+      "recital 發表會",
+      "hands-free 免手持的",
+      "site visit 實地拜訪"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Google Intelligent Eyewear review: The best vessel for Gemini yet — Engadget（2026-12-10）｜https://www.engadget.com/2341637/google-intelligent-eyewear-review/"
+     ]
+    }
+   ]
+  },
+  "59-61": {
+   "topic": "題組情境",
+   "summary": "一家公司的人資主管與 IT 的 Sam、Frank 開會：FBI 的求職招募網站 9 月遭駭，一名議員表示至少 10 萬人的姓名、地址、社會安全號碼被竊，駭客據報是利用未修補的網站漏洞入侵。公司的求職網站也收集類似資料；Sam 檢查後發現軟體已是最新，但應徵者資料保存了五年、太久，建議一年後刪除。Frank 會起草新的資料保存政策並送法務審閱。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重點字彙",
+     "items": [
+      "portal 入口網站",
+      "vulnerability 漏洞",
+      "data retention policy 資料保存政策"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S08｜FBI data breach exposed personal information of 100,000 people, lawmaker says — TechCrunch（2026-12-10）｜https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+     ]
+    }
+   ]
+  },
+  "62-64": {
+   "topic": "題組情境",
+   "summary": "顧客到眼鏡行訂購配度數鏡片的 Google 智慧眼鏡。她上個月已驗光並帶來處方，所以不必做眼睛檢查。她試戴後覺得 Gentle Monster 款比 Warby Parker 款適合她。鏡片約一週到貨，店家會傳簡訊通知取件。（表中兩款售價 395／449 美元與新聞一致；眼鏡行與其服務收費為虛構。）",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重點字彙",
+     "items": [
+      "prescription 處方",
+      "suit 適合",
+      "pick up 取件"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Google Intelligent Eyewear review: The best vessel for Gemini yet — Engadget（2026-12-10）｜https://www.engadget.com/2341637/google-intelligent-eyewear-review/"
+     ]
+    }
+   ]
+  },
+  "65-67": {
+   "topic": "題組情境",
+   "summary": "旅遊公司的兩位員工討論 Google 智慧眼鏡：可翻譯 70 多種語言的語音，也能透過 Google Maps 提供逐步步行導航，對新導遊很有幫助。首爾分公司也能用，因為 Google 表示眼鏡上的 Gemini 在美國與韓國提供，在韓國還能搭配 NAVER Maps 與 TMap。主管決定先買兩副在下個月的行程試用，同事週六去店裡取貨。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重點字彙",
+     "items": [
+      "turn-by-turn directions 逐步導航",
+      "try out 試用"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S02｜Intelligent eyewear is here: 10 ways to get the most out of your frames — Google (The Keyword blog)（2026-12-10）｜https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/"
+     ]
+    }
+   ]
+  },
+  "68-70": {
+   "topic": "題組情境",
+   "summary": "IT 人員向主管 Clarke 報告微軟 12 月更新共修補 1,329 個漏洞。Windows 占大多數但會在夜間自動安裝，他建議先處理修補數第二多、業務團隊整天使用的產品。.NET Framework 的重大漏洞評分 9.8、攻擊者不需登入，公司客戶網站就在那台伺服器上，所以今晚要修補；主管請他公告網站將停機約一小時，他三點前張貼。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重點字彙",
+     "items": [
+      "vulnerability 漏洞",
+      "account for 占（比例）",
+      "critical 重大的"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S10｜Microsoft December Patch Tuesday covers 1,329 vulnerabilities, including two under active exploitation — CyberScoop（2026-12-08）｜https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/"
+     ]
+    }
+   ]
+  },
+  "71-73": {
+   "topic": "題組情境",
+   "summary": "科技新聞廣播：Google 智慧眼鏡 Intelligent Eyewear 於週四（12 月 10 日）在網路和實體店開賣，與 Samsung 合作打造，鏡框由 Warby Parker（395 美元）與 Gentle Monster（449 美元）設計。眼鏡沒有內建螢幕，靠 Gemini 助理回答問題、翻譯語音、描述 1,200 萬畫素相機看到的東西。Engadget 給 8.4 分，稱讚舒適與相機，但指出喇叭音量可以再大。廣告後將訪問當地驗光師。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重點字彙",
+     "items": [
+      "long-awaited 期待已久的",
+      "built-in display 內建螢幕",
+      "line up 排隊"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Google Intelligent Eyewear review: The best vessel for Gemini yet — Engadget（2026-12-10）｜https://www.engadget.com/2341637/google-intelligent-eyewear-review/",
+      "S02｜Intelligent eyewear is here: 10 ways to get the most out of your frames — Google (The Keyword blog)（2026-12-10）｜https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/"
+     ]
+    }
+   ]
+  },
+  "74-76": {
+   "topic": "題組情境",
+   "summary": "IT 的 Peter 留言給 Rachel：微軟週二推出 12 月安全更新，本月修補超過 1,300 個漏洞，其中兩個已遭攻擊者利用，所以不能等到 1 月。他想明晚六點替她的團隊更新電腦，約需 40 分鐘並會自動重開機；請團隊下班前存檔並把筆電插電留在桌上。若有人明晚要趕工，他可以改在週五一早處理。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重點字彙",
+     "items": [
+      "exploit 利用（漏洞）",
+      "plugged in 插上電源",
+      "first thing 一大早"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S10｜Microsoft December Patch Tuesday covers 1,329 vulnerabilities, including two under active exploitation — CyberScoop（2026-12-08）｜https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/"
+     ]
+    }
+   ]
+  },
+  "77-79": {
+   "topic": "題組情境",
+   "summary": "商業新聞：台積電週五（12 月 4 日）在亞利桑那州鳳凰城附近舉行動土典禮，宣布在原本承諾的 2,650 億美元之外，再投資 1,000 億美元。川普總統、Apple 的 Tim Cook 及 AMD、Broadcom、Qualcomm 執行長出席。執行長魏哲家（C.C. Wei）表示新園區將創造 4 萬個營建工作，最終雇用 1.8 萬名員工。但第一座廠每年用水約 17 億加侖，鳳凰城自 2022 年起處於乾旱警戒，記者將在晚間報導分析用水影響。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重點字彙",
+     "items": [
+      "groundbreaking ceremony 動土典禮",
+      "commit 承諾（投入資金）",
+      "drought alert 乾旱警戒"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S11｜TSMC to invest $100B more in US chip infrastructure — SiliconANGLE（2026-12-04）｜https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/",
+      "S12｜Trump joins TSMC groundbreaking for Arizona chip campus — Al Jazeera（2026-12-04）｜https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
+     ]
+    }
+   ]
+  },
+  "80-82": {
+   "topic": "題組情境",
+   "summary": "會議尾聲，主管更新 Meta 的 AI 代理 Muse：本週起可連接 Adobe、Hootsuite、Zendesk 等更多商業工具，而公司設計團隊用 Adobe、客服用 Zendesk。Muse 能同時從多個工具擷取資料並採取行動，例如發現許多客戶問同一個問題並草擬社群貼文回答；未經核准不會發布或寄送。Meta 也開始在付費 Meta One 專業方案中測試 Muse，提供更高使用額度、最多 20 名成員，而公司共 14 人。她已建立免費帳號，下午寄登入邀請給大家。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重點字彙",
+     "items": [
+      "usage limit 使用上限",
+      "act on 根據……採取行動",
+      "login invitation 登入邀請"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S03｜Muse now integrates with Adobe, HubSpot, and more business platforms — TechCrunch（2026-12-10）｜https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
+     ]
+    }
+   ]
+  },
+  "83-85": {
+   "topic": "題組情境",
+   "summary": "出版業 Podcast《Shelf Talk》：YouTube 在美國推出書籍專頁。過去只有音樂、新聞、運動、Podcast 等最具影響力的類別才有專屬頁面，因此意義重大。專頁按類型分書架、推薦創作者內容、可建立待讀清單，YouTube 也將加入 INaudio 與 Podium 等合作夥伴的新書。不過 TikTok 的 BookTok 仍遙遙領先。稍後訪問一位靠影片頻道賣書多於書店的作家，先進廣告。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重點字彙",
+     "items": [
+      "destination 目的地（專頁）",
+      "head start 領先優勢",
+      "sponsor 贊助商"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜YouTube is doubling down on BookTube with a dedicated destination page — Tubefilter（2026-12-10）｜https://www.tubefilter.com/2026/12/10/youtube-booktube-destination-page/"
+     ]
+    }
+   ]
+  },
+  "86-88": {
+   "topic": "題組情境",
+   "summary": "資安部門的 Helen Ward 對全體員工說明：本週有兩起重大資料外洩——DoorDash 表示駭客用 AI 工具竊取顧客資料，外洩通報服務估計超過 2.73 億人受影響；一位國會議員則說 FBI 求職網站遭駭，至少 10 萬人個資外洩。外洩事件後常出現大量假冒郵件，請大家幾週內特別小心要求重設密碼或確認個資的訊息，不要點連結，改轉寄給服務台。下週二將舉行辨識詐騙郵件的線上小測驗。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重點字彙",
+     "items": [
+      "breach notification service 外洩通報服務",
+      "a wave of 一波",
+      "help desk 服務台"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S08｜FBI data breach exposed personal information of 100,000 people, lawmaker says — TechCrunch（2026-12-10）｜https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+      "S09｜DoorDash data breach leaks over 273M users' addresses — TechCrunch（2026-12-07）｜https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
+     ]
+    }
+   ]
+  },
+  "89-91": {
+   "topic": "題組情境",
+   "summary": "IT 服務公司的網路研討會：Cloudflare 將於 1 月 2 日停止在比利時提供 1.1.1.1，起因是體育版權方 DAZN 與 The 12th Player 取得的法院命令；據報 Cisco 的 OpenDNS 預計會再次撤出比利時。講者建議大多數客戶改用遵守法院命令、封鎖名單網站的服務（Google Public DNS），免費、快速且應會持續提供。公司將在 12 月 21 日那週切換客戶網路，若當週休息請聯絡改期。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重點字彙",
+     "items": [
+      "rights holder 版權方",
+      "comply with 遵守",
+      "exit 退出"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S07｜Cloudflare to ditch Belgian DNS service rather than play copyright cop — The Register（2026-12-10）｜https://www.theregister.com/networks/2026/12/10/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop/5315913"
+     ]
+    }
+   ]
+  },
+  "92-94": {
+   "topic": "題組情境",
+   "summary": "廣播節目《Gadget Corner》主持人試戴 Google Intelligent Eyewear：她滿意舒適度與拍照效果，但最困擾的是錄影長度限制（最長 90 秒），拍兒子的足球賽一直被切斷；電池續航則沒有問題（眼鏡最多 9 小時、搭配充電盒約 72 小時）。建議主要想要相機的人等新版本，想要免手持助理的人值得一試。下週將與舊款相機太陽眼鏡比較，請聽眾週五前寄問題。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重點字彙",
+     "items": [
+      "at a glance 一覽",
+      "cut off 中斷",
+      "worth trying 值得一試"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Google Intelligent Eyewear review: The best vessel for Gemini yet — Engadget（2026-12-10）｜https://www.engadget.com/2341637/google-intelligent-eyewear-review/"
+     ]
+    }
+   ]
+  },
+  "95-97": {
+   "topic": "題組情境",
+   "summary": "智慧家庭工作坊講師介紹 Apple 週四推出的 HomeView 27.3：最大改變是可執行 ChatGPT、Claude、Gemini 等 AI App，但只能用語音、沒有喚醒詞，須先在螢幕上開啟 App；新增 Soundscapes App（雨聲、海浪、壁爐等）；Apple 修正了一個問題，Siri 現在可在相機確認身分後解鎖智慧門鎖；首次可從主畫面刪除不用的 App。接著他要逐步示範如何安裝更新。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重點字彙",
+     "items": [
+      "wake word 喚醒詞",
+      "confirm 確認",
+      "step by step 逐步地"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S04｜HomeView 27.3 Adds AI Apps, Soundscapes, and Door Lock Fix — MacRumors（2026-12-10）｜https://www.macrumors.com/2026/12/10/homeview-27-3-features/"
+     ]
+    }
+   ]
+  },
+  "98-100": {
+   "topic": "題組情境",
+   "summary": "廣播：Apple 公布 2026 年美國下載排行，AI 是最大焦點——ChatGPT 連續第二年居免費 iPhone 應用程式之冠，Google Gemini 從第 10 名跳到第 2 名，AI 聊天機器人包辦前兩名，領先 TikTok、Instagram 等社群 App。廣告後，隱私專家將談付費 iPhone 應用程式第一名，以及保護隱私的工具為何這麼受歡迎。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重點字彙",
+     "items": [
+      "for the second year running 連續第二年",
+      "privacy 隱私"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S05｜ChatGPT is once again Apple's most downloaded free iPhone app in the US — TechCrunch（2026-12-09）｜https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
+     ]
+    }
+   ]
+  },
+  "131-134": {
+   "topic": "題組情境",
+   "summary": "眼鏡行 Clearview Optical 寄給顧客的電子郵件：Google Intelligent Eyewear 已在三家分店上架，12 月 10 日開賣，Warby Parker 與 Gentle Monster 兩款都有展示。眼鏡沒有螢幕，而是透過 Gemini 助理回答問題、翻譯對話、提供步行導航；相機使用時鏡框上的小燈會閃爍，讓旁人知道正在拍攝。最後邀請顧客預約試戴。（眼鏡行為虛構；產品事實依新聞。）",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "親愛的顧客：我們很高興宣布，Google 的新款 Intelligent Eyewear 已在 Clearview Optical 三家門市販售。眼鏡於 12 月 10 日開賣，Warby Parker 與 Gentle Monster 兩種款式都已陳列展示。這款眼鏡沒有螢幕，取而代之的是，您可以對 Google 的 Gemini 助理說話，它能回答問題、翻譯對話並提供步行路線。每當相機在使用時，鏡框上的小燈會閃爍，讓附近的人知道正在拍照或錄影。也可以加配度數鏡片，預約配鏡免費。只要上我們的網站或打電話給最近的門市即可預約。"
+    },
+    {
+     "type": "list",
+     "title": "重點字彙",
+     "items": [
+      "on display 展示中",
+      "in use 使用中",
+      "book a fitting 預約試戴"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Google Intelligent Eyewear review: The best vessel for Gemini yet — Engadget（2026-12-10）｜https://www.engadget.com/2341637/google-intelligent-eyewear-review/",
+      "S02｜Intelligent eyewear is here: 10 ways to get the most out of your frames — Google (The Keyword blog)（2026-12-10）｜https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/"
+     ]
+    }
+   ]
+  },
+  "135-138": {
+   "topic": "題組情境",
+   "summary": "公司 IT 部門的備忘錄：微軟 12 月 8 日發布每月安全更新，本月規模特別大，涵蓋 1,329 個漏洞，其中兩個已遭攻擊者利用，所以要提早安裝。週四晚上 7 點到 9 點將更新所有辦公室電腦，請下班前存檔並保持開機；關機的電腦隔天早上補更新。遠端工作的筆電下次連上公司網路時會自動下載，安裝開始後請勿中斷。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "致全體員工：微軟於 12 月 8 日發布每月安全更新。本月的更新規模異常龐大，涵蓋 1,329 個漏洞，其中兩個漏洞已經遭到攻擊者利用，因此我們會比平常更早安裝更新。本週四晚上 7 點到 9 點之間，所有辦公室電腦都會安裝更新。下班前請存檔並讓電腦保持開機。關機的電腦將改在隔天早上更新。若您在遠端工作，筆電下次連上公司網路時會自動下載更新。安裝一旦開始，請勿中斷，否則可能導致錯誤。"
+    },
+    {
+     "type": "list",
+     "title": "重點字彙",
+     "items": [
+      "vulnerability 漏洞",
+      "exploit 利用（漏洞）",
+      "switched on 開著的"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S10｜Microsoft December Patch Tuesday covers 1,329 vulnerabilities, including two under active exploitation — CyberScoop（2026-12-08）｜https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/"
+     ]
+    }
+   ]
+  },
+  "139-142": {
+   "topic": "題組情境",
+   "summary": "關於 YouTube 書籍專頁的報導：12 月 10 日 YouTube 在美國推出書籍專頁，作為讀者、作家與創作者的社群空間，可瀏覽類型書架、觀看書評與摘要、參加創作者主持的讀書會。書籍加入時尚、新聞、運動、Podcast 等已有專頁的類別之列。不過它面臨強勁競爭，例如 TikTok 的 BookTok。YouTube 表示將加入 INaudio 與 Podium 等合作夥伴的書。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "YouTube 為書迷打造新家（12 月 10 日）——YouTube 為美國觀眾推出專屬的書籍專頁。這個頁面定位為讀者、作家和創作者的社群空間。訪客可以瀏覽類型書架、觀看書評和故事摘要，並參加由喜愛的創作者主持的讀書會。此舉讓書籍與時尚、新聞、運動、Podcast 等已在網站上擁有專頁的類別並列。然而，YouTube 在爭取讀者注意力上面臨強勁競爭。例如 TikTok 的 BookTok 社群已吸引數十億次觀看，並帶動數百萬本書的銷售。YouTube 表示很快會加入 INaudio 和 Podium 等合作夥伴的書目，並計畫持續改善觀眾、作者和出版商的使用體驗。"
+    },
+    {
+     "type": "list",
+     "title": "重點字彙",
+     "items": [
+      "destination 目的地（專頁）",
+      "recap 摘要",
+      "alongside 與……並列"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜YouTube is doubling down on BookTube with a dedicated destination page — Tubefilter（2026-12-10）｜https://www.tubefilter.com/2026/12/10/youtube-booktube-destination-page/"
+     ]
+    }
+   ]
+  },
+  "143-146": {
+   "topic": "題組情境",
+   "summary": "IT 服務公司 Nordel（虛構）給比利時客戶的通知：Cloudflare 將於 2027 年 1 月 2 日停止在比利時提供公共 DNS 解析服務 1.1.1.1，起因是布魯塞爾商業法院 2025 年要求 DNS 業者封鎖未經許可提供體育內容的網站。屆時仍使用 1.1.1.1 的裝置可能無法載入網站，員工也可能不明白原因。Nordel 會在 12 月底前把所有客戶網路改到其他解析服務，客戶不需自行處理，之後會寄信確認時間。",
+   "sections": [
+    {
+     "type": "text",
+     "title": "中文翻譯",
+     "content": "致 Nordel IT 服務比利時客戶的通知：Cloudflare 宣布將於 2027 年 1 月 2 日停止在比利時提供公共 DNS 解析服務 1.1.1.1。此決定源於布魯塞爾商業法院 2025 年的一項命令，要求 DNS 業者封鎖未經許可提供體育內容的網站。若您的裝置在該日期之後仍使用 1.1.1.1，網站和線上服務可能突然無法載入。此外，員工可能不了解連線為何失敗。為避免任何中斷，Nordel 將在 12 月底前把所有客戶網路轉移到其他解析服務。客戶不需要自行採取任何行動。您會收到一封確認變更日期與時間的電子郵件。感謝您在轉換期間的耐心配合。"
+    },
+    {
+     "type": "list",
+     "title": "重點字彙",
+     "items": [
+      "resolver 解析服務",
+      "disruption 中斷",
+      "transition 轉換期"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S07｜Cloudflare to ditch Belgian DNS service rather than play copyright cop — The Register（2026-12-10）｜https://www.theregister.com/networks/2026/12/10/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop/5315913"
+     ]
+    }
+   ]
+  },
+  "147-148": {
+   "topic": "題組情境",
+   "summary": "兩位同事的簡訊：Lena 收到 DoorDash 通知，姓名、電話、住址可能在上個月的外洩事件中曝光；Omar 也收到，並說外洩通報網站指出超過 2.73 億名顧客受影響。報導沒提到卡號，只有姓名、電子郵件、電話與地址，但要小心詐騙電話與簡訊。Lena 反諷地抱怨，Omar 說午餐時要改密碼，問她要不要步驟。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重點字彙",
+     "items": [
+      "expose 暴露",
+      "scam 詐騙"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S09｜DoorDash data breach leaks over 273M users' addresses — TechCrunch（2026-12-07）｜https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
+     ]
+    }
+   ]
+  },
+  "149-151": {
+   "topic": "題組情境",
+   "summary": "報導：Apple 公布 2026 年美國下載排行，AI 成為主角。ChatGPT 連續第二年是最多人下載的免費 iPhone 應用程式；Google Gemini 從第 10 名升到第 2 名。社群 App 退步：Threads 從第 2 掉到第 6，TikTok 升到第 3，YouTube 維持第 7；Google Maps 跌出前十，CapCut 首度進榜第 10。iPad 免費榜第一是 YouTube、第二是 ChatGPT；付費 iPhone App 第一是 VPN 工具 Shadowrocket，免費 iPhone 遊戲第一是 Block Blast!。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重點字彙",
+     "items": [
+      "dominate 主導",
+      "slip 下滑",
+      "hold steady 維持不變"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S05｜ChatGPT is once again Apple's most downloaded free iPhone app in the US — TechCrunch（2026-12-09）｜https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
+     ]
+    }
+   ]
+  },
+  "152-153": {
+   "topic": "題組情境",
+   "summary": "眼鏡行公告：店內可試戴 Google 智慧眼鏡 Warby Parker（395 美元）與 Gentle Monster（449 美元）款，都可配度數鏡片。注意事項：適用 Android 17 以上與 iOS 26.6 以上手機；Gemini 功能需相容帳號且須年滿 18 歲；請帶手機以便店員協助配對。試戴約 30 分鐘，週一至週六可預約。（店家為虛構，產品資訊依新聞。）",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重點字彙",
+     "items": [
+      "fit 安裝（鏡片）",
+      "pair 配對",
+      "appointment 預約"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Google Intelligent Eyewear review: The best vessel for Gemini yet — Engadget（2026-12-10）｜https://www.engadget.com/2341637/google-intelligent-eyewear-review/",
+      "S02｜Intelligent eyewear is here: 10 ways to get the most out of your frames — Google (The Keyword blog)（2026-12-10）｜https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/"
+     ]
+    }
+   ]
+  },
+  "154-155": {
+   "topic": "題組情境",
+   "summary": "小型企業中心的廣告：12 月 17 日週四晚間免費工作坊「Muse 入門」。Meta 的 AI 代理 Muse 新增 Adobe、Airtable、Gusto、Hootsuite、HubSpot、Xero、Zendesk 等整合（原本已支援 Shopify、Slack）。顧問將示範連結帳號、設定 Muse 可看的資料並用來開發客戶；也會介紹 Meta 開始在每月 14.99 美元起的 Meta One 專業方案中測試 Muse 一事。限 25 人，請帶筆電，12 月 15 日前報名。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重點字彙",
+     "items": [
+      "hands-on 實作的",
+      "register 報名"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S03｜Muse now integrates with Adobe, HubSpot, and more business platforms — TechCrunch（2026-12-10）｜https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
+     ]
+    }
+   ]
+  },
+  "156-157": {
+   "topic": "題組情境",
+   "summary": "書店咖啡館讀書會負責人 Gemma 寄信給會員：YouTube 剛在美國推出書籍專頁（類型書架、書評、創作者主持的讀書會）。從 1 月起，讀書會每月的討論將在咖啡館 YouTube 頻道直播，讓無法到場的會員也能參加；觀眾可把書加入待讀清單，也會附上咖啡館網路商店連結。第一次線上聚會在 1 月 12 日週二晚上 7 點，討論上月投票選出的推理小說；願意入鏡的人請回信。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重點字彙",
+     "items": [
+      "stream 直播",
+      "in person 親自",
+      "appear on camera 入鏡"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S06｜YouTube is doubling down on BookTube with a dedicated destination page — Tubefilter（2026-12-10）｜https://www.tubefilter.com/2026/12/10/youtube-booktube-destination-page/"
+     ]
+    }
+   ]
+  },
+  "158-160": {
+   "topic": "題組情境",
+   "summary": "醫療機構 Delmont Health（虛構）資訊長給人資部的備忘錄：據報導，一名國會議員表示駭客 9 月從 FBI 求職網站竊取至少 10 萬人的個資（姓名、地址、職稱、社會安全號碼），入侵途徑是未修補的網站漏洞。公司求職網站也收集類似資料，雖然軟體已是最新，仍自 1 月 4 日起實施三項變更：職缺補滿 12 個月後刪除資料（原為五年）、發出錄取通知前不再索取社會安全號碼、人資人員登入需安全金鑰。金鑰於 12 月 21 日人資會議發放。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重點字彙",
+     "items": [
+      "effective 生效",
+      "fill a position 補滿職缺",
+      "security key 安全金鑰"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S08｜FBI data breach exposed personal information of 100,000 people, lawmaker says — TechCrunch（2026-12-10）｜https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+     ]
+    }
+   ]
+  },
+  "161-163": {
+   "topic": "題組情境",
+   "summary": "報導：Cloudflare 將於 2027 年 1 月 2 日停止在比利時提供免費公共 DNS 解析服務 1.1.1.1。起因是布魯塞爾商業法院 2025 年 3 月應體育版權方 DAZN 與 The 12th Player 要求發出的命令。Cloudflare 正在上訴，但上訴無法在每日 10 萬歐元罰款開始前審理，因此決定暫停服務；兩位副總裁表示遺憾，認為把可靠、保護隱私的解析服務逼出市場傷害使用者，對打擊盜版幫助不大。Google 遵守命令封鎖網域而仍可使用；Cisco 曾撤出 OpenDNS 後又恢復，據報預計將再次退出。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重點字彙",
+     "items": [
+      "resolver 解析服務",
+      "piracy 盜版",
+      "comply 遵守"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S07｜Cloudflare to ditch Belgian DNS service rather than play copyright cop — The Register（2026-12-10）｜https://www.theregister.com/networks/2026/12/10/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop/5315913"
+     ]
+    }
+   ]
+  },
+  "164-167": {
+   "topic": "題組情境",
+   "summary": "IT 團隊聊天：微軟 12 月更新共 1,329 個漏洞，兩個已遭利用；微軟 2026 年累計 6,861 個。Tom 負責 Exchange Server（遭利用的漏洞之一在此）；Ana 負責業務筆電的 Office 更新，但一半業務出差到週五，只有連上 VPN 才能遠端推送，主管請她今天發提醒；Raj 已在處理評分 9.8 的 .NET Framework 重大漏洞，因客戶入口網站跑在 IIS 上，先在備援伺服器測試。下午四點開會檢討進度。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重點字彙",
+     "items": [
+      "split up 分配",
+      "push（遠端）推送",
+      "backup server 備援伺服器"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S10｜Microsoft December Patch Tuesday covers 1,329 vulnerabilities, including two under active exploitation — CyberScoop（2026-12-08）｜https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/"
+     ]
+    }
+   ]
+  },
+  "168-171": {
+   "topic": "題組情境",
+   "summary": "報導：台積電 12 月 4 日在亞利桑那園區新階段動土，宣布在原本承諾的 2,650 億美元之外再投資 1,000 億美元。川普總統、Apple 的 Tim Cook 與 AMD、Broadcom、Qualcomm 執行長出席。魏哲家表示將創造 4 萬個營建工作；全部晶圓廠運轉後直接雇用 1.8 萬人，另間接創造 2 萬個工作。園區將生產 2、3、4 奈米及即將推出的 A14 製程晶片；Cook 說 Apple 在台積電亞利桑那廠的晶片產量年底前將超過 1 億顆。但鳳凰城自 2022 年起處於乾旱警戒，擴建可能使台積電成為該市最大自來水用戶。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重點字彙",
+     "items": [
+      "break ground 動土",
+      "on top of 在……之外",
+      "tap water 自來水"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S11｜TSMC to invest $100B more in US chip infrastructure — SiliconANGLE（2026-12-04）｜https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/",
+      "S12｜Trump joins TSMC groundbreaking for Arizona chip campus — Al Jazeera（2026-12-04）｜https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
+     ]
+    }
+   ]
+  },
+  "172-175": {
+   "topic": "題組情境",
+   "summary": "科技專欄評 Google Intelligent Eyewear：12 月 10 日開賣，執行 Android XR；三星製造大部分硬體，Warby Parker（395 美元）與 Gentle Monster（449 美元）負責設計、鏡片（含度數鏡片）與零售。沒有螢幕，按住鏡框觸控板或說喚醒詞即可叫出 Gemini，能聽寫、翻譯、描述 1,200 萬畫素相機看到的東西、從名片存聯絡人；電池最多 9 小時，充電盒可再充約七次。缺點：影片限 90 秒、喇叭音量小、外部 App 只有 Uber、Spotify、Audible 等少數。錄影時鏡框燈會閃，遮住燈相機就無法使用，不支援直播。環顧導航功能預計明年更新推出。（專欄作者為虛構，產品事實依 Engadget 評測。）",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重點字彙",
+     "items": [
+      "dictation 聽寫",
+      "drawback 缺點",
+      "privacy-minded 重視隱私的",
+      "convincing 令人信服的"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S01｜Google Intelligent Eyewear review: The best vessel for Gemini yet — Engadget（2026-12-10）｜https://www.engadget.com/2341637/google-intelligent-eyewear-review/"
+     ]
+    }
+   ]
+  },
+  "176-180": {
+   "topic": "題組情境",
+   "summary": "文章：Meta 12 月 10 日宣布 AI 代理 Muse 新增 Adobe、Airtable、Gusto、Hootsuite、HubSpot、Xero、Zendesk 七個整合（原已支援 Shopify、Slack 等數十個 App）。Meta 認為了解公司整體營運的代理比單純聊天機器人有用；Muse 可從多個工具擷取資料並執行，未經同意不發布、不寄送、不付款。免費起步；Meta 也開始在 Meta One 專業方案中測試 Muse，方案每月 14.99 美元起，含認證徽章、進階工具、AI 客服代理，依方案提供更高額度與最多 20 名成員。電子郵件：烘焙坊老闆 Rosa 已用 Xero 記帳、Gusto 發薪，試用免費版一小時就達上限，六名員工也想用，打算訂付費方案，請 Ian 確認 1 月行銷預算，週一前決定。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重點字彙",
+     "items": [
+      "context 背景資訊",
+      "standalone 獨立的",
+      "payroll 薪資發放",
+      "tier 等級"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S03｜Muse now integrates with Adobe, HubSpot, and more business platforms — TechCrunch（2026-12-10）｜https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
+     ]
+    }
+   ]
+  },
+  "181-185": {
+   "topic": "題組情境",
+   "summary": "網頁（產品介紹）：Google 智慧眼鏡可免手持詢問 Gemini、翻譯 70 多種語言的對話並朗讀菜單招牌、透過 Google Maps（韓國可用 NAVER Maps、TMap）導航、降噪通話。注意：眼鏡上的 Gemini 限美國與韓國、18 歲以上；摘要、ETA 分享及 Audible、Calm、Uber 整合需 Pixel 或 Galaxy 手機；手勢控制需相容的 Wear OS 手錶。電子郵件：首爾導覽公司營運經理 Jae-won Park 安排四名導遊下週試用，希望翻譯功能幫助回答說西、法、日語的遊客；部分導遊用 iPhone 無法使用 ETA 分享與 Uber，所以訂了兩支公司 Galaxy 手機；請導遊每次導覽後在內網填回饋表，二月決定是否為 20 名導遊全數採購。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重點字彙",
+     "items": [
+      "turn-by-turn 逐步的",
+      "noise-filtering 降噪的",
+      "ETA 預計抵達時間",
+      "intranet 內部網路"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S02｜Intelligent eyewear is here: 10 ways to get the most out of your frames — Google (The Keyword blog)（2026-12-10）｜https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/"
+     ]
+    }
+   ]
+  },
+  "186-190": {
+   "topic": "題組情境",
+   "summary": "文章：12 月 4 日台積電在川普出席的動土典禮宣布在已承諾的 2,650 億美元外再投資 1,000 億美元，總統稱亞利桑那總投資達 3,650 億美元；園區將創造 4 萬個營建工作、最終雇用 1.8 萬人；台積電已依 CHIPS 法案獲 66 億美元補助與 50 億美元貸款，並提議在德州 Brazos 郡興建 226 億美元工廠。廣告：電氣承包商 Desert Peak（虛構）徵正式電工（38 美元，需四年經驗）、學徒電工（22 美元，免經驗、有薪訓練）、管線工（35 美元，三年經驗）、工地安全協調員（41 美元，需 OSHA 證照），1 月 14 日辦徵才活動，無法出席可申請到辦公室面試。電子郵件：Luis Moreno 有兩年居家修繕助手經驗但沒當過電工，申請有訓練的職位，因 1 月 14 日要參加姊妹婚禮，請求改在 1 月 18 日那週面試。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重點字彙",
+     "items": [
+      "journeyman 正式技工",
+      "apprentice 學徒",
+      "certification 證照",
+      "trade 技術行業"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S11｜TSMC to invest $100B more in US chip infrastructure — SiliconANGLE（2026-12-04）｜https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/",
+      "S12｜Trump joins TSMC groundbreaking for Arizona chip campus — Al Jazeera（2026-12-04）｜https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
+     ]
+    }
+   ]
+  },
+  "191-195": {
+   "topic": "題組情境",
+   "summary": "文章：本週兩起資料外洩——外洩通報服務 Have I Been Pwned（資安研究員 Troy Hunt 經營）表示 11 月 DoorDash 外洩事件中超過 2.73 億名顧客的姓名、電子郵件、電話、住址或送餐地址外流；DoorDash 說駭客用 AI 工具入侵，已切斷存取、修補並通知用戶，這是它第二次已知外洩（2019 年 490 萬筆）。眾議員 Jamie Raskin 則說 FBI 求職網站 9 月遭攻擊，至少 10 萬人個資（含社會安全號碼）外洩；FBI 表示已在法定期限前通知國會。電子郵件：Fairway Logistics（虛構）IT 主管提醒外洩資料常被用於詐騙，開設 45 分鐘「識破詐騙」訓練；早班倉儲人員（6 點到 15 點）沒有工作電腦，應選下班後的實體場次；公司 DoorDash 帳號已預防性更改密碼。時程表列出 12/14–12/17 四個場次。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重點字彙",
+     "items": [
+      "precaution 預防措施",
+      "drop-off address 送達地址",
+      "in-person 實體的"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S08｜FBI data breach exposed personal information of 100,000 people, lawmaker says — TechCrunch（2026-12-10）｜https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+      "S09｜DoorDash data breach leaks over 273M users' addresses — TechCrunch（2026-12-07）｜https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
+     ]
+    }
+   ]
+  },
+  "196-200": {
+   "topic": "題組情境",
+   "summary": "網頁：智慧家庭安裝公司 SmartNest（虛構）整理 Apple 12 月 10 日推出的 HomeView 27.3 重點——可執行 ChatGPT、Claude、Gemini、Grok、Copilot、Muse、Perplexity 等 AI 助理（僅語音、無喚醒詞，配對的 iPhone 須更新到預計下週初推出的 iOS 27.3 才會出現）；Soundscapes 環境音 App；修正錯誤後，Siri 經相機驗證身分後可解鎖 HomeKit 門鎖、開車庫門；首次可刪除 App。到府服務第一台 49 美元、每多一台 20 美元。電子郵件：Patricia Gomez 更新後看不到 ChatGPT，也想讓 Siri 解鎖前門，家中三台 hub 想一次設定，希望下週六早上到府。表單：確認 12 月 19 日週六 9:00–10:30，技師 Andre Wills，設定所有 hub，請先更新 iPhone 的 iOS。",
+   "sections": [
+    {
+     "type": "list",
+     "title": "重點字彙",
+     "items": [
+      "highlight 重點",
+      "verify 驗證",
+      "accessory 配件",
+      "technician 技師"
+     ]
+    },
+    {
+     "type": "list",
+     "title": "原文新聞來源",
+     "items": [
+      "S04｜HomeView 27.3 Adds AI Apps, Soundscapes, and Door Lock Fix — MacRumors（2026-12-10）｜https://www.macrumors.com/2026/12/10/homeview-27-3-features/"
+     ]
+    }
+   ]
+  }
+ }
+}

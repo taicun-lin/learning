@@ -1,0 +1,2373 @@
+{
+  "schema_version": 1,
+  "test_id": "20261211-news01",
+  "test_version": 1,
+  "explanation_version": 1,
+  "sources": [
+    {
+      "id": "S01",
+      "title": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high",
+      "publisher": "Associated Press (via Spectrum News)",
+      "author": "Associated Press",
+      "published_at": "2026-12-10",
+      "url": "https://spectrumlocalnews.com/nc/triad/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high"
+    },
+    {
+      "id": "S02",
+      "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
+      "publisher": "Reuters (via Yahoo Finance)",
+      "author": "Sinéad Carew, Purvi Agarwal",
+      "published_at": "2026-12-10",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html"
+    },
+    {
+      "id": "S03",
+      "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
+      "publisher": "Yahoo Finance",
+      "author": "Jared Blikre",
+      "published_at": "2026-12-10",
+      "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html"
+    },
+    {
+      "id": "S04",
+      "title": "Stock Market Today, Dec. 10: Stocks Tumble as Hot Inflation Data and AI Spending Doubts Weigh on Markets",
+      "publisher": "The Motley Fool",
+      "author": "Robert Izquierdo",
+      "published_at": "2026-12-10",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/"
+    },
+    {
+      "id": "S05",
+      "title": "Dow Plunges Nearly 1,600 Points, and One Strategist Says the Market Looks a Lot Like 2018. Here's What Investors Should Do Now",
+      "publisher": "The Motley Fool",
+      "author": "Jonathan Ponciano",
+      "published_at": "2026-12-10",
+      "url": "https://www.fool.com/investing/2026/12/10/dow-plunges-nearly-1-600-points-and-one-strategist-says-the-market-looks-a-lot-like-2018-here-s-what-investors-should-do-now/"
+    },
+    {
+      "id": "S06",
+      "title": "S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge: Live updates",
+      "publisher": "CNBC",
+      "author": "Sean Conlon, Lim Hui Jie, Davis Giangiulio",
+      "published_at": "2026-12-09",
+      "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+    },
+    {
+      "id": "S07",
+      "title": "Dow gains 300 points to end three-day slide, aided by tech sector: Live updates",
+      "publisher": "CNBC",
+      "author": "Sean Conlon, Paulina Likos",
+      "published_at": "2026-12-08",
+      "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html"
+    },
+    {
+      "id": "S08",
+      "title": "Stock Market News for Dec 9, 2026",
+      "publisher": "Zacks Investment Research (via Yahoo Finance)",
+      "author": "Zacks Equity Research",
+      "published_at": "2026-12-09",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-9-141100896.html"
+    },
+    {
+      "id": "S09",
+      "title": "Tesla and SpaceX call off a merger — at least for now",
+      "publisher": "NPR (via KUOW)",
+      "author": "Willa Rubin",
+      "published_at": "2026-12-07",
+      "url": "https://www.kuow.org/npr-news/2026-12-07/tesla-and-spacex-call-off-a-merger-at-least-for-now"
+    },
+    {
+      "id": "S10",
+      "title": "Nvidia Delays Its 10-Q and Says Past Internal-Control Sign-Offs \"Should No Longer Be Relied Upon\"",
+      "publisher": "24/7 Wall St.",
+      "author": "Omor Ibne Ehsan",
+      "published_at": "2026-12-05",
+      "url": "https://247wallst.com/investing/2026/12/05/nvidia-delays-its-10-q-and-says-past-internal-control-sign-offs-should-no-longer-be-relied-upon/"
+    },
+    {
+      "id": "S11",
+      "title": "What to Watch When Broadcom Reports on Dec. 9",
+      "publisher": "The Motley Fool",
+      "author": "Patrick Sanders",
+      "published_at": "2026-12-02",
+      "url": "https://fool.com/investing/2026/12/02/what-to-watch-when-broadcom-reports-on-dec-9"
+    }
+  ],
+  "questions": {
+    "1": {
+      "topic": "照片描述",
+      "summary": "三位交易員坐在長桌前，面對一整面顯示下跌紅色走勢圖的大螢幕＝Some people are watching a row of screens（monitors→screens 換句話說）。他們是坐著，不是站成一圈 (A 錯)；螢幕固定在牆上，沒有人在搬 (B 錯)；螢幕正顯示著圖表，並沒有關掉 (D 錯)。",
+      "sections": []
+    },
+    "2": {
+      "topic": "照片描述",
+      "summary": "穿西裝外套的女子站在螢幕旁用手指著長條圖＝A woman is gesturing toward a chart（pointing→gesturing 換句話說）。她手上沒有筆，沒有在白板上寫數字 (B 錯)；兩位同事坐著看螢幕，沒有握手 (C 錯)；他們面前的筆電是打開的 (D 錯)。",
+      "sections": []
+    },
+    "3": {
+      "topic": "照片描述",
+      "summary": "工地裡怪手和吊車都停著沒人操作＝Some machinery has been parked at a work site（excavator、crane→machinery 上位詞換句話說；無人照片常用 has been + p.p. 描述狀態）。工地裡沒有任何人，沒有工人在爬鋼架 (A 錯)；吊車的吊鉤是空的，沒有吊起鋼樑 (B 錯)；大門是關著的 (C 錯)。圖中的情境呼應本週新聞：AI 資料中心工程因融資問題暫停施工。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S02｜Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen — Reuters (via Yahoo Finance)（2026-12-10）｜https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html",
+            "S04｜Stock Market Today, Dec. 10: Stocks Tumble as Hot Inflation Data and AI Spending Doubts Weigh on Markets — The Motley Fool（2026-12-10）｜https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/",
+            "S05｜Dow Plunges Nearly 1,600 Points, and One Strategist Says the Market Looks a Lot Like 2018. Here's What Investors Should Do Now — The Motley Fool（2026-12-10）｜https://www.fool.com/investing/2026/12/10/dow-plunges-nearly-1-600-points-and-one-strategist-says-the-market-looks-a-lot-like-2018-here-s-what-investors-should-do-now/"
+          ]
+        }
+      ]
+    },
+    "4": {
+      "topic": "照片描述",
+      "summary": "技術人員雙手拿著平板電腦看螢幕＝He's looking at a handheld device（tablet→handheld device 上位詞換句話說）。他的雙手都拿著平板，沒有在插線 (A 錯)；推車停在走道盡頭，他沒有在推 (C 錯)；機櫃門都裝在原處，沒有人在拆 (D 錯)。",
+      "sections": []
+    },
+    "5": {
+      "topic": "照片描述",
+      "summary": "記者會場內，數排空椅子面向講台排好＝Rows of seats have been arranged in front of a podium（chairs→seats；無人照片用 have been + p.p. 描述已完成的狀態）。會場裡沒有人，所以 A（記者提問）、C（is being adjusted 表示有人正在調整麥克風）都錯；椅子是排成數排，沒有疊靠在牆邊 (D 錯)。",
+      "sections": []
+    },
+    "6": {
+      "topic": "照片描述",
+      "summary": "女子雙手拿著平板閱讀新聞頁面＝She's reading something on a device（tablet→device 換句話說）。咖啡已經在杯裡，她沒有在倒 (A 錯)；她用的是平板，不是筆電，也沒有在打字 (B 錯)；畫面中只有她一人，沒有服務生在收桌子 (C 錯)。",
+      "sections": []
+    },
+    "7": {
+      "topic": "應答問題",
+      "summary": "Yes/No 問句問是否看到道瓊昨天跌超過 3%（新聞：12 月 10 日道瓊重挫 1,586.58 點，跌幅 3.13%，收在 49,148.59，重回 5 萬點以下）→「有，客戶一整個早上都在打電話來」，用 Yes 回答再補充影響。B 用 fell（下跌／跌倒）同字異義陷阱、C 重複 three percent 答成預算比例。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S01｜The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high — Associated Press (via Spectrum News)（2026-12-10）｜https://spectrumlocalnews.com/nc/triad/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high",
+            "S02｜Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen — Reuters (via Yahoo Finance)（2026-12-10）｜https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html",
+            "S05｜Dow Plunges Nearly 1,600 Points, and One Strategist Says the Market Looks a Lot Like 2018. Here's What Investors Should Do Now — The Motley Fool（2026-12-10）｜https://www.fool.com/investing/2026/12/10/dow-plunges-nearly-1-600-points-and-one-strategist-says-the-market-looks-a-lot-like-2018-here-s-what-investors-should-do-now/"
+          ]
+        }
+      ]
+    },
+    "8": {
+      "topic": "應答問題",
+      "summary": "When 問投資委員會何時開會 →「已經改到週五早上了」答時間並補充異動。A 答地點、B 用 investment/invested 陷阱，而且疑問詞問句不能用 Yes 回答。",
+      "sections": []
+    },
+    "9": {
+      "topic": "應答問題",
+      "summary": "Who 問誰負責在昨天大跌後更新客戶通訊 →「Priya 說她會寫初稿」答人。sell-off＝（股市）拋售、大跌。A 用 sell-off/sale 相似音陷阱、C 重複 newsletter 答發行頻率。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S01｜The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high — Associated Press (via Spectrum News)（2026-12-10）｜https://spectrumlocalnews.com/nc/triad/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high",
+            "S02｜Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen — Reuters (via Yahoo Finance)（2026-12-10）｜https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html"
+          ]
+        }
+      ]
+    },
+    "10": {
+      "topic": "應答問題",
+      "summary": "Why 問為什麼很多客戶詢問 Nvidia →「它的股價昨天跌了 5.5%」說明原因（新聞：Nvidia 12 月 10 日下跌 5.5%，七個交易日裡第六度收黑，市值蒸發約 1,750 億美元）。B 用 clients 聯想回電、C 答數量（How many）。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S01｜The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high — Associated Press (via Spectrum News)（2026-12-10）｜https://spectrumlocalnews.com/nc/triad/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high",
+            "S02｜Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen — Reuters (via Yahoo Finance)（2026-12-10）｜https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html"
+          ]
+        }
+      ]
+    },
+    "11": {
+      "topic": "應答問題",
+      "summary": "Should we…? 徵詢是否把部分資金轉到大盤指數基金 →「我們先跟客戶討論一下」是常見的保留型回答。index fund＝追蹤大盤的指數型基金。A 用 index（指數／書末索引）同字異義、C 用 move（轉移資金／搬家）同字異義陷阱。",
+      "sections": []
+    },
+    "12": {
+      "topic": "應答問題",
+      "summary": "陳述聯準會週三再度升息（新聞：12 月 9 日 Fed 升息 1 碼即 25 個基點，到 4%–4.25%，是 2026 年第二次升息）→「那房貸利率可能會維持在高檔一陣子」自然推論後果；新聞也提到房屋建商股因擔心房貸利率居高不下而下跌。A 用 raise（調升／舉手）同字異義、B 用 interest/interesting 相似音陷阱。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S06｜S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge: Live updates — CNBC（2026-12-09）｜https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
+            "S01｜The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high — Associated Press (via Spectrum News)（2026-12-10）｜https://spectrumlocalnews.com/nc/triad/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high"
+          ]
+        }
+      ]
+    },
+    "13": {
+      "topic": "應答問題",
+      "summary": "Where 問把產業類股報告的列印本放哪裡 →「在我桌子最上面的抽屜」答地點。sector＝（股市的）類股、產業。B 答長度、C 用 printout/print 陷阱。",
+      "sections": []
+    },
+    "14": {
+      "topic": "應答問題",
+      "summary": "否定疑問句確認博通（Broadcom）是否是昨天少數上漲的股票 → Yes，並補充漲約 2%、因 AI 晶片營收強勁（新聞：12 月 10 日標普 500 成分股近 95% 下跌，博通逆勢漲約 2%，AI 晶片營收年增 245% 達 223 億美元）。A 用 up 答地點、C 用 went/go 陷阱。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S01｜The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high — Associated Press (via Spectrum News)（2026-12-10）｜https://spectrumlocalnews.com/nc/triad/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high",
+            "S02｜Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen — Reuters (via Yahoo Finance)（2026-12-10）｜https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html"
+          ]
+        }
+      ]
+    },
+    "15": {
+      "topic": "應答問題",
+      "summary": "提供幫忙 Would you like me to…? →「那太好了，謝謝」接受提議。A 用 set up/set 陷阱、B 用 Bank/bank（銀行／往來存款）同字異義。",
+      "sections": []
+    },
+    "16": {
+      "topic": "應答問題",
+      "summary": "How many 問 Fed 預估 2027 年升息幾次 →「根據最新預測，至少兩次」（新聞：Fed 12 月 9 日的預測顯示 2027 年至少再升息兩次，比九月的預測多一次）。rate hike＝升息。A 用 projecting（預估／投影）同字異義、C 答起始時間。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S06｜S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge: Live updates — CNBC（2026-12-09）｜https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+          ]
+        }
+      ]
+    },
+    "17": {
+      "topic": "應答問題",
+      "summary": "Yes/No 問句問是否把投資組合檢討延到市場穩定後 →「不，客戶現在就想聽我們的說法」說明不延的理由。portfolio＝投資組合。B 用 settle（穩定下來／結帳）同字異義、C 用 portfolio（投資組合／公事包）同字異義陷阱。",
+      "sections": []
+    },
+    "18": {
+      "topic": "應答問題",
+      "summary": "What caused 問昨天大跌的原因 →「策略分析師認為是好幾個因素，不是單一原因」（新聞：策略師把 12 月 10 日的下跌歸因於通膨數據、Fed 升息路徑與 AI 融資疑慮等多重因素同時發酵，年底節稅賣壓也加重壓力）。A 用 sell-off/sale 相似音陷阱、B 答收盤時間。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S02｜Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen — Reuters (via Yahoo Finance)（2026-12-10）｜https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html"
+          ]
+        }
+      ]
+    },
+    "19": {
+      "topic": "應答問題",
+      "summary": "Why 問西維吉尼亞州資料中心為何暫停施工 →「建造商還在找資金」說明原因（新聞：Nvidia 支持的英國私人 AI 雲端公司 Nscale 暫停為 Anthropic 興建的西維吉尼亞資料中心工程，同時尋求融資）。A 重複地點、B 重複 work 答上班時間。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S02｜Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen — Reuters (via Yahoo Finance)（2026-12-10）｜https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html",
+            "S04｜Stock Market Today, Dec. 10: Stocks Tumble as Hot Inflation Data and AI Spending Doubts Weigh on Markets — The Motley Fool（2026-12-10）｜https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/",
+            "S05｜Dow Plunges Nearly 1,600 Points, and One Strategist Says the Market Looks a Lot Like 2018. Here's What Investors Should Do Now — The Motley Fool（2026-12-10）｜https://www.fool.com/investing/2026/12/10/dow-plunges-nearly-1-600-points-and-one-strategist-says-the-market-looks-a-lot-like-2018-here-s-what-investors-should-do-now/"
+          ]
+        }
+      ]
+    },
+    "20": {
+      "topic": "應答問題",
+      "summary": "請求句 Can you…? 請對方寄標普 500 昨天的收盤數字 →「我剛把它們放在共用資料夾了」間接表示可以直接去拿。B 用 closing/closed（收盤／關門）同字異義、C 用 500 數字陷阱。",
+      "sections": []
+    },
+    "21": {
+      "topic": "應答問題",
+      "summary": "陳述客戶想賣掉所有科技股 →「我們提醒她 2018 年恐慌性拋售是怎麼把虧損鎖住的」提出建議（新聞 S05 的投資建議：2018 年恐慌賣出的人在反彈前就把虧損變成實際損失）。B 用 tech/technical 陷阱、C 重複 Lisbon 但答非所問。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S05｜Dow Plunges Nearly 1,600 Points, and One Strategist Says the Market Looks a Lot Like 2018. Here's What Investors Should Do Now — The Motley Fool（2026-12-10）｜https://www.fool.com/investing/2026/12/10/dow-plunges-nearly-1-600-points-and-one-strategist-says-the-market-looks-a-lot-like-2018-here-s-what-investors-should-do-now/"
+          ]
+        }
+      ]
+    },
+    "22": {
+      "topic": "應答問題",
+      "summary": "Yes/No 問句問波動率指數 VIX 昨天是否收高 → Yes，並補充跳升到略高於 26（新聞：VIX 上升 5.5 點至 26.23，是 11 月 26 日以來最高收盤）。VIX 俗稱「恐慌指數」。A 用 index 同字異義、C 用 higher 答位置。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S02｜Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen — Reuters (via Yahoo Finance)（2026-12-10）｜https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html",
+            "S03｜Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street — Yahoo Finance（2026-12-10）｜https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html"
+          ]
+        }
+      ]
+    },
+    "23": {
+      "topic": "應答問題",
+      "summary": "Which 問兩點哪間會議室有空 →「B 會議室，但只有一小時」。A 用 free（空著／免費）同字異義、B 用 two 答數量。",
+      "sections": []
+    },
+    "24": {
+      "topic": "應答問題",
+      "summary": "Why don't we…? 是提議而非問原因 → 提議寄給客戶一封簡短說明週三升息的信 →「好主意，我今天下午擬一份」接受。新聞：Fed 12 月 9 日升息 25 個基點。B 誤當成問原因並重複 short、C 用 rate hike 聯想。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S06｜S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge: Live updates — CNBC（2026-12-09）｜https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+          ]
+        }
+      ]
+    },
+    "25": {
+      "topic": "應答問題",
+      "summary": "選擇疑問句問 Okada 女士還在出差還是已回辦公室 →「她週一就回來了」選後者。選擇疑問句不能用 Yes 回答 (A)；C 重複 office。",
+      "sections": []
+    },
+    "26": {
+      "topic": "應答問題",
+      "summary": "How did…do? 問那斯達克昨天表現 →「跌了大約 3%」（新聞：12 月 10 日那斯達克綜合指數下跌 729.04 點，跌幅 3.03%，收在 23,334.34）。A 是回答問候的用語、B 用 did 陷阱。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S01｜The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high — Associated Press (via Spectrum News)（2026-12-10）｜https://spectrumlocalnews.com/nc/triad/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high",
+            "S02｜Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen — Reuters (via Yahoo Finance)（2026-12-10）｜https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html"
+          ]
+        }
+      ]
+    },
+    "27": {
+      "topic": "應答問題",
+      "summary": "附加問句確認季報是否週五截止 →「其實截止日延到週一了」更正資訊。B 用 quarterly 聯想「每三個月」、C 用 report（報告／向…報告）同字異義，Yes 之後內容不相干。",
+      "sections": []
+    },
+    "28": {
+      "topic": "應答問題",
+      "summary": "Yes/No 問句問今早看過十年期美國公債殖利率了沒 →「我八點起就一直在開會」間接表示還沒看。Treasury yield＝美國公債殖利率。A 重複 ten years、C 用 check/check out 陷阱。",
+      "sections": []
+    },
+    "29": {
+      "topic": "應答問題",
+      "summary": "Where 問哪裡找得到新的法規遵循準則 →「在內部網路的 Policies 底下」答地點。compliance＝法規遵循。A 用 find/found 陷阱且疑問詞問句不能用 Yes 回答、B 答時間。",
+      "sections": []
+    },
+    "30": {
+      "topic": "應答問題",
+      "summary": "Yes/No 問句問特斯拉與 SpaceX 是否還在談合併 → No，兩家公司都已結束協商（新聞：兩家公司在給 SEC 的文件中表示談判已結束、特別委員會解散；SpaceX 提到價格等條件，特斯拉提到估值）。A 用 SpaceX/space 陷阱、B 用 talking/talked 陷阱，且 her 沒有對象。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S09｜Tesla and SpaceX call off a merger — at least for now — NPR (via KUOW)（2026-12-07）｜https://www.kuow.org/npr-news/2026-12-07/tesla-and-spacex-call-off-a-merger-at-least-for-now"
+          ]
+        }
+      ]
+    },
+    "31": {
+      "topic": "應答問題",
+      "summary": "請求句 Could you…? →「好，你需要幾份？」答應並確認份數。B 用 slides/slid 相似音陷阱、C 重複 meeting 但時態不符（會議還沒開）。",
+      "sections": []
+    },
+    "32": {
+      "topic": "來電目的",
+      "summary": "I'm thinking of selling everything in my retirement account → 她看到道瓊大跌，想把退休帳戶全部賣掉，打來討論出售投資。她已經有帳戶，不是要開新帳戶 (A)；沒有提到手續費或稅務表格 (C、D)。",
+      "sections": []
+    },
+    "33": {
+      "topic": "細節",
+      "summary": "Many investors who sold in a panic that December locked in their losses before the market recovered → 2018 年 12 月恐慌賣出的人把虧損「鎖定」（lock in losses：賣出後帳面虧損變成實際虧損），錯過之後的反彈。sold in a panic → panic、market recovered → recovery 換句話說。他只提到 that December，沒說整年都跌 (A)。",
+      "sections": []
+    },
+    "34": {
+      "topic": "下一步",
+      "summary": "I'll prepare a breakdown of your holdings and e-mail it to you this afternoon → 寄送她持股的明細分析（holdings＝持有的投資部位）。他並沒有預測市場 (B)，也沒有推薦要買的基金 (D)。",
+      "sections": []
+    },
+    "35": {
+      "topic": "主旨",
+      "summary": "It raised rates another quarter point → 整段對話都在談聯準會升息後，房貸客戶該不該鎖定利率。quarter point＝0.25 個百分點，也就是 25 個基點（basis point）。沒有提到分行、員工訓練或手續費 (A、B、D)。",
+      "sections": []
+    },
+    "36": {
+      "topic": "說話者意圖",
+      "summary": "她說完這句，男子接著問 What are borrowers worried about most?，她回答客戶最想知道該現在鎖定利率還是再等等 → 升息消息一出，很多客戶打電話來詢問意見。不是電話壞了 (B)，也沒有說要找助理 (D)。",
+      "sections": []
+    },
+    "37": {
+      "topic": "要求",
+      "summary": "Could you put together a one-page sheet that compares locking in a rate today with waiting thirty days? → 準備一頁比較表。Treasury（美國公債）只是談殖利率時提到，不是要她聯絡政府官員 (A)；男子說 we shouldn't promise anything，沒有要降利率 (B)。",
+      "sections": []
+    },
+    "38": {
+      "topic": "推論",
+      "summary": "our order for our cooling units、We've already started assembling the first twenty、line workers → 他們組裝冷卻設備，是設備製造商。Ridgeline Data Builders 是客戶，蓋資料中心的才是營建業者 (A)；lenders 是客戶的貸款銀行 (B)。",
+      "sections": []
+    },
+    "39": {
+      "topic": "細節",
+      "summary": "investors have been worried about how these AI data centers will be financed → 擔心資料中心的資金從哪裡來（financed → paid for 換句話說）。Nscale 是一家英國 AI 雲端公司，因為要找資金而暫停了西維吉尼亞州的資料中心工程。",
+      "sections": []
+    },
+    "40": {
+      "topic": "下一步",
+      "summary": "I'll move the line workers to the hospital order for now → 把產線人員暫時調去做醫院的訂單（move → reassign）。訂金客戶已經付了 30% (B 錯)；訂單只是暫停，沒有要取消合約 (A)。",
+      "sections": []
+    },
+    "41": {
+      "topic": "原因",
+      "summary": "finance has asked every department to review its spending for next year → 財務部要求各部門檢討支出。試行結果很好（answered almost half of the test questions），所以 B 錯；沒有提到有人離職或客戶抱怨 (C、D)。",
+      "sections": []
+    },
+    "42": {
+      "topic": "建議",
+      "summary": "What if we rented computing power from a cloud provider instead? → 向雲端業者租用運算資源（computing power → computing capacity）。他是建議不買伺服器，而不是買便宜一點的伺服器 (D)；試行已經完成 (B)。",
+      "sections": []
+    },
+    "43": {
+      "topic": "細節",
+      "summary": "If new data centers are delayed, cloud prices could go up → 雲端價格可能上漲。他引用的是 Nvidia 的警告：資料中心合作夥伴難以取得資金、土地和電力。",
+      "sections": []
+    },
+    "44": {
+      "topic": "主旨",
+      "summary": "Jensen Huang is meeting with the House Intelligence Committee today. Can you cover it? → 報導黃仁勳與眾議院情報委員會的會面（House committee 的成員是國會議員 → lawmakers）。提到 quarterly filing 和 quarterly report，但不是要報導財報電話會議 (D)。",
+      "sections": []
+    },
+    "45": {
+      "topic": "細節",
+      "summary": "it's a classified interview, so there won't be any cameras or public testimony → 機密（classified）訪談不對外公開。沒有攝影機，所以不會直播 (B)；這是他上週以來第三次到國會，不是第一次 (C)。",
+      "sections": []
+    },
+    "46": {
+      "topic": "說話者意圖",
+      "summary": "男子說 I've got all the figures here，她回這句，男子馬上說要打給分析師，問這些聽證對投資人代表什麼 → 她希望文章解釋事實背後的意義，而不是只列數字。她沒有質疑數字正確性 (D)。",
+      "sections": []
+    },
+    "47": {
+      "topic": "細節",
+      "summary": "I'm thinking of borrowing money to open a second café in the spring → 開第二家店（a second café → another location）。她要開新店，不是搬遷原本的店 (D)。",
+      "sections": []
+    },
+    "48": {
+      "topic": "建議",
+      "summary": "if you borrow now, I'd recommend a fixed-rate loan. Your payments would stay the same even if rates rise → 建議固定利率貸款。浮動利率（variable rate）是銀行提出的方案，他認為以後可能更貴 (B)。",
+      "sections": []
+    },
+    "49": {
+      "topic": "要求",
+      "summary": "Your sales records for the last twelve months → 帶過去 12 個月的銷售紀錄，因為貸款方會想看到穩定收入。",
+      "sections": []
+    },
+    "50": {
+      "topic": "主旨",
+      "summary": "Our earnings call is next Tuesday… Let's go over the likely ones → 準備財報電話會議（earnings call：公司公布財報後與分析師、投資人進行的電話會議）上可能被問的問題。",
+      "sections": []
+    },
+    "51": {
+      "topic": "細節",
+      "summary": "it sells to network operators, just as we do → Ciena 和他們一樣賣給網路業者，所以分析師會問 Ciena 獲利不如預期是否也影響他們。Ciena 不是他們的客戶 (A)。",
+      "sections": []
+    },
+    "52": {
+      "topic": "下一步",
+      "summary": "I'll check with the sales team this afternoon to see whether any of those projects have been delayed → 確認客戶的資料中心專案有沒有延後。三月是男子說訂單已排滿到的時間 (C)。",
+      "sections": []
+    },
+    "53": {
+      "topic": "主旨",
+      "summary": "We need to decide today whether to go ahead with our stock listing in January → 討論股票上市（listing）的時機。他們是軟體公司，但不是在談降低軟體成本 (B)。",
+      "sections": []
+    },
+    "54": {
+      "topic": "細節",
+      "summary": "new listings usually get lower valuations. You might raise less money than you planned → 估值（valuation：市場認定的公司價值）可能偏低，募到的錢比預期少。",
+      "sections": []
+    },
+    "55": {
+      "topic": "下一步",
+      "summary": "we'll explain that the listing has been postponed, not canceled → 週一告訴員工上市延後（不是取消）。",
+      "sections": []
+    },
+    "56": {
+      "topic": "原因",
+      "summary": "A lot of our clients own Tesla shares, so we should cover it in Friday's newsletter → 很多客戶持有特斯拉股票（own shares → hold shares）。",
+      "sections": []
+    },
+    "57": {
+      "topic": "細節",
+      "summary": "Tesla pointed to valuation, and SpaceX mentioned pricing and other terms → 特斯拉的理由是估值（valuation）。pricing and other terms 是 SpaceX 的理由 (A 是陷阱)；合併需要股東投票，但還沒有投票 (C)。",
+      "sections": []
+    },
+    "58": {
+      "topic": "說話者意圖",
+      "summary": "女子問交易是否永遠不會成了，他回 That's anyone's guess，接著說未來合併的可能並未被排除 → 意思是沒有人知道之後會怎樣。女子也據此說 we shouldn't tell clients it's over。",
+      "sections": []
+    },
+    "59": {
+      "topic": "主旨",
+      "summary": "Spotify plans to cut about five percent of its staff… around four hundred people → Spotify 裁員約 5%（約 400 人）。提到的是可能「關閉」荷蘭辦公室，不是開新辦公室 (C)。",
+      "sections": []
+    },
+    "60": {
+      "topic": "建議",
+      "summary": "I'd rather hold a free career workshop next month and advertise it online → 舉辦免費職涯講座。直接聯絡人是男子提的，女子認為顯得太積極（pushy）而不採用 (B)。",
+      "sections": []
+    },
+    "61": {
+      "topic": "細節",
+      "summary": "The conference room on the second floor holds about fifty people → 可容納約 50 人。是女子請他去預訂，還沒訂 (B)。",
+      "sections": []
+    },
+    "62": {
+      "topic": "主旨",
+      "summary": "let's finish the client note about yesterday's sell-off → 準備給客戶的市場短評。opening bell 指股市開盤鐘聲，他們要在開盤前寄出。",
+      "sections": []
+    },
+    "63": {
+      "topic": "圖表題",
+      "summary": "I'd start with the only stock on our list that went up → 表上唯一上漲的是 Broadcom（約 +2%），其他都下跌。女子提到 AI chip revenue rose 245% 也吻合 Broadcom 的財報。Nvidia −5.5%、Caterpillar −7.8%、Microsoft −3.56% 都是下跌 (A、B、D)。",
+      "sections": []
+    },
+    "64": {
+      "topic": "建議",
+      "summary": "let's suggest that clients check whether AI stocks have become too large a share of their portfolios → 檢查 AI 股在投資組合中占比是否過高。她沒有建議全部賣掉 (B)。",
+      "sections": []
+    },
+    "65": {
+      "topic": "細節",
+      "summary": "She's worried about her bond fund after this week's market news → 擔心她的債券基金。她要搭機是改時間的原因，不是她擔心的事 (D)。",
+      "sections": []
+    },
+    "66": {
+      "topic": "原因",
+      "summary": "She'd like to meet earlier if possible, because she's flying to Denver this afternoon → 下午要搭機去丹佛。",
+      "sections": []
+    },
+    "67": {
+      "topic": "圖表題",
+      "summary": "The one who's coming in right after lunch → 表上午餐（12:00–1:00）後的第一個會面是 1:00 的 Dr. Fenwick。Ms. Alvarez 9:00、Mr. Cho 10:30 都在午餐前 (A、B)；Ms. Okoye 3:30 不是「午餐後緊接著」(C)。",
+      "sections": []
+    },
+    "68": {
+      "topic": "推論身分",
+      "summary": "the eight o'clock business update、Listeners、a two-minute segment、our guest… is on the show → 電台／廣播節目的新聞工作者。",
+      "sections": []
+    },
+    "69": {
+      "topic": "圖表題",
+      "summary": "The stock index with the biggest percentage drop → 表上跌幅（百分比）最大的是道瓊 −3.13%，大於 Nasdaq 的 −3.03% 和 S&P 500 的 −2.91% (A、B)。VIX 是波動率指數，是上升 5.5 點，不是股價指數的跌幅 (C)。",
+      "sections": []
+    },
+    "70": {
+      "topic": "下一步",
+      "summary": "I'll call her now to make sure she's ready to talk about it → 打電話給來賓 Dana Morrow。表格是男子已經做好的 (D)。",
+      "sections": []
+    },
+    "71": {
+      "topic": "主旨",
+      "summary": "Wall Street had its roughest day in weeks… The Dow… fell 1,586.58 points → 股市大跌（a sharp fall in stock prices）。報導提到聯準會和通膨，但主題是當天的股市跌勢，不是政府預算 (D)。",
+      "sections": []
+    },
+    "72": {
+      "topic": "原因",
+      "summary": "consumer prices in November were 3.7 percent higher than a year earlier → 物價仍高（通膨，3.7% 是與一年前相比的年增率）。另一個原因是 AI 專案的資金來源（financing）令人擔心。報導沒有提到油價、就業或晶片出貨延遲 (A、B、D)。",
+      "sections": []
+    },
+    "73": {
+      "topic": "下一步",
+      "summary": "After a short break, a local financial planner will join us → 理財規劃師的看法。來賓是理財規劃師，不是企業主管 (C)。",
+      "sections": []
+    },
+    "74": {
+      "topic": "推論身分",
+      "summary": "Granite Valley Bank will also raise the rates on its certificates of deposit… keep them at your front desks for customers → 聽眾是銀行各分行的主管。提到想買房的客戶，但聽眾不是房仲 (C)。",
+      "sections": []
+    },
+    "75": {
+      "topic": "細節",
+      "summary": "The move itself was no surprise… What matters more for us is the outlook. The Fed's projections now show at least two more increases in 2027 → 聯準會對 2027 年的利率預測更重要。升息 1 碼本身早在預期之中（FedWatch 顯示機率約 95%）。",
+      "sections": []
+    },
+    "76": {
+      "topic": "要求",
+      "summary": "Please print copies and keep them at your front desks for customers → 把一頁摘要印出來放在櫃台給客戶取閱。她只說預期客戶會來詢問，沒有要大家主動打電話 (A)。",
+      "sections": []
+    },
+    "77": {
+      "topic": "來電目的",
+      "summary": "returning your e-mail from this afternoon… You asked whether you should sell everything → 回覆客戶的提問。客戶問要不要全部賣掉，他建議先別賣，所以沒有完成任何賣出 (D)。",
+      "sections": []
+    },
+    "78": {
+      "topic": "說話者意圖",
+      "summary": "接著舉 2018 年為例：12 月升息後標普 500 又跌了約 8%，在聖誕夜觸底，而恐慌賣出的人在市場回升前就把虧損鎖定了 → 意思是過去也發生過類似的下跌，之後市場回升了，用來安撫客戶不要恐慌賣出。here 不是指地點，所以 C、D 都是字面陷阱。",
+      "sections": []
+    },
+    "79": {
+      "topic": "要求",
+      "summary": "I have an opening on Monday at ten. Could you call my office and let me know if that time works for you? → 確認週一十點的會面時間。他建議先不要賣股票 (A 錯)。",
+      "sections": []
+    },
+    "80": {
+      "topic": "主旨",
+      "summary": "We are pausing the construction phase of the project for at least six months → 專案暫停（put on hold＝pause）。司機用的路線規劃軟體是「繼續運作」，不是新軟體 (D)。",
+      "sections": []
+    },
+    "81": {
+      "topic": "說話者意圖",
+      "summary": "We're not alone in this. You may have read that Nscale… has paused work on a data center… while it looks for financing → 舉例說明別家公司也做了類似的暫停決定。West Virginia 是 Nscale 資料中心的地點，不是本公司專案的地點 (C)。",
+      "sections": []
+    },
+    "82": {
+      "topic": "要求",
+      "summary": "Please submit your questions in advance through the form on the intranet → 會前先送出問題（question-and-answer session 是週五的會）。Atlas 團隊的工程師是被調去客服升級專案，不需要申請 (B)。",
+      "sections": []
+    },
+    "83": {
+      "topic": "主旨",
+      "summary": "Tesla and SpaceX called off talks about a possible merger → 合併談判已終止（call off＝取消）。Musk 仍是兩家公司的執行長，沒有人事異動 (A)。",
+      "sections": []
+    },
+    "84": {
+      "topic": "細節",
+      "summary": "SpaceX pointed to pricing and other terms, while Tesla cited valuation → 特斯拉的理由是估值（valuation：對公司價值的評估，合併時決定換股比例）。pricing and other terms 是 SpaceX 的理由 (A 是陷阱)。",
+      "sections": []
+    },
+    "85": {
+      "topic": "下一步",
+      "summary": "But first, a quick word from our sponsor, Fernway Coffee → 接下來是贊助商廣告。教授的訪談是 Later in the show，在廣告之後 (B)。",
+      "sections": []
+    },
+    "86": {
+      "topic": "主旨",
+      "summary": "I want to review yesterday's earnings news → 檢視昨天公布的財報結果（Broadcom、Ciena、Adobe）。提到 client portfolios，但不是客訴 (D)。",
+      "sections": []
+    },
+    "87": {
+      "topic": "說話者意圖",
+      "summary": "博通只漲 2% 看似不多，但那天道瓊重挫近 1,600 點、幾乎所有股票都在跌 → 強調在大跌日還能上漲很難得。她沒有更正數字 (A)，也沒有建議賣出 (C)。",
+      "sections": []
+    },
+    "88": {
+      "topic": "要求",
+      "summary": "could you update our research note on the company before Monday's investment committee meeting? → 更新研究報告（update a research note＝revise a research document）。委員會會議本來就排在週一，不需要他安排 (D)。",
+      "sections": []
+    },
+    "89": {
+      "topic": "推論身分",
+      "summary": "welcome to your first week on the operations team → 剛到職的新員工。說話者提到新資料中心很難蓋，但聽眾不是建築工人 (C)。",
+      "sections": []
+    },
+    "90": {
+      "topic": "細節",
+      "summary": "its data-center partners are struggling to secure financing, land and power → 合作夥伴難以取得資金、土地和電力（key resources）。他談到電力，但輝達警告的不是電價上漲 (C)。",
+      "sections": []
+    },
+    "91": {
+      "topic": "要求",
+      "summary": "Please take a pair of earplugs from the box by the door before we go in → 拿耳塞（earplugs＝ear protection）。",
+      "sections": []
+    },
+    "92": {
+      "topic": "主旨",
+      "summary": "Steady Through the Storm, a one-day seminar → 一日研討會。提到指數基金是課程內容，不是在推銷基金 (C)。",
+      "sections": []
+    },
+    "93": {
+      "topic": "圖表題",
+      "summary": "the first session after lunch will be repeated at six that evening → 表上午餐在 12:30，之後第一堂是 1:30 的 Is Your Portfolio Too Heavy in AI?（也呼應 so many people have asked us about technology stocks）。Lessons from 2018 是早上第一堂 (A)；Getting Started with Index Funds 是午餐後第二堂 (D)。",
+      "sections": []
+    },
+    "94": {
+      "topic": "細節",
+      "summary": "Register at crestviewacademy.com before Wednesday, and you'll receive a free copy of our investor workbook → 週三前報名。",
+      "sections": []
+    },
+    "95": {
+      "topic": "推論",
+      "summary": "Before the phones start ringing、Many of our clients own funds、when clients call → 證券公司的客服中心。提到 energy、technology 是類股名稱，不是公司 (C、D)。",
+      "sections": []
+    },
+    "96": {
+      "topic": "圖表題",
+      "summary": "Ahmed will cover the sector that lost the most yesterday → 表上跌幅最大的是 Materials（-3.9%）。他特別說科技雖是拖累指數最多的（biggest drag，因為權重大），但跌幅不是最大，所以 A 是陷阱。",
+      "sections": []
+    },
+    "97": {
+      "topic": "要求",
+      "summary": "offer to e-mail them our year-end planning guide → 提供年終規劃指南。他明確要大家不要預測市場走勢 (A 錯)。",
+      "sections": []
+    },
+    "98": {
+      "topic": "細節",
+      "summary": "The Federal Reserve raised interest rates this afternoon, as expected → 聯準會升息。",
+      "sections": []
+    },
+    "99": {
+      "topic": "圖表題",
+      "summary": "Let's begin with the biggest gainer on that list → 表上漲幅最大的是 AeroVironment（+31%），原因是上調財測（raised its guidance）。Micron 是第二個談到的 (A)；Modexus Solutions 漲 23% 居次 (C)。",
+      "sections": []
+    },
+    "100": {
+      "topic": "下一步",
+      "summary": "after the break, we'll turn to Spotify, which will cut about 5 percent of its staff → 某公司裁員（job cuts）。",
+      "sections": []
+    },
+    "101": {
+      "topic": "介系詞",
+      "summary": "在某場會議「上」做出決定 → at the meeting。to、from 表方向／起點，since 須接過去時間點。basis point（基點）＝0.01 個百分點，25 個基點即 0.25 個百分點（俗稱 1 碼）。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "聯準會在今年最後一次會議上將基準利率調升 25 個基點。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "The Federal Reserve raised its benchmark rate by 25 basis points at the final meeting of the year."
+        },
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S06｜S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge: Live updates — CNBC（2026-12-09）｜https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+          ]
+        }
+      ]
+    },
+    "102": {
+      "topic": "詞性：形容詞",
+      "summary": "be 動詞 was 後需形容詞作主詞補語 → unanimous（全體一致的）。unanimously 是副詞；unanimity、unanimousness 是名詞，放在這裡變成「投票是一致性」，語意不通。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "聯準會週三的升息投票是全票通過，所有有投票權的委員都贊成。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "The Fed’s vote to raise interest rates on Wednesday was unanimous, with every voting member in favor."
+        },
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S06｜S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge: Live updates — CNBC（2026-12-09）｜https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+          ]
+        }
+      ]
+    },
+    "103": {
+      "topic": "時態",
+      "summary": "描述 10 月到 11 月已經發生的變化，且後面的 fell 也是過去式 → 過去式 slipped（小幅下滑）。slipping、to slip 不能當句子的主要動詞；slip 是現在式，與過去事件不合。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "由於汽油價格下跌，消費者物價從 10 月到 11 月小幅下滑 0.1%。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "Consumer prices slipped 0.1% from October to November as gasoline prices fell."
+        },
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S01｜The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high — Associated Press (via Spectrum News)（2026-12-10）｜https://spectrumlocalnews.com/nc/triad/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high"
+          ]
+        }
+      ]
+    },
+    "104": {
+      "topic": "詞性：副詞",
+      "summary": "修飾動詞 sold 需副詞 → heavily（大量地）。heavy、heavier 是形容詞，heaviness 是名詞。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "週四投資人在全部 11 個類股大舉賣出，標普 500 成分股中近 95% 下跌。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "Nearly 95% of S&P 500 stocks fell on Thursday as investors sold heavily in all eleven sectors."
+        },
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S01｜The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high — Associated Press (via Spectrum News)（2026-12-10）｜https://spectrumlocalnews.com/nc/triad/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high",
+            "S02｜Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen — Reuters (via Yahoo Finance)（2026-12-10）｜https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html"
+          ]
+        }
+      ]
+    },
+    "105": {
+      "topic": "字彙",
+      "summary": "supply A to B＝供應 A 給 B → 開拓重工（Caterpillar）供應發電設備給 AI 資料中心建商。admit（承認）、borrow（借入）、recover（恢復）都不接 to + 客戶。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "供應發電設備給 AI 資料中心建商的開拓重工，是週四道瓊成分股中跌幅最大的。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "Caterpillar, which supplies power-generation equipment to AI data-center builders, was the Dow’s biggest loser on Thursday."
+        },
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S02｜Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen — Reuters (via Yahoo Finance)（2026-12-10）｜https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html"
+          ]
+        }
+      ]
+    },
+    "106": {
+      "topic": "連接詞",
+      "summary": "空格後是完整子句（most other technology stocks fell），且前後對比 → 連接詞 while（而；然而）。despite、during 是介系詞，不能接子句；unless（除非）語意不合。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "博通股價上漲約 2%，而其他大多數科技股則大幅下跌。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "Broadcom shares rose about 2% while most other technology stocks fell sharply."
+        },
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S01｜The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high — Associated Press (via Spectrum News)（2026-12-10）｜https://spectrumlocalnews.com/nc/triad/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high"
+          ]
+        }
+      ]
+    },
+    "107": {
+      "topic": "代名詞：所有格",
+      "summary": "名詞 data-center partners 前需所有格形容詞 → its（它的）。it's 是 it is 的縮寫；itself 是反身代名詞。financing＝融資、籌措資金。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "在一份延遲提交的文件中，輝達首次警告其資料中心合作夥伴難以取得資金、土地和電力。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "In a delayed filing, Nvidia warned for the first time that its data-center partners are struggling to secure financing, land and power."
+        },
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S02｜Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen — Reuters (via Yahoo Finance)（2026-12-10）｜https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html"
+          ]
+        }
+      ]
+    },
+    "108": {
+      "topic": "主詞動詞一致",
+      "summary": "主詞是 About 303 million of Anthropic's shares（複數），句子需要主要動詞 → become；已排定的事件可用現在式表未來。becomes 是單數形；becoming、to become 不能當主要動詞。float（流通股）指可在市場上自由交易的股數。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "Anthropic 約 3.03 億股（約占流通股的 21%）將於週二開放可出售。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "About 303 million of Anthropic’s shares, roughly 21% of its float, become eligible for sale on Tuesday."
+        },
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S03｜Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street — Yahoo Finance（2026-12-10）｜https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html"
+          ]
+        }
+      ]
+    },
+    "109": {
+      "topic": "字彙",
+      "summary": "pause work＝暫停工程，while it looks for financing（在尋找資金期間）→ paused。resign（辭職）、retire（退休）的主詞是人；expire（到期）是不及物動詞，不接受詞。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "Nscale 已暫停其為 Anthropic 興建的西維吉尼亞州資料中心工程，同時尋找資金。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "Nscale has paused work on a West Virginia data center that it is building for Anthropic while it looks for financing."
+        },
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S04｜Stock Market Today, Dec. 10: Stocks Tumble as Hot Inflation Data and AI Spending Doubts Weigh on Markets — The Motley Fool（2026-12-10）｜https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/"
+          ]
+        }
+      ]
+    },
+    "110": {
+      "topic": "最高級",
+      "summary": "the + 最高級 + since…＝自…以來最大的 → biggest。單音節形容詞的最高級加 -est，不用 most big；bigger 是比較級，須搭配 than。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "週四的下跌是道瓊自 11 月 5 日以來最大的單日跌幅。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "Thursday’s decline was the Dow’s biggest one-day drop since November 5."
+        },
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S01｜The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high — Associated Press (via Spectrum News)（2026-12-10）｜https://spectrumlocalnews.com/nc/triad/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high"
+          ]
+        }
+      ]
+    },
+    "111": {
+      "topic": "介系詞",
+      "summary": "數字 + below + 基準＝比…低多少 → 9.9% below its all-time high（比歷史高點低 9.9%）。sell-off＝大量拋售造成的下跌。across、among、through 都不能表示「低於」。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "經過週四的拋售，標普 500 目前比歷史高點低 9.9%。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "After Thursday’s sell-off, the S&P 500 sits 9.9% below its all-time high."
+        },
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S03｜Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street — Yahoo Finance（2026-12-10）｜https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html"
+          ]
+        }
+      ]
+    },
+    "112": {
+      "topic": "關係代名詞",
+      "summary": "先行詞 a company（物），空格在關係子句中當主詞（後面直接接動詞 makes）→ that。whose 後要接名詞；where 是關係副詞，不能當主詞；what 本身已含先行詞，不能接在 a company 後。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "Ciena 是一家為網路業者提供硬體、軟體和服務的公司，在季度獲利不如預期後股價下跌 11.6%。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "Ciena, a company that makes hardware, software and services for network operators, fell 11.6% after its quarterly profit missed forecasts."
+        },
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S02｜Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen — Reuters (via Yahoo Finance)（2026-12-10）｜https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html"
+          ]
+        }
+      ]
+    },
+    "113": {
+      "topic": "字彙",
+      "summary": "revenue forecast＝營收預測，其「中間值」（midpoint）低於分析師預估 → forecast。audience（觀眾）、receipt（收據）、venue（場地）語意不合。fall short of＝未達到。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "由於 2027 年營收預測的中間值低於預估，Adobe 股價下跌近 2%。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "Adobe’s stock fell just under 2% because the midpoint of its 2027 revenue forecast fell short of estimates."
+        },
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S02｜Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen — Reuters (via Yahoo Finance)（2026-12-10）｜https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html"
+          ]
+        }
+      ]
+    },
+    "114": {
+      "topic": "詞性：形容詞",
+      "summary": "stay 是連綴動詞，後接形容詞 → stay high（維持在高檔）。highly 是副詞（非常），height 是名詞，heighten 是動詞。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "由於擔心房貸利率會居高不下，Lennar 等建商股下跌。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "Homebuilding stocks such as Lennar fell on fears that mortgage rates will stay high."
+        },
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S01｜The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high — Associated Press (via Spectrum News)（2026-12-10）｜https://spectrumlocalnews.com/nc/triad/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high"
+          ]
+        }
+      ]
+    },
+    "115": {
+      "topic": "時態：過去完成式",
+      "summary": "「前一天突破 5 萬美元」發生在「週四跌向 4.7 萬美元」之前，過去的更早動作 → 過去完成式 had topped。top 在此是動詞「超過」。其他選項是現在式或未來式，與 the day before 不合。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "比特幣在前一天突破 5 萬美元後，週四跌向 4.7 萬美元。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "Bitcoin fell toward $47,000 on Thursday after it had topped $50,000 the day before."
+        },
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S01｜The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high — Associated Press (via Spectrum News)（2026-12-10）｜https://spectrumlocalnews.com/nc/triad/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high",
+            "S04｜Stock Market Today, Dec. 10: Stocks Tumble as Hot Inflation Data and AI Spending Doubts Weigh on Markets — The Motley Fool（2026-12-10）｜https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/"
+          ]
+        }
+      ]
+    },
+    "116": {
+      "topic": "連接詞",
+      "summary": "前後兩個子句對比（現在只有兩個類股跌超過 20%，2018 年則有六個）→ whereas（然而；相較之下）。because of 是介系詞片語，不能接子句；so that（以便）、in case（以防）語意不合。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "在這次下跌中，只有科技與通訊服務類股跌幅超過 20%，而 2018 年時則有六個類股如此。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "In the current decline, only the technology and communication-services sectors have fallen more than 20%, whereas six sectors did so in 2018."
+        },
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S05｜Dow Plunges Nearly 1,600 Points, and One Strategist Says the Market Looks a Lot Like 2018. Here's What Investors Should Do Now — The Motley Fool（2026-12-10）｜https://www.fool.com/investing/2026/12/10/dow-plunges-nearly-1-600-points-and-one-strategist-says-the-market-looks-a-lot-like-2018-here-s-what-investors-should-do-now/"
+          ]
+        }
+      ]
+    },
+    "117": {
+      "topic": "詞性：名詞",
+      "summary": "冠詞 a 與介系詞 of 之間需名詞 → a combination of（多種…的組合）。combine 是動詞，combined、combinable 是形容詞。blame A on B＝把 A 歸咎於 B。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "策略師把週四的拋售歸因於多種憂慮的綜合作用，而非單一因素。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "Strategists blamed Thursday’s sell-off on a combination of worries rather than on any single concern."
+        },
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S02｜Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen — Reuters (via Yahoo Finance)（2026-12-10）｜https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html"
+          ]
+        }
+      ]
+    },
+    "118": {
+      "topic": "詞性：名詞",
+      "summary": "too large a + 單數名詞（too + 形容詞 + a + 名詞的句型）→ share（比重、一部分）。shares 是複數，不能接在 a 後面；shared、sharing 是分詞。portfolio＝投資組合。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "投資人應該檢查 AI 股票在自己投資組合中所占的比重是否過高。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "Investors should check whether AI stocks have become too large a share of their portfolios."
+        },
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S05｜Dow Plunges Nearly 1,600 Points, and One Strategist Says the Market Looks a Lot Like 2018. Here's What Investors Should Do Now — The Motley Fool（2026-12-10）｜https://www.fool.com/investing/2026/12/10/dow-plunges-nearly-1-600-points-and-one-strategist-says-the-market-looks-a-lot-like-2018-here-s-what-investors-should-do-now/"
+          ]
+        }
+      ]
+    },
+    "119": {
+      "topic": "介系詞",
+      "summary": "rise to + 數值＝上升「到」某水準，與後面的 eased to 4.92% 對應 → to。rise by 才是上升「多少」。Treasury yield＝美國公債殖利率。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "10 年期美國公債殖利率在通膨報告公布後升至 4.99%，之後回落到 4.92%。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "The 10-year Treasury yield rose to 4.99% after the inflation report and then eased to 4.92%."
+        },
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S01｜The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high — Associated Press (via Spectrum News)（2026-12-10）｜https://spectrumlocalnews.com/nc/triad/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high",
+            "S04｜Stock Market Today, Dec. 10: Stocks Tumble as Hot Inflation Data and AI Spending Doubts Weigh on Markets — The Motley Fool（2026-12-10）｜https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/"
+          ]
+        }
+      ]
+    },
+    "120": {
+      "topic": "字彙：副詞",
+      "summary": "189 億股對比 20 日平均 195.8 億股，只低一點點 → slightly（稍微）修飾比較級 lower。rarely（很少）表頻率，與單日數據不合；highly（高度地）不修飾比較級；nearly lower 不合語法。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "成交量略低於平常，為 189 億股，而 20 個交易日的平均為 195.8 億股。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "Trading volume was slightly lower than usual, at 18.9 billion shares compared with a 20-session average of 19.58 billion."
+        },
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S02｜Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen — Reuters (via Yahoo Finance)（2026-12-10）｜https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html"
+          ]
+        }
+      ]
+    },
+    "121": {
+      "topic": "代名詞：所有格",
+      "summary": "名詞 third appearance 前需所有格 → his（他的第三次出席）。he 是主格、him 是受格、himself 是反身代名詞，都不能修飾名詞。classified＝機密的。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "輝達執行長黃仁勳週四接受眾議院情報委員會的機密訪談，這是他自前一週以來第三次出席國會。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "Nvidia CEO Jensen Huang gave a classified interview to the House Intelligence Committee on Thursday, his third appearance before Congress since the previous week."
+        },
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S01｜The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high — Associated Press (via Spectrum News)（2026-12-10）｜https://spectrumlocalnews.com/nc/triad/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high",
+            "S03｜Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street — Yahoo Finance（2026-12-10）｜https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html"
+          ]
+        }
+      ]
+    },
+    "122": {
+      "topic": "字彙",
+      "summary": "file a late-filing notice＝提交延遲申報通知（Form NT 10-Q）。refund（退款）、ticket（票）、permit（許可證）語意不合。fiscal quarter＝財務季度。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "輝達在 12 月 4 日就截至 10 月 25 日的第三財季提交了延遲申報通知。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "On December 4, Nvidia filed a late-filing notice for its fiscal third quarter, which ended October 25."
+        },
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S10｜Nvidia Delays Its 10-Q and Says Past Internal-Control Sign-Offs \"Should No Longer Be Relied Upon\" — 24/7 Wall St.（2026-12-05）｜https://247wallst.com/investing/2026/12/05/nvidia-delays-its-10-q-and-says-past-internal-control-sign-offs-should-no-longer-be-relied-upon/"
+          ]
+        }
+      ]
+    },
+    "123": {
+      "topic": "被動語態",
+      "summary": "調查「被」董事會展開（by Nvidia's board），且發生在過去特定日期 → 過去式被動 was launched。launched、has launched 是主動語態；launching 不能當主要動詞。export control＝出口管制。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "輝達董事會於 11 月 8 日針對可能違反出口管制的情況展開調查。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "An investigation into possible export-control violations was launched by Nvidia’s board on November 8."
+        },
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S10｜Nvidia Delays Its 10-Q and Says Past Internal-Control Sign-Offs \"Should No Longer Be Relied Upon\" — 24/7 Wall St.（2026-12-05）｜https://247wallst.com/investing/2026/12/05/nvidia-delays-its-10-q-and-says-past-internal-control-sign-offs-should-no-longer-be-relied-upon/"
+          ]
+        }
+      ]
+    },
+    "124": {
+      "topic": "字彙",
+      "summary": "合併談判破局的理由 → valuation（估值，對公司價值的評估）。vacancy（空缺）、variety（多樣性）、vacation（假期）語意不合。call off＝取消。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "特斯拉和 SpaceX 取消了合併談判，SpaceX 提到價格及其他條件，特斯拉則提到估值。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "Tesla and SpaceX called off merger talks, with SpaceX pointing to pricing and other terms and Tesla citing valuation."
+        },
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S09｜Tesla and SpaceX call off a merger — at least for now — NPR (via KUOW)（2026-12-07）｜https://www.kuow.org/npr-news/2026-12-07/tesla-and-spacex-call-off-a-merger-at-least-for-now"
+          ]
+        }
+      ]
+    },
+    "125": {
+      "topic": "連接詞",
+      "summary": "空格後是子句，前後語意讓步（雖然談判結束，但未來合併不排除）→ Although。Despite 是介系詞，不能接子句；Because（因為）、Unless（除非）語意不合。rule out＝排除。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "雖然特斯拉和 SpaceX 已結束合併談判，但未來合併的可能性並未被排除。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "Although Tesla and SpaceX have ended their merger talks, a future merger has not been ruled out."
+        },
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S09｜Tesla and SpaceX call off a merger — at least for now — NPR (via KUOW)（2026-12-07）｜https://www.kuow.org/npr-news/2026-12-07/tesla-and-spacex-call-off-a-merger-at-least-for-now"
+          ]
+        }
+      ]
+    },
+    "126": {
+      "topic": "代名詞",
+      "summary": "否定句 not … either of the two＝兩者都不。neither 本身已是否定，與 did not 連用變成雙重否定；none 用於三者以上；whichever 是「無論哪一個」，語意不合。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "同時領導特斯拉和 SpaceX 的 Elon Musk 並未加入兩個特別委員會中的任何一個。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "Elon Musk, who leads both Tesla and SpaceX, did not serve on either of the two special committees."
+        },
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S09｜Tesla and SpaceX call off a merger — at least for now — NPR (via KUOW)（2026-12-07）｜https://www.kuow.org/npr-news/2026-12-07/tesla-and-spacex-call-off-a-merger-at-least-for-now"
+          ]
+        }
+      ]
+    },
+    "127": {
+      "topic": "詞性：動詞",
+      "summary": "助動詞 will 後接原形動詞，且語意是「影響」→ affect。effect 當動詞是「促成、實現」，語意不合；effective 是形容詞，affection（喜愛）是名詞。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "Spotify 裁員約 5% 的計畫將影響約 400 人。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "Spotify’s plan to cut about 5% of its staff will affect about 400 people."
+        },
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S06｜S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge: Live updates — CNBC（2026-12-09）｜https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+          ]
+        }
+      ]
+    },
+    "128": {
+      "topic": "比較級",
+      "summary": "空格後有 than → 比較級 lower。實際為年化 349 萬戶，低於預期的 360 萬戶。lowest 是最高級；lowly 是形容詞「卑微的」。existing-home sales＝成屋銷售。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "11 月成屋銷售低於預期的年化 360 萬戶。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "November existing-home sales came in lower than the 3.6 million annual pace that had been expected."
+        },
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S06｜S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge: Live updates — CNBC（2026-12-09）｜https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+          ]
+        }
+      ]
+    },
+    "129": {
+      "topic": "時態：現在完成式",
+      "summary": "Since + 過去時間點（從 10 月 6 日的高點以來，一直到現在）→ 現在完成式 has lost。market value＝市值。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "自 10 月 6 日創下紀錄以來，標普 500 已蒸發約 6.6 兆美元市值。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "Since its October 6 record, the S&P 500 has lost about $6.6 trillion in market value."
+        },
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S03｜Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street — Yahoo Finance（2026-12-10）｜https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html"
+          ]
+        }
+      ]
+    },
+    "130": {
+      "topic": "字彙",
+      "summary": "hedge exposure＝對沖（降低）某項投資的風險；exposure 指投資組合受某類資產影響的程度。建議改持波動較小的股票，正是為了對沖 AI 風險 → hedge。launch（推出）、attend（出席）、resign（辭職）語意不合。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "中文翻譯",
+          "content": "高盛建議想要對沖 AI 曝險的投資人，持有波動較小的股票。"
+        },
+        {
+          "type": "quote",
+          "title": "完整句子",
+          "content": "Goldman Sachs advised investors who want to hedge their AI exposure to stick with quieter stocks."
+        },
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S07｜Dow gains 300 points to end three-day slide, aided by tech sector: Live updates — CNBC（2026-12-08）｜https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
+            "S08｜Stock Market News for Dec 9, 2026 — Zacks Investment Research (via Yahoo Finance)（2026-12-09）｜https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-9-141100896.html"
+          ]
+        }
+      ]
+    },
+    "131": {
+      "topic": "時態",
+      "summary": "on Thursday, December 10 是明確的過去時間點 → 過去式 fell。現在完成式 have fallen 不能與明確過去時間連用；falling 缺助動詞，fall 時態不符。",
+      "sections": []
+    },
+    "132": {
+      "topic": "字彙",
+      "summary": "attribute A to B＝把 A 歸因於 B：分析師把這次下跌歸因於多重因素。contribute to 是「促成」，主詞應是因素而非分析師；distribute 是「分配」。",
+      "sections": []
+    },
+    "133": {
+      "topic": "句子插入",
+      "summary": "前句「這種日子令人焦慮」、後句「恐慌性賣出會在市場回升前把虧損鎖定」→ 中間應為「但我們建議不要只因單日波動就做決定」，與後文邏輯一致。A 與文末「歡迎來電」矛盾；C 與「重新檢視投資組合」的建議不符。",
+      "sections": []
+    },
+    "134": {
+      "topic": "詞性／單複數",
+      "summary": "too large a ___ of your portfolio：不定冠詞 a 後須接單數名詞 → share（比重、份額）。shares 為複數，不能接在 a 之後；sharing、shared 不是名詞用法。",
+      "sections": []
+    },
+    "135": {
+      "topic": "字彙",
+      "summary": "暫停工程「同時尋找」資金 → seeks financing（尋求融資）。achieve 是「達成」、reject 是「拒絕」、repay 是「償還」，皆與「暫停工程」的情境不符。",
+      "sections": []
+    },
+    "136": {
+      "topic": "字彙",
+      "summary": "不自建機房，改為按月向雲端業者「租用」運算資源 → rent。lend 是借出（方向相反）；borrow 指免費借用，不用於付費服務；sell 意思相反。",
+      "sections": []
+    },
+    "137": {
+      "topic": "句子插入",
+      "summary": "前句說新做法可降低前期成本 → 接「省下的錢將改用於員工培訓」最順。B 與「不再自建機房」矛盾；C、D 與 AI 支出計畫無關。",
+      "sections": []
+    },
+    "138": {
+      "topic": "介系詞",
+      "summary": "繳交期限用 by＋日期＝「在…之前」。until 表動作持續到某時，不用於一次性的繳交；since 表「自從」；within 後接期間（within two weeks），不接日期。",
+      "sections": []
+    },
+    "139": {
+      "topic": "詞性：動詞原形",
+      "summary": "助動詞 will 後接原形動詞 → adjust（調整）。adjustment 為名詞，adjusting／adjusted 不能直接接在 will 後面。",
+      "sections": []
+    },
+    "140": {
+      "topic": "轉折詞",
+      "summary": "前句：已核准的固定利率貸款維持原利率；後句：浮動利率貸款將在下次檢視日調整 → 前後對比，用 However。Likewise（同樣地）語意相反；As a result 不是因果關係。",
+      "sections": []
+    },
+    "141": {
+      "topic": "句子插入",
+      "summary": "前句：Fed 預測 2027 年至少再升息兩次；後句 For this reason 建議盡快鎖定利率 → 中間應為「這表示明年借貸成本可能再上升」。C 說房貸利率將大跌，與「盡快鎖定利率」的建議矛盾。",
+      "sections": []
+    },
+    "142": {
+      "topic": "詞性：名詞",
+      "summary": "arrange a ___ with one of our advisors＝與顧問安排一次「諮詢」→ consultation。consultant 是「顧問（人）」，不能說 arrange a consultant with an advisor。",
+      "sections": []
+    },
+    "143": {
+      "topic": "詞性：名詞（複數）",
+      "summary": "one of the few + 複數名詞 → winners（上漲的少數股票）。wins 雖是複數名詞，但指「勝利」而非「贏家」；winning、won 不是名詞。",
+      "sections": []
+    },
+    "144": {
+      "topic": "動詞：自動詞 vs. 他動詞",
+      "summary": "營收「上升」245%，主詞 Revenue 後需主要動詞過去式 → rose（不及物）。raised 是及物動詞，須有受詞；grown 是過去分詞，缺助動詞；increasing 缺 be 動詞。",
+      "sections": []
+    },
+    "145": {
+      "topic": "句子插入",
+      "summary": "段落後文描述 11 月 20 日股價重挫 12% 又回升 → 開頭應為「這份亮眼財報是在股價經歷艱難數週之後」。A 與「少數贏家」矛盾（半導體類股大跌）；B 與「上調 2027 年預測」矛盾。",
+      "sections": []
+    },
+    "146": {
+      "topic": "字彙",
+      "summary": "報導未獲證實，股價在 11 月 25 日跌到 278 美元後，當週結束前回升到 310 美元以上 → recovered（回升、恢復）。resign 是辭職、retire 是退休、reduce 是及物動詞「減少」，語意皆不符。",
+      "sections": []
+    },
+    "147": {
+      "topic": "細節",
+      "summary": "Almost every client wants to talk about yesterday's drop → 前一天股市重挫。其他選項文中都沒提到。",
+      "sections": []
+    },
+    "148": {
+      "topic": "說話者意圖",
+      "summary": "Ravi 說單一 AI 晶片股占客戶帳戶近 40% → Whitfield 認為「這點才真的值得談」，即持股過度集中值得檢討；Ravi 隨即安排把部分資金轉入廣泛指數基金。她先前提醒恐慌賣出的風險，並不支持全部賣光 (C 錯)。",
+      "sections": []
+    },
+    "149": {
+      "topic": "細節（表格）",
+      "summary": "表格中 Brent crude oil 為 +0.5%，是選項中唯一上漲者。金價 −2.25%，兩大指數皆下跌。",
+      "sections": []
+    },
+    "150": {
+      "topic": "細節",
+      "summary": "All 11 S&P 500 sectors closed lower → 全部收低。表現最好的是必需消費與能源（各 −1.6%），科技 −3.8% 比能源差 (A 錯)。",
+      "sections": []
+    },
+    "151": {
+      "topic": "推論",
+      "summary": "rose to 4.99% after the… inflation report, then eased to 4.92% → 收在低於當天高點的位置。7:00 A.M. 是明天簡報寄出時間 (C 錯)；B、D 文中未提。",
+      "sections": []
+    },
+    "152": {
+      "topic": "目的",
+      "summary": "our client service center has received an unusually high number of calls. To reduce waiting times… → 來電量異常增加。App 是既有服務，不是新推出 (A 錯)。",
+      "sections": []
+    },
+    "153": {
+      "topic": "細節",
+      "summary": "clients can buy and sell investments at any time through the… app without speaking to a representative。轉戶不能透過 App 辦理，須填紙本表單 (C 錯)。",
+      "sections": []
+    },
+    "154": {
+      "topic": "對象",
+      "summary": "If the headlines have you worried about your savings… → 擔心近期市場波動的投資人。內容是基本觀念（通膨、分散風險），並非給專業交易員 (A 錯)。",
+      "sections": []
+    },
+    "155": {
+      "topic": "細節",
+      "summary": "Everyone who registers by Sunday, December 13, will also receive a recording of the session。會員免費參加，但報名並不送會員資格 (A 錯)。",
+      "sections": []
+    },
+    "156": {
+      "topic": "主旨",
+      "summary": "filed a late-filing notice… for its fiscal third quarter → 延遲提交季報。調查由董事會進行且尚未結束 (D 錯)；Taiwan 是調查涉及的出貨地，不是擴張計畫 (C 錯)。",
+      "sections": []
+    },
+    "157": {
+      "topic": "細節",
+      "summary": "No violation has been found so far。12 月 9 日是延長後的申報期限，不是調查結束日 (B 錯)；公司表示缺失未造成財報誤述 (D 錯)。",
+      "sections": []
+    },
+    "158": {
+      "topic": "細節",
+      "summary": "SpaceX pointed to pricing and other terms, while Tesla cited valuation → Tesla 的理由是估值（valuation＝對公司價值的評估）。A 是 SpaceX 的理由（陷阱）。",
+      "sections": []
+    },
+    "159": {
+      "topic": "同義字",
+      "summary": "the committees had been dissolved＝委員會已被解散 → brought to an end。melted（溶化）是 dissolve 的另一個意思，但不適用於委員會。",
+      "sections": []
+    },
+    "160": {
+      "topic": "NOT 題",
+      "summary": "文中提到：需 Tesla 股東過半支持且預期困難 (A)、SpaceX 與五角大廈合作 (B)、Tesla 在中國造車 (D)；火箭零件短缺未提及。",
+      "sections": []
+    },
+    "161": {
+      "topic": "主旨",
+      "summary": "I wanted to give you an update before your house viewings… 說明 Fed 升息與成屋銷售下滑對購屋的影響。看房是客戶自己安排的 (C 錯)；助理只是順帶提及 (D 錯)。",
+      "sections": []
+    },
+    "162": {
+      "topic": "推論",
+      "summary": "the 6.4 percent rate… is guaranteed only until December 31 → 年底後可能無法再適用。2010 年是成屋銷售最慢的比較基準，與利率無關 (C 陷阱)。",
+      "sections": []
+    },
+    "163": {
+      "topic": "同義字",
+      "summary": "an annual pace of 3.49 million＝年化速度／速率 349 萬戶 → rate。step、walk 是 pace 在「步伐」意義上的近義字，不適用於銷售數據。",
+      "sections": []
+    },
+    "164": {
+      "topic": "主旨",
+      "summary": "標題 Is This 2018 All Over Again? 全文比較當前市場與 2018 年底的異同。",
+      "sections": []
+    },
+    "165": {
+      "topic": "細節",
+      "summary": "it did not reach its low point until Christmas Eve。2018 年 12 月 Fed 是升息 (B 錯)；只有兩個類股跌逾 20% 是現在的情況 (C 錯)；VIX 40 是上個月、2018 年高點約 36 (D 錯)。",
+      "sections": []
+    },
+    "166": {
+      "topic": "NOT 題",
+      "summary": "文中提到的差異：損失集中在 AI 股 (A)、跌逾 20% 的類股較少（2 個 vs. 6 個）(B)、VIX 高點較高（40 vs. 約 36）(C)；利率高低未提及。",
+      "sections": []
+    },
+    "167": {
+      "topic": "推論",
+      "summary": "we remind clients of one lesson from 2018: investors who sold in a panic locked in their losses → 暗示不要恐慌性賣出。Christmas Eve 是 2018 年的低點日期 (D 陷阱)。",
+      "sections": []
+    },
+    "168": {
+      "topic": "主旨",
+      "summary": "投資人因 Nscale 新聞紛紛來電 → 團隊討論發布聲明回應投資人疑慮。發電機已送達，不需再訂 (D 錯)。",
+      "sections": []
+    },
+    "169": {
+      "topic": "細節",
+      "summary": "Financing for both of our current sites was fully arranged last spring。West Virginia 是 Nscale 的資料中心所在地 (C 陷阱)。",
+      "sections": []
+    },
+    "170": {
+      "topic": "下一步",
+      "summary": "她將撰寫網站聲明（I can draft a short statement），Priya 要她納入兩點、Tom 要她 11:00 前寄草稿給他核對數字 → 準備聲明草稿供審閱。分析師電話會議要等聲明發布後再說 (A 錯)。",
+      "sections": []
+    },
+    "171": {
+      "topic": "細節",
+      "summary": "If the questions keep coming, I'll schedule one for Monday → 視情況可能安排在週一。",
+      "sections": []
+    },
+    "172": {
+      "topic": "主旨",
+      "summary": "開頭 Thursday's sell-off… had more than one cause，全文說明通膨數據、Fed 升息預期、AI 融資疑慮等下跌原因。Nscale 只是其中一例 (A 錯)。",
+      "sections": []
+    },
+    "173": {
+      "topic": "細節",
+      "summary": "a private British AI-cloud company backed by Nvidia。它是私人公司，非公開上市 (A 錯)；發電設備是 Caterpillar (C 錯)；工程已暫停 (D 錯)。",
+      "sections": []
+    },
+    "174": {
+      "topic": "NOT 題",
+      "summary": "文中提到的因素：通膨報告 (B)、AI 融資疑慮 (C)、年底節稅賣壓 (D；tax-loss selling＝賣出虧損部位以抵減稅負)；就業數據未提及。",
+      "sections": []
+    },
+    "175": {
+      "topic": "句子插入",
+      "summary": "similar delays 需有先行的「延誤」事件 → 緊接在 Nscale 暫停資料中心工程之後，放在 [2]；其後 Nvidia 警告合作夥伴難以取得融資，也延續同一主題。",
+      "sections": []
+    },
+    "176": {
+      "topic": "主旨",
+      "summary": "第一段 U.S. stocks suffered one of their worst days of the year，三大指數都下跌；第二段 The decline was broad（11 個類股全數收低）→ 文章主旨是股市全面下跌（sell-off＝大量拋售、股價重挫）。B、C、D 文中都沒有。",
+      "sections": []
+    },
+    "177": {
+      "topic": "細節",
+      "summary": "leaving the index 9.9 percent below its all-time high → 距歷史高點約 10%（all-time high＝record high）。B 錯：是 nearly 95 percent 的成分股下跌，不是全部；D 錯：科技類股 −3.8% 是最大拖累，表現最好的是必需消費品與能源。",
+      "sections": []
+    },
+    "178": {
+      "topic": "細節",
+      "summary": "e-mail 第二段：During the market drop at the end of 2018, many investors who sold in a panic locked in their losses and then missed the rebound → 過去類似的下跌中恐慌賣出的人把虧損「鎖定」（lock in losses＝賣出後帳面虧損變成實際虧損），還錯過反彈。文章也提到分析師認為現在的市場類似 2018 年底。",
+      "sections": []
+    },
+    "179": {
+      "topic": "跨文推論",
+      "summary": "e-mail：把每月新投入的資金放進 the two sectors that fell the least yesterday（12/10 跌最少的兩個類股）＋廣義指數基金；文章：Consumer staples and energy held up best, falling 1.6 percent each → 必需消費品與能源。科技是最大拖累 (A、B 錯)。",
+      "sections": []
+    },
+    "180": {
+      "topic": "同義字",
+      "summary": "direct your monthly contributions… into the two sectors＝把每月投入的資金「導向、投入」某處 → send。direct 作「指揮、命令」時近 order，但此處後接 into，表示把錢送往某處。",
+      "sections": []
+    },
+    "181": {
+      "topic": "細節",
+      "summary": "The vote was unanimous（全體一致）→ D。A 錯：是 2026 年第二次升息；B 錯：是當天決議、且為年度最後一次會議；C 與 unanimous 矛盾。",
+      "sections": []
+    },
+    "182": {
+      "topic": "細節",
+      "summary": "projections… point to at least two more increases in 2027, one more than officials projected in September → 比 9 月的預測多一次升息。C 與此矛盾；文中沒提降息 (B 錯)。CME FedWatch 是市場根據期貨價格估算升息機率的工具。",
+      "sections": []
+    },
+    "183": {
+      "topic": "推論",
+      "summary": "標題 Notice to Business and Home Equity Borrowers（向企業貸款與房屋淨值貸款的借款人公告），內容談貸款利率變動與轉換固定利率 → 向銀行借錢的客戶。",
+      "sections": []
+    },
+    "184": {
+      "topic": "跨文計算",
+      "summary": "公告：基準利率（prime rate，銀行對優質客戶的放款基準利率）調升幅度與聯準會相同，目前 7.00%；文章：聯準會升息 25 basis points（基點，1 個基點＝0.01 個百分點，25 個基點＝0.25%）→ 新 prime rate＝7.25%。企業信用額度＝Prime + 1.50% → 7.25% + 1.50%＝8.75%。8.50% 是忘了加升息幅度。",
+      "sections": []
+    },
+    "185": {
+      "topic": "細節",
+      "summary": "公告最後一段：may convert their balance (to a fixed rate) without the usual $250 processing fee if they apply by January 15 → 1/15 前申請，可免手續費轉為固定利率。variable-rate＝浮動利率。",
+      "sections": []
+    },
+    "186": {
+      "topic": "主旨",
+      "summary": "Ridgeline… asked us to put the Phase 2 portion of its order on hold → 說明大客戶訂單的變動（第二期暫緩）並附上新的交貨時程。融資審查還沒完成 (D 錯)。",
+      "sections": []
+    },
+    "187": {
+      "topic": "細節",
+      "summary": "Nscale… has paused work on a West Virginia data center… while it looks for financing → 暫停施工、尋找資金（financing＝融資）。位於俄亥俄州的是虛構客戶 Ridgeline 的園區 (B 錯)。",
+      "sections": []
+    },
+    "188": {
+      "topic": "跨文推論",
+      "summary": "e-mail：無法收 the delivery scheduled for December 18，請改到 12/21；時程表：12/18 交貨的是 Cooling units（冷卻設備）。配電盤已於 12/15 送達 (B 錯)；發電機與變壓器屬第二期、已暫緩 (C、D 錯)。",
+      "sections": []
+    },
+    "189": {
+      "topic": "跨文計算",
+      "summary": "e-mail 第三段問已完成的第二期設備可免費存放多久；時程表：第二期中狀態為 Built 的只有 Backup generators，原定 1/8 交貨（變壓器尚未製造）；備忘錄：自原交貨日起免費存放 30 天 → 1/8 + 30 天＝2/7。1/29 是融資審查完成日 (B 錯)。",
+      "sections": []
+    },
+    "190": {
+      "topic": "細節",
+      "summary": "the financing review should be finished by January 29 → 融資審查將有結果。",
+      "sections": []
+    },
+    "191": {
+      "topic": "細節",
+      "summary": "$150 per person, including lunch and printed materials → 含午餐（a meal）與書面資料。影片要另付 $25 (C 錯)。",
+      "sections": []
+    },
+    "192": {
+      "topic": "同義字",
+      "summary": "address the questions investors are asking most＝處理、回答投資人最常問的問題 → deal with。address 作名詞是「地址」，作動詞「發表演說」時近 deliver，此處受詞是 questions，取「處理」之意。",
+      "sections": []
+    },
+    "193": {
+      "topic": "跨文推論",
+      "summary": "表單：12/22 提交；廣告：Register by December 31 and pay only $120 → 符合早鳥價（early-bird）。付款方式是開發票給公司 (C 錯)；人數 4 人 (D 錯)。",
+      "sections": []
+    },
+    "194": {
+      "topic": "跨文計算",
+      "summary": "早鳥價 $120 × 4 人＝$480；四人以上再打 9 折 → $480 × 0.9＝$432；加購影片 $25（每筆訂單）→ $457。$432 是漏加影片；$565 是誤用原價 $150 計算（$600 × 0.9 + $25）。",
+      "sections": []
+    },
+    "195": {
+      "topic": "跨文推論",
+      "summary": "表單：最想聽 AI 股票場次，但必須在 2:00 P.M. 前離開，且有訂購影片；e-mail：AI 場次改到 3:00 P.M.，11:00 改成指數基金場次 (B 錯)；訂購影片者會收到連結 → 他們只能會後看錄影。",
+      "sections": []
+    },
+    "196": {
+      "topic": "細節",
+      "summary": "Broadcom was one of the few winners in Thursday's broad sell-off，股價漲約 2%，而半導體指數跌 4.7% → 表現優於大盤 (A 錯)。降 CEO 薪水的是 Nvidia (B 錯)；Broadcom 是調高 2027 財年預測 (C 錯)。",
+      "sections": []
+    },
+    "197": {
+      "topic": "細節",
+      "summary": "The filing also warned… its data-center partners are struggling to secure financing, land, and power → 合作夥伴難以取得資金、土地與電力。delayed quarterly filing＝延遲提交的季報。",
+      "sections": []
+    },
+    "198": {
+      "topic": "跨文推論",
+      "summary": "聊天：Priya 接手 Tom 12/14 截稿的稿件；時程表：Tom Haskins 負責、12/14 截稿的是 Nvidia。她自己的 Ciena 稿 12/15 才截稿 (B 錯)；Micron 也是 Tom 的，但 12/17 截稿，Tom 週三就回來 (D 錯)。",
+      "sections": []
+    },
+    "199": {
+      "topic": "說話者意圖",
+      "summary": "Alan 要她 make sure you compare their results with Nvidia's，她回「我已經早你一步」並說 There's a whole section on that → 比較已經寫進去了。她只說 Almost finished，沒說會提前交 (A 錯)。",
+      "sections": []
+    },
+    "200": {
+      "topic": "跨文計算",
+      "summary": "文章：AI 晶片營收 $22.3 billion；聊天：公司自己的預測（guidance＝財測）是 $21.7 billion → 22.3 − 21.7＝0.6（6 億美元）。$3.7 billion 是本季預期 $26 billion 減 $22.3 billion，$4.3 billion 是 $26 billion 減 $21.7 billion。",
+      "sections": []
+    }
+  },
+  "groups": {
+    "32-34": {
+      "topic": "題組情境",
+      "summary": "理財顧問 Greg 接到客戶 Anita Patel 的電話：她看到道瓊前一天大跌超過 1,500 點，想賣掉退休帳戶裡的全部投資。Greg 說明道瓊跌逾 3%、收盤跌回 50,000 點以下，但勸她今天先別做重大決定；他舉 2018 年為例，當年 12 月恐慌拋售的投資人在市場反彈前就把虧損鎖定了。由於這次的跌勢集中在 AI 類股，而她持有好幾檔科技基金，Greg 建議檢查這些基金是否占投資組合（portfolio）比重過高，下午會先寄持股明細，週一早上再一起討論。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S01｜The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high — Associated Press (via Spectrum News)（2026-12-10）｜https://spectrumlocalnews.com/nc/triad/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high",
+            "S02｜Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen — Reuters (via Yahoo Finance)（2026-12-10）｜https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html",
+            "S05｜Dow Plunges Nearly 1,600 Points, and One Strategist Says the Market Looks a Lot Like 2018. Here's What Investors Should Do Now — The Motley Fool（2026-12-10）｜https://www.fool.com/investing/2026/12/10/dow-plunges-nearly-1-600-points-and-one-strategist-says-the-market-looks-a-lot-like-2018-here-s-what-investors-should-do-now/"
+          ]
+        }
+      ]
+    },
+    "35-37": {
+      "topic": "題組情境",
+      "summary": "銀行房貸部門的男主管和 Jessica 討論：聯準會週三再升息一碼（0.25 個百分點），利率區間升到 4%–4.25%，預測明年（2027 年）至少再升兩次；Jessica 說整個早上電話響個不停，客戶最想知道該現在鎖定房貸利率（lock in：把利率固定下來）還是再等。週四通膨報告公布後，10 年期美國公債殖利率（yield）升到接近 5%，房貸利率通常跟著它走；11 月成屋銷售也創 2010 年以來最慢的速度。主管說銀行無法預測利率、不能做任何保證，請她做一頁「今天鎖定 vs. 等 30 天」的比較表，她三點前交初稿。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S06｜S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge: Live updates — CNBC（2026-12-09）｜https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
+            "S01｜The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high — Associated Press (via Spectrum News)（2026-12-10）｜https://spectrumlocalnews.com/nc/triad/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high",
+            "S04｜Stock Market Today, Dec. 10: Stocks Tumble as Hot Inflation Data and AI Spending Doubts Weigh on Markets — The Motley Fool（2026-12-10）｜https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/"
+          ]
+        }
+      ]
+    },
+    "38-40": {
+      "topic": "題組情境",
+      "summary": "三人對話：業務男子說客戶 Ridgeline Data Builders 把 60 台冷卻設備的訂單暫停（on hold），女子說前 20 台已經開始組裝。另一位男子不意外：Nscale 暫停西維吉尼亞州資料中心工程後，投資人一直擔心 AI 資料中心的資金來源；Ridgeline 也說貸款方要更多時間審查。女子補充，替 AI 資料中心供應發電設備的 Caterpillar 前一天跌了將近 8%，整個產業都有壓力。因客戶已預付 30% 訂金，他們決定先完成已在做的 20 台，其餘等客戶確認再開工；女子會先把產線人員調去做醫院的訂單。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S02｜Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen — Reuters (via Yahoo Finance)（2026-12-10）｜https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html",
+            "S04｜Stock Market Today, Dec. 10: Stocks Tumble as Hot Inflation Data and AI Spending Doubts Weigh on Markets — The Motley Fool（2026-12-10）｜https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/",
+            "S05｜Dow Plunges Nearly 1,600 Points, and One Strategist Says the Market Looks a Lot Like 2018. Here's What Investors Should Do Now — The Motley Fool（2026-12-10）｜https://www.fool.com/investing/2026/12/10/dow-plunges-nearly-1-600-points-and-one-strategist-says-the-market-looks-a-lot-like-2018-here-s-what-investors-should-do-now/"
+          ]
+        }
+      ]
+    },
+    "41-43": {
+      "topic": "題組情境",
+      "summary": "IT 主管告訴 Kevin：本週股市下跌後，財務部要求各部門檢討明年的支出。Kevin 說 AI 客服專案的試行（pilot）已完成，聊天機器人在沒有員工協助下回答了將近一半的測試問題；主管說專案不會取消，但自購伺服器花費太大，是財務部質疑的地方。Kevin 提議改向雲端業者租用運算資源，按月付費、隨時可停，省下一大筆前期支出；但他也提醒，Nvidia 警告其資料中心合作夥伴難以取得資金、土地和電力，若新資料中心延宕，雲端價格可能上漲。主管請他把這項風險寫進提案，週四預算會議前準備好成本比較，他本週會向兩家業者索取報價（quote）。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S02｜Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen — Reuters (via Yahoo Finance)（2026-12-10）｜https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html"
+          ]
+        }
+      ]
+    },
+    "44-46": {
+      "topic": "題組情境",
+      "summary": "編輯請記者 Raj 報導 Nvidia 執行長黃仁勳今天與美國眾議院情報委員會的會面；Raj 說那是機密訪談，沒有攝影機也沒有公開證詞，所以報導重點放在大局：這是他上週以來第三次到國會，而 Nvidia 延遲提交的季報顯示他的年薪被降到一美元；股價則在上週五公司宣布季報會延遲時重挫近 8%。編輯說讀者要的是背景脈絡，不只是一串數字，Raj 便決定早上打給兩位分析師，詢問這些聽證對投資人的意義；截稿時間是五點。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S01｜The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high — Associated Press (via Spectrum News)（2026-12-10）｜https://spectrumlocalnews.com/nc/triad/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high",
+            "S02｜Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen — Reuters (via Yahoo Finance)（2026-12-10）｜https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html",
+            "S03｜Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street — Yahoo Finance（2026-12-10）｜https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
+            "S10｜Nvidia Delays Its 10-Q and Says Past Internal-Control Sign-Offs \"Should No Longer Be Relied Upon\" — 24/7 Wall St.（2026-12-05）｜https://247wallst.com/investing/2026/12/05/nvidia-delays-its-10-q-and-says-past-internal-control-sign-offs-should-no-longer-be-relied-upon/"
+          ]
+        }
+      ]
+    },
+    "47-49": {
+      "topic": "題組情境",
+      "summary": "咖啡店老闆想在春天借錢開第二家店，但聯準會週三又升息，她不確定時機對不對。會計師 Paul 說明聯準會升息 25 個基點（basis point，1 個基點＝0.01 個百分點），並預期 2027 年至少再升兩次，借錢只會更貴；若現在借，他建議選固定利率（fixed rate），即使明年利率上升，每期還款也不變。銀行給她的是起初較低的浮動利率（variable rate），Paul 提醒以後可能更貴，請她也向銀行要固定利率的報價。他請她下次帶過去 12 個月的銷售紀錄，因為本週的調查顯示小型企業信心降到 2024 年 10 月以來最低，貸款方會想看到穩定的收入。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S06｜S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge: Live updates — CNBC（2026-12-09）｜https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
+            "S07｜Dow gains 300 points to end three-day slide, aided by tech sector: Live updates — CNBC（2026-12-08）｜https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
+            "S08｜Stock Market News for Dec 9, 2026 — Zacks Investment Research (via Yahoo Finance)（2026-12-09）｜https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-9-141100896.html"
+          ]
+        }
+      ]
+    },
+    "50-52": {
+      "topic": "題組情境",
+      "summary": "投資人關係（IR）團隊準備下週二的財報電話會議：前一天股市大跌（sell-off），分析師一定會問尖銳的問題。女子預料第一題會是客戶狀況——同樣賣給網路業者的 Ciena 因季度獲利不如預期而重挫超過 11%；男子說公司訂單已排滿到三月，要在一開始就說清楚。第二題可能是資金問題，因為 Nvidia 警告其資料中心合作夥伴難以取得資金；前十大客戶中有三家在蓋新資料中心，女子下午會向業務部確認這些專案是否延後。男子也想提出正面訊號：Broadcom 的 AI 晶片營收年增 245%，需求仍在；女子會把這點加入簡報資料，週五前交給財務長（CFO）。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S01｜The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high — Associated Press (via Spectrum News)（2026-12-10）｜https://spectrumlocalnews.com/nc/triad/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high",
+            "S02｜Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen — Reuters (via Yahoo Finance)（2026-12-10）｜https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html"
+          ]
+        }
+      ]
+    },
+    "53-55": {
+      "topic": "題組情境",
+      "summary": "三人對話：財務長（女）和負責上市的顧問 Tom、另一位女同事討論是否照原定一月讓公司股票上市。Tom 坦言時機不理想：前一天衡量投資人緊張程度的 VIX 指數（俗稱「恐慌指數」）收在 26 以上，是 11 月下旬以來最高；女同事補充公司是軟體業，投資人會拿來和最近跌最重的 AI 股比較。Tom 說市場這麼緊張時，新上市公司的估值（valuation）通常較低、可能募不到預期金額，建議延到春天，還可以多一季的業績給投資人看。負責公告的女同事說要改寫原本週一要對員工發布的內容；財務長決定週一照常開會，說明上市是延後而非取消。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S02｜Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen — Reuters (via Yahoo Finance)（2026-12-10）｜https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html",
+            "S03｜Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street — Yahoo Finance（2026-12-10）｜https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
+            "S05｜Dow Plunges Nearly 1,600 Points, and One Strategist Says the Market Looks a Lot Like 2018. Here's What Investors Should Do Now — The Motley Fool（2026-12-10）｜https://www.fool.com/investing/2026/12/10/dow-plunges-nearly-1-600-points-and-one-strategist-says-the-market-looks-a-lot-like-2018-here-s-what-investors-should-do-now/"
+          ]
+        }
+      ]
+    },
+    "56-58": {
+      "topic": "題組情境",
+      "summary": "投資公司的兩位同事討論特斯拉（Tesla）與 SpaceX 取消合併談判：因為許多客戶持有特斯拉股票，打算寫進週五的電子報。兩家公司都在向美國證券交易委員會（SEC）提交的文件中表示談判結束——特斯拉以估值（valuation）為由，SpaceX 則提到價格和其他條件；特斯拉股價週一早盤下跌約 11%。對於交易是否就此告吹，男子說「誰也說不準」，因為未來合併的可能並未被排除，馬斯克也說過需要股東支持。兩人決定只陳述事實，女子寫摘要、週四早上前交初稿，男子補一張本週特斯拉股價的小圖表。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S09｜Tesla and SpaceX call off a merger — at least for now — NPR (via KUOW)（2026-12-07）｜https://www.kuow.org/npr-news/2026-12-07/tesla-and-spacex-call-off-a-merger-at-least-for-now"
+          ]
+        }
+      ]
+    },
+    "59-61": {
+      "topic": "題組情境",
+      "summary": "人力仲介公司的兩位顧問討論 Spotify 計畫裁員約 5%（約 400 人），且可能關閉荷蘭辦公室；男子認為屆時會有一些有經驗的工程師和行銷人員在國內找工作，女子也說好幾家客戶公司的職缺已經好幾個月補不到人。男子問要不要直接聯絡這些人，女子認為事情還沒定案，不想顯得太積極（pushy），建議下個月舉辦免費職涯講座並在網路上宣傳。男子說二樓會議室約可容納 50 人，女子請他預訂一月的某個週六；男子也會問客戶希望在活動中推廣哪些職缺。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S06｜S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge: Live updates — CNBC（2026-12-09）｜https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+          ]
+        }
+      ]
+    },
+    "62-64": {
+      "topic": "題組情境",
+      "summary": "證券公司的兩位同事在開盤前準備給客戶的短評，主題是前一天的大跌：S&P 500 的 11 個類股全部收低，觀察名單（watch list）上幾乎全跌。Liam 建議先寫名單上唯一上漲的股票（Broadcom，約 +2%，AI 晶片營收年增 245%）讓客戶看到好消息，接著寫季度獲利不如預期而重挫 11.6% 的 Ciena；最後建議客戶檢查 AI 股是否占投資組合比重過高。Liam 30 分鐘內寄出初稿，開盤前發出。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S01｜The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high — Associated Press (via Spectrum News)（2026-12-10）｜https://spectrumlocalnews.com/nc/triad/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high",
+            "S02｜Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen — Reuters (via Yahoo Finance)（2026-12-10）｜https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html",
+            "S05｜Dow Plunges Nearly 1,600 Points, and One Strategist Says the Market Looks a Lot Like 2018. Here's What Investors Should Do Now — The Motley Fool（2026-12-10）｜https://www.fool.com/investing/2026/12/10/dow-plunges-nearly-1-600-points-and-one-strategist-says-the-market-looks-a-lot-like-2018-here-s-what-investors-should-do-now/"
+          ]
+        }
+      ]
+    },
+    "65-67": {
+      "topic": "題組情境",
+      "summary": "助理告訴理財顧問 Hassan 先生：午餐後緊接著要來的客戶（表上 1:00 的 Dr. Fenwick）一早來電，擔心本週市場消息後她的債券基金，而且她下午要飛丹佛，希望提早見面；Hassan 說 11:30 有空。他請助理先轉告：通膨報告公布後，10 年期美國公債殖利率（yield）升到 4.99%，之後回落到 4.92%；殖利率上升時債券價格會下跌，所以基金小跌並不罕見，細節見面再談。他也請助理印出她的帳戶摘要和基金最新的說明書（fact sheet）。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S01｜The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high — Associated Press (via Spectrum News)（2026-12-10）｜https://spectrumlocalnews.com/nc/triad/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high",
+            "S04｜Stock Market Today, Dec. 10: Stocks Tumble as Hot Inflation Data and AI Spending Doubts Weigh on Markets — The Motley Fool（2026-12-10）｜https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/"
+          ]
+        }
+      ]
+    },
+    "68-70": {
+      "topic": "題組情境",
+      "summary": "電台財經新聞的兩位製作人準備八點的財經快報：男子把前一天的收盤數字整理成表，決定以「百分比跌幅最大的指數」開場（表上是道瓊 −3.13%），因為聽眾比較容易理解百分比而不是點數。女子提醒要說明下跌原因不只一個：11 月通膨率 3.7%、聯準會前一天剛升息，以及市場擔心 AI 資料中心的資金來源；兩分鐘講不完，所以 AI 的部分請 8:15 上節目的來賓 Dana Morrow 說明，女子現在就打電話確認她準備好了。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S01｜The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high — Associated Press (via Spectrum News)（2026-12-10）｜https://spectrumlocalnews.com/nc/triad/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high",
+            "S02｜Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen — Reuters (via Yahoo Finance)（2026-12-10）｜https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html",
+            "S03｜Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street — Yahoo Finance（2026-12-10）｜https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
+            "S05｜Dow Plunges Nearly 1,600 Points, and One Strategist Says the Market Looks a Lot Like 2018. Here's What Investors Should Do Now — The Motley Fool（2026-12-10）｜https://www.fool.com/investing/2026/12/10/dow-plunges-nearly-1-600-points-and-one-strategist-says-the-market-looks-a-lot-like-2018-here-s-what-investors-should-do-now/"
+          ]
+        }
+      ]
+    },
+    "71-73": {
+      "topic": "題組情境",
+      "summary": "WBTR 電台商業新聞：週四（12 月 10 日）美股重挫，道瓊工業指數跌 1,586.58 點（-3.13%）至 49,148.59，跌回 50,000 點以下；標普 500 跌 2.91%、那斯達克跌 3.03%；標普 500 的 11 個類股全數收黑，近 95% 成分股下跌。策略師認為是多重憂慮同時發酵：11 月消費者物價年增 3.7%（前一天聯準會才剛升息），加上市場擔心 AI 專案的資金從哪裡來，輝達（Nvidia）跌 5.5%；少數上漲的是博通（Broadcom），AI 晶片業務表現強勁，漲約 2%。廣告後將由理財規劃師談這波下跌對退休儲蓄者的影響。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S01｜The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high — Associated Press (via Spectrum News)（2026-12-10）｜https://spectrumlocalnews.com/nc/triad/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high",
+            "S02｜Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen — Reuters (via Yahoo Finance)（2026-12-10）｜https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html",
+            "S03｜Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street — Yahoo Finance（2026-12-10）｜https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html"
+          ]
+        }
+      ]
+    },
+    "74-76": {
+      "topic": "題組情境",
+      "summary": "Granite Valley 銀行的主管在電話會議中向各分行說明：聯準會約一小時前結束今年最後一次會議，升息 25 個基點（basis point，1 個基點＝0.01 個百分點，25 個基點即一般說的「1 碼」）至 4%–4.25%，是今年第二次升息、全票通過；會前 CME FedWatch 顯示升息機率約 95%，所以並不意外。更重要的是展望：聯準會預測 2027 年至少再升息兩次，比九月時的預測多一次，因此想買房或轉貸的客戶會有疑問；銀行下週一起也會調高定存（certificate of deposit）利率。她已 e-mail 一頁摘要，請各分行印出放在櫃台供客戶取閱。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S06｜S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge: Live updates — CNBC（2026-12-09）｜https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+          ]
+        }
+      ]
+    },
+    "77-79": {
+      "topic": "題組情境",
+      "summary": "Larkspur 理財規劃公司的 Daniel Reyes 留言給客戶 Hartley 女士：今天道瓊跌近 1,600 點，她帳戶裡的科技股跌得比大盤還多；她 e-mail 問是否該全部賣掉，他建議先等等——2018 年 12 月升息後標普 500 又跌了約 8%、在聖誕夜觸底，當時恐慌賣出的人在反彈前就鎖定了虧損（lock in losses：賣出後帳面虧損就成為實際虧損）。不過他建議檢查 AI 相關股票是否占投資組合比重過高，並考慮把新資金投入大盤指數基金（broad index fund）；請她回電確認週一十點的會面。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S05｜Dow Plunges Nearly 1,600 Points, and One Strategist Says the Market Looks a Lot Like 2018. Here's What Investors Should Do Now — The Motley Fool（2026-12-10）｜https://www.fool.com/investing/2026/12/10/dow-plunges-nearly-1-600-points-and-one-strategist-says-the-market-looks-a-lot-like-2018-here-s-what-investors-should-do-now/"
+          ]
+        }
+      ]
+    },
+    "80-82": {
+      "topic": "題組情境",
+      "summary": "公司主管 Helen Ward 宣布：董事會決定把自建 AI 運算中心的 Atlas 專案的興建階段暫停至少六個月，因為借貸成本變高——聯準會本週再度升息，放款機構審查 AI 建設案也更謹慎；她舉例說英國 AI 雲端公司 Nscale 也因尋找融資（financing）而暫停了西維吉尼亞州資料中心的工程。她強調不會裁員，司機用的路線規劃軟體照常運作，Atlas 團隊工程師暫時調到客服升級專案；週五舉行問答會，請先透過內部網路表單提問。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S02｜Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen — Reuters (via Yahoo Finance)（2026-12-10）｜https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html",
+            "S04｜Stock Market Today, Dec. 10: Stocks Tumble as Hot Inflation Data and AI Spending Doubts Weigh on Markets — The Motley Fool（2026-12-10）｜https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/",
+            "S06｜S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge: Live updates — CNBC（2026-12-09）｜https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+          ]
+        }
+      ]
+    },
+    "83-85": {
+      "topic": "題組情境",
+      "summary": "投資人 Podcast《The Open Ledger》主持人 Graham Pike 開場：週一（12 月 7 日）特斯拉和 SpaceX 取消了可能的合併談判；Elon Musk 同時是兩家公司的執行長。十月時兩家公司各自成立特別委員會研究這項交易，Musk 都不是委員。兩家公司在向美國證券交易委員會（SEC）提交的文件中表示談判結束、委員會解散——SpaceX 指出是價格和其他條件，特斯拉則提到估值（valuation）；特斯拉股價當天早盤跌約 11%。節目稍後將由一位公司法教授說明特別委員會如何運作、以及為何未來仍可能合併，但先播贊助商 Fernway 咖啡的廣告。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S09｜Tesla and SpaceX call off a merger — at least for now — NPR (via KUOW)（2026-12-07）｜https://www.kuow.org/npr-news/2026-12-07/tesla-and-spacex-call-off-a-merger-at-least-for-now"
+          ]
+        }
+      ]
+    },
+    "86-88": {
+      "topic": "題組情境",
+      "summary": "投資公司（虛構）的晨會：主管先檢視昨天（12 月 10 日）的財報——博通（Broadcom）AI 晶片營收年增 245% 至 223 億美元，高於公司先前財測（guidance：公司對未來業績的預估）的 217 億；預估本季約 260 億，並上調 2027 財年的 AI 預測，股價漲約 2%，而且是在道瓊大跌近 1,600 點的日子。表現差的有 Ciena（季度獲利不如預期，跌 11.6%）和 Adobe（2027 年營收預測的中間值低於分析師預估，跌近 2%）。她請 Jun 在週一投資委員會前更新博通的研究報告。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S01｜The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high — Associated Press (via Spectrum News)（2026-12-10）｜https://spectrumlocalnews.com/nc/triad/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high",
+            "S02｜Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen — Reuters (via Yahoo Finance)（2026-12-10）｜https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html",
+            "S05｜Dow Plunges Nearly 1,600 Points, and One Strategist Says the Market Looks a Lot Like 2018. Here's What Investors Should Do Now — The Motley Fool（2026-12-10）｜https://www.fool.com/investing/2026/12/10/dow-plunges-nearly-1-600-points-and-one-strategist-says-the-market-looks-a-lot-like-2018-here-s-what-investors-should-do-now/",
+            "S11｜What to Watch When Broadcom Reports on Dec. 9 — The Motley Fool（2026-12-02）｜https://fool.com/investing/2026/12/02/what-to-watch-when-broadcom-reports-on-dec-9"
+          ]
+        }
+      ]
+    },
+    "89-91": {
+      "topic": "題組情境",
+      "summary": "Northgate 資料中心（虛構）的場長 Victor Hale 帶營運團隊新進員工參觀：先到電力區，說明伺服器需要大量且不間斷的電力，所以備用發電機隨時待命，這也是新資料中心難蓋的原因——輝達最近首次警告，其資料中心合作夥伴難以取得資金（financing）、土地和電力。Northgate 的電力已經到位，所以新人的工作很重要；下一站是很吵的冷卻機房，請先在門邊的盒子拿耳塞。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S02｜Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen — Reuters (via Yahoo Finance)（2026-12-10）｜https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html"
+          ]
+        }
+      ]
+    },
+    "92-94": {
+      "topic": "題組情境",
+      "summary": "Crestview 投資學院（虛構）廣告：本週股市動盪，週四標普 500 跌 2.91%，距歷史高點已跌 9.9%；12 月 19 日（週六）在 Lakeside 會議中心舉辦一日研討會「Steady Through the Storm」，講師會說明 2018 年下跌時恐慌賣出的人如何在市場反彈前就鎖定虧損；因為很多人詢問科技股，午餐後的第一堂課（Is Your Portfolio Too Heavy in AI?）晚上六點會再開一場；票價 45 美元，週三前上網報名可免費獲得投資手冊。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S01｜The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high — Associated Press (via Spectrum News)（2026-12-10）｜https://spectrumlocalnews.com/nc/triad/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high",
+            "S03｜Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street — Yahoo Finance（2026-12-10）｜https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
+            "S05｜Dow Plunges Nearly 1,600 Points, and One Strategist Says the Market Looks a Lot Like 2018. Here's What Investors Should Do Now — The Motley Fool（2026-12-10）｜https://www.fool.com/investing/2026/12/10/dow-plunges-nearly-1-600-points-and-one-strategist-says-the-market-looks-a-lot-like-2018-here-s-what-investors-should-do-now/"
+          ]
+        }
+      ]
+    },
+    "95-97": {
+      "topic": "題組情境",
+      "summary": "證券公司客服中心（虛構）的晨間說明：螢幕上的表格是昨天（12 月 10 日）標普 500 四個類股的表現；科技股是拖累指數最多的（biggest drag），但跌幅最大的不是它，而是原物料（Materials，-3.9%）；工業類股也重挫，能源類股相對抗跌（-1.6%）。很多客戶持有單一類股基金，所以請各類股專家錄製影片，Ahmed 負責跌最多的類股，十點前完成；客戶來電時不要預測市場，改為提供年終規劃指南。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S02｜Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen — Reuters (via Yahoo Finance)（2026-12-10）｜https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html"
+          ]
+        }
+      ]
+    },
+    "98-100": {
+      "topic": "題組情境",
+      "summary": "KRVN 電台《Market Wrap》（12 月 9 日週三）：聯準會下午如預期升息，股市幾乎平盤收，標普 500 盤中一度跌 1.4%，收盤只微漲 0.01%；個股則有大幅波動，網站上的表格列出當日焦點：先談漲幅最大的 AeroVironment（+31%，因上調財測 guidance）；美光（Micron）也因 CHIPS 法案對其買回庫藏股（share buyback）的限制到期而大漲；廣告後將談 Spotify 裁員約 5%（約 400 人），並可能關閉荷蘭辦公室。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S06｜S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge: Live updates — CNBC（2026-12-09）｜https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+          ]
+        }
+      ]
+    },
+    "131-134": {
+      "topic": "文章大意",
+      "summary": "券商 Halbrook Securities 致客戶：12 月 10 日道瓊重挫 1,586.58 點（−3.13%）收 49,148.59，跌破 50,000 點；分析師歸因於通膨數據、Fed 升息與 AI 資料中心融資疑慮等多重因素。建議客戶勿因單日波動恐慌賣出，而是檢視 AI 股在投資組合中的比重。（sell-off＝大量拋售造成的急跌）",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S01｜The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high — Associated Press (via Spectrum News)（2026-12-10）｜https://spectrumlocalnews.com/nc/triad/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high",
+            "S02｜Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen — Reuters (via Yahoo Finance)（2026-12-10）｜https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html",
+            "S05｜Dow Plunges Nearly 1,600 Points, and One Strategist Says the Market Looks a Lot Like 2018. Here's What Investors Should Do Now — The Motley Fool（2026-12-10）｜https://www.fool.com/investing/2026/12/10/dow-plunges-nearly-1-600-points-and-one-strategist-says-the-market-looks-a-lot-like-2018-here-s-what-investors-should-do-now/"
+          ]
+        }
+      ]
+    },
+    "135-138": {
+      "topic": "文章大意",
+      "summary": "公司財務長備忘錄：英國 AI 雲端公司 Nscale 暫停西維吉尼亞州資料中心工程以尋求融資，引發 AI 基礎建設成本疑慮；公司因此修正 2027 年 AI 支出計畫，不再自建機房，改為按月向雲端業者租用運算資源，省下的錢移作員工培訓；各部門須在 12 月 22 日前提交修正預算。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S02｜Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen — Reuters (via Yahoo Finance)（2026-12-10）｜https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html",
+            "S04｜Stock Market Today, Dec. 10: Stocks Tumble as Hot Inflation Data and AI Spending Doubts Weigh on Markets — The Motley Fool（2026-12-10）｜https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/",
+            "S05｜Dow Plunges Nearly 1,600 Points, and One Strategist Says the Market Looks a Lot Like 2018. Here's What Investors Should Do Now — The Motley Fool（2026-12-10）｜https://www.fool.com/investing/2026/12/10/dow-plunges-nearly-1-600-points-and-one-strategist-says-the-market-looks-a-lot-like-2018-here-s-what-investors-should-do-now/"
+          ]
+        }
+      ]
+    },
+    "139-142": {
+      "topic": "文章大意",
+      "summary": "Kessler 儲蓄銀行公告：Fed 於 12 月 9 日升息 1 碼（25 個基點，basis point＝0.01 個百分點），利率區間升至 4%–4.25%；銀行自 12 月 14 日起調整新的固定利率房貸利率，已核准者維持原利率，浮動利率貸款於下次檢視日調整。Fed 預測 2027 年至少再升息兩次，建議近期購屋者盡早鎖定利率。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S06｜S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge: Live updates — CNBC（2026-12-09）｜https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+          ]
+        }
+      ]
+    },
+    "143-146": {
+      "topic": "文章大意",
+      "summary": "Broadcom 在 12 月 10 日大盤重挫時逆勢上漲約 2%：AI 晶片營收年增 245% 至 223 億美元，高於自身 217 億美元的財測（guidance＝公司對未來業績的預估）；預估本季 AI 營收約 260 億美元，並上調 2027 財年 AI 預測。先前 11 月 20 日曾因分析師郭明錤稱 Google 削減晶片出貨（未證實）而單日重挫逾 12%，11 月 25 日跌到 278 美元，但當週結束前即回升到 310 美元以上。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S01｜The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high — Associated Press (via Spectrum News)（2026-12-10）｜https://spectrumlocalnews.com/nc/triad/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high",
+            "S02｜Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen — Reuters (via Yahoo Finance)（2026-12-10）｜https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html",
+            "S05｜Dow Plunges Nearly 1,600 Points, and One Strategist Says the Market Looks a Lot Like 2018. Here's What Investors Should Do Now — The Motley Fool（2026-12-10）｜https://www.fool.com/investing/2026/12/10/dow-plunges-nearly-1-600-points-and-one-strategist-says-the-market-looks-a-lot-like-2018-here-s-what-investors-should-do-now/",
+            "S11｜What to Watch When Broadcom Reports on Dec. 9 — The Motley Fool（2026-12-02）｜https://fool.com/investing/2026/12/02/what-to-watch-when-broadcom-reports-on-dec-9"
+          ]
+        }
+      ]
+    },
+    "147-148": {
+      "topic": "文章大意",
+      "summary": "兩位理財顧問傳訊：前一天股市重挫，客戶紛紛來電；Castillo 先生想賣光科技股，顧問提醒 2018 年恐慌賣出會在反彈前鎖定虧損，但他單一 AI 晶片股占近四成，這才是值得討論的問題，於是安排通話考慮移轉部分資金到廣泛指數基金。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S01｜The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high — Associated Press (via Spectrum News)（2026-12-10）｜https://spectrumlocalnews.com/nc/triad/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high",
+            "S05｜Dow Plunges Nearly 1,600 Points, and One Strategist Says the Market Looks a Lot Like 2018. Here's What Investors Should Do Now — The Motley Fool（2026-12-10）｜https://www.fool.com/investing/2026/12/10/dow-plunges-nearly-1-600-points-and-one-strategist-says-the-market-looks-a-lot-like-2018-here-s-what-investors-should-do-now/"
+          ]
+        }
+      ]
+    },
+    "149-151": {
+      "topic": "文章大意",
+      "summary": "理財公司每日市場簡報（12 月 10 日）：道瓊、標普 500、那斯達克皆重挫約 3%，VIX 恐慌指數升 5.5 點至 26.23，布蘭特原油微漲 0.5%，金價跌 2.25%；標普 11 大類股全數收低；10 年期公債殖利率（Treasury yield）一度升至 4.99% 後回落至 4.92%。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S01｜The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high — Associated Press (via Spectrum News)（2026-12-10）｜https://spectrumlocalnews.com/nc/triad/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high",
+            "S02｜Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen — Reuters (via Yahoo Finance)（2026-12-10）｜https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html",
+            "S03｜Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street — Yahoo Finance（2026-12-10）｜https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
+            "S04｜Stock Market Today, Dec. 10: Stocks Tumble as Hot Inflation Data and AI Spending Doubts Weigh on Markets — The Motley Fool（2026-12-10）｜https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/"
+          ]
+        }
+      ]
+    },
+    "152-153": {
+      "topic": "文章大意",
+      "summary": "網路券商公告：12 月 10 日股市重挫後來電量暴增，12/11–12/18 平日電話服務延長至晚上 9 點，12/12 週六加開；客戶可隨時用 App 自行交易；轉戶須填寫紙本簽名表單，不能電話或 App 辦理。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S01｜The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high — Associated Press (via Spectrum News)（2026-12-10）｜https://spectrumlocalnews.com/nc/triad/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high"
+          ]
+        }
+      ]
+    },
+    "154-155": {
+      "topic": "文章大意",
+      "summary": "投資學院網路研討會廣告：12 月 10 日道瓊重挫近 1,600 點、VIX「恐慌指數」升至 26.23；12 月 15 日由理財規劃師講解通膨與升息影響、檢查 AI 股比重、用指數基金分散風險；會員免費、非會員 $25，12/13 前報名可得錄影，限 500 人。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S02｜Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen — Reuters (via Yahoo Finance)（2026-12-10）｜https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html",
+            "S03｜Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street — Yahoo Finance（2026-12-10）｜https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
+            "S05｜Dow Plunges Nearly 1,600 Points, and One Strategist Says the Market Looks a Lot Like 2018. Here's What Investors Should Do Now — The Motley Fool（2026-12-10）｜https://www.fool.com/investing/2026/12/10/dow-plunges-nearly-1-600-points-and-one-strategist-says-the-market-looks-a-lot-like-2018-here-s-what-investors-should-do-now/"
+          ]
+        }
+      ]
+    },
+    "156-157": {
+      "topic": "文章大意",
+      "summary": "Nvidia 於 12 月 4 日提交延遲申報通知（Form NT 10-Q），第三財季季報延至約 12 月 9 日；並表示先前三份內控簽核（含 PwC 報告）不應再被依賴，但未造成財報誤述；董事會 11 月 8 日起調查可能違反出口管制及對台出貨，目前未發現違規。股價當天跌 7.81% 至 138.81 美元。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S10｜Nvidia Delays Its 10-Q and Says Past Internal-Control Sign-Offs \"Should No Longer Be Relied Upon\" — 24/7 Wall St.（2026-12-05）｜https://247wallst.com/investing/2026/12/05/nvidia-delays-its-10-q-and-says-past-internal-control-sign-offs-should-no-longer-be-relied-upon/"
+          ]
+        }
+      ]
+    },
+    "158-160": {
+      "topic": "文章大意",
+      "summary": "同由馬斯克擔任執行長的 Tesla 與 SpaceX 取消合併談判：兩家公司 10 月各組特別委員會（馬斯克未參與），在向 SEC 提交的文件中表示談判結束、委員會解散；SpaceX 以價格等條件、Tesla 以估值為由。合併需雙方股東同意，且可能面臨監管問題（五角大廈合作、中國造車）。Tesla 早盤跌約 11%，未來仍可能合併。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S09｜Tesla and SpaceX call off a merger — at least for now — NPR (via KUOW)（2026-12-07）｜https://www.kuow.org/npr-news/2026-12-07/tesla-and-spacex-call-off-a-merger-at-least-for-now"
+          ]
+        }
+      ]
+    },
+    "161-163": {
+      "topic": "文章大意",
+      "summary": "房貸經紀人致購屋客戶：Fed 12 月 9 日升息 1 碼並預測 2027 年至少再升兩次，預核准信上 6.4% 的利率只保證到 12 月 31 日；11 月成屋銷售月減 6.2%、年化 349 萬戶，為 2010 年以來最慢，賣方可能較願意議價；看到喜歡的房子請盡快來電鎖定利率。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S06｜S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge: Live updates — CNBC（2026-12-09）｜https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+          ]
+        }
+      ]
+    },
+    "164-167": {
+      "topic": "文章大意",
+      "summary": "理財公司市場評論：LPL Financial 的 Adam Turnquist 認為當前市場類似 2018 年底（當時 12 月升息後標普再跌約 8%，聖誕夜觸底）；差異在於這次損失集中在 AI 股，只有科技與通訊服務兩類股跌逾 20%（2018 年有六類），VIX 高點 40 也高於 2018 年的約 36；關鍵訊號是弱勢是否擴散到 AI 以外。提醒客戶勿恐慌賣出。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S05｜Dow Plunges Nearly 1,600 Points, and One Strategist Says the Market Looks a Lot Like 2018. Here's What Investors Should Do Now — The Motley Fool（2026-12-10）｜https://www.fool.com/investing/2026/12/10/dow-plunges-nearly-1-600-points-and-one-strategist-says-the-market-looks-a-lot-like-2018-here-s-what-investors-should-do-now/"
+          ]
+        }
+      ]
+    },
+    "168-171": {
+      "topic": "文章大意",
+      "summary": "資料中心開發商團隊線上討論：Nscale 因尋求融資暫停西維吉尼亞州資料中心工程後，公司股價隨類股下跌、投資人來電；財務人員指出公司兩個據點的融資去年春天已到位，工程人員補充俄亥俄據點的發電機已送達；由 Mei 撰寫網站聲明、Tom 核對數字，分析師電話會議視情況週一再辦。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S02｜Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen — Reuters (via Yahoo Finance)（2026-12-10）｜https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html",
+            "S04｜Stock Market Today, Dec. 10: Stocks Tumble as Hot Inflation Data and AI Spending Doubts Weigh on Markets — The Motley Fool（2026-12-10）｜https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/",
+            "S05｜Dow Plunges Nearly 1,600 Points, and One Strategist Says the Market Looks a Lot Like 2018. Here's What Investors Should Do Now — The Motley Fool（2026-12-10）｜https://www.fool.com/investing/2026/12/10/dow-plunges-nearly-1-600-points-and-one-strategist-says-the-market-looks-a-lot-like-2018-here-s-what-investors-should-do-now/"
+          ]
+        }
+      ]
+    },
+    "172-175": {
+      "topic": "文章大意",
+      "summary": "新聞分析 12 月 10 日美股重挫的多重原因：11 月 CPI 年增 3.7%（大致符合預期），前一天 Fed 升息並預測 2027 年再升兩次；年底節稅賣壓；AI 融資疑慮（Nscale 暫停為 Anthropic 興建的資料中心、Nvidia 首度警告合作夥伴難取得融資、馬斯克稱非投資等級公司舉債「希望渺茫」）。Caterpillar 跌 7.8%、Nvidia 跌 5.5%，Broadcom 逆勢漲約 2%。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S01｜The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high — Associated Press (via Spectrum News)（2026-12-10）｜https://spectrumlocalnews.com/nc/triad/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high",
+            "S02｜Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen — Reuters (via Yahoo Finance)（2026-12-10）｜https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html",
+            "S04｜Stock Market Today, Dec. 10: Stocks Tumble as Hot Inflation Data and AI Spending Doubts Weigh on Markets — The Motley Fool（2026-12-10）｜https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/",
+            "S05｜Dow Plunges Nearly 1,600 Points, and One Strategist Says the Market Looks a Lot Like 2018. Here's What Investors Should Do Now — The Motley Fool（2026-12-10）｜https://www.fool.com/investing/2026/12/10/dow-plunges-nearly-1-600-points-and-one-strategist-says-the-market-looks-a-lot-like-2018-here-s-what-investors-should-do-now/"
+          ]
+        }
+      ]
+    },
+    "176-180": {
+      "topic": "文章大意",
+      "summary": "12/10 美股重挫：道瓊跌 1,586.58 點（−3.13%）收 49,148.59，標普 500 跌 2.91% 距歷史高點 9.9%，11 個類股全跌，科技 −3.8% 最重，必需消費品與能源各 −1.6% 最抗跌；原因包括 11 月 CPI 年增 3.7%、聯準會前一天升息、Nscale 暫停西維吉尼亞資料中心工程。理財顧問 Moreno 寫信給客戶：勿恐慌賣出（2018 年的教訓），AI 科技股占比 38% 超過 25% 上限，建議把新資金投入最抗跌的兩個類股與廣義指數基金（rebalancing＝重新調整資產配置）。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S01｜The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high — Associated Press (via Spectrum News)（2026-12-10）｜https://spectrumlocalnews.com/nc/triad/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high",
+            "S02｜Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen — Reuters (via Yahoo Finance)（2026-12-10）｜https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html",
+            "S03｜Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street — Yahoo Finance（2026-12-10）｜https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
+            "S05｜Dow Plunges Nearly 1,600 Points, and One Strategist Says the Market Looks a Lot Like 2018. Here's What Investors Should Do Now — The Motley Fool（2026-12-10）｜https://www.fool.com/investing/2026/12/10/dow-plunges-nearly-1-600-points-and-one-strategist-says-the-market-looks-a-lot-like-2018-here-s-what-investors-should-do-now/"
+          ]
+        }
+      ]
+    },
+    "181-185": {
+      "topic": "文章大意",
+      "summary": "12/9 聯準會一致決議升息 1 碼（25 個基點）至 4%–4.25%，為 2026 年第二次、也是年度最後一次會議；預測 2027 年至少再升兩次，比 9 月多一次；主席 Warsh 表示不太在意股市波動；11 月成屋銷售月減 6.2%。Harwell 社區銀行公告：基準利率（現為 7.00%）12/14 起隨聯準會同幅調升，各浮動利率貸款跟著變動，1/15 前申請轉固定利率免 $250 手續費。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S06｜S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge: Live updates — CNBC（2026-12-09）｜https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+          ]
+        }
+      ]
+    },
+    "186-190": {
+      "topic": "文章大意",
+      "summary": "電力設備商 Brightwater 營運總監的備忘錄：市場擔心 AI 資料中心的資金來源（Nscale 暫停西維吉尼亞資料中心工程以尋找融資），大客戶 Ridgeline 也要求暫緩第二期設備，第一期照常交貨；已完成的第二期設備自原交貨日起免費存放 30 天。附修訂交貨表；客戶來信請把 12/18 的交貨改到 12/21，並詢問已完成設備可免費存放多久。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S02｜Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen — Reuters (via Yahoo Finance)（2026-12-10）｜https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html",
+            "S04｜Stock Market Today, Dec. 10: Stocks Tumble as Hot Inflation Data and AI Spending Doubts Weigh on Markets — The Motley Fool（2026-12-10）｜https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/",
+            "S05｜Dow Plunges Nearly 1,600 Points, and One Strategist Says the Market Looks a Lot Like 2018. Here's What Investors Should Do Now — The Motley Fool（2026-12-10）｜https://www.fool.com/investing/2026/12/10/dow-plunges-nearly-1-600-points-and-one-strategist-says-the-market-looks-a-lot-like-2018-here-s-what-investors-should-do-now/"
+          ]
+        }
+      ]
+    },
+    "191-195": {
+      "topic": "文章大意",
+      "summary": "投資人論壇廣告：1/16 一日研討會「在緊張的市場中前進」（引用 12/10 標普 500 十一個類股全跌、VIX「恐慌指數」升至 26.23），原價 $150，12/31 前報名 $120，四人以上再打 9 折，影片每筆 $25。Harlow 會計 12/22 報名 4 人並訂影片，最想聽 AI 股票場次但須 2 點前離開；主辦單位 1/8 通知 AI 場次改到 3 點。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S01｜The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high — Associated Press (via Spectrum News)（2026-12-10）｜https://spectrumlocalnews.com/nc/triad/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high",
+            "S02｜Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen — Reuters (via Yahoo Finance)（2026-12-10）｜https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html",
+            "S03｜Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street — Yahoo Finance（2026-12-10）｜https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html"
+          ]
+        }
+      ]
+    },
+    "196-200": {
+      "topic": "文章大意",
+      "summary": "12/10 大跌中 Broadcom 逆勢漲約 2%：AI 晶片營收年增 245% 至 223 億美元，預期本季約 260 億美元並調高 2027 財年預測；Nvidia 跌 5.5%（七個交易日中第六天下跌），延遲的季報顯示執行長年薪降為 1 美元，並首度警告資料中心夥伴難以取得資金、土地與電力。虛構研究機構 Pinecrest 的半導體報告時程表；團隊聊天中 Mei 的 Broadcom 稿已比較 Nvidia，Tom 請病假，Priya 接手 12/14 截稿的 Nvidia 稿。",
+      "sections": [
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S01｜The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high — Associated Press (via Spectrum News)（2026-12-10）｜https://spectrumlocalnews.com/nc/triad/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high",
+            "S02｜Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen — Reuters (via Yahoo Finance)（2026-12-10）｜https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html",
+            "S03｜Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street — Yahoo Finance（2026-12-10）｜https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
+            "S06｜S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge: Live updates — CNBC（2026-12-09）｜https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
+            "S11｜What to Watch When Broadcom Reports on Dec. 9 — The Motley Fool（2026-12-02）｜https://fool.com/investing/2026/12/02/what-to-watch-when-broadcom-reports-on-dec-9"
+          ]
+        }
+      ]
+    }
+  }
+}
