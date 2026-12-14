@@ -1,13 +1,13 @@
-# TOEIC 練習本（v015）
+# TOEIC 練習本
 
-單一檔案的多益 L&R 練習網頁。`index.html` 讀取根目錄的 `index.json`（題庫索引），再依索引載入 `question/` 底下的題庫。聽力用瀏覽器 TTS 朗讀，作答紀錄存在瀏覽器。
+單一檔案的多益 L&R 練習網頁。`index.html` 讀取根目錄的 `index.json`（題庫索引），再依索引載入 `data/` 底下的題庫。聽力用瀏覽器 TTS 朗讀，作答紀錄存在瀏覽器。
 
 ## 1. 開啟方式
 
 | 方式 | 說明 |
 |---|---|
-| 網站（GitHub Pages）或本機 `python -m http.server 8000` | 自動讀取 index.json，直接從選單選題庫。建議使用。 |
-| 直接雙擊 index.html | 按「載入題庫索引」，選擇含 index.json 的根目錄（v015 資料夾）。Chrome / Edge 使用唯讀目錄授權，每次重開頁面可能要重新授權。 |
+| 網站（GitHub Pages） | 自動讀取 index.json，直接從選單選題庫。建議使用。 |
+| 直接雙擊 index.html | 按「載入題庫索引」，選擇含 index.json 的根目錄（`toeic/` 資料夾）。Chrome / Edge 使用唯讀目錄授權，每次重開頁面可能要重新授權。 |
 | 設定 → 題庫管理 → 相容資料夾匯入 | 瀏覽器不支援目錄授權時使用，會列舉資料夾內全部檔案。 |
 | 設定 → 題庫管理 → 匯入單一 test.json | 只讀題目本身，讀不到同資料夾的圖片和解析檔。 |
 
@@ -16,12 +16,13 @@
 ## 2. 資料夾結構
 
 ```
-v015/
+toeic/
 ├─ index.html                 網頁（單一檔案）
 ├─ index.json                 題庫索引與類別清單
 ├─ README.md                  本文件
 ├─ CLAUDE.md                  給 AI agent 的工作說明
-└─ question/                  所有考題
+├─ tools/check_data.py        題庫格式檢查（見下方）
+└─ data/                      所有考題
    ├─ samples/                歷史考題、網路範例考題（ETS 範例、補習班模考等既有題本）
    ├─ generated/              全 AI 生成考題（不根據特定外部文章）
    ├─ news/                   以美國為主的新聞改寫考題
@@ -41,16 +42,31 @@ v015/
 
 ### 單一題庫資料夾
 
-資料夾命名 `YYYYMMDD-名稱`，例如 `question/samples/20261210-faustacademy01/`。
+資料夾命名 `YYYYMMDD-名稱`，例如 `data/samples/20261210-faustacademy01/`。
 
 | 檔案 | 必要 | 內容 |
 |---|---|---|
 | `test.json` | 是 | 題目、選項、答案、題組素材 |
 | `q1.jpg` – `q6.jpg` | 有 Part 1 時 | Part 1 照片，對應題號 1–6 |
 | `explanation.json` | 否 | 中文解析與學習建議（見第 6 節） |
-| `source/` | 否 | 原始資料：PDF、轉錄稿、來源清單、新聞摘要。網頁不讀取。 |
+| `source/` | 否 | 原始資料：PDF、轉錄稿、來源清單、新聞摘要。網頁不讀取。目前網站上的題庫都沒有附。 |
 
 test.json 內的圖片、音檔、解析檔路徑都以題庫資料夾為基準，搬移資料夾時不必修改。
+
+### 格式檢查
+
+新增或修改題庫後，在 `toeic` 資料夾執行：
+
+```
+python tools/check_data.py                   檢查 index.json 與全部題庫
+python tools/check_data.py data/news/...     只檢查指定的題庫資料夾
+```
+
+結果要顯示 OK。檢查項目：
+
+- index.json：path 合法且找得到 test.json、類別有列在 categories、`question_count` 與實際題數相同、`data/` 底下沒有漏列的題庫。
+- test.json：與網頁載入時的檢查相同（題號唯一、選項與答案、題組引用、素材格式）；另外檢查圖片檔存在、題組的 `question_numbers`、Part 6 文章裡的 `{{題號}}`、`parts.question_numbers` 涵蓋全部題目。
+- explanation.json：`test_id`、`test_version` 與 test.json 相同（不同時網頁不顯示解析）、題號與題組都存在、`sections` 格式正確、沒有 HTML。
 
 ## 3. index.json
 
@@ -63,7 +79,7 @@ test.json 內的圖片、音檔、解析檔路徑都以題庫資料夾為基準�
   ],
   "tests": [
     {
-      "path": "question/news/general/20261211-news01",
+      "path": "data/news/general/20261211-news01",
       "category": "news/general",
       "title": "顯示在選單的名稱",
       "description": "載入時顯示的簡介",
@@ -73,15 +89,15 @@ test.json 內的圖片、音檔、解析檔路徑都以題庫資料夾為基準�
 }
 ```
 
-- `path`：從根目錄起算的完整路徑（含 `question/`），每段只能用英數、空白、`.`、`_`、`-`。
-- `category`：類別 id。省略時由路徑推得（去掉 `question/` 和最後一層）。
+- `path`：從根目錄起算的完整路徑（含 `data/`），每段只能用英數、空白、`.`、`_`、`-`。
+- `category`：類別 id。省略時由路徑推得（去掉 `data/` 和最後一層）。
 - `categories`：網頁類別選單的順序與名稱。id 是路徑前綴，選 `news` 會列出所有 `news/...` 題庫；沒有題庫的類別顯示 (0) 並停用；tests 用到但沒列出的類別會自動補上，以 id 當名稱。網頁會記住上次選的類別。
 - `tests` 也接受純字串（只有路徑），選單會直接顯示路徑。
 - 索引只是預覽，題數、標題等實際內容以 test.json 為準。網頁選擇題庫後才讀 test.json，顯示圖片時才讀圖檔。
 
 ## 4. test.json 格式
 
-完整範例：`question/samples/20261209-ets-sample/test.json`。
+完整範例：`data/samples/20261209-ets-sample/test.json`。
 
 - `schema_version`：1–3。版本 3 使用 `test_id`、`test_version`、`metadata`（title、description、type、tags、difficulty、created_at、sources）。`metadata.sources` 每筆可含 title、publisher、url、published_at，網頁會在題庫介紹顯示並附「來源」連結。
 - `parts`：各 Part 的名稱、作答說明（directions）、question_numbers。
@@ -145,7 +161,7 @@ image、audio、transcript、text、email、article、notice、ad、letter、mem
 - 聽力文字要能直接朗讀，角色性別與口音明確。圖表用結構化資料，題目不可依賴沒提供的素材。
 - AI 生成的題目不得標示為 ETS 官方題庫。
 - 解析分批生成：每題依原文、選項與答案撰寫；Part 1 要實際看照片；題組要參考原始素材。合併後檢查題號與版本。
-- 完成後更新 `parts.question_numbers`、metadata、index.json，並在第 10 節加一段題庫說明。
+- 完成後更新 `parts.question_numbers`、metadata、index.json，並在第 10 節加一段題庫說明，最後執行 `python tools/check_data.py` 確認 OK。
 
 ## 9. 已知限制
 
@@ -161,7 +177,7 @@ image、audio、transcript、text、email、article、notice、ad、letter、mem
 
 ### samples/20261210-faustacademy01
 
-Faust Academy TOEIC Practice Test 01（非 ETS 出版），200 題，附中文解析與各題組情境摘要。`source/` 內有聽力與閱讀 PDF、音檔轉錄稿 `faust_toeic_practice_test_01.md`、來源連結 `link.txt`。
+Faust Academy TOEIC Practice Test 01（非 ETS 出版），200 題，附中文解析與各題組情境摘要。原始 PDF、音檔轉錄稿和來源連結沒有放在網站上。
 
 - 原 PDF 沒有照片，只有文字描述；q1–q6.jpg 是依描述繪製的扁平插圖，畫面避開錯誤選項描述的情境。
 - 逐字稿已修正人名、數字與說話者分段；聽力用 TTS，沒有附 MP3。
@@ -173,7 +189,7 @@ Faust Academy Practice Test 02–07（非 ETS 出版），格式與 01 相同，
 
 - 逐字稿用 faster-whisper（medium.en）從原始 MP3 轉出，再依題本修正人名、數字、拼字並切分說話者；少數漏聽處依前後文補齊。
 - q1–q6.jpg 同樣是依題本描述繪製的插圖。答案依逐字稿與文章判定，請以 Faust 線上答案核對。
-- 原始 PDF、MP3 與轉錄稿目前沒有放在這幾個資料夾的 `source/`。
+- 原始 PDF、MP3 與轉錄稿沒有放在網站上。
 
 ### news/general/20261211-news01
 
@@ -182,11 +198,11 @@ AI 根據 2026/12/2–12/10 共 11 篇美股與科技新聞出題（非 ETS 出�
 - 真實公司、人物、數字以新聞為準；對話中的人物、券商、客戶公司等是虛構情境。
 - 每個引用新聞的題目或題組，解析最後附「原文新聞來源」。完成後由兩個 agent 獨立核對事實與答案。
 - q1–q6.jpg 是依題目描述繪製的插圖。
-- 來源清單與新聞摘要（`source/sources.json`、`news_notes.md`）目前沒有放在資料夾內。
+- 來源清單與新聞摘要沒有放在網站上；來源列在各題解析最後的「原文新聞來源」。
 
 ### 2026-12-11 新增的五份題庫（共同說明）
 
-以下五份由 AI agent 依同一份規範平行製作，結構與 news01 相同：200 題、中文解析、q1–q6 依題目繪製的扁平插圖（SVG 原稿在 `source/`）。`source/build.py` 可由各 Part 的腳本重新產生 test.json 與 explanation.json。每份都通過結構驗證，出題 agent 也逐組以考生角度重新作答。有外部來源的四份（finance、politics、technology、openvino）另由未參與出題的 agent 獨立核對：回到原文網址逐一比對真實事實，先不看答案自行作答 200 題，並修正有問題的題目與解析（修正都在 `source/` 的 build 腳本中，重新產生 JSON；答案字母未變動）。office 為全 AI 原創，沒有做事實核對。
+以下五份由 AI agent 依同一份規範平行製作，結構與 news01 相同：200 題、中文解析、q1–q6 依題目繪製的扁平插圖。製作時用 build 腳本產生 test.json 與 explanation.json，腳本和插圖原稿沒有放在網站上，要修改題目時直接改 JSON。每份都通過結構驗證，出題 agent 也逐組以考生角度重新作答。有外部來源的四份（finance、politics、technology、openvino）另由未參與出題的 agent 獨立核對：回到原文網址逐一比對真實事實，先不看答案自行作答 200 題，並修正有問題的題目與解析（答案字母未變動）。office 為全 AI 原創，沒有做事實核對。
 
 ### news/finance/20261211-yields
 

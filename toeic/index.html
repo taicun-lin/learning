@@ -24,6 +24,7 @@ h1,h2,h3,p {margin:0}
 .top {background:#fff;border-bottom:1px solid var(--line)}
 .top-inner {max-width:1380px;margin:auto;padding:16px 34px;display:flex;align-items:center;justify-content:space-between;gap:12px}
 .brand {display:flex;align-items:center;gap:12px;font-size:1.18rem;font-weight:800;letter-spacing:.02em}
+.top-actions {display:flex;gap:8px;flex-wrap:wrap} .top-actions a.button {text-decoration:none}
 .brand-mark {display:grid;place-items:center;width:38px;height:38px;border-radius:11px;background:var(--deep);color:white}
 .button {display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:9px 16px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--ink);font-size:.9rem;font-weight:730;text-align:center}
 .button:hover:not(:disabled) {border-color:#71a598;background:#f0f9f5}
@@ -214,7 +215,10 @@ dialog,#voice-dialog{width:calc(100% - 20px);max-height:85dvh;padding:16px;overf
       <span class="brand-mark" aria-hidden="true"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 5.5h5A3.5 3.5 0 0 1 12 9v10a3.5 3.5 0 0 0-3.5-3.5h-5zM20.5 5.5h-5A3.5 3.5 0 0 0 12 9v10a3.5 3.5 0 0 1 3.5-3.5h5z"/></svg></span>
       TOEIC 練習本
     </div>
-    <button class="button" id="voice-settings" type="button">⚙ 設定</button>
+    <div class="top-actions">
+      <a class="button" href="../index.html" title="回學習首頁">🏠 首頁</a>
+      <button class="button" id="voice-settings" type="button">⚙ 設定</button>
+    </div>
     <input id="bank-file" type="file" accept=".json,application/json" hidden>
   </div>
 </header>
@@ -1304,10 +1308,10 @@ const catalog=new Map();
 let catalogRun=0;
 let catalogSource=null;
 function indexEntries(idx){if(!Array.isArray(idx.tests))throw Error('index.json 缺少 tests 陣列');const seen=new Set();return idx.tests.map(v=>typeof v==='string'?{path:v,title:v}:v).filter(v=>{if(!v||!safePath(v.path)||seen.has(v.path))return false;seen.add(v.path);return true;});}
-// V15: tests live under question/<category>[/<subcategory>]/<test>. A category id is a
+// Tests live under data/<category>[/<subcategory>]/<test>. A category id is a
 // path prefix such as "news" or "news/general"; choosing "news" also lists its subcategories.
 const validCategory=c=>typeof c==='string'&&c.split('/').every(v=>/^[\w.-]+$/.test(v));
-function itemCategory(item){if(validCategory(item.category))return item.category;const parts=item.path.split('/');if(parts[0]==='question')parts.shift();parts.pop();return parts.join('/');}
+function itemCategory(item){if(validCategory(item.category))return item.category;const parts=item.path.split('/');if(parts[0]==='data')parts.shift();parts.pop();return parts.join('/');}
 const inCategory=(item,id)=>!id||itemCategory(item)===id||itemCategory(item).startsWith(id+'/');
 let catalogCategories=[];
 function renderCatalogOptions(){const id=element('category-select').value,select=element('bank-select'),current=select.value;select.replaceChildren(new Option('選擇題庫',''));let count=0;for(const item of catalog.values()){if(!inCategory(item,id))continue;count++;select.add(new Option((item.title||item.path)+(Number.isInteger(item.question_count)?' ('+item.question_count+' 題)':''),item.path));}select.value=[...select.options].some(o=>o.value===current)?current:'';return count;}
