@@ -1,0 +1,270 @@
+{
+  "title": "Apple and Micron Expand US Memory Chip Partnership",
+  "title_zh": "Apple 與 Micron 擴大美國記憶體晶片合作",
+  "date": "2026-12-18",
+  "category": "news",
+  "summary_zh": "Apple 與 Micron 宣布約 85 億美元的直接財務承諾，將在維吉尼亞州生產供 Apple 自研 5G 數據機使用的低功耗記憶體，預計 2028 年投產。",
+  "tags": [
+    "technology",
+    "Apple",
+    "Micron",
+    "semiconductors",
+    "supply chains"
+  ],
+  "level": "B2",
+  "sources": [
+    {
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "publisher": "Apple Newsroom",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "published_at": "2026-12-16"
+    },
+    {
+      "title": "US stocks rally, powered by tech shares",
+      "publisher": "Reuters via London South East",
+      "url": "https://www.lse.co.uk/news/MU.US/us-stocks-us-stocks-rally-powered-by-tech-shares-a1fjin6iho4epn7.html",
+      "published_at": "2026-12-16"
+    },
+    {
+      "title": "Micron and Apple expand their US memory chip partnership",
+      "publisher": "Reuters via Fidelity",
+      "url": "https://www.fidelity.com/news/article/top-news/202612160920RTRSNEWSCOMBINED_KCN3XL1UI-OUSBS_1",
+      "published_at": "2026-12-16"
+    }
+  ],
+  "note_zh": "本文依列出的來源改寫，供英文閱讀與朗讀練習。",
+  "blocks": [
+    {
+      "type": "p",
+      "sentences": [
+        {
+          "en": "Apple and Micron announced on December 16 that they would expand their long-standing partnership to make advanced memory chips in the United States.",
+          "zh": "Apple 與 Micron 於 12 月 16 日宣布擴大長期合作，將在美國製造先進記憶體晶片。"
+        },
+        {
+          "en": "The agreements include about 8.5 billion dollars in direct financial commitments tied to purchases of memory from Micron's factory in Manassas, Virginia.",
+          "zh": "協議包含約 85 億美元的直接財務承諾，與採購 Micron 維吉尼亞州馬納薩斯廠的記憶體有關。"
+        },
+        {
+          "en": "Apple plans to use the memory in the fifth-generation cellular modems it designs in-house.",
+          "zh": "Apple 計畫將這些記憶體用在自行設計的第五代行動通訊數據機。"
+        },
+        {
+          "en": "Micron expects to start production in 2028 and continue supplying the memory beyond 2030.",
+          "zh": "Micron 預計於 2028 年投產，並在 2030 年後繼續供應這類記憶體。"
+        }
+      ]
+    },
+    {
+      "type": "h",
+      "sentences": [
+        {
+          "en": "What the chips do",
+          "zh": "這些晶片的用途"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "sentences": [
+        {
+          "en": "A cellular modem allows a device to send and receive data over a mobile network.",
+          "zh": "行動通訊數據機讓裝置能透過行動網路傳送與接收資料。"
+        },
+        {
+          "en": "Memory gives the modem a place to hold information temporarily while it processes that data.",
+          "zh": "數據機處理資料時，記憶體可用來暫時存放資訊。"
+        },
+        {
+          "en": "The companies plan to use a type of memory called LPDDR5X, which is designed to transfer data quickly while using relatively little power.",
+          "zh": "兩家公司計畫採用名為 LPDDR5X 的記憶體，其設計目標是在耗電相對較低的情況下快速傳輸資料。"
+        },
+        {
+          "en": "Low power consumption is especially important in portable devices because their batteries must also supply the display, processor and other components.",
+          "zh": "低耗電對可攜式裝置特別重要，因為電池還要供電給螢幕、處理器及其他元件。"
+        },
+        {
+          "en": "The companies describe the project as the first planned production of this type of memory in the United States.",
+          "zh": "兩家公司表示，這項計畫將是在美國首次生產這類記憶體。"
+        },
+        {
+          "en": "Micron will use its own manufacturing process to make the memory at the Virginia site.",
+          "zh": "Micron 將在維吉尼亞州廠使用自家製程生產這些記憶體。"
+        },
+        {
+          "en": "Developing memory for one modem gives the companies a specific design to work on together.",
+          "zh": "以一款數據機為目標開發記憶體，讓兩家公司有明確的設計可共同推進。"
+        },
+        {
+          "en": "The project brings Apple's device design together with Micron's experience in making low-power memory.",
+          "zh": "這項計畫結合 Apple 的裝置設計與 Micron 製造低功耗記憶體的經驗。"
+        }
+      ]
+    },
+    {
+      "type": "h",
+      "sentences": [
+        {
+          "en": "What the deal means for US production",
+          "zh": "這項協議對美國製造的意義"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "sentences": [
+        {
+          "en": "Micron says it will invest more than one billion dollars to expand manufacturing capacity in Manassas.",
+          "zh": "Micron 表示將投資超過 10 億美元，擴充馬納薩斯廠的產能。"
+        },
+        {
+          "en": "Micron says its total planned investment in Virginia will exceed 3.5 billion dollars over several years.",
+          "zh": "Micron 表示，未來數年在維吉尼亞州的總規劃投資將超過 35 億美元。"
+        },
+        {
+          "en": "That figure includes earlier plans for the Virginia site as well as the expansion announced with Apple.",
+          "zh": "這個數字包含維吉尼亞州廠先前公布的計畫，以及這次與 Apple 共同宣布的擴產。"
+        },
+        {
+          "en": "The expansion gives the factory a role in supplying an advanced component for future Apple products.",
+          "zh": "擴產後，這座工廠將能為未來的 Apple 產品供應一項先進元件。"
+        },
+        {
+          "en": "For Apple, the deal is part of a wider effort to develop more of its semiconductor supply chain in the United States.",
+          "zh": "對 Apple 而言，這項合作是把更多半導體供應鏈環節留在美國的一部分。"
+        },
+        {
+          "en": "That supply chain includes companies that make the silicon material and companies that package finished chips for use in devices.",
+          "zh": "這條供應鏈涵蓋生產矽材料的企業，以及把完成的晶片封裝成可用於裝置的企業。"
+        },
+        {
+          "en": "A long-term purchasing agreement can give a manufacturer more confidence to invest in new capacity before its factory can ship the product.",
+          "zh": "長期採購協議能讓製造商在工廠開始出貨前，更有信心投資新增產能。"
+        },
+        {
+          "en": "It can also give a customer greater visibility into where a crucial component will be made.",
+          "zh": "它也能讓客戶更清楚掌握關鍵元件未來的生產地點。"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "sentences": [
+        {
+          "en": "Investors responded quickly to the announcement.",
+          "zh": "投資人很快就對這項消息做出反應。"
+        },
+        {
+          "en": "Reuters reported that Micron shares jumped on the day of the announcement as semiconductor stocks helped lift the broader US market.",
+          "zh": "路透社報導，消息公布當天 Micron 股價大漲，半導體類股也帶動整體美股走高。"
+        },
+        {
+          "en": "The announcement provides a production timetable, so the first major milestone for the project is the planned start of manufacturing in 2028.",
+          "zh": "公告列出了生產時程，因此這項計畫的第一個重要里程碑，是預定於 2028 年投產。"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "long-standing partnership",
+      "zh": "長期合作關係",
+      "pos": "n."
+    },
+    {
+      "term": "memory chips",
+      "zh": "記憶體晶片",
+      "pos": "n."
+    },
+    {
+      "term": "financial commitments",
+      "zh": "財務承諾",
+      "pos": "n."
+    },
+    {
+      "term": "tied to",
+      "zh": "與……有關",
+      "pos": "phr."
+    },
+    {
+      "term": "cellular modems",
+      "zh": "行動通訊數據機",
+      "pos": "n."
+    },
+    {
+      "term": "in-house",
+      "zh": "由公司內部自行完成",
+      "pos": "adv."
+    },
+    {
+      "term": "temporarily",
+      "zh": "暫時地",
+      "pos": "adv."
+    },
+    {
+      "term": "transfer data",
+      "zh": "傳輸資料",
+      "pos": "phr."
+    },
+    {
+      "term": "power consumption",
+      "zh": "耗電量",
+      "pos": "n."
+    },
+    {
+      "term": "portable devices",
+      "zh": "可攜式裝置",
+      "pos": "n."
+    },
+    {
+      "term": "processor",
+      "zh": "處理器",
+      "pos": "n."
+    },
+    {
+      "term": "components",
+      "zh": "元件",
+      "pos": "n."
+    },
+    {
+      "term": "manufacturing process",
+      "zh": "製程",
+      "pos": "n."
+    },
+    {
+      "term": "manufacturing capacity",
+      "zh": "製造產能",
+      "pos": "n."
+    },
+    {
+      "term": "semiconductor supply chain",
+      "zh": "半導體供應鏈",
+      "pos": "n."
+    },
+    {
+      "term": "package",
+      "zh": "封裝晶片",
+      "pos": "v."
+    },
+    {
+      "term": "purchasing agreement",
+      "zh": "採購協議",
+      "pos": "n."
+    },
+    {
+      "term": "visibility",
+      "zh": "對供應狀況的掌握程度",
+      "pos": "n."
+    },
+    {
+      "term": "production timetable",
+      "zh": "生產時程",
+      "pos": "n."
+    },
+    {
+      "term": "milestone",
+      "zh": "里程碑",
+      "pos": "n."
+    }
+  ]
+}

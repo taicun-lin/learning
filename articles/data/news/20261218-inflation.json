@@ -1,0 +1,297 @@
+{
+  "title": "ECB Raises Rates as High Energy Costs Keep Inflation Above Target",
+  "title_zh": "能源成本居高，歐洲央行升息對抗通膨",
+  "date": "2026-12-18",
+  "category": "news",
+  "summary_zh": "歐洲央行 12 月 17 日宣布升息 25 個基點，存款機制利率將升至 2.75%。文章解釋能源價格如何推升通膨，以及英格蘭銀行同日為何選擇維持利率。",
+  "tags": [
+    "finance",
+    "ECB",
+    "interest rates",
+    "inflation",
+    "monetary policy"
+  ],
+  "level": "B2",
+  "sources": [
+    {
+      "title": "Monetary policy decisions",
+      "publisher": "European Central Bank",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+      "published_at": "2026-12-17"
+    },
+    {
+      "title": "European Central Bank raises rates by a quarter point to contain inflation",
+      "publisher": "Associated Press via ABC News",
+      "url": "https://abcnews.com/International/wireStory/european-central-bank-raises-rates-quarter-point-inflation-139002251",
+      "published_at": "2026-12-17"
+    },
+    {
+      "title": "Bank Rate maintained at 4% — December 2026 Monetary Policy Summary and Minutes",
+      "publisher": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026?type=content",
+      "published_at": "2026-12-17"
+    },
+    {
+      "title": "ECB raises rates and opens door to further hike as inflation rises",
+      "publisher": "Reuters via Investing.com",
+      "url": "https://au.investing.com/news/economy-news/ecb-to-hike-rates-again-as-investors-look-ahead-to-2027-4839322",
+      "published_at": "2026-12-17"
+    }
+  ],
+  "note_zh": "本文依列出的來源改寫，供英文閱讀與朗讀練習。",
+  "blocks": [
+    {
+      "type": "p",
+      "sentences": [
+        {
+          "en": "The European Central Bank announced an increase in its three main interest rates on December 17 as high energy prices threatened to keep inflation above its target.",
+          "zh": "歐洲央行於 12 月 17 日宣布調升三項主要政策利率，因為高能源價格可能使通膨持續高於目標。"
+        },
+        {
+          "en": "Each rate rose by 25 basis points, the equivalent of a quarter of a percentage point.",
+          "zh": "每項利率都調升 25 個基點，相當於 0.25 個百分點。"
+        },
+        {
+          "en": "The deposit rate will rise from 2.50 percent to 2.75 percent when the decision takes effect on December 23.",
+          "zh": "這項決定將於 12 月 23 日生效，屆時存款機制利率將從 2.50% 升至 2.75%。"
+        },
+        {
+          "en": "This rate determines what commercial banks can earn on funds they leave overnight at the central bank.",
+          "zh": "這項利率決定商業銀行將資金隔夜存放在央行時能獲得多少利息。"
+        },
+        {
+          "en": "It also influences other borrowing costs across the euro area.",
+          "zh": "它也會影響歐元區的其他借貸成本。"
+        }
+      ]
+    },
+    {
+      "type": "h",
+      "sentences": [
+        {
+          "en": "Why energy prices matter",
+          "zh": "能源價格為何重要"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "sentences": [
+        {
+          "en": "The central bank said the energy shock that began in March had lasted longer than expected.",
+          "zh": "歐洲央行表示，始於 3 月的能源衝擊比預期持續得更久。"
+        },
+        {
+          "en": "Expensive oil and gas can push up costs for companies that make products or move goods.",
+          "zh": "油氣價格偏高，可能推升製造商品或運送貨物的企業成本。"
+        },
+        {
+          "en": "Some businesses may pass those costs on to customers through higher prices.",
+          "zh": "部分企業可能透過漲價，把這些成本轉嫁給顧客。"
+        },
+        {
+          "en": "Borrowing becomes more expensive when interest rates rise, which can curb demand for goods and services.",
+          "zh": "利率上升時，借錢會變得更貴，可能抑制商品與服務的需求。"
+        },
+        {
+          "en": "The bank hopes weaker demand will limit how far the original price increases spread through the economy.",
+          "zh": "歐洲央行希望需求降溫能限制最初漲價的影響向整體經濟擴散。"
+        },
+        {
+          "en": "Tighter financing conditions can also slow investment at a time when the economy is already losing momentum.",
+          "zh": "在經濟動能已經減弱時，融資條件收緊也可能使投資放緩。"
+        },
+        {
+          "en": "That trade-off is especially important for companies that need loans to pay for new equipment or expand their operations.",
+          "zh": "對於需要貸款購買新設備或擴張營運的企業而言，這項取捨尤其重要。"
+        },
+        {
+          "en": "The Associated Press reported that surveys of purchasing managers pointed to slower business activity near the end of the year.",
+          "zh": "美聯社報導，採購經理人調查顯示，接近年底時商業活動轉趨緩慢。"
+        }
+      ]
+    },
+    {
+      "type": "h",
+      "sentences": [
+        {
+          "en": "A longer path back to two percent",
+          "zh": "通膨需要更長時間回到 2%"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "sentences": [
+        {
+          "en": "The bank's staff now expect headline inflation to average 3.1 percent in 2027.",
+          "zh": "歐洲央行幕僚現在預估，2027 年整體通膨率平均為 3.1%。"
+        },
+        {
+          "en": "That figure is higher than the 2.5 percent forecast reported in September.",
+          "zh": "這項數字高於 9 月公布的 2.5% 預測值。"
+        },
+        {
+          "en": "The latest projections put average inflation at 2.3 percent in 2028 and 2 percent in 2029.",
+          "zh": "最新預測估計，2028 年平均通膨率為 2.3%，2029 年則為 2%。"
+        },
+        {
+          "en": "The bank also forecast that inflation excluding food and energy would average 2.8 percent in 2027.",
+          "zh": "歐洲央行也預測，2027 年扣除食品與能源後的通膨率平均為 2.8%。"
+        },
+        {
+          "en": "Economists use that measure to examine broader price trends because food and energy prices can change sharply from month to month.",
+          "zh": "由於食品與能源價格可能每月大幅變動，經濟學家會用這項指標觀察更廣泛的物價走勢。"
+        },
+        {
+          "en": "The forecast suggests that officials expect inflation pressure to extend beyond the energy bill itself.",
+          "zh": "這項預測顯示，官員預期通膨壓力將超出能源帳單本身。"
+        },
+        {
+          "en": "These figures are forecasts that can change as new data arrive.",
+          "zh": "這些數字是預測，可能隨新數據公布而改變。"
+        },
+        {
+          "en": "Officials said they would decide what to do at each meeting based on incoming data and their assessment of the risks.",
+          "zh": "官員表示，他們將在每次會議上根據最新數據及風險評估做出決定。"
+        }
+      ]
+    },
+    {
+      "type": "h",
+      "sentences": [
+        {
+          "en": "Britain takes a different decision",
+          "zh": "英國做出不同決定"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "sentences": [
+        {
+          "en": "The Bank of England announced on the same day that it would keep its main rate at 4 percent.",
+          "zh": "英格蘭銀行同日宣布，將基準利率維持在 4%。"
+        },
+        {
+          "en": "Five members of its monetary policy committee voted to hold the rate steady.",
+          "zh": "貨幣政策委員會有五名委員投票支持維持利率不變。"
+        },
+        {
+          "en": "The other four favored an increase to 4.25 percent.",
+          "zh": "另外四名委員支持把利率調升至 4.25%。"
+        },
+        {
+          "en": "The British committee said the evidence since its November increase did not justify another rise at this meeting.",
+          "zh": "英格蘭銀行的委員會表示，11 月升息以來的資訊不足以支持在這次會議再度升息。"
+        },
+        {
+          "en": "For businesses and households, the two decisions illustrate why borrowing costs can move in different directions across neighboring economies.",
+          "zh": "對企業與家庭而言，這兩項決定說明了相鄰經濟體的借貸成本為何可能出現不同走勢。"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "interest rates",
+      "zh": "利率",
+      "pos": "n."
+    },
+    {
+      "term": "inflation",
+      "zh": "通膨",
+      "pos": "n."
+    },
+    {
+      "term": "basis points",
+      "zh": "基點，一個基點等於 0.01 個百分點",
+      "pos": "n."
+    },
+    {
+      "term": "percentage point",
+      "zh": "百分點",
+      "pos": "n."
+    },
+    {
+      "term": "deposit rate",
+      "zh": "存款機制利率",
+      "pos": "n."
+    },
+    {
+      "term": "takes effect",
+      "zh": "生效",
+      "pos": "phr."
+    },
+    {
+      "term": "commercial banks",
+      "zh": "商業銀行",
+      "pos": "n."
+    },
+    {
+      "term": "overnight",
+      "zh": "隔夜地",
+      "pos": "adv."
+    },
+    {
+      "term": "borrowing costs",
+      "zh": "借貸成本",
+      "pos": "n."
+    },
+    {
+      "term": "euro area",
+      "zh": "歐元區",
+      "pos": "n."
+    },
+    {
+      "term": "energy shock",
+      "zh": "能源衝擊",
+      "pos": "n."
+    },
+    {
+      "term": "pass those costs on",
+      "zh": "把這些成本轉嫁出去",
+      "pos": "phr."
+    },
+    {
+      "term": "curb demand",
+      "zh": "抑制需求",
+      "pos": "phr."
+    },
+    {
+      "term": "financing conditions",
+      "zh": "融資條件",
+      "pos": "n."
+    },
+    {
+      "term": "losing momentum",
+      "zh": "動能減弱",
+      "pos": "phr."
+    },
+    {
+      "term": "headline inflation",
+      "zh": "涵蓋所有品項的整體通膨",
+      "pos": "n."
+    },
+    {
+      "term": "projections",
+      "zh": "預測；推估",
+      "pos": "n."
+    },
+    {
+      "term": "incoming data",
+      "zh": "陸續公布的最新數據",
+      "pos": "n."
+    },
+    {
+      "term": "monetary policy committee",
+      "zh": "貨幣政策委員會",
+      "pos": "n."
+    },
+    {
+      "term": "hold the rate steady",
+      "zh": "維持利率不變",
+      "pos": "phr."
+    }
+  ]
+}

@@ -300,7 +300,14 @@ function addEntry(path, info) {
 async function tryJSON(url, opts) { const r = await fetch(url, Object.assign({cache: 'no-cache'}, opts || {})); if (!r.ok) throw new Error(r.status); return r.json(); }
 async function fromManifest() {
   const js = await tryJSON('data/index.json');
-  for (const a of (js.articles || [])) if (a && a.path) addEntry(a.path, {title: a.title, title_zh: a.title_zh, date: a.date, tags: a.tags});
+  if (!Array.isArray(js?.articles)) throw new Error('文章索引格式錯誤');
+  for (const a of js.articles) {
+    if (typeof a?.path !== 'string') continue;
+    const {path, title, title_zh, date, tags, summary_zh, level, words, sentences} = a;
+    const metaOK = [title, title_zh, date, summary_zh, level].every(v => typeof v === 'string')
+      && Array.isArray(tags) && Number.isInteger(words) && Number.isInteger(sentences);
+    addEntry(path, {title, title_zh, date, tags, summary_zh, level, words, sentences, metaOK});
+  }
   return 'index.json';
 }
 async function fromListing() {
@@ -352,19 +359,20 @@ async function loadLibrary(force) {
   LIB.loading = (async () => {
     if (force) { LIB.entries = new Map(); metaPending.clear(); articleCache.clear(); try { sessionStorage.clear(); } catch (e) {} }
     LIB.notes = [];
-    if (LIB.local.size) { for (const [p, a] of LIB.local) addEntry(p, metaOf(a)); LIB.mode = 'local'; return; }
-    // GitHub Pages: GitHub API；其他主機：伺服器目錄列表；都沒有找到文章時才讀選用的 data/index.json
+    if (LIB.local.size) { for (const [p, a] of LIB.local) addEntry(p, {...metaOf(a), metaOK: true}); LIB.mode = 'local'; return; }
     const ok = [];
     const isGH = /\.github\.io$/i.test(location.hostname);
     if (location.protocol !== 'file:') {
-      try { ok.push(await (isGH ? fromGitHub() : fromListing())); }
-      catch (e) { if (isGH) LIB.notes.push('GitHub 清單讀取失敗：' + e.message); }
-      if (!LIB.entries.size) { try { ok.push(await fromManifest()); } catch (e) {} }
+      try { ok.push(await fromManifest()); }
+      catch (e) {
+        try { ok.push(await (isGH ? fromGitHub() : fromListing())); }
+        catch (e) { if (isGH) LIB.notes.push('GitHub 清單讀取失敗：' + e.message); }
+      }
     }
     LIB.mode = ok.length ? ok.join('、') : (location.protocol === 'file:' ? 'file' : 'none');
-    // 只套用快取的標題摘要，不在這裡下載文章；列表顯示到哪篇才用 ensureMeta() 下載那幾篇
+    // 靜態索引已包含列表與搜尋的欄位。目錄模式才需要快取或補抓文章資料。
     for (const e of LIB.entries.values()) {
-      if (e.title && !e.sha) { e.metaOK = false; continue; }          // index.json 給的標題：可用，但仍需補摘要
+      if (e.metaOK || (e.title && !e.sha)) continue;
       const m = metaCache[e.path];
       if (m && (!e.sha || m.sha === e.sha)) { Object.assign(e, m, {sha: e.sha || m.sha}); e.metaOK = !!e.sha; }  // 有 sha 且相同 = 確定沒改過
     }
@@ -535,13 +543,13 @@ async function viewList() {
     const inCat = all.filter(e => settings.cat === 'all' || e.category === settings.cat);
     const list = inCat.filter(e => !q || [e.title, e.title_zh, e.summary_zh, (e.tags || []).join(' '), e.path].join(' ').toLowerCase().includes(q));
     const shown = list.slice(0, limit);
-    const waiting = q ? inCat.filter(e => !e.metaOK).length : 0;
+    const pending = (q ? inCat : shown).filter(e => !e.metaOK);
+    const waiting = q ? pending.length : 0;
     $('alist').innerHTML = (shown.length ? shown.map(cardHTML).join('') : (waiting ? '' : '<div class="empty">沒有符合的文章。</div>'))
       + (waiting ? `<div class="empty">搜尋中，還有 ${waiting} 篇文章的標題正在讀取…</div>` : '')
       + (list.length > limit ? `<button type="button" class="btn" id="more" style="width:100%">顯示更多（還有 ${list.length - limit} 篇）</button>` : '');
     const mb = $('more'); if (mb) mb.addEventListener('click', () => { limit += PAGE; render(); });
-    // 只下載目前顯示的文章資料；搜尋時才補齊這個類別的全部標題
-    ensureMeta(q ? inCat : shown).then(changed => { if (changed) render(); });
+    if (pending.length) ensureMeta(pending).then(changed => { if (changed) render(); });
   };
   view().querySelectorAll('[data-cat]').forEach(b => b.addEventListener('click', () => { settings.cat = b.dataset.cat; saveSettings(); limit = PAGE; view().querySelectorAll('[data-cat]').forEach(x => x.setAttribute('aria-pressed', x === b)); render(); }));
   $('q').addEventListener('input', () => { limit = PAGE; render(); });

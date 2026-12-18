@@ -1,6 +1,8 @@
 """檢查 data/ 底下所有文章 JSON 的格式。用法：python tools/check_articles.py [檔案...]"""
 import json, re, sys, pathlib
 
+from build_index import INDEX_PATH, build_index, index_json
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent / 'data'
 CATEGORIES = {'news', 'technical'}
 NAME_RE = re.compile(r'^\d{8}-[a-z0-9]+(?:-[a-z0-9]+)*\.json$')
@@ -76,6 +78,10 @@ def main():
         er, n = check(f)
         errs += er; total += n
         print(f'{f.parent.name}/{f.name}: {n} 句' + ('' if not er else f'，{len(er)} 個問題'))
+    if not sys.argv[1:] and not errs:
+        expected = index_json(build_index())
+        if not INDEX_PATH.is_file() or INDEX_PATH.read_text(encoding='utf-8') != expected:
+            errs.append('data/index.json 缺少或與文章不一致，請執行 python tools/build_index.py')
     for x in errs: print('  ✗', x)
     print('OK' if not errs else f'失敗：{len(errs)} 個問題')
     sys.exit(1 if errs else 0)

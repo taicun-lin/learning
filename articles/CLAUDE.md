@@ -16,7 +16,7 @@
    - 一句只講一件事，方便逐句朗讀。
    - glossary 放 15–30 個依本文語境解釋的詞彙，`term` 要是文中實際出現的寫法。
    - 難度大約是 B2。新聞約 400–550 字，技術文章約 650–1000 字。
-4. 執行 `python tools/check_articles.py`，結果要顯示 OK。
+4. 在 `articles/` 執行 `python tools/build_index.py` 產生 `data/index.json`，再執行 `python tools/check_articles.py`，結果要顯示 OK。
 5. 在 README.md 的「目前的文章」表格加一行。
 
-不需要修改 index.html，也不需要更新清單。網頁會自動列出資料夾裡的檔案。
+發布文章時一併提交更新後的索引。新增文章可沿用既有的網頁程式。

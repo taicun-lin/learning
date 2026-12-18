@@ -1,0 +1,287 @@
+{
+  "title": "G20 Leaders Set Out Shared Priorities at the Miami Summit",
+  "title_zh": "G20 邁阿密峰會公布共同政策重點",
+  "date": "2026-12-18",
+  "category": "news",
+  "summary_zh": "G20 峰會在邁阿密落幕，會後公布《多拉爾宣言》，涵蓋經濟成長、能源安全與人工智慧治理。巴西未背書，與會領袖在政策方向上也有分歧。",
+  "tags": [
+    "politics",
+    "G20",
+    "diplomacy",
+    "energy security",
+    "AI governance"
+  ],
+  "level": "B2",
+  "sources": [
+    {
+      "title": "G20 summit, United States, 14–15 December 2026",
+      "publisher": "European Council",
+      "url": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/",
+      "published_at": "2026-12-15"
+    },
+    {
+      "title": "G20 summit — Doral Declaration",
+      "publisher": "European Council",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/g20-summit-doral-declaration-miami-united-states-14-15-december-2026/",
+      "published_at": "2026-12-15"
+    },
+    {
+      "title": "G20 summit live coverage",
+      "publisher": "Associated Press via WFTV",
+      "url": "https://cmg-cmg-tv-10070-prod.web.arc-cdn.net/news/world/latest-trump-press/5CSSHBMDAM6VBC4GP42AMQZWLE/",
+      "published_at": "2026-12-15"
+    }
+  ],
+  "note_zh": "本文依列出的來源改寫，供英文閱讀與朗讀練習。",
+  "blocks": [
+    {
+      "type": "p",
+      "sentences": [
+        {
+          "en": "The United States hosted leaders of the Group of Twenty in the Miami area on December 14 and 15.",
+          "zh": "美國於 12 月 14 至 15 日在邁阿密地區接待二十國集團領袖。"
+        },
+        {
+          "en": "The summit brought together major economies at a time of concern about energy supplies and slower growth.",
+          "zh": "這場峰會在各界擔憂能源供應與經濟成長放緩之際，匯聚了全球主要經濟體。"
+        },
+        {
+          "en": "The leaders spent two days discussing economic growth, energy and innovation.",
+          "zh": "各國領袖花了兩天討論經濟成長、能源與創新。"
+        },
+        {
+          "en": "The meeting closed with the Doral Declaration, a statement setting out shared priorities.",
+          "zh": "會議在公布《多拉爾宣言》後落幕，這份聲明列出共同的政策重點。"
+        },
+        {
+          "en": "The European Council said Brazil chose not to endorse the declaration.",
+          "zh": "歐洲理事會表示，巴西選擇不為這份宣言背書。"
+        }
+      ]
+    },
+    {
+      "type": "h",
+      "sentences": [
+        {
+          "en": "Growth and energy security",
+          "zh": "經濟成長與能源安全"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "sentences": [
+        {
+          "en": "One goal was to make it easier for companies to invest and create jobs.",
+          "zh": "其中一項目標是讓企業更容易投資並創造就業機會。"
+        },
+        {
+          "en": "The leaders discussed cutting red tape and improving support for small businesses.",
+          "zh": "領袖們討論如何減少繁複的行政程序，以及如何加強對小型企業的支持。"
+        },
+        {
+          "en": "They also discussed ways to help more people enter the workforce and develop the skills that employers need.",
+          "zh": "他們也討論如何讓更多人投入勞動市場，並培養雇主需要的技能。"
+        },
+        {
+          "en": "These issues matter to governments because higher productivity can sustain growth even when the supply of new workers is limited.",
+          "zh": "這些議題對各國政府很重要，因為即使新增勞動人口有限，提升生產力仍能支撐經濟成長。"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "sentences": [
+        {
+          "en": "Energy security was also a major theme because disruptions can raise costs for both households and businesses.",
+          "zh": "能源安全也是主要議題，因為供應中斷可能同時推高家庭與企業的成本。"
+        },
+        {
+          "en": "The declaration stressed the importance of keeping major shipping routes safe and open.",
+          "zh": "宣言強調，維持主要航運路線的安全與暢通十分重要。"
+        },
+        {
+          "en": "The leaders also called for a wider range of suppliers for critical minerals used in manufacturing and energy systems.",
+          "zh": "領袖們也呼籲拓展關鍵礦物的供應來源，這些礦物用於製造業與能源系統。"
+        },
+        {
+          "en": "The Associated Press reported that leaders took different approaches to energy production during the talks.",
+          "zh": "美聯社報導，與會領袖在會談中提出了不同的能源生產方針。"
+        },
+        {
+          "en": "Some emphasized fossil fuels, while others made the case for renewable energy.",
+          "zh": "有些領袖強調化石燃料的重要性，另一些則主張發展再生能源。"
+        },
+        {
+          "en": "European Council President António Costa linked the energy debate to the growing electricity needs of artificial intelligence.",
+          "zh": "歐洲理事會主席安東尼奧・柯斯塔指出，能源議題也關係到人工智慧日益增加的用電需求。"
+        },
+        {
+          "en": "He called for improvements to electricity networks and storage so power supplies could better meet that demand.",
+          "zh": "他呼籲改善電網與儲能設備，讓電力供應更能滿足這項需求。"
+        }
+      ]
+    },
+    {
+      "type": "h",
+      "sentences": [
+        {
+          "en": "Room for national choices",
+          "zh": "各國保留政策空間"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "sentences": [
+        {
+          "en": "Artificial intelligence was another area where leaders identified common interests.",
+          "zh": "人工智慧是領袖們找出共同利益的另一個領域。"
+        },
+        {
+          "en": "The declaration recognized that AI could help workers and businesses get more done.",
+          "zh": "宣言指出，人工智慧有潛力提高勞工與企業的工作效率。"
+        },
+        {
+          "en": "It also called for wider access to new technology and attention to the people whose jobs may change as a result.",
+          "zh": "宣言也呼籲讓更多人有機會使用新科技，並關注工作可能因此改變的人。"
+        },
+        {
+          "en": "Countries would keep the authority to set their own rules for emerging technologies.",
+          "zh": "各國仍保有自行制定新興科技規範的權限。"
+        },
+        {
+          "en": "International cooperation could continue through discussions and voluntary arrangements.",
+          "zh": "各國仍可透過對話與自願參與的安排持續合作。"
+        },
+        {
+          "en": "Ireland's prime minister urged major powers to devote more attention to the risks of rapidly advancing AI.",
+          "zh": "愛爾蘭總理敦促主要大國更加關注人工智慧快速發展所帶來的風險。"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "sentences": [
+        {
+          "en": "The summit also provided a venue for diplomatic meetings outside the main sessions.",
+          "zh": "這場峰會也提供各國在正式會議之外舉行外交會談的場合。"
+        },
+        {
+          "en": "According to the Associated Press, the leaders of Brazil, Canada and Mexico met separately to discuss closer trade and investment ties.",
+          "zh": "據美聯社報導，巴西、加拿大與墨西哥的領袖另行會晤，討論如何加強貿易與投資關係。"
+        },
+        {
+          "en": "Those talks gave the three countries a chance to pursue practical agreements while the broader group focused on shared principles.",
+          "zh": "這場會談讓三國有機會推動具體協議，同時較廣泛的峰會成員則聚焦共同原則。"
+        },
+        {
+          "en": "For governments, the next step is to turn the priorities discussed in Miami into decisions about investment, trade and regulation.",
+          "zh": "對各國政府而言，接下來要把邁阿密會議討論的重點，轉化為投資、貿易與法規方面的決策。"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "hosted",
+      "zh": "主辦；接待",
+      "pos": "v."
+    },
+    {
+      "term": "summit",
+      "zh": "高峰會議",
+      "pos": "n."
+    },
+    {
+      "term": "innovation",
+      "zh": "創新",
+      "pos": "n."
+    },
+    {
+      "term": "declaration",
+      "zh": "宣言",
+      "pos": "n."
+    },
+    {
+      "term": "setting out",
+      "zh": "列出；明確說明",
+      "pos": "phr."
+    },
+    {
+      "term": "endorse",
+      "zh": "背書；正式表示支持",
+      "pos": "v."
+    },
+    {
+      "term": "red tape",
+      "zh": "繁複的行政程序",
+      "pos": "n."
+    },
+    {
+      "term": "workforce",
+      "zh": "勞動人口；勞動市場中的人力",
+      "pos": "n."
+    },
+    {
+      "term": "productivity",
+      "zh": "生產力",
+      "pos": "n."
+    },
+    {
+      "term": "energy security",
+      "zh": "能源安全",
+      "pos": "n."
+    },
+    {
+      "term": "disruptions",
+      "zh": "中斷；干擾",
+      "pos": "n."
+    },
+    {
+      "term": "shipping routes",
+      "zh": "航運路線",
+      "pos": "n."
+    },
+    {
+      "term": "critical minerals",
+      "zh": "關鍵礦物",
+      "pos": "n."
+    },
+    {
+      "term": "fossil fuels",
+      "zh": "化石燃料",
+      "pos": "n."
+    },
+    {
+      "term": "renewable energy",
+      "zh": "再生能源",
+      "pos": "n."
+    },
+    {
+      "term": "emerging technologies",
+      "zh": "新興科技",
+      "pos": "n."
+    },
+    {
+      "term": "voluntary arrangements",
+      "zh": "自願參與的安排",
+      "pos": "n."
+    },
+    {
+      "term": "venue",
+      "zh": "舉行活動的場合或地點",
+      "pos": "n."
+    },
+    {
+      "term": "diplomatic meetings",
+      "zh": "外交會談",
+      "pos": "n."
+    },
+    {
+      "term": "investment ties",
+      "zh": "投資關係",
+      "pos": "n."
+    }
+  ]
+}

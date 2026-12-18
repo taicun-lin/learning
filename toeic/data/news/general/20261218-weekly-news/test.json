@@ -1,0 +1,257 @@
+{
+  "schema_version": 3,
+  "test_id": "20261218-weekly-news",
+  "test_version": 1,
+  "title": "TOEIC Part 1 — Weekly News (Dec 14–18, 2026)",
+  "metadata": {
+    "title": "TOEIC Part 1 — Weekly News (Dec 14–18, 2026)",
+    "description": "Six original TOEIC-style listening questions with AI-generated scenes inspired by this week's political, financial, and technology news.",
+    "type": "practice",
+    "tags": [
+      "TOEIC",
+      "Listening",
+      "News",
+      "Politics",
+      "Finance",
+      "Technology"
+    ],
+    "difficulty": null,
+    "created_at": "2026-12-18",
+    "sources": [
+      {
+        "title": "G20 summit, United States, 14–15 December 2026",
+        "publisher": "European Council",
+        "published_at": "2026-12-15",
+        "url": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/"
+      },
+      {
+        "title": "French PM rams budget bill through parliament after surviving no-confidence votes",
+        "publisher": "Reuters via StreetInsider",
+        "published_at": "2026-12-16",
+        "url": "https://new.streetinsider.com/Reuters/French%2BPM%2Brams%2Bbudget%2Bbill%2Bthrough%2Bparliament%2Bafter%2Bsurviving%2Bno-confidence%2Bvotes/27484179.html"
+      },
+      {
+        "title": "Monetary policy decisions",
+        "publisher": "European Central Bank",
+        "published_at": "2026-12-17",
+        "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+      },
+      {
+        "title": "Bank Rate maintained at 4% — December 2026 Monetary Policy Summary and Minutes",
+        "publisher": "Bank of England",
+        "published_at": "2026-12-17",
+        "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026?type=content"
+      },
+      {
+        "title": "Micron and Apple expand partnership with American-made memory",
+        "publisher": "Apple Newsroom",
+        "published_at": "2026-12-16",
+        "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+      },
+      {
+        "title": "Mission success: Rocket Lab launches 102nd Electron mission and 23rd launch in 2026",
+        "publisher": "Rocket Lab",
+        "published_at": "2026-12-15",
+        "url": "https://rocketlabcorp.com/updates/mission-success-rocket-lab-launches-102nd-electron-mission-and-23rd-launch-in-2026/"
+      }
+    ]
+  },
+  "source": {
+    "publisher": "Original practice based on public news sources",
+    "files": [
+      "source/sources.json",
+      "source/notes.md"
+    ],
+    "note": "The images are AI-generated scenes inspired by the news. The English listening choices describe the visible scenes."
+  },
+  "question_count": 6,
+  "parts": [
+    {
+      "part": 1,
+      "name": "Photographs",
+      "section": "listening",
+      "directions": "For each picture, listen to four statements. Choose the statement that best describes what you see.",
+      "question_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "part": 1,
+      "section": "listening",
+      "prompt": null,
+      "choices": {
+        "A": "Some people are standing in a circle.",
+        "B": "Several people are seated at a conference table.",
+        "C": "A microphone is being mounted on a wall.",
+        "D": "The chairs are stacked in a corner."
+      },
+      "answer": "B",
+      "materials": [
+        {
+          "type": "image",
+          "asset_id": "q1"
+        }
+      ],
+      "listening": {
+        "cue": "Look at the picture marked number one in your test book.",
+        "choice_speaker": "W-Am",
+        "pause_seconds": 5
+      }
+    },
+    {
+      "number": 2,
+      "part": 1,
+      "section": "listening",
+      "prompt": null,
+      "choices": {
+        "A": "Two people are shaking hands.",
+        "B": "One of the benches is being carried away.",
+        "C": "The audience is walking out of the room.",
+        "D": "A man is standing behind a lectern."
+      },
+      "answer": "D",
+      "materials": [
+        {
+          "type": "image",
+          "asset_id": "q2"
+        }
+      ],
+      "listening": {
+        "cue": "Look at the picture marked number two in your test book.",
+        "choice_speaker": "W-Am",
+        "pause_seconds": 5
+      }
+    },
+    {
+      "number": 3,
+      "part": 1,
+      "section": "listening",
+      "prompt": null,
+      "choices": {
+        "A": "A woman is pointing to a chart.",
+        "B": "A woman is writing on the screen.",
+        "C": "The screen is being taken down.",
+        "D": "A woman is seated in front of a computer."
+      },
+      "answer": "A",
+      "materials": [
+        {
+          "type": "image",
+          "asset_id": "q3"
+        }
+      ],
+      "listening": {
+        "cue": "Look at the picture marked number three in your test book.",
+        "choice_speaker": "W-Am",
+        "pause_seconds": 5
+      }
+    },
+    {
+      "number": 4,
+      "part": 1,
+      "section": "listening",
+      "prompt": null,
+      "choices": {
+        "A": "A man is opening a drawer.",
+        "B": "A man is talking on the phone.",
+        "C": "A man is pressing a button on a calculator.",
+        "D": "A man is handing a document to a colleague."
+      },
+      "answer": "C",
+      "materials": [
+        {
+          "type": "image",
+          "asset_id": "q4"
+        }
+      ],
+      "listening": {
+        "cue": "Look at the picture marked number four in your test book.",
+        "choice_speaker": "W-Am",
+        "pause_seconds": 5
+      }
+    },
+    {
+      "number": 5,
+      "part": 1,
+      "section": "listening",
+      "prompt": null,
+      "choices": {
+        "A": "A technician is taking off a pair of gloves.",
+        "B": "A technician is holding a circular object.",
+        "C": "A technician is climbing a ladder.",
+        "D": "Two technicians are moving a piece of equipment."
+      },
+      "answer": "B",
+      "materials": [
+        {
+          "type": "image",
+          "asset_id": "q5"
+        }
+      ],
+      "listening": {
+        "cue": "Look at the picture marked number five in your test book.",
+        "choice_speaker": "W-Am",
+        "pause_seconds": 5
+      }
+    },
+    {
+      "number": 6,
+      "part": 1,
+      "section": "listening",
+      "prompt": null,
+      "choices": {
+        "A": "A plane is coming in to land.",
+        "B": "A vehicle is being loaded onto a trailer.",
+        "C": "Workers are gathering around the base of a tower.",
+        "D": "A rocket is rising above a launchpad."
+      },
+      "answer": "D",
+      "materials": [
+        {
+          "type": "image",
+          "asset_id": "q6"
+        }
+      ],
+      "listening": {
+        "cue": "Look at the picture marked number six in your test book.",
+        "choice_speaker": "W-Am",
+        "pause_seconds": 5
+      }
+    }
+  ],
+  "groups": {},
+  "assets": {
+    "q1": {
+      "type": "image",
+      "path": "q1.jpg"
+    },
+    "q2": {
+      "type": "image",
+      "path": "q2.jpg"
+    },
+    "q3": {
+      "type": "image",
+      "path": "q3.jpg"
+    },
+    "q4": {
+      "type": "image",
+      "path": "q4.jpg"
+    },
+    "q5": {
+      "type": "image",
+      "path": "q5.jpg"
+    },
+    "q6": {
+      "type": "image",
+      "path": "q6.jpg"
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "articles": [
+    {
+      "path": "news/20261211-broadcom.json",
+      "category": "news",
+      "title": "Broadcom's AI Chip Sales More Than Triple as Revenue Nearly Doubles",
+      "title_zh": "Broadcom AI 晶片營收成長逾兩倍，總營收幾乎翻倍",
+      "date": "2026-12-11",
+      "tags": [
+        "technology",
+        "semiconductors",
+        "AI",
+        "earnings",
+        "Broadcom"
+      ],
+      "summary_zh": "美國晶片公司 Broadcom 公布上一季營收達 354 億美元，年增 97%，其中 AI 晶片營收大增 245%，並預估本季營收將再翻倍；不過市場對 AI 投資熱潮能否持續仍有疑慮。",
+      "level": "B2",
+      "words": 422,
+      "sentences": 29
+    },
+    {
+      "path": "news/20261211-senate.json",
+      "category": "news",
+      "title": "Ocasio-Cortez Will Run for Schumer's Senate Seat, Skipping a 2028 White House Bid",
+      "title_zh": "歐加修－寇蒂茲將角逐舒默的參議員席位，放棄2028年總統大選",
+      "date": "2026-12-11",
+      "tags": [
+        "politics",
+        "US politics",
+        "Congress",
+        "Senate",
+        "Democrats",
+        "2028 election"
+      ],
+      "summary_zh": "美國民主黨聯邦眾議員歐加修－寇蒂茲宣布將在2028年參選紐約州聯邦參議員，接替即將退休的參院民主黨領袖舒默。這項決定也代表她不會投入2028年總統初選，讓黨內左派出現空缺。",
+      "level": "B2",
+      "words": 458,
+      "sentences": 30
+    },
+    {
+      "path": "news/20261218-doral.json",
+      "category": "news",
+      "title": "G20 Leaders Set Out Shared Priorities at the Miami Summit",
+      "title_zh": "G20 邁阿密峰會公布共同政策重點",
+      "date": "2026-12-18",
+      "tags": [
+        "politics",
+        "G20",
+        "diplomacy",
+        "energy security",
+        "AI governance"
+      ],
+      "summary_zh": "G20 峰會在邁阿密落幕，會後公布《多拉爾宣言》，涵蓋經濟成長、能源安全與人工智慧治理。巴西未背書，與會領袖在政策方向上也有分歧。",
+      "level": "B2",
+      "words": 410,
+      "sentences": 28
+    },
+    {
+      "path": "news/20261218-inflation.json",
+      "category": "news",
+      "title": "ECB Raises Rates as High Energy Costs Keep Inflation Above Target",
+      "title_zh": "能源成本居高，歐洲央行升息對抗通膨",
+      "date": "2026-12-18",
+      "tags": [
+        "finance",
+        "ECB",
+        "interest rates",
+        "inflation",
+        "monetary policy"
+      ],
+      "summary_zh": "歐洲央行 12 月 17 日宣布升息 25 個基點，存款機制利率將升至 2.75%。文章解釋能源價格如何推升通膨，以及英格蘭銀行同日為何選擇維持利率。",
+      "level": "B2",
+      "words": 441,
+      "sentences": 29
+    },
+    {
+      "path": "news/20261218-memory.json",
+      "category": "news",
+      "title": "Apple and Micron Expand US Memory Chip Partnership",
+      "title_zh": "Apple 與 Micron 擴大美國記憶體晶片合作",
+      "date": "2026-12-18",
+      "tags": [
+        "technology",
+        "Apple",
+        "Micron",
+        "semiconductors",
+        "supply chains"
+      ],
+      "summary_zh": "Apple 與 Micron 宣布約 85 億美元的直接財務承諾，將在維吉尼亞州生產供 Apple 自研 5G 數據機使用的低功耗記憶體，預計 2028 年投產。",
+      "level": "B2",
+      "words": 415,
+      "sentences": 25
+    },
+    {
+      "path": "technical/20261211-isaacsim.json",
+      "category": "technical",
+      "title": "An Introduction to NVIDIA Isaac Sim",
+      "title_zh": "NVIDIA Isaac Sim 入門介紹",
+      "date": "2026-12-11",
+      "tags": [
+        "robotics",
+        "simulation",
+        "NVIDIA",
+        "Isaac Sim",
+        "reinforcement learning"
+      ],
+      "summary_zh": "Isaac Sim 是 NVIDIA 以 Omniverse 與 OpenUSD 為基礎的開源機器人模擬平台，可用於機器人測試、合成資料產生、感測器模擬與強化學習。本文介紹它的技術基礎、常見用途、工作流程、硬體需求與安裝方式，以及使用時要注意的限制。",
+      "level": "B2",
+      "words": 767,
+      "sentences": 50
+    },
+    {
+      "path": "technical/20261211-ollama.json",
+      "category": "technical",
+      "title": "Running AI Models on Your Own Computer: A Practical Guide to Ollama",
+      "title_zh": "在自己的電腦上跑 AI 模型：Ollama 實用指南",
+      "date": "2026-12-11",
+      "tags": [
+        "AI",
+        "LLM",
+        "user guide",
+        "Ollama",
+        "local AI"
+      ],
+      "summary_zh": "這篇指南帶你從安裝 Ollama、執行第一個模型、常用指令、依記憶體挑選模型大小，一路到使用 REST API、用 Modelfile 自訂模型、設定環境變數與排除常見問題。",
+      "level": "B2",
+      "words": 995,
+      "sentences": 76
+    }
+  ]
+}

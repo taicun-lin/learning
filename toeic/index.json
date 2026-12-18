@@ -74,6 +74,13 @@
       "question_count": 200
     },
     {
+      "path": "data/news/general/20261218-weekly-news",
+      "category": "news/general",
+      "title": "TOEIC Part 1 — Weekly News (Dec 14–18, 2026)",
+      "description": "Six original TOEIC-style listening questions with AI-generated scenes inspired by this week's political, financial, and technology news.",
+      "question_count": 6
+    },
+    {
       "path": "data/news/finance/20261211-yields",
       "category": "news/finance",
       "title": "TOEIC Practice Test — Finance & Markets News (Dec 4–10, 2026)",
