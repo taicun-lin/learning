@@ -128,6 +128,25 @@
       "sentences": 26
     },
     {
+      "path": "news/20261229-truce.json",
+      "category": "news",
+      "title": "The U.S. and China Extend Their Trade Truce as a Chip Dispute Continues",
+      "title_zh": "美中延長貿易休戰，先進晶片爭議仍在持續",
+      "date": "2026-12-29",
+      "tags": [
+        "politics",
+        "US politics",
+        "international trade",
+        "China",
+        "tariffs",
+        "semiconductors"
+      ],
+      "summary_zh": "美中於 12 月 23 至 24 日確認將貿易休戰延長至 2027 年 7 月 10 日。本文回顧釜山協議，並從關稅、稀土供應與美國晶片出口管制三方面，解釋企業為何仍須為不同情況做好準備。",
+      "level": "B2",
+      "words": 1029,
+      "sentences": 59
+    },
+    {
       "path": "technical/20261211-isaacsim.json",
       "category": "technical",
       "title": "An Introduction to NVIDIA Isaac Sim",

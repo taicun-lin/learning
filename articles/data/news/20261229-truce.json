@@ -1,0 +1,519 @@
+{
+  "title": "The U.S. and China Extend Their Trade Truce as a Chip Dispute Continues",
+  "title_zh": "美中延長貿易休戰，先進晶片爭議仍在持續",
+  "date": "2026-12-29",
+  "category": "news",
+  "summary_zh": "美中於 12 月 23 至 24 日確認將貿易休戰延長至 2027 年 7 月 10 日。本文回顧釜山協議，並從關稅、稀土供應與美國晶片出口管制三方面，解釋企業為何仍須為不同情況做好準備。",
+  "tags": [
+    "politics",
+    "US politics",
+    "international trade",
+    "China",
+    "tariffs",
+    "semiconductors"
+  ],
+  "level": "B2",
+  "sources": [
+    {
+      "title": "US, China agree to extend trade truce for six months despite chip tensions",
+      "publisher": "Reuters via Investing.com",
+      "url": "https://www.investing.com/news/world-news/us-and-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions-5102970",
+      "published_at": "2026-12-23"
+    },
+    {
+      "title": "US and China agree to extend their trade truce for 6 months",
+      "publisher": "Associated Press via ABC News",
+      "url": "https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848",
+      "published_at": "2026-12-23"
+    },
+    {
+      "title": "Trump says he won't sign chips export control bill but it will become law without him",
+      "publisher": "Associated Press",
+      "url": "https://apnews.com/article/c71d4ef00d5decd2a4ab04734edd265d",
+      "published_at": "2026-12-27"
+    },
+    {
+      "title": "S. 6088 — Export Controls Modernization Act of 2026 (Enrolled Bill)",
+      "publisher": "U.S. Government Publishing Office",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s6088enr",
+      "published_at": "2026-12-22"
+    },
+    {
+      "title": "Fact Sheet: President Donald J. Trump Strikes Deal on Economic and Trade Relations with China",
+      "publisher": "The White House",
+      "url": "https://www.whitehouse.gov/fact-sheets/2025/11/fact-sheet-president-donald-j-trump-strikes-deal-on-economic-and-trade-relations-with-china/",
+      "published_at": "2025-11-01"
+    }
+  ],
+  "note_zh": "本文依列出的來源改寫，供英文閱讀與朗讀練習。正文 1,000 個英文字，字數不含小標。",
+  "blocks": [
+    {
+      "type": "p",
+      "sentences": [
+        {
+          "en": "The United States and China agreed last week to keep their trade truce in place for another six months, setting a new deadline of July 10, 2027.",
+          "zh": "美國與中國上週同意將貿易休戰再延長六個月，把新期限訂為 2027 年 7 月 10 日。"
+        },
+        {
+          "en": "American officials announced the extension on December 23, and China's Ministry of Commerce confirmed it the following day.",
+          "zh": "美方官員在 12 月 23 日宣布延長，中國商務部隔天證實消息。"
+        },
+        {
+          "en": "The agreement gives businesses more time to plan shipments and purchases under the existing arrangements.",
+          "zh": "這項協議讓企業有更多時間按現行安排規劃出貨與採購。"
+        },
+        {
+          "en": "It also gives the two governments room to keep talking while a separate dispute over advanced computer chips continues.",
+          "zh": "在另一場先進晶片爭議持續之際，協議也讓兩國政府有空間繼續對話。"
+        }
+      ]
+    },
+    {
+      "type": "h",
+      "sentences": [
+        {
+          "en": "How the truce reached this point",
+          "zh": "貿易休戰如何走到這一步"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "sentences": [
+        {
+          "en": "The arrangement dates back to a meeting between President Donald Trump and Chinese leader Xi Jinping in Busan, South Korea, in October 2025.",
+          "zh": "這項安排可追溯到 2025 年 10 月美國總統川普與中國領導人習近平在南韓釜山的會晤。"
+        },
+        {
+          "en": "Earlier that year, successive rounds of tariff increases had sharply raised the cost of trading many goods between the two countries.",
+          "zh": "同年稍早，雙方接連提高關稅，使許多商品在兩國間交易的成本大幅增加。"
+        },
+        {
+          "en": "The Busan talks led to a pause in some of those measures and included arrangements covering Chinese supplies of critical minerals.",
+          "zh": "釜山會談促成部分措施暫緩，並就中國供應關鍵礦物做出安排。"
+        },
+        {
+          "en": "The truce had already been extended and was due to expire on January 10, 2027.",
+          "zh": "這項休戰已經延長過，原定在 2027 年 1 月 10 日到期。"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "sentences": [
+        {
+          "en": "In mid-December, Trump and Xi met again after the Group of Twenty summit in the Miami area.",
+          "zh": "12 月中旬，川普與習近平在邁阿密地區的二十國集團峰會後再次會面。"
+        },
+        {
+          "en": "A week later, U.S. Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer confirmed that the arrangement would run into July.",
+          "zh": "一週後，美國財政部長貝森特與貿易代表葛里爾證實，這項安排將持續到 7 月。"
+        },
+        {
+          "en": "The American officials presented the extension as a way to avoid interruptions to economic activity.",
+          "zh": "美方官員表示，延長安排有助於避免經濟活動受到干擾。"
+        },
+        {
+          "en": "China's Commerce Ministry said each side would announce its own measures for carrying out the extension.",
+          "zh": "中國商務部表示，雙方將各自公布延長安排的執行措施。"
+        }
+      ]
+    },
+    {
+      "type": "h",
+      "sentences": [
+        {
+          "en": "Why a deadline changes business decisions",
+          "zh": "期限為何會影響企業決策"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "sentences": [
+        {
+          "en": "A tariff is a tax charged on imported goods, and the importer generally pays it when the goods enter the country.",
+          "zh": "關稅是對進口商品課徵的稅，通常由進口商在貨物入境時繳納。"
+        },
+        {
+          "en": "What happens after that depends on contracts, competition and how much buyers are willing to pay.",
+          "zh": "之後成本如何分擔，取決於合約、市場競爭，以及買方願意支付的價格。"
+        },
+        {
+          "en": "An importer might raise its prices, accept a smaller profit margin or ask its supplier for a lower price.",
+          "zh": "進口商可能提高售價、接受較低的利潤率，或請供應商降價。"
+        },
+        {
+          "en": "A retailer ordering products months in advance therefore has to think about when the goods will actually arrive.",
+          "zh": "因此，提前數月訂貨的零售商得考慮商品實際抵達的時間。"
+        },
+        {
+          "en": "A purchase order placed today may take months to become a finished shipment.",
+          "zh": "今天下的採購單，可能要過幾個月才會有成品出貨。"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "sentences": [
+        {
+          "en": "Consider a company that expects two shipments of the same kitchen appliance, one in spring and one in summer.",
+          "zh": "假設一家公司預計收到兩批相同的廚房電器，一批在春天到貨，另一批在夏天。"
+        },
+        {
+          "en": "Before the extension, its planning had to allow for possible changes soon after the holiday season.",
+          "zh": "延長之前，這家公司在規劃時得預留空間，因應年底假期後可能出現的變動。"
+        },
+        {
+          "en": "With the later deadline, it can budget for the spring shipment using more predictable tariff assumptions.",
+          "zh": "期限延後後，公司可以用較容易預估的關稅條件編列春季那批貨的預算。"
+        },
+        {
+          "en": "The company may still want flexibility in its summer orders because a shipment could arrive after July 10.",
+          "zh": "如果貨物可能在 7 月 10 日後抵達，公司仍可能希望夏季訂單保有彈性。"
+        }
+      ]
+    },
+    {
+      "type": "h",
+      "sentences": [
+        {
+          "en": "The role of rare earths",
+          "zh": "稀土在協議中的角色"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "sentences": [
+        {
+          "en": "The truce also matters to manufacturers that buy materials from China for products assembled elsewhere.",
+          "zh": "貿易休戰對向中國採購原料、在其他地區組裝產品的製造商也很重要。"
+        },
+        {
+          "en": "Rare earth elements are used to make powerful magnets found in products such as electric motors.",
+          "zh": "稀土元素可製成強力磁鐵，應用於電動馬達等產品。"
+        },
+        {
+          "en": "A manufacturer may buy finished magnets from a supplier and still depend indirectly on a Chinese processor for the material in those magnets.",
+          "zh": "製造商即使向供應商購買成品磁鐵，磁鐵所用原料仍可能間接仰賴中國的加工業者。"
+        },
+        {
+          "en": "This is one reason a restriction on an upstream material can affect factories that have no direct contracts with Chinese suppliers.",
+          "zh": "這也是為什麼上游原料受到限制時，連沒有直接和中國供應商簽約的工廠也可能受到影響。"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "sentences": [
+        {
+          "en": "The 2025 arrangement called for China to suspend certain new restrictions and provide export licenses for specified materials.",
+          "zh": "2025 年的安排要求中國暫緩部分新限制，並為指定原料核發出口許可。"
+        },
+        {
+          "en": "Reuters reported that American officials had still raised concerns about whether companies were receiving enough supplies.",
+          "zh": "路透社報導，美方官員仍對企業能否取得足夠供應表示憂慮。"
+        },
+        {
+          "en": "A buyer ordering a particular grade of material cares about how much it can obtain and when it will arrive.",
+          "zh": "採購特定等級原料的買方，關心的是能買到多少、又會何時到貨。"
+        },
+        {
+          "en": "Even a small component can hold up an entire production line if a replacement has to be tested before use.",
+          "zh": "即使只是一個小零件，如果替代品在使用前得先通過測試，也可能拖慢整條生產線。"
+        }
+      ]
+    },
+    {
+      "type": "h",
+      "sentences": [
+        {
+          "en": "The separate dispute over AI chips",
+          "zh": "另一場 AI 晶片爭議"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "sentences": [
+        {
+          "en": "Congress sent Trump a bill designed to tighten controls on advanced chip exports in the same week that the extension was announced.",
+          "zh": "延長休戰的消息公布同一週，美國國會將一項旨在加強先進晶片出口管制的法案送交川普。"
+        },
+        {
+          "en": "The measure is called the Export Controls Modernization Act of 2026 and would require licenses for certain transactions involving advanced chips.",
+          "zh": "這項法案名為《2026 年出口管制現代化法案》，將要求涉及部分先進晶片的交易取得許可。"
+        },
+        {
+          "en": "It would also require additional checks intended to make sure approved shipments reach their authorized destinations.",
+          "zh": "法案也會要求增加查核，以確認獲准出貨的晶片送往核准的目的地。"
+        },
+        {
+          "en": "Supporters in Congress argued that the tighter requirements would protect technology they regard as important to national security.",
+          "zh": "國會內的支持者認為，更嚴格的要求能保護他們認定對國家安全重要的科技。"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "sentences": [
+        {
+          "en": "On December 24, Trump said he expected to sign the measure.",
+          "zh": "12 月 24 日，川普表示他預計會簽署這項法案。"
+        },
+        {
+          "en": "On December 27, he changed course and said he would let it advance without his signature.",
+          "zh": "12 月 27 日，他改變立場，表示將讓法案在未簽署的情況下繼續走完程序。"
+        },
+        {
+          "en": "He argued that the measure would harm relations with China and could encourage Chinese companies to rely less on American technology.",
+          "zh": "他認為，這項法案會損害美中關係，也可能促使中國企業降低對美國科技的依賴。"
+        },
+        {
+          "en": "Under the U.S. Constitution, a bill can become law without a signature if the president takes no action within the required period and Congress remains able to receive a veto.",
+          "zh": "根據美國憲法，如果總統在規定時間內未採取行動，且國會仍能接收退回的法案，法案即使未經簽署也可以成為法律。"
+        },
+        {
+          "en": "The Associated Press reported that this bill could become law on January 1 if the president did not veto it.",
+          "zh": "美聯社報導，如果總統未提出否決，這項法案可能在 1 月 1 日成為法律。"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "sentences": [
+        {
+          "en": "China objected to the proposed chip restrictions and argued that they would interfere with cooperation between the two countries.",
+          "zh": "中國反對這些擬議中的晶片管制，主張它們將妨礙兩國合作。"
+        },
+        {
+          "en": "Reuters reported that Beijing was considering further restrictions on rare earth exports if the American legislation went ahead.",
+          "zh": "路透社報導，如果美國法案繼續推進，北京正在考慮進一步限制稀土出口。"
+        },
+        {
+          "en": "Those possible restrictions remained under consideration when the extension was announced, so companies faced a range of outcomes.",
+          "zh": "休戰延長消息公布時，這類限制仍在研議中，因此企業得因應多種可能的發展。"
+        },
+        {
+          "en": "The U.S. administration maintained that the Busan truce and the chip bill covered different policy matters.",
+          "zh": "美國政府主張，釜山達成的休戰安排與晶片法案分別涉及不同的政策事項。"
+        }
+      ]
+    },
+    {
+      "type": "h",
+      "sentences": [
+        {
+          "en": "What companies will watch before July",
+          "zh": "企業在 7 月前會留意什麼"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "sentences": [
+        {
+          "en": "A tariff extension and an export license affect businesses in different ways.",
+          "zh": "關稅安排的延長和出口許可會以不同方式影響企業。"
+        },
+        {
+          "en": "A tariff changes the cost of bringing a product into a country, while an export license determines whether a covered shipment can proceed under specified conditions.",
+          "zh": "關稅會改變商品進口成本，出口許可則決定受管制貨物能否在特定條件下出貨。"
+        },
+        {
+          "en": "A company selling standard consumer goods may spend much of its time reviewing shipping schedules and customs costs.",
+          "zh": "販售一般消費品的企業，可能把不少時間花在檢視出貨時程與通關成本。"
+        },
+        {
+          "en": "An advanced chip supplier may instead need to monitor licensing decisions, restrictions on particular products and guidance on eligible customers.",
+          "zh": "先進晶片供應商則可能需要關注許可決定、個別產品限制，以及哪些客戶符合資格的指引。"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "sentences": [
+        {
+          "en": "A manufacturer with a single source for a critical material might use the extra time to qualify another supplier.",
+          "zh": "只有單一關鍵原料來源的製造商，可能利用多出的時間審核另一家供應商是否合格。"
+        },
+        {
+          "en": "Adding a supplier can involve quality tests, new contracts and changes to purchasing plans.",
+          "zh": "新增供應商可能涉及品質測試、新合約，以及採購計畫的調整。"
+        },
+        {
+          "en": "The extra time could also help smaller firms review contracts that expire around the new deadline.",
+          "zh": "這段額外時間也可能有助於規模較小的企業檢視在新期限前後到期的合約。"
+        },
+        {
+          "en": "For those businesses, a more predictable period can be valuable even when the longer-term trade relationship is unsettled.",
+          "zh": "對這些企業而言，即使長期的貿易關係仍有變數，一段較容易預測的期間仍有價值。"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "sentences": [
+        {
+          "en": "The next milestones are the publication of details on the trade extension and the outcome of the chip legislation.",
+          "zh": "接下來值得關注的是貿易休戰延長措施的細節公布，以及晶片法案的最終結果。"
+        },
+        {
+          "en": "Importers will also look for signs that deliveries of critical materials are becoming more reliable under the arrangement.",
+          "zh": "進口商也會留意，在這項安排下，關鍵原料交貨是否變得更穩定。"
+        },
+        {
+          "en": "By July, governments and businesses should have more evidence about whether the temporary pause has translated into steadier trade.",
+          "zh": "到了 7 月，政府與企業應該能取得更多證據，判斷這次暫緩措施是否帶來更穩定的貿易往來。"
+        },
+        {
+          "en": "How long that stability lasts will depend on the decisions the two governments make about tariffs, technology and supplies of essential materials.",
+          "zh": "這種穩定能維持多久，取決於兩國政府未來對關稅、科技與關鍵原料供應所做的決定。"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "trade truce",
+      "zh": "貿易休戰；暫緩升高貿易限制的安排",
+      "pos": "n."
+    },
+    {
+      "term": "extension",
+      "zh": "延長；展延",
+      "pos": "n."
+    },
+    {
+      "term": "shipments",
+      "zh": "出貨批次；運送的貨物",
+      "pos": "n."
+    },
+    {
+      "term": "arrangement",
+      "zh": "協議安排",
+      "pos": "n."
+    },
+    {
+      "term": "dates back to",
+      "zh": "可追溯到",
+      "pos": "phr."
+    },
+    {
+      "term": "successive",
+      "zh": "接連的",
+      "pos": "adj."
+    },
+    {
+      "term": "tariff",
+      "zh": "關稅",
+      "pos": "n."
+    },
+    {
+      "term": "critical minerals",
+      "zh": "關鍵礦物",
+      "pos": "n."
+    },
+    {
+      "term": "due to expire",
+      "zh": "預定到期",
+      "pos": "phr."
+    },
+    {
+      "term": "Treasury Secretary",
+      "zh": "美國財政部長",
+      "pos": "n."
+    },
+    {
+      "term": "importer",
+      "zh": "進口商",
+      "pos": "n."
+    },
+    {
+      "term": "profit margin",
+      "zh": "利潤率",
+      "pos": "n."
+    },
+    {
+      "term": "in advance",
+      "zh": "事先；提前",
+      "pos": "phr."
+    },
+    {
+      "term": "purchase order",
+      "zh": "採購單",
+      "pos": "n."
+    },
+    {
+      "term": "budget for",
+      "zh": "為……編列預算",
+      "pos": "phr."
+    },
+    {
+      "term": "assembled",
+      "zh": "組裝的",
+      "pos": "v."
+    },
+    {
+      "term": "rare earth elements",
+      "zh": "稀土元素",
+      "pos": "n."
+    },
+    {
+      "term": "upstream",
+      "zh": "上游的；指生產鏈前端",
+      "pos": "adj."
+    },
+    {
+      "term": "production line",
+      "zh": "生產線",
+      "pos": "n."
+    },
+    {
+      "term": "authorized destinations",
+      "zh": "核准的目的地",
+      "pos": "n."
+    },
+    {
+      "term": "changed course",
+      "zh": "改變做法或立場",
+      "pos": "phr."
+    },
+    {
+      "term": "veto",
+      "zh": "否決；此處指總統的否決權",
+      "pos": "n."
+    },
+    {
+      "term": "under consideration",
+      "zh": "正在研議中",
+      "pos": "phr."
+    },
+    {
+      "term": "export license",
+      "zh": "出口許可",
+      "pos": "n."
+    },
+    {
+      "term": "customs costs",
+      "zh": "通關相關費用",
+      "pos": "n."
+    },
+    {
+      "term": "eligible customers",
+      "zh": "符合資格的客戶",
+      "pos": "n."
+    },
+    {
+      "term": "qualify another supplier",
+      "zh": "審核並確認另一家供應商合格",
+      "pos": "phr."
+    },
+    {
+      "term": "translated into",
+      "zh": "轉化為；帶來",
+      "pos": "phr."
+    }
+  ]
+}
