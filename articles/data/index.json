@@ -92,6 +92,42 @@
       "sentences": 25
     },
     {
+      "path": "news/20261229-farm.json",
+      "category": "news",
+      "title": "Trump Signs Five-Year Farm Bill and Delays SNAP Cost Sharing",
+      "title_zh": "川普簽署五年期農業法案，延後州政府分攤糧食補助",
+      "date": "2026-12-29",
+      "tags": [
+        "politics",
+        "US politics",
+        "Congress",
+        "agriculture",
+        "SNAP"
+      ],
+      "summary_zh": "美國總統川普於 12 月 23 日簽署五年期農業法案，延續農業與營養補助計畫、提高農業貸款上限，並延後州政府分攤 SNAP 補助費用的時程。",
+      "level": "B2",
+      "words": 423,
+      "sentences": 27
+    },
+    {
+      "path": "news/20261229-offshoring.json",
+      "category": "news",
+      "title": "White House Orders Reviews of White-Collar Jobs Moving Overseas",
+      "title_zh": "白宮下令評估白領工作外移與聯邦採購措施",
+      "date": "2026-12-29",
+      "tags": [
+        "politics",
+        "US politics",
+        "White House",
+        "labor policy",
+        "federal procurement"
+      ],
+      "summary_zh": "川普於 12 月 24 日簽署總統備忘錄，要求在 45 天內評估美國白領工作外移的影響，並在 90 天內提出聯邦採購方面的政策建議。備忘錄啟動兩項評估，企業目前尚未因此受到新的禁令約束。",
+      "level": "B2",
+      "words": 439,
+      "sentences": 26
+    },
+    {
       "path": "technical/20261211-isaacsim.json",
       "category": "technical",
       "title": "An Introduction to NVIDIA Isaac Sim",

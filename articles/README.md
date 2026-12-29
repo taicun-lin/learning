@@ -97,6 +97,8 @@ python tools/check_articles.py
 
 | 檔案 | 內容 |
 |---|---|
+| `news/20261229-farm.json` | 美國簽署五年期農業法案，延後州政府分攤 SNAP 補助費用（政治） |
+| `news/20261229-offshoring.json` | 白宮下令評估白領工作外移與聯邦採購措施（政治） |
 | `news/20261218-doral.json` | G20 邁阿密峰會與《多拉爾宣言》，聚焦經濟成長、能源安全及 AI 治理（政治） |
 | `news/20261218-inflation.json` | 歐洲央行升息 25 個基點，英格蘭銀行維持利率 4%（金融） |
 | `news/20261218-memory.json` | Apple 與 Micron 擴大合作，預計 2028 年在美國投產 5G 數據機用記憶體（科技） |

@@ -1,0 +1,257 @@
+{
+  "schema_version": 3,
+  "test_id": "20261229-yearend-news",
+  "test_version": 1,
+  "title": "TOEIC Part 1 — U.S. and World News (Dec 21–27, 2026)",
+  "metadata": {
+    "title": "TOEIC Part 1 — U.S. and World News (Dec 21–27, 2026)",
+    "description": "Six original TOEIC-style listening questions with AI-generated scenes inspired by U.S. and international politics, finance, and technology news.",
+    "type": "practice",
+    "tags": [
+      "TOEIC",
+      "Listening",
+      "News",
+      "Politics",
+      "Finance",
+      "Technology"
+    ],
+    "difficulty": null,
+    "created_at": "2026-12-29",
+    "sources": [
+      {
+        "title": "A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law",
+        "publisher": "Associated Press",
+        "published_at": "2026-12-23",
+        "url": "https://apnews.com/article/1334fb1bff422873274ccdbed3045bc5"
+      },
+      {
+        "title": "Protecting American Workers from the Corporate Offshoring of White-Collar Jobs",
+        "publisher": "The White House",
+        "published_at": "2026-12-24",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/"
+      },
+      {
+        "title": "Personal Income and Outlays, November 2026",
+        "publisher": "U.S. Bureau of Economic Analysis",
+        "published_at": "2026-12-23",
+        "url": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026"
+      },
+      {
+        "title": "How major US stock indexes fared Thursday 12/24/2026",
+        "publisher": "Associated Press",
+        "published_at": "2026-12-24",
+        "url": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023"
+      },
+      {
+        "title": "Intel wins major China AI chip commitments as Nvidia falters",
+        "publisher": "Reuters via Yahoo Finance",
+        "published_at": "2026-12-22",
+        "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-intel-wins-major-china-063206159.html"
+      },
+      {
+        "title": "NASA looks to legendary Apollo director Gene Kranz for advice on Moon Base command and control",
+        "publisher": "Space.com",
+        "published_at": "2026-12-22",
+        "url": "https://www.space.com/space-exploration/artemis/nasa-looks-to-legendary-apollo-director-gene-kranz-for-advice-on-moon-base-command-and-control"
+      }
+    ]
+  },
+  "source": {
+    "publisher": "Original practice based on public news sources",
+    "files": [
+      "source/sources.json",
+      "source/notes.md"
+    ],
+    "note": "The images are fictional AI-generated scenes inspired by the news. The statements describe what is visible in each picture."
+  },
+  "question_count": 6,
+  "parts": [
+    {
+      "part": 1,
+      "name": "Photographs",
+      "section": "listening",
+      "directions": "For each picture, listen to four statements. Choose the statement that best describes what you see.",
+      "question_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "part": 1,
+      "section": "listening",
+      "prompt": null,
+      "choices": {
+        "A": "The tractor is being loaded onto a truck.",
+        "B": "A man is climbing into the driver's seat.",
+        "C": "A man is resting a hand on a tractor tire.",
+        "D": "Some crates are being stacked beside a barn."
+      },
+      "answer": "C",
+      "materials": [
+        {
+          "type": "image",
+          "asset_id": "q1"
+        }
+      ],
+      "listening": {
+        "cue": "Look at the picture marked number one in your test book.",
+        "choice_speaker": "W-Am",
+        "pause_seconds": 5
+      }
+    },
+    {
+      "number": 2,
+      "part": 1,
+      "section": "listening",
+      "prompt": null,
+      "choices": {
+        "A": "A woman is turning a page of a report.",
+        "B": "A woman is speaking into a telephone.",
+        "C": "A woman is typing on a keyboard.",
+        "D": "A woman is handing a report to a colleague."
+      },
+      "answer": "A",
+      "materials": [
+        {
+          "type": "image",
+          "asset_id": "q2"
+        }
+      ],
+      "listening": {
+        "cue": "Look at the picture marked number two in your test book.",
+        "choice_speaker": "W-Am",
+        "pause_seconds": 5
+      }
+    },
+    {
+      "number": 3,
+      "part": 1,
+      "section": "listening",
+      "prompt": null,
+      "choices": {
+        "A": "A shopper is taking money out of a wallet.",
+        "B": "Some items are being put on a high shelf.",
+        "C": "A cashier is handing a receipt to a customer.",
+        "D": "A customer is setting a carton on a conveyor belt."
+      },
+      "answer": "D",
+      "materials": [
+        {
+          "type": "image",
+          "asset_id": "q3"
+        }
+      ],
+      "listening": {
+        "cue": "Look at the picture marked number three in your test book.",
+        "choice_speaker": "W-Am",
+        "pause_seconds": 5
+      }
+    },
+    {
+      "number": 4,
+      "part": 1,
+      "section": "listening",
+      "prompt": null,
+      "choices": {
+        "A": "Several people are standing around a table.",
+        "B": "Two people are looking at a row of screens.",
+        "C": "A monitor is being lifted off the wall.",
+        "D": "A man is holding a phone to his ear."
+      },
+      "answer": "B",
+      "materials": [
+        {
+          "type": "image",
+          "asset_id": "q4"
+        }
+      ],
+      "listening": {
+        "cue": "Look at the picture marked number four in your test book.",
+        "choice_speaker": "W-Am",
+        "pause_seconds": 5
+      }
+    },
+    {
+      "number": 5,
+      "part": 1,
+      "section": "listening",
+      "prompt": null,
+      "choices": {
+        "A": "An engineer is holding a circuit board.",
+        "B": "An engineer is packing equipment into a box.",
+        "C": "A ladder is being moved across the room.",
+        "D": "A worker is using a soldering iron."
+      },
+      "answer": "A",
+      "materials": [
+        {
+          "type": "image",
+          "asset_id": "q5"
+        }
+      ],
+      "listening": {
+        "cue": "Look at the picture marked number five in your test book.",
+        "choice_speaker": "W-Am",
+        "pause_seconds": 5
+      }
+    },
+    {
+      "number": 6,
+      "part": 1,
+      "section": "listening",
+      "prompt": null,
+      "choices": {
+        "A": "A person is pointing at a picture of the moon.",
+        "B": "The monitors have all been switched off.",
+        "C": "Several people are seated at control consoles.",
+        "D": "A group of people is leaving the control room."
+      },
+      "answer": "C",
+      "materials": [
+        {
+          "type": "image",
+          "asset_id": "q6"
+        }
+      ],
+      "listening": {
+        "cue": "Look at the picture marked number six in your test book.",
+        "choice_speaker": "W-Am",
+        "pause_seconds": 5
+      }
+    }
+  ],
+  "groups": {},
+  "assets": {
+    "q1": {
+      "type": "image",
+      "path": "q1.jpg"
+    },
+    "q2": {
+      "type": "image",
+      "path": "q2.jpg"
+    },
+    "q3": {
+      "type": "image",
+      "path": "q3.jpg"
+    },
+    "q4": {
+      "type": "image",
+      "path": "q4.jpg"
+    },
+    "q5": {
+      "type": "image",
+      "path": "q5.jpg"
+    },
+    "q6": {
+      "type": "image",
+      "path": "q6.jpg"
+    }
+  }
+}

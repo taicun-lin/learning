@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "test_id": "20261229-yearend-news",
+  "test_version": 1,
+  "explanation_version": 1,
+  "sources": [
+    {
+      "id": "S01",
+      "title": "A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law",
+      "publisher": "Associated Press",
+      "published_at": "2026-12-23",
+      "url": "https://apnews.com/article/1334fb1bff422873274ccdbed3045bc5",
+      "author": null
+    },
+    {
+      "id": "S02",
+      "title": "Protecting American Workers from the Corporate Offshoring of White-Collar Jobs",
+      "publisher": "The White House",
+      "published_at": "2026-12-24",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
+      "author": null
+    },
+    {
+      "id": "S03",
+      "title": "Personal Income and Outlays, November 2026",
+      "publisher": "U.S. Bureau of Economic Analysis",
+      "published_at": "2026-12-23",
+      "url": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "author": null
+    },
+    {
+      "id": "S04",
+      "title": "How major US stock indexes fared Thursday 12/24/2026",
+      "publisher": "Associated Press",
+      "published_at": "2026-12-24",
+      "url": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023",
+      "author": null
+    },
+    {
+      "id": "S05",
+      "title": "Intel wins major China AI chip commitments as Nvidia falters",
+      "publisher": "Reuters via Yahoo Finance",
+      "published_at": "2026-12-22",
+      "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-intel-wins-major-china-063206159.html",
+      "author": null
+    },
+    {
+      "id": "S06",
+      "title": "NASA looks to legendary Apollo director Gene Kranz for advice on Moon Base command and control",
+      "publisher": "Space.com",
+      "published_at": "2026-12-22",
+      "url": "https://www.space.com/space-exploration/artemis/nasa-looks-to-legendary-apollo-director-gene-kranz-for-advice-on-moon-base-command-and-control",
+      "author": null
+    }
+  ],
+  "questions": {
+    "1": {
+      "topic": "照片描述",
+      "summary": "男子站在曳引機旁，把手放在輪胎上。Rest a hand on 表示「把一隻手放在……上」。其他選項描述的裝車、上車和堆疊箱子都沒有出現在畫面中。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "上週新聞・政治",
+          "content": "川普於 12 月 23 日簽署五年期農業法案，延續農業與營養補助計畫，並延後州政府分攤 SNAP 糧食補助費用的時程。"
+        },
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S01｜A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law — Associated Press（2026-12-23）｜https://apnews.com/article/1334fb1bff422873274ccdbed3045bc5"
+          ]
+        }
+      ]
+    },
+    "2": {
+      "topic": "照片描述",
+      "summary": "女子在翻閱紙本報告，一張紙正掀起。Turn a page 表示「翻一頁」。其他選項分別描述講電話、打字和把報告交給同事。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "上週新聞・政治",
+          "content": "白宮於 12 月 24 日公布總統備忘錄，要求在 45 天內評估白領工作外移的影響，並在 90 天內提出聯邦採購方面的建議。"
+        },
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S02｜Protecting American Workers from the Corporate Offshoring of White-Collar Jobs — The White House（2026-12-24）｜https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/"
+          ]
+        }
+      ]
+    },
+    "3": {
+      "topic": "照片描述",
+      "summary": "顧客正把一個紙盒放到結帳區的輸送帶上。Set something on 表示「把某物放在……上」，conveyor belt 是「輸送帶」。其他選項的拿錢、補貨和遞收據動作都沒有出現。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "上週新聞・金融",
+          "content": "美國經濟分析局於 12 月 23 日公布，11 月個人消費支出物價指數年增 3.8%。"
+        },
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S03｜Personal Income and Outlays, November 2026 — U.S. Bureau of Economic Analysis（2026-12-23）｜https://bea.gov/news/2026/personal-income-and-outlays-november-2026"
+          ]
+        }
+      ]
+    },
+    "4": {
+      "topic": "照片描述",
+      "summary": "兩人坐在交易室裡，望向一排螢幕。A row of screens 表示「一排螢幕」。其他選項描述眾人站在桌旁、拆螢幕和講電話。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "上週新聞・金融",
+          "content": "美股在 12 月 24 日平安夜縮短交易時段，標普 500 指數收高約 0.7%。"
+        },
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S04｜How major US stock indexes fared Thursday 12/24/2026 — Associated Press（2026-12-24）｜https://apnews.com/article/dcbd87ad2f33878336d558458af1d023"
+          ]
+        }
+      ]
+    },
+    "5": {
+      "topic": "照片描述",
+      "summary": "工程師雙手拿著電路板。Circuit board 是「電路板」。畫面沒有裝箱、搬動梯子或用烙鐵焊接。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "上週新聞・科技",
+          "content": "路透社於 12 月 22 日報導，Intel 為 Crescent Island 人工智慧晶片在中國取得採購承諾。"
+        },
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S05｜Intel wins major China AI chip commitments as Nvidia falters — Reuters via Yahoo Finance（2026-12-22）｜https://finance.yahoo.com/technology/ai/articles/exclusive-intel-wins-major-china-063206159.html"
+          ]
+        }
+      ]
+    },
+    "6": {
+      "topic": "照片描述",
+      "summary": "多位操作人員坐在控制台前，前方主螢幕顯示月球。Control console 是「控制台」。畫面裡沒有人指向月球或離開，螢幕也仍亮著。",
+      "sections": [
+        {
+          "type": "text",
+          "title": "上週新聞・科技",
+          "content": "NASA 於 12 月 21 日在休士頓詹森太空中心說明未來月球基地的任務控制構想，討論如何協調機器人與載人任務。"
+        },
+        {
+          "type": "list",
+          "title": "原文新聞來源",
+          "items": [
+            "S06｜NASA looks to legendary Apollo director Gene Kranz for advice on Moon Base command and control — Space.com（2026-12-22）｜https://www.space.com/space-exploration/artemis/nasa-looks-to-legendary-apollo-director-gene-kranz-for-advice-on-moon-base-command-and-control"
+          ]
+        }
+      ]
+    }
+  },
+  "groups": {}
+}

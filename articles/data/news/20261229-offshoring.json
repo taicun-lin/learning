@@ -1,0 +1,273 @@
+{
+  "title": "White House Orders Reviews of White-Collar Jobs Moving Overseas",
+  "title_zh": "白宮下令評估白領工作外移與聯邦採購措施",
+  "date": "2026-12-29",
+  "category": "news",
+  "summary_zh": "川普於 12 月 24 日簽署總統備忘錄，要求在 45 天內評估美國白領工作外移的影響，並在 90 天內提出聯邦採購方面的政策建議。備忘錄啟動兩項評估，企業目前尚未因此受到新的禁令約束。",
+  "tags": [
+    "politics",
+    "US politics",
+    "White House",
+    "labor policy",
+    "federal procurement"
+  ],
+  "level": "B2",
+  "sources": [
+    {
+      "title": "Protecting American Workers from the Corporate Offshoring of White-Collar Jobs",
+      "publisher": "The White House",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
+      "published_at": "2026-12-24"
+    },
+    {
+      "title": "Trump signs memo seeking ways to prevent offshoring of white-collar jobs",
+      "publisher": "Reuters via Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/trump-signs-memo-seeking-ways-to-prevent-offshoring-of-whitecollar-jobs-5104011",
+      "published_at": "2026-12-24"
+    }
+  ],
+  "note_zh": "本文依列出的來源改寫，供英文閱讀與朗讀練習。",
+  "blocks": [
+    {
+      "type": "p",
+      "sentences": [
+        {
+          "en": "President Donald Trump signed a memorandum on December 24 directing his administration to study the movement of American white-collar jobs overseas.",
+          "zh": "美國總統川普於 12 月 24 日簽署備忘錄，要求行政團隊研究美國白領工作移往海外的情形。"
+        },
+        {
+          "en": "The document calls for two reviews with different deadlines, giving officials time to gather evidence and consider their options.",
+          "zh": "這份文件要求進行兩項評估，並分別設定期限，讓官員有時間蒐集證據與研議可行方案。"
+        },
+        {
+          "en": "One review will examine the effects on American workers.",
+          "zh": "其中一項評估將檢視工作外移對美國勞工的影響。"
+        },
+        {
+          "en": "The other will explore what the federal government might do through the contracts it awards to companies.",
+          "zh": "另一項將探討聯邦政府可透過發包給企業的合約採取哪些措施。"
+        }
+      ]
+    },
+    {
+      "type": "h",
+      "sentences": [
+        {
+          "en": "A 45-day review of jobs and wages",
+          "zh": "45 天內評估就業與薪資"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "sentences": [
+        {
+          "en": "Offshoring occurs when a company moves work from its home country to another country.",
+          "zh": "企業將工作從本國移到其他國家時，就稱為工作外移。"
+        },
+        {
+          "en": "A business can shift tasks to its own foreign subsidiary or pay an outside provider to do them abroad.",
+          "zh": "企業可以把工作交給自己的海外子公司，也可以付費委託外部業者在海外執行。"
+        },
+        {
+          "en": "A company can outsource work to another business in the same country, so outsourcing by itself says little about where the work takes place.",
+          "zh": "企業也能將工作委外給同一國家的其他業者，因此單看是否委外，很難判斷工作實際在哪裡執行。"
+        },
+        {
+          "en": "White-collar jobs often involve professional, technical or administrative work such as accounting, engineering and finance.",
+          "zh": "白領工作通常涉及專業、技術或行政職務，例如會計、工程與財務。"
+        },
+        {
+          "en": "The White House said companies now move some of these functions abroad alongside better-known examples such as call centers.",
+          "zh": "白宮表示，除了較為人熟知的客服中心，現在也有企業將部分上述職能移往海外。"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "sentences": [
+        {
+          "en": "The head of the Council of Economic Advisers has 45 days to submit an assessment to the president.",
+          "zh": "經濟顧問委員會主席須在 45 天內向總統提交評估。"
+        },
+        {
+          "en": "The memorandum calls for input from the departments of Commerce and Labor as well as the president's economic policy adviser.",
+          "zh": "備忘錄要求徵詢商務部、勞工部與總統經濟政策顧問的意見。"
+        },
+        {
+          "en": "The review will examine why companies move jobs and how widespread the practice is.",
+          "zh": "這項評估將探討企業為何移轉工作，以及這種做法有多普遍。"
+        },
+        {
+          "en": "Officials will identify the industries and occupations that have been most affected.",
+          "zh": "官員將找出受影響最大的產業與職業。"
+        },
+        {
+          "en": "Where the evidence allows, they will also estimate how much employment and wages have been affected in the United States.",
+          "zh": "若證據足以支持，他們也會估算美國就業與薪資受到影響的程度。"
+        }
+      ]
+    },
+    {
+      "type": "h",
+      "sentences": [
+        {
+          "en": "A 90-day review of government contracts",
+          "zh": "90 天內評估政府合約"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "sentences": [
+        {
+          "en": "A second review focuses on federal procurement, the process of buying goods and services for the national government.",
+          "zh": "第二項評估聚焦聯邦採購，也就是替聯邦政府購買商品與服務的程序。"
+        },
+        {
+          "en": "The president's domestic policy adviser has 90 days to look at how offshoring affects the cost and efficiency of those purchases.",
+          "zh": "總統的國內政策顧問須在 90 天內檢視工作外移如何影響這些採購的成本與效率。"
+        },
+        {
+          "en": "For example, a procurement review might ask how a rule would change the number of companies able to bid for a government contract.",
+          "zh": "例如，採購評估可以研究某項規定會如何影響能參與政府合約投標的企業數量。"
+        },
+        {
+          "en": "The adviser will consider what authority the president already has under federal procurement law.",
+          "zh": "顧問也將評估聯邦採購法現已賦予總統哪些權限。"
+        },
+        {
+          "en": "That inquiry will cover both companies that contract directly with the government and subcontractors that perform part of the work.",
+          "zh": "這項評估同時涵蓋直接與政府簽約的企業，以及承接部分工作的分包商。"
+        },
+        {
+          "en": "The adviser will then submit recommendations, which may include an executive order if the findings support one.",
+          "zh": "顧問接著將提交建議，若評估結果支持採取行動，也可能建議發布行政命令。"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "sentences": [
+        {
+          "en": "The memorandum starts a policy review while companies continue to operate under the existing rules.",
+          "zh": "這份備忘錄啟動政策評估，企業仍依現行規定營運。"
+        },
+        {
+          "en": "The difference between the two deadlines matters because the first report is mainly about understanding the labor market.",
+          "zh": "兩項期限的差異很重要，因為第一份報告主要是為了瞭解勞動市場。"
+        },
+        {
+          "en": "The second report will consider whether the government can use its role as a buyer to influence where contractors perform their work.",
+          "zh": "第二份報告則將研究政府能否利用買方身分，影響承包商選擇工作執行地點。"
+        },
+        {
+          "en": "Together, the reviews will give the administration a basis for deciding whether to propose any new rules.",
+          "zh": "這兩項評估將提供行政團隊依據，以決定是否提出新規定。"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "memorandum",
+      "zh": "備忘錄；此處指總統指示文件",
+      "pos": "n."
+    },
+    {
+      "term": "white-collar jobs",
+      "zh": "白領工作",
+      "pos": "n."
+    },
+    {
+      "term": "overseas",
+      "zh": "在海外；移往海外",
+      "pos": "adv."
+    },
+    {
+      "term": "deadlines",
+      "zh": "期限",
+      "pos": "n."
+    },
+    {
+      "term": "gather evidence",
+      "zh": "蒐集證據",
+      "pos": "phr."
+    },
+    {
+      "term": "offshoring",
+      "zh": "將工作移往海外",
+      "pos": "n."
+    },
+    {
+      "term": "foreign subsidiary",
+      "zh": "海外子公司",
+      "pos": "n."
+    },
+    {
+      "term": "outside provider",
+      "zh": "外部服務供應商",
+      "pos": "n."
+    },
+    {
+      "term": "administrative",
+      "zh": "行政的",
+      "pos": "adj."
+    },
+    {
+      "term": "submit an assessment",
+      "zh": "提交評估",
+      "pos": "phr."
+    },
+    {
+      "term": "widespread",
+      "zh": "普遍的",
+      "pos": "adj."
+    },
+    {
+      "term": "occupations",
+      "zh": "職業",
+      "pos": "n."
+    },
+    {
+      "term": "employment",
+      "zh": "就業",
+      "pos": "n."
+    },
+    {
+      "term": "wages",
+      "zh": "薪資",
+      "pos": "n."
+    },
+    {
+      "term": "federal procurement",
+      "zh": "聯邦採購",
+      "pos": "n."
+    },
+    {
+      "term": "efficiency",
+      "zh": "效率",
+      "pos": "n."
+    },
+    {
+      "term": "authority",
+      "zh": "法定權限",
+      "pos": "n."
+    },
+    {
+      "term": "subcontractors",
+      "zh": "分包商",
+      "pos": "n."
+    },
+    {
+      "term": "recommendations",
+      "zh": "建議",
+      "pos": "n."
+    },
+    {
+      "term": "executive order",
+      "zh": "行政命令",
+      "pos": "n."
+    }
+  ]
+}

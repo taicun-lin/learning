@@ -1,0 +1,289 @@
+{
+  "title": "Trump Signs Five-Year Farm Bill and Delays SNAP Cost Sharing",
+  "title_zh": "川普簽署五年期農業法案，延後州政府分攤糧食補助",
+  "date": "2026-12-29",
+  "category": "news",
+  "summary_zh": "美國總統川普於 12 月 23 日簽署五年期農業法案，延續農業與營養補助計畫、提高農業貸款上限，並延後州政府分攤 SNAP 補助費用的時程。",
+  "tags": [
+    "politics",
+    "US politics",
+    "Congress",
+    "agriculture",
+    "SNAP"
+  ],
+  "level": "B2",
+  "sources": [
+    {
+      "title": "Congressional Bill H.R. 11270 Signed into Law",
+      "publisher": "The American Presidency Project",
+      "url": "https://www.presidency.ucsb.edu/documents/congressional-bill-hr-11270-signed-into-law",
+      "published_at": "2026-12-23"
+    },
+    {
+      "title": "A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law",
+      "publisher": "Associated Press",
+      "url": "https://apnews.com/article/1334fb1bff422873274ccdbed3045bc5",
+      "published_at": "2026-12-23"
+    },
+    {
+      "title": "Trump signs first US farm bill since 2018 as growers struggle with high costs",
+      "publisher": "Reuters via MarketScreener",
+      "url": "https://www.marketscreener.com/news/trump-signs-first-us-farm-bill-since-2018-as-growers-struggle-with-high-costs-ce7959dad189ff25",
+      "published_at": "2026-12-23"
+    },
+    {
+      "title": "President Trump Signs the Farm, Food, and National Security Act of 2026 into Law",
+      "publisher": "Office of Representative Glenn Thompson",
+      "url": "https://thompson.house.gov/media-center/press-releases/president-trump-signs-farm-food-and-national-security-act-2026-law",
+      "published_at": "2026-12-23"
+    }
+  ],
+  "note_zh": "本文依列出的來源改寫，供英文閱讀與朗讀練習。",
+  "blocks": [
+    {
+      "type": "p",
+      "sentences": [
+        {
+          "en": "President Donald Trump signed a five-year farm bill into law on December 23 at his Mar-a-Lago estate in Florida.",
+          "zh": "美國總統川普於 12 月 23 日在佛州海湖莊園簽署五年期農業法案，使其成為法律。"
+        },
+        {
+          "en": "It was the first full five-year farm bill since 2018, after Congress had relied on temporary extensions of the earlier law.",
+          "zh": "這是 2018 年以來首部完整的五年期農業法案，此前國會一直以短期展延來維持舊法。"
+        },
+        {
+          "en": "The new law extends a range of federal agriculture and nutrition programs through fiscal year 2031.",
+          "zh": "新法將多項聯邦農業與營養計畫延長至 2031 會計年度。"
+        },
+        {
+          "en": "Lawmakers from both parties backed the package, which covers issues as varied as farm loans, food assistance and fuel sales.",
+          "zh": "兩黨議員都支持這套法案，內容涵蓋農業貸款、糧食補助及燃料銷售等不同議題。"
+        },
+        {
+          "en": "The House approved the bill by a vote of 376 to 43, and the Senate later passed it by 88 to 9.",
+          "zh": "眾議院以 376 票贊成、43 票反對通過法案，參議院隨後以 88 票贊成、9 票反對通過。"
+        }
+      ]
+    },
+    {
+      "type": "h",
+      "sentences": [
+        {
+          "en": "What changes for farmers",
+          "zh": "農民會受到哪些影響"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "sentences": [
+        {
+          "en": "The law strengthens federal support for growers when crop prices fall sharply.",
+          "zh": "當作物價格急跌時，新法將加強聯邦政府對農民的支持。"
+        },
+        {
+          "en": "It also raises loan limits under federal farm credit programs.",
+          "zh": "新法也提高聯邦農業信貸計畫的貸款上限。"
+        },
+        {
+          "en": "A higher limit allows a farmer to apply for a larger loan, subject to the program's lending requirements.",
+          "zh": "只要符合計畫的放款條件，較高的上限就讓農民能申請更大額的貸款。"
+        },
+        {
+          "en": "The package continues programs such as crop insurance and conservation, which address different risks and needs on farms.",
+          "zh": "這套法案延續農作物保險與保育等計畫，分別因應農場的不同風險與需求。"
+        },
+        {
+          "en": "Crop insurance can help producers manage financial losses when a poor harvest reduces their income.",
+          "zh": "收成不佳導致收入減少時，農作物保險可協助生產者因應財務損失。"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "sentences": [
+        {
+          "en": "The law also permits year-round sales of E15 gasoline across the country.",
+          "zh": "新法也允許全美全年販售 E15 汽油。"
+        },
+        {
+          "en": "E15 is a blend containing 15 percent ethanol, much of which is made from corn in the United States.",
+          "zh": "E15 是含有 15% 乙醇的混合燃料，美國使用的這類乙醇有很大一部分由玉米製成。"
+        },
+        {
+          "en": "Summer sales had generally required a federal waiver in many areas.",
+          "zh": "在許多地區，以往夏季販售通常需要取得聯邦政府的豁免。"
+        },
+        {
+          "en": "A longer sales season gives fuel retailers more flexibility and could expand the market for corn-based ethanol.",
+          "zh": "銷售季節拉長，能讓燃料零售商有更多彈性，也可能擴大玉米乙醇的市場。"
+        }
+      ]
+    },
+    {
+      "type": "h",
+      "sentences": [
+        {
+          "en": "More time before states share food benefit costs",
+          "zh": "各州獲得更多時間準備分攤糧食補助"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "sentences": [
+        {
+          "en": "A major part of the package concerns the Supplemental Nutrition Assistance Program, known as SNAP.",
+          "zh": "這套法案有一大部分涉及「補充營養援助計畫」，簡稱 SNAP。"
+        },
+        {
+          "en": "The program provides eligible households with benefits they can use to buy food.",
+          "zh": "該計畫向符合資格的家庭提供購買食物用的補助。"
+        },
+        {
+          "en": "The new law postpones a requirement for states to pay a share of those benefits.",
+          "zh": "新法延後實施州政府必須負擔部分補助費用的規定。"
+        },
+        {
+          "en": "Reuters reported that the requirement was pushed back by two years, to October 2029.",
+          "zh": "路透社報導，這項規定延後兩年，到 2029 年 10 月才開始實施。"
+        },
+        {
+          "en": "That schedule gives state governments more time to plan for a cost that had previously been covered by federal funding.",
+          "zh": "這項時程讓州政府有更多時間準備負擔原本由聯邦政府支付的費用。"
+        },
+        {
+          "en": "The president also signed a separate executive order that day on recovering certain improperly issued benefits from states.",
+          "zh": "川普當天也另行簽署一項行政命令，要求向州政府追討部分不當發放的補助。"
+        },
+        {
+          "en": "The timing change in the farm law deals with who pays for regular benefits, while the order addresses improper payments.",
+          "zh": "農業法案中的時程調整涉及一般補助由誰負擔，行政命令則處理不當發放的款項。"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "sentences": [
+        {
+          "en": "Putting agriculture and nutrition in one bill brought together lawmakers with different priorities.",
+          "zh": "把農業與營養政策放進同一部法案，讓重視不同議題的議員有了合作空間。"
+        },
+        {
+          "en": "Rural communities had an interest in the farm credit and insurance programs.",
+          "zh": "農村社區關心農業信貸與保險計畫。"
+        },
+        {
+          "en": "For households that rely on food assistance, the SNAP provisions were the most direct part of the agreement.",
+          "zh": "對仰賴糧食補助的家庭而言，SNAP 條款是協議中最直接關係到他們的部分。"
+        },
+        {
+          "en": "The final package gives farmers and state officials a clearer timetable for programs they will have to plan around in the coming years.",
+          "zh": "這套最終通過的法案，為農民與州政府官員提供了更清楚的時程，方便他們規劃未來幾年的相關事務。"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "signed",
+      "zh": "簽署",
+      "pos": "v."
+    },
+    {
+      "term": "farm bill",
+      "zh": "農業法案",
+      "pos": "n."
+    },
+    {
+      "term": "temporary extensions",
+      "zh": "短期展延",
+      "pos": "n."
+    },
+    {
+      "term": "fiscal year",
+      "zh": "會計年度",
+      "pos": "n."
+    },
+    {
+      "term": "food assistance",
+      "zh": "糧食補助",
+      "pos": "n."
+    },
+    {
+      "term": "growers",
+      "zh": "農作物種植者",
+      "pos": "n."
+    },
+    {
+      "term": "crop prices",
+      "zh": "作物價格",
+      "pos": "n."
+    },
+    {
+      "term": "loan limits",
+      "zh": "貸款上限",
+      "pos": "n."
+    },
+    {
+      "term": "subject to",
+      "zh": "須符合；受……約束",
+      "pos": "phr."
+    },
+    {
+      "term": "lending requirements",
+      "zh": "放款條件",
+      "pos": "n."
+    },
+    {
+      "term": "crop insurance",
+      "zh": "農作物保險",
+      "pos": "n."
+    },
+    {
+      "term": "conservation",
+      "zh": "保育",
+      "pos": "n."
+    },
+    {
+      "term": "harvest",
+      "zh": "收成",
+      "pos": "n."
+    },
+    {
+      "term": "year-round",
+      "zh": "全年的",
+      "pos": "adj."
+    },
+    {
+      "term": "blend",
+      "zh": "混合物；此處指混合燃料",
+      "pos": "n."
+    },
+    {
+      "term": "federal waiver",
+      "zh": "聯邦政府核發的豁免",
+      "pos": "n."
+    },
+    {
+      "term": "eligible households",
+      "zh": "符合資格的家庭",
+      "pos": "n."
+    },
+    {
+      "term": "postpones",
+      "zh": "延後",
+      "pos": "v."
+    },
+    {
+      "term": "federal funding",
+      "zh": "聯邦政府經費",
+      "pos": "n."
+    },
+    {
+      "term": "provisions",
+      "zh": "法案條款",
+      "pos": "n."
+    }
+  ]
+}
